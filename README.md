@@ -10,6 +10,7 @@ A research series on what actually transfers from arithmetic tensor geometry to 
 - [R31–R35: exact examples and uniform fixed-system obstructions](research/R35-uniform-two-slide-obstruction.md). The first three examples have minimum depths 2, 3 and 4 for bands avoiding the fixed A system.
 - [R37–R40: bounds for ordinary slides](research/R40-fibonacci-unrestricted-slide-bound.md). Allowing arbitrary A crossings, a primitive after d slides still requires the Fibonacci number F_(d+1) to be at least m in this marked family. The bound is not a new proof of the Poincaré theorem.
 - [R41: nine-point hyperbolic cross and a routing gap](research/R41-hyperbolic-nine-cross-routing-gap.md). An exact metric product and a fixed spectral wedge where general assisted contraction beats independent routing; no common spectral realization of the hyperbolic cross is claimed. [Rational routing checks](experiments/check-r41-nine-cross-routing.mjs).
+- [R42: a binary phase contraction saturates the routing cap](research/R42-binary-phase-routing-cap.md). An explicit two-copy contraction with genuine phase coupling; the dual still rules out improvement by this two-tree construction.
 
 ## Earlier geometric and combinatorial notes
 
