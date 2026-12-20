@@ -20,6 +20,7 @@ A research series on what actually transfers from arithmetic tensor geometry to 
 - [R49: dihedral symmetry needs four tree factors](research/R49-dihedral-symmetry-needs-four-trees.md). Exact lower and upper bounds for the symmetric metric hull; spectral compatibility is still unproved.
 - [R50: direct interpolation obstructions](research/R50-obstructions-to-direct-anchor-interpolation.md). Averages of full prices fail additivity, a sparse padded wire average fails CAT(0), and singleton interpolation cannot move between the distinct equal-wire anchors.
 - [R51: exact spectral realizations of two seven-point restrictions](research/R51-two-exact-seven-point-restrictions.md). A three-wire star distinguishes their overlap characters although all overlap shared-label prices agree.
+- [R52: deleting the center does not make point gluing sufficient](research/R52-center-deletion-hilbert-point-gluing-obstruction.md). The eight marks exclude every finite Hilbert point tree, even allowing a skew midpoint offset.
 
 ## Earlier geometric and combinatorial notes
 
