@@ -70,3 +70,9 @@ jobs:
             grep -E "^'R28StripArithmetic.$theorem' (does not depend on any axioms|depends on axioms: \[propext\])$" lean-r28-audit.log
           done
           ! grep -E "sorryAx|uses 'sorry'|Lean.ofReduceBool" lean-r28-audit.log
+          node experiments/check_r31_two_slide_tapes.mjs
+          lean lean/R31PermutationWitness.lean 2>&1 | tee lean-r31-audit.log
+          for theorem in degree_five_fixture degree_four_fixture; do
+            grep -Fx "'R31PermutationWitness.$theorem' does not depend on any axioms" lean-r31-audit.log
+          done
+          ! grep -E "sorryAx|uses 'sorry'|Lean.ofReduceBool" lean-r31-audit.log
