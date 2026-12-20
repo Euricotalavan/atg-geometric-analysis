@@ -85,3 +85,9 @@ jobs:
             grep -E "^'R34SlabArithmetic.$theorem' (does not depend on any axioms|depends on axioms: \[(propext|propext, Quot.sound)\])$" lean-r34-audit.log
           done
           ! grep -E "sorryAx|uses 'sorry'|Lean.ofReduceBool" lean-r34-audit.log
+          node experiments/check_r36_one_crossing_words.mjs
+          lean lean/R36RunArithmetic.lean 2>&1 | tee lean-r36-audit.log
+          for theorem in subtractive_crossing_budget additive_crossing_budget excludes_one_crossing; do
+            grep -Fx "'R36RunArithmetic.$theorem' depends on axioms: [propext, Quot.sound]" lean-r36-audit.log
+          done
+          ! grep -E "sorryAx|uses 'sorry'|Lean.ofReduceBool" lean-r36-audit.log
