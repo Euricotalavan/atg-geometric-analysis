@@ -6,13 +6,13 @@ Use the ambient Euclidean spectral structure from the [Euclidean pricing theorem
 
     0 ≤ ∫_(∂K) H dA − π A(S) ≤ 2π κ ε².
 
-If each sample is moved by at most η in Euclidean distance, its estimator π A(S) can change by at most 4πη.
+If each sample is moved by at most η in Euclidean distance, its estimator π A(S) can change by at most 4πη; the perturbation can destroy the one-sided bound.
 
 ## Proof
 
 For h_S(u)=max_(s∈S) u·s and uniform U∈S², [ATG Theorem 4.2](https://github.com/openai/math/blob/main/preprints/Arithmetic-tensor-geometry-December-11-2026/paper.pdf), with standard Gaussian in R³ in polar coordinates, gives A(S)=4 E h_S(U). Indeed the radial Gaussian mean multiplied by √(2π) is 4. The coefficient of t² in Vol(K+tB), obtained by integrating the exterior normal Jacobian (1+sκ₁)(1+sκ₂), is ∫H dA. It also equals ∫_(S²) h_K dσ: translate K to contain the origin and put δ=1/t. The radial function of B+δK satisfies 1+δh_K(u)+O(δ²) uniformly. The upper bound is by its support function; the lower bound comes by using the translated ball B+δx for any support point x in direction u. The radial formula for volume and rescaling yield the coefficient identity. No strictly positive Gauss curvature is required.
 
-For fixed u, choose its boundary support point x and a closest sample s in the intrinsic distance. Along a length ≤ε unit-speed minimizing boundary geodesic from x to s, the initial tangential velocity has dot product zero with u, and normal acceleration has absolute value at most κ. Integrating twice gives 0≤h_K(u)−h_S(u)≤κε²/2. Integrate over the unit sphere. The perturbation estimate follows since the support function changes by at most η pointwise.
+For fixed u, choose its boundary support point x and a closest sample s in the intrinsic distance. Along a length ≤ε unit-speed minimizing boundary geodesic from x to s, the initial tangential velocity has dot product zero with u and the normal acceleration has norm at most κ. For a C² boundary the induced metric is C¹: a constant-speed energy minimizer satisfies the weak geodesic equation and is C² by continuity of its coefficients. No uniqueness is needed. Integrating twice gives 0≤h_K(u)−h_S(u)≤κε²/2. Integrate over the unit sphere. The perturbation estimate follows since the support function changes by at most η pointwise.
 
 ## Controls and prior art
 
@@ -21,3 +21,5 @@ For fixed u, choose its boundary support point x and a closest sample s in the i
 - Do not claim an area–curvature inequality here. Classical Minkowski already gives (∫H)²≥4π Area for smooth convex surfaces using averaged H. Separate comparison targets are [Li–Li](https://arxiv.org/abs/2612.06212) and [Luo–Wei v2](https://arxiv.org/abs/2612.11337v2); this proposition instead bounds sampling error with intrinsic fill distance. Prior-art and formal analytic review remain open.
 
 Next test: ask whether there is a local, boundary-marked aggregation with a low-error limit sensitive to nonconvex geometry. The global support-function statistic cannot pass that test by itself.
+
+The constants, geodesic argument, and torus integral were independently read by a second research seat. This is a manuscript review, not a Lean formalization.
