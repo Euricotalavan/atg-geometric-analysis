@@ -79,3 +79,9 @@ jobs:
             grep -Fx "'R31PermutationWitness.$theorem' does not depend on any axioms" lean-r31-audit.log
           done
           ! grep -E "sorryAx|uses 'sorry'|Lean.ofReduceBool" lean-r31-audit.log
+          node experiments/check_r34_uniform_first_layer.mjs
+          lean lean/R34SlabArithmetic.lean 2>&1 | tee lean-r34-audit.log
+          for theorem in half_slab_index four_overlap_profile corner_order neck_sign_census family_counts; do
+            grep -E "^'R34SlabArithmetic.$theorem' (does not depend on any axioms|depends on axioms: \[(propext|propext, Quot.sound)\])$" lean-r34-audit.log
+          done
+          ! grep -E "sorryAx|uses 'sorry'|Lean.ofReduceBool" lean-r34-audit.log
