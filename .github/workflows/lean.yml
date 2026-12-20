@@ -36,4 +36,6 @@ jobs:
           test "$(grep -c 'does not depend on any axioms' lean-audit.log)" -eq 4
           lean lean/FlowToy.lean 2>&1 | tee lean-flow-audit.log
           test "$(grep -c 'does not depend on any axioms' lean-flow-audit.log)" -eq 2
-          ! grep -E "sorryAx|uses 'sorry'" lean-audit.log lean-flow-audit.log
+          lean lean/StencilMoments.lean 2>&1 | tee lean-moment-audit.log
+          test "$(grep -c 'does not depend on any axioms' lean-moment-audit.log)" -eq 1
+          ! grep -E "sorryAx|uses 'sorry'" lean-audit.log lean-flow-audit.log lean-moment-audit.log
