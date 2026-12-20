@@ -23,7 +23,7 @@ An outer mark at cap \(a\in[1,2]\) has distance \(2-a+\sqrt{a^2+1+z^2}\) to eith
 H=4-2t+\sqrt{2t^2+z^2},
 \qquad t=(4-H)+\sqrt{\frac{(4-H)^2+z^2}{2}} .
 \]
-The other root is negative for these parameters. The resulting mixed distance is \(2-t+\sqrt{t^2+1+z^2}\approx2.436564<J\approx2.444429\). Exact interval verification is short: the R41 brackets give \(1.25950<t<1.25952\) and \(z^2<0.29031\). Thus \(2-t+\sqrt{t^2+1+z^2}<0.74050+1.69620=2.43670< J\), with \(1.25952^2+1+0.29031<1.69620^2\). This is the contradiction.
+The smaller root fails the unsquared equation: it gives \(2t-K=K-\sqrt{2(K^2+z^2)}<0\), where \(K=4-H>0\). The resulting mixed distance is \(2-t+\sqrt{t^2+1+z^2}\approx2.436564<J\approx2.444429\). Exact interval verification is short: the R41 brackets give \(1.25950<t<1.25952\) and \(z^2<0.29031\). Thus \(2-t+\sqrt{t^2+1+z^2}<0.74050+1.69620=2.43670< J\), with \(1.25952^2+1+0.29031<1.69620^2\). This is the contradiction.
 
 The skew model constructed with this forced \(t,z\) does realize all the remaining distance types except \(J\), and can itself be given a spectral price system by Euclidean realization and point gluing. It is therefore a genuine near-control, not an exact eight-mark witness. We do not assume it has the same outer scale \(2H\) as the planar models. The result rules out this entire metric gluing architecture for the center deletion, without ruling out eight-mark or nine-mark spectra beyond it.
 
