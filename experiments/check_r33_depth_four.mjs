@@ -1,4 +1,4 @@
-// R33: four moves are necessary and sufficient in the fixed-A cellular fixture.
+// R33: exact bounded depth in one marked chart.
 const INITIAL=(()=>{
  const slopes=[[[2,1],[3,1]],[[9,4],[13,4]]],vs=Array.from({length:4},()=>[]);
  let e=0;
@@ -121,6 +121,13 @@ steps(g,(_i,_j,t)=>{
  });
 });
 invariant(tally.join()==='1,28,1792'&&pairs===86704&&depth3.size===34,'unexpected tally');
+// Independent finite negative certificate for every terminal class:
+// two blocks give a noncyclic free-product quotient, and all mixed classes
+// have complete Whitehead graph, so the cut-vertex lemma excludes primitive.
+const pure=[...depth3].filter(w=>/^A{2,}b{2,}$/.test(w));
+const mixed=[...depth3].filter(w=>!pure.includes(w));
+const whiteheadEdges=w=>new Set(Array.from(w,(x,i)=>[inv(x),w[(i+1)%w.length]].sort().join('')));
+invariant(pure.length===16&&mixed.length===18&&mixed.every(w=>whiteheadEdges(w).size===6),'wrong finite nonprimitive certificates');
 const upper=[];let h=g;
 for(const j of [25,21,17,13]){
  const t=slide(h,0,j,-1);h=t.h;
