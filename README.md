@@ -17,6 +17,7 @@ A research series on what actually transfers from arithmetic tensor geometry to 
 - R12: [Marking ablation](papers/R12-reconstruction-ablation.md): a matched control isolates interpolation from intrinsic price bias.
 - R13: [Deterministic noisy-cloud minimax control](papers/R13-noisy-cloud-minimax.md) for the known-chart model.
 - R14: [Matched bounded-height noise](papers/R14-matched-bounded-noise.md), with both fixed and noise-adapted jet baselines.
+- R15: [Exact weighted Pachner peak on a known sphere](papers/R15-exact-pachner-peak.md), with a certified seven-step path and an initial-move lower bound.
 - Open: nonlinear stability, general point-cloud reconstruction, and topological certificate extraction.
 - `experiments/check_pachner.py`: finite certificate checked with Python 3.
 - `lean/PachnerToy.lean`: Four finite theorems verified with Lean 4.19.0 ([build and axiom audit](https://github.com/Euricotalavan/atg-geometric-analysis/actions/runs/50572978961)); see R01 for exact scope. This is not a formalization of Poincaré.
