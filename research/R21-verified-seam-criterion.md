@@ -21,3 +21,7 @@ In each cut torus the B arc with zero longitude coefficient is then pure meridio
 [R20](R20-embedded-seam-slide-control.md) gives inputs with exponents \((2,-3),(3,-4)\) where neither original B word is primitive. A repeated-strip replay reducing this example to \(I_2\) applies \(C_2-C_1\) to column 2, \(C_1-C_2\) to column 1 twice, then \(C_2-C_1\) to column 2, followed by swapping the columns. Both sides independently checked the intermediate pins and slopes; a separate five-step replay tested both band signs in a single path. The graph interpretation and the annulus/handlebody steps are mathematical proofs, not Lean results.
 
 The proof starts with a **verified separating A disk** and two short arc systems. It never derives this premise from \(H_1=0\) or \(\pi_1=1\), and does not identify every genus-two sphere diagram as belonging to this subclass. The next question is how to recognize or construct such a seam from the input, or how to bypass it when none is provided.
+
+## Relation to the established diagram literature
+
+[Osborne, *The simplest closed 3-manifolds*, pp. 490–491](https://msp.org/pjm/1978/74-2/pjm-v74-n2-p19-s.pdf#page=12) already gives the R–R diagram presentation family and explicitly identifies the (p,q)=(2,3) example (up to inverting a generator) as a spine of the three-sphere. Our use of it is a replay control for the indicated embedded moves, not a claim to a new sphere, a new diagram class, or priority over the R–R methods.
