@@ -67,3 +67,83 @@ theorem checked_chain :
 #print axioms edge_incidence
 #print axioms checked_chain
 end ATGGeometry
+
+namespace ATGGeometry.WeightedFinite
+open ATGGeometry
+set_option maxHeartbeats 0
+set_option maxRecDepth 8192
+
+def triangles : List Simplex :=
+  (List.range 8).flatMap fun a =>
+    ((List.range 8).filter fun b => decide (a < b)).flatMap fun b =>
+      ((List.range 8).filter fun c => decide (b < c)).map fun c => [a,b,c]
+
+def oppositeEdges : List Simplex := [[0,4], [1,5], [2,6], [3,7]]
+def presentEdges (f : Facets) : List Simplex :=
+  allEdges.filter fun e => decide (0 < incident f e)
+
+def legalFirst : List (Simplex × Facets) :=
+  allEdges.flatMap fun u =>
+    triangles.filterMap fun s => (step octahedral s u).map fun g => (u,g)
+
+def initialProfile : Nat × List Nat × Bool :=
+  let rows := legalFirst
+  let base := presentEdges octahedral
+  let counts := oppositeEdges.map fun u =>
+    (rows.filter fun row => row.1 == u).length
+  let exact := rows.all fun (u,g) =>
+    let after := presentEdges g
+    oppositeEdges.contains u && !(base.contains u) &&
+    allEdges.all (fun e => after.contains e == (base.contains e || e == u))
+  (rows.length, counts, exact)
+
+theorem initial_profile :
+    initialProfile = (32, [8,8,8,8], true) := rfl
+
+def swapPair (p v : Nat) : Nat :=
+  let a := v % 4
+  let b := if a == 3 then p else if a == p then 3 else a
+  4 * (v / 4) + b
+
+def relabel (p : Nat) (s : Simplex) : Simplex := sortFace (s.map (swapPair p))
+
+def trace (f : Facets) (moves : List (Simplex × Simplex)) : Option (List Facets) :=
+  match moves with
+  | [] => some [f]
+  | (s,u) :: rest => do
+    let g ← step f s u
+    let tail ← trace g rest
+    return (f :: tail)
+
+def insideAlphabet (f : Facets) : Bool :=
+  f.all fun t =>
+    t.length == 4 &&
+    t.all (fun v => decide (v < 8)) &&
+    (t.zip (t.drop 1)).all (fun (a,b) => decide (a < b))
+
+def pathProfile (p : Nat) : Bool :=
+  let moves := chain.map fun (s,u) => (relabel p s, relabel p u)
+  let u := relabel p [3,7]
+  let endpoint := normalized (simplexBoundary.map (relabel p))
+  let base := presentEdges octahedral
+  match trace octahedral moves with
+  | none => false
+  | some states =>
+    let profiles := states.map presentEdges
+    let afterFirst := profiles.drop 1
+    base.length == 24 &&
+    u == [p,p+4] &&
+    ((moves.head?).map fun move => move.2) == some u &&
+    states.all insideAlphabet &&
+    (profiles.map List.length) == [24,25,24,23,19,18,14,10] &&
+    ((states.reverse.head?).map normalized) == some endpoint &&
+    profiles.all (fun es => es.all fun e => base.contains e || e == u) &&
+    (afterFirst.zip (afterFirst.drop 1)).all
+      (fun (earlier,later) => later.all fun e => earlier.contains e)
+
+theorem four_transported_paths :
+    (List.range 4).all pathProfile = true := rfl
+
+#print axioms initial_profile
+#print axioms four_transported_paths
+end ATGGeometry.WeightedFinite
