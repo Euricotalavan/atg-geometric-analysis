@@ -10,6 +10,7 @@ on:
       - 'experiments/check_pachner_closed_star.mjs'
       - 'experiments/check_cellular_seam.mjs'
       - 'experiments/check_planar_frontier_control.mjs'
+      - 'experiments/check-r41-nine-cross-routing.mjs'
       - '.github/workflows/lean.yml'
   workflow_dispatch:
 permissions:
@@ -94,3 +95,9 @@ jobs:
           lean lean/R37AlternatingSyllables.lean 2>&1 | tee lean-r37-audit.log
           grep -E "^'R37AlternatingSyllables.compositional_checks' (does not depend on any axioms|depends on axioms: \[(propext|propext, Quot.sound)\])$" lean-r37-audit.log
           ! grep -E "sorryAx|uses 'sorry'|Lean.ofReduceBool" lean-r37-audit.log
+          node experiments/check-r41-nine-cross-routing.mjs
+          lean lean/R41AssistedArithmetic.lean 2>&1 | tee lean-r41-audit.log
+          for theorem in routed_identities threshold_dominates assisted_lower_bound assisted_beats_limits; do
+            grep -E "^'R41AssistedArithmetic.$theorem' (does not depend on any axioms|depends on axioms: \[(propext|propext, Quot.sound)\])$" lean-r41-audit.log
+          done
+          ! grep -E "sorryAx|uses 'sorry'|Lean.ofReduceBool" lean-r41-audit.log
