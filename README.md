@@ -5,6 +5,7 @@ A research series on what actually transfers from arithmetic tensor geometry to 
 - R01: [Discretization and topological certificates](papers/R01-pachner-barriers.md).
 - R02: [Shared diagonals and total mean curvature](papers/R02-convex-curvature.md), a finite-sampling bound for convex surfaces; nonconvex comparison and prior art included.
 - R03: [Signed local mean curvature from two shared-diagonal prices](papers/R03-local-signed-curvature.md), with convex and nonconvex numerical controls. The analytic argument is not Lean-verified.
+- R03b: [Quadratic cancellation and sharp sphere control](papers/R03b-pair-switch-refinement.md). The ordinary analytic proof is independently reviewed, not Lean-verified.
 - Next: stability under noise and the cost of recovering normals; topological certificate extraction remains a separate open line.
 - `experiments/check_pachner.py`: finite certificate checked with Python 3.
 - `lean/PachnerToy.lean`: Four finite theorems verified with Lean 4.19.0 ([build and axiom audit](https://github.com/Euricotalavan/atg-geometric-analysis/actions/runs/50572978961)); see R01 for exact scope. This is not a formalization of Poincaré.
