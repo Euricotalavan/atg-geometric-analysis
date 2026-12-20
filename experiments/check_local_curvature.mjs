@@ -53,3 +53,16 @@ for(const h of [1/4,1/16,1/64,1/256]){
 }
 console.log("h,case,estimate,expected");
 for(const r of rows) console.log([r.h,r.name,r.value,r.target].join(","));
+
+if (process.argv.includes("--richardson")) {
+  console.log("h,case,raw_error,two_scale_error");
+  for(const h of [1/4,1/8,1/16,1/32,1/64]){
+    const fine = examples(h/2);
+    for(const [i,[name,coarse,target]] of examples(h).entries()){
+      const raw = coarse-target;
+      const corrected = (4*fine[i][1]-coarse)/3-target;
+      if(Math.abs(corrected)>Math.abs(raw)) throw Error("test correction worse at "+h);
+      console.log([h,name,raw,corrected].join(","));
+    }
+  }
+}
