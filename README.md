@@ -16,6 +16,7 @@ A research series on what actually transfers from arithmetic tensor geometry to 
 - [R45: identical outer shared-label prices and distinct inner hulls](research/R45-identical-outer-prices-distinct-cross-hulls.md). A continuum of genuine anchors; the symmetric wedge still minimizes worst-pair error over finite Hilbert point trees.
 - [R46: a sharp three-tree product representation](research/R46-sharp-three-tree-representation.md). The nine-point metric needs exactly three real-tree factors with an arbitrary Hilbert factor; this is not a spectral product theorem.
 - [R47: two finite probes for a spectral lift](research/R47-two-finite-spectral-lift-probes.md). A sufficient dihedral test for the nine marks and a different necessary test for preserving the entire three-tree hull.
+- [R48: full spectral symmetry of the Euclidean wedge](research/R48-full-dihedral-wedge-spectral-point.md). Over the complex field the actual outer point is dihedrally invariant and the midpoints meet, but the two representative hyperbolic distances still miss.
 
 ## Earlier geometric and combinatorial notes
 
