@@ -53,7 +53,7 @@ On each cell use lower enclosures of \(J-2,K,e\) to obtain a lower enclosure of 
 \[
  (J-2)^2+2(J-2)t-(1+e)>0
 \]
-is verified from below using an upper enclosure of \(e\) in the last term. This implies \(J>J_*\), because \(J-2+t>0\). If a cell does not certify the inequality, it is split at a shared endpoint into two closed cells. The run certified **3,490 terminal cells**, with maximum depth 15, and no unresolved cell. An independent fixed-width dyadic verifier was also run on \([1/64,2]\). The compact interval overlaps the analytic small-radius range since \(1/32^2<1/1000\).
+is verified from below using an upper enclosure of \(e\) in the last term. This implies \(J>J_*\), because \(J-2+t>0\). If a cell does not certify the inequality, it is split at a shared endpoint into two closed cells. The run certified **3,490 terminal cells**, with maximum depth 15, and no unresolved cell. The independent [fixed-width dyadic verifier](../experiments/check-r54-dyadic-radius-gap.mjs) uses monotonicity of normalized wires along hyperbolic radial geodesics (convex distance from 0) and checks 8,128 closed cells over \([1/64,2]\). Every floating estimate in that implementation merely proposes a bracket; all brackets and strict inequalities are certified by outward integers. The compact interval overlaps the analytic small-radius range since \(1/32^2<1/1000\).
 
 ## Large radii: \(r\ge2\)
 
