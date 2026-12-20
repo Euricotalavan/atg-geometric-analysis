@@ -29,6 +29,7 @@ A research series on what actually transfers from arithmetic tensor geometry to 
 - [R58: a five-site test for the three-page Euclidean book](research/R58-five-site-test-for-three-page-book.md). Three genuine Euclidean charts agree in full on overlaps; a single five-site spectrum is not yet known.
 - [R59: cut diversities cannot price the book](research/R59-five-site-book-excludes-cut-diversities.md). Original distances admit cut weights, but the forced canonical hull prevents a spectral shared-label cut price; general existence remains open.
 - [R60: all central values survive the seven-site scalar checks](research/R60-seven-site-noncut-scalar-relaxation.md). Explicit non-cut profiles and exact integer tests; no single spectral point inferred.
+- [R61: a sharp five-party slice-rank test](research/R61-slice-rank-book-additive-probe.md). Non-target partition resources need at least q direct-sum terms, and this count is attained; a sum of mixed products is outside the proof.
 
 ## Earlier geometric and combinatorial notes
 
