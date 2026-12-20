@@ -23,3 +23,5 @@ For fixed u, choose its boundary support point x and a closest sample s in the i
 Next test: ask whether there is a local, boundary-marked aggregation with a low-error limit sensitive to nonconvex geometry. The global support-function statistic cannot pass that test by itself.
 
 The constants, geodesic argument, and torus integral were independently read by a second research seat. This is a manuscript review, not a Lean formalization.
+
+Closest approximation prior art: [Glasauer–Gruber, Forum Math. 9 (1997), Theorem 2](https://www.tha.de/~glasauer/publ/glasgrub.pdf#page=4) already gives a quadratic deterministic mean-width deficit in fill distance measured using the second fundamental form, under positive Gaussian curvature. This note's narrower distinction is an elementary explicit bound in the induced length metric, also allowing zero principal curvature; it does not discover the quadratic order. [R03](R03-local-signed-curvature.md) changes the target to a local oriented estimator, with additional controlled samples and independent numerical checks.
