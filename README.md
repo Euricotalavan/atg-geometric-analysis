@@ -14,6 +14,7 @@ A research series on what actually transfers from arithmetic tensor geometry to 
 - [R43: one three-terminal star beats the fixed routing cap](research/R43-single-site-star-routing-gain.md). One phase-only auxiliary covector suffices in some finite power; an explicit table and a hyperbolic spectral realization remain open.
 - [R44: Boolean quadratic phases cannot beat the star cap](research/R44-quadratic-phases-star-cap.md). Exact all-power cap for the stabilizer class, with all 4,096 two-bit cross tables checked.
 - [R45: identical outer shared-label prices and distinct inner hulls](research/R45-identical-outer-prices-distinct-cross-hulls.md). A continuum of genuine anchors; the symmetric wedge still minimizes worst-pair error over finite Hilbert point trees.
+- [R46: a sharp three-tree product representation](research/R46-sharp-three-tree-representation.md). The nine-point metric needs exactly three real-tree factors with an arbitrary Hilbert factor; this is not a spectral product theorem.
 
 ## Earlier geometric and combinatorial notes
 
