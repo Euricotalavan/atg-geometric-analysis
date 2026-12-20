@@ -12,6 +12,8 @@ A research series on what actually transfers from arithmetic tensor geometry to 
 - R07: [Positive-stencil order barrier](papers/R07-positive-stencil-barrier.md) and a control separating temporal from spatial accuracy.
 - R08: [Two-pass normal recovery](papers/R08-normal-bootstrap.md), preserving the fourth-order estimate under coherent re-marking.
 - R09: [Marking from a local point cloud](papers/R09-marking-from-a-cloud.md), with a deterministic error bound on an isolated smooth sheet.
+- R10: [Matched degree-five jet baseline](papers/R10-matched-jet-baseline.md).
+- R11: [Actual same-cloud benchmark](papers/R11-matched-cloud-control.md), including the adverse result for the unmodified price method.
 - Open: nonlinear stability, general point-cloud reconstruction, and topological certificate extraction.
 - `experiments/check_pachner.py`: finite certificate checked with Python 3.
 - `lean/PachnerToy.lean`: Four finite theorems verified with Lean 4.19.0 ([build and axiom audit](https://github.com/Euricotalavan/atg-geometric-analysis/actions/runs/50572978961)); see R01 for exact scope. This is not a formalization of Poincaré.
