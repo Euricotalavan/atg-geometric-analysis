@@ -4,6 +4,14 @@ A research series on what actually transfers from arithmetic tensor geometry to 
 
 **Manuscript:** [Finding a primitive meridian by slides relative to a fixed disk system, working draft 0.1](manuscripts/fixed-meridian-systems/v0.1/README.md).
 
+## Current topology results
+
+- [R29–R30: cofacial bands and bounded-depth search](research/R30-bounded-cofacial-slide-search.md). The search carries actual marked diagrams, not only words.
+- [R31–R35: exact examples and uniform fixed-system obstructions](research/R35-uniform-two-slide-obstruction.md). The first three examples have minimum depths 2, 3 and 4 for bands avoiding the fixed A system.
+- [R37–R40: bounds for ordinary slides](research/R40-fibonacci-unrestricted-slide-bound.md). Allowing arbitrary A crossings, a primitive after d slides still requires the Fibonacci number F_(d+1) to be at least m in this marked family. The bound is not a new proof of the Poincaré theorem.
+
+## Earlier geometric and combinatorial notes
+
 - R01: [Discretization and topological certificates](papers/R01-pachner-barriers.md).
 - R02: [Shared diagonals and total mean curvature](papers/R02-convex-curvature.md), a finite-sampling bound for convex surfaces; nonconvex comparison and prior art included.
 - R03: [Signed local mean curvature from two shared-diagonal prices](papers/R03-local-signed-curvature.md), with convex and nonconvex numerical controls. The analytic argument is not Lean-verified.
