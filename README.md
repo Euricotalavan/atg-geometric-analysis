@@ -9,6 +9,7 @@ A research series on what actually transfers from arithmetic tensor geometry to 
 - R04: [Two-scale extrapolation](papers/R04-multiscale-curvature.md), fourth-order bias with common marked frames and a sharp sphere control.
 - R05: [Normal-tilt error and its obstruction](papers/R05-normal-tilt.md), quadratic bias for coherently tilted exact samples.
 - R06: [Flow consistency and a flat-grid stability obstruction](papers/R06-flow-stability.md). The fourth-order spatial estimate has a stricter time-step limit on the same fine mesh.
+- R07: [Positive-stencil order barrier](papers/R07-positive-stencil-barrier.md) and a control separating temporal from spatial accuracy.
 - Next: frame recovery and nonlinear stability remain separate open questions, as does extracting topological certificates.
 - `experiments/check_pachner.py`: finite certificate checked with Python 3.
 - `lean/PachnerToy.lean`: Four finite theorems verified with Lean 4.19.0 ([build and axiom audit](https://github.com/Euricotalavan/atg-geometric-analysis/actions/runs/50572978961)); see R01 for exact scope. This is not a formalization of Poincaré.
