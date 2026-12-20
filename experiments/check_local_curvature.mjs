@@ -104,3 +104,87 @@ if (process.argv.includes("--normal-bootstrap")) {
     previous=[chord,raw,ext];
   }
 }
+
+if (process.argv.includes("--matched-cloud")) {
+  // Identical deterministic, jittered noiseless clouds for both estimators.
+  const unit=v=>mul(v,1/norm(v));
+  const combos=[];for(let d=0;d<=5;d++)for(let x=0;x<=d;x++)combos.push([x,d-x]);
+  const mean=(g,B)=>{const w=1+dot(g,g);return -(B[0][0]+B[1][1]-dot(g,B.map(row=>dot(row,g)))/w)/(2*Math.sqrt(w));};
+  const R=2,r=0.75,Rin=R-r;
+  const charts=[
+    ["unit-sphere",(x,y)=>Math.sqrt(1-x*x-y*y)-1,1],
+    ["torus-inner",(x,y)=>Rin-Math.sqrt((R-Math.sqrt(r*r-y*y))**2-x*x),(1/r-1/Rin)/2],
+    ["tilted-polynomial",(x,y)=>.24*x-.16*y-x*x-.4*y*y+.35*x*y+.9*x**3-.6*y**3+.4*x**4+.8*x**6-.35*x*x*y**4,mean([.24,-.16],[[-2,.35],[.35,-.8]])]
+  ];
+  function nearest(projected,x,y,used){
+    let best=Infinity, k=-1;
+    for(let i=0;i<projected.length;i+=3){const dx=projected[i]-x,dy=projected[i+1]-y,q=dx*dx+dy*dy;if(q<best){best=q;k=i;}}
+    if(k<0)throw Error("empty cloud");
+    used.add(k/3);return [projected[k],projected[k+1],projected[k+2],Math.sqrt(best)];
+  }
+  const det=(a,b)=>a[0]*b[1]-a[1]*b[0];
+  function interpolate(a,x,y,e,used){
+    const p=Array.from({length:3},(_,i)=>{
+      const angle=i*2*Math.PI/3;
+      const q=nearest(a,x+4*e*Math.cos(angle),y+4*e*Math.sin(angle),used);
+      if(q[3]>e)throw Error("fill radius exceeded");
+      return [q[0]-x,q[1]-y,q[2]];
+    });
+    const ys=p.map((q,i)=>det(p[(i+1)%3],p[(i+2)%3]));
+    const sum=ys.reduce((w,v)=>w+v,0);
+    if(sum<=0||ys.some(v=>v<0))throw Error("target not in anchor triangle");
+    return p.reduce((w,q,i)=>w+q[2]*ys[i]/sum,0);
+  }
+  function jet(cloud,e,used){
+    const h=3*e,N=combos.length;
+    const M=combos.map(([i,j])=>{
+      const p=nearest(cloud,h*i,h*j,used);if(p[3]>e)throw Error("jet fill radius exceeded");
+      const x=p[0]/h,y=p[1]/h;
+      return [...combos.map(([k,l])=>x**k*y**l),p[2]];
+    });
+    const scaleNorm=M.map(row=>row.slice(0,N).reduce((s,x)=>s+Math.abs(x),0));
+    const A=M.map((row,i)=>[...row,...Array.from({length:N},(_,j)=>i===j?1:0)]);
+    let minPivot=Infinity,maxPivot=0;
+    for(let j=0;j<N;j++){
+      let i=j;for(let k=j+1;k<N;k++)if(Math.abs(A[k][j])>Math.abs(A[i][j]))i=k;
+      [A[i],A[j]]=[A[j],A[i]];const p=A[j][j];
+      if(Math.abs(p)<1e-11)throw Error("singular jet");
+      minPivot=Math.min(minPivot,Math.abs(p));maxPivot=Math.max(maxPivot,Math.abs(p));
+      for(let l=j;l<A[j].length;l++)A[j][l]/=p;
+      for(let k=0;k<N;k++)if(k!==j){const z=A[k][j];for(let l=j;l<A[k].length;l++)A[k][l]-=z*A[j][l];}
+    }
+    const coeff=(i,j)=>A[combos.findIndex(([k,l])=>k===i&&l===j)][N];
+    const B=[[2*coeff(2,0),coeff(1,1)],[coeff(1,1),2*coeff(0,2)]].map(row=>row.map(x=>x/(h*h)));
+    const condition=Math.max(...scaleNorm)*Math.max(...A.map(row=>row.slice(N+1).reduce((s,x)=>s+Math.abs(x),0)));
+    return [mean([coeff(1,0)/h,coeff(0,1)/h],B),condition];
+  }
+  function atg(cloud,e,used){
+    const k=.5*e**(2/3),h=.34*e**(1/3);
+    const height=(x,y)=>interpolate(cloud,x,y,e,used);
+    const n=unit([-(height(k,0)-height(-k,0))/(2*k),-(height(0,k)-height(0,-k))/(2*k),1]);
+    const t=unit([1,0,-n[0]/n[2]]),s=cross(n,t);
+    const a=new Float64Array(cloud.length);
+    for(let i=0;i<cloud.length;i+=3){
+      const p=[cloud[i],cloud[i+1],cloud[i+2]];
+      a[i]=dot(t,p);a[i+1]=dot(s,p);a[i+2]=dot(n,p);
+    }
+    const E=d=>{
+      const base=[[1,0],[-1,0],[0,1],[0,-1]].map(([x,y])=>[x,y,interpolate(a,d*x,d*y,e,used)/d]);
+      const plus=price([...base,[0,0,1]]),minus=price([...base,[0,0,-1]]);
+      return (plus-minus)/(C*d);
+    };
+    return (4*E(h/2)-E(h))/3;
+  }
+  console.log("shape,spacing,fill_upper,reference_H,jet_H,ATG_H,jet_abs_error,ATG_abs_error,jet_samples,ATG_samples,jet_condition_inf");
+  for(const [name,g,H] of charts)for(const d of [1/128,1/256,1/512]){
+    const e=2*d,lim=Math.ceil(.28/d),N=2*lim+1, cloud=new Float64Array(3*N*N);
+    let z=0;
+    for(let i=-lim;i<=lim;i++)for(let j=-lim;j<=lim;j++){
+      const x=d*(i+.09*Math.sin(19*i+2*j)+.03), y=d*(j+.09*Math.sin(7*i-13*j)-.03);
+      cloud[z++]=x;cloud[z++]=y;cloud[z++]=g(x,y);
+    }
+    const uj=new Set(),ua=new Set(),[J,cond]=jet(cloud,e,uj),A=atg(cloud,e,ua);
+    if(!Number.isFinite(J+A+cond)||uj.size!==21||ua.size>36)throw Error("unexpected benchmark output");
+    console.log([name,d,e,H,J,A,Math.abs(J-H),Math.abs(A-H),uj.size,ua.size,cond].join(","));
+  }
+}
