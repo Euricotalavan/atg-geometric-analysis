@@ -28,3 +28,15 @@ For λ=1/2 and equal η this is 136η/(3 C h²). Relative to the single-scale no
 Run `node experiments/check_local_curvature.mjs --richardson`. On the sphere at h=1/64, the uncorrected error was 5.0165e−5, the two-scale error −1.3957e−9. On the torus's inner equator the corresponding errors were −1.4055e−4 and +1.3974e−8. These are floating-point controls, not proof of the rate.
 
 **Verification:** mathematical derivation independently reviewed; the numerical checker was actually run. No Lean implementation of this analytic theorem is claimed.
+
+### Sharp sphere and frame controls
+
+For the unit sphere, the pyramid expression in R03b gives E_h=1+αh²+γh⁴+O(h⁶), with
+```text
+γ = 1/8 + B‴(1)/(32C) + B⁽⁵⁾(1)/(1920C).
+```
+By differentiating the projected-cap integral there, B⁽⁵⁾(1)/C is a positive weighted average of −24d(d²−10d+5)/(1+d)^4 over d∈[1/2,1]; its absolute value is less than 19. Together with B‴(1)/C∈[−9/8,−1] this shows γ>0. The half-scale combination has bias −γh⁴/4+O(h⁶), so fourth order is sharp on this analytic example for the two-scale method as defined.
+
+For a frame counterexample take f(x,y)=x⁴ at the origin. The h² coefficient of E_h is −1 in axes aligned with x,y, but −1/2 after rotating 45°. If the coarse sample uses the former frame and the fine sample the latter, the half-scale combination has h²/6+O(h⁸) rather than fourth-order error. Opposite-arm permutations alone do not change the frame-dependent coefficient; arbitrary rotations can.
+
+[Richardson and Gaunt](https://doi.org/10.1098/rsta.1927.0008) is the classical extrapolation reference. Marked-coordinate centered height differences already achieve the same truncation orders, with a smaller elementary noise upper bound for height measurements projected along a known exact normal. No accuracy or stability advantage over that baseline follows.
