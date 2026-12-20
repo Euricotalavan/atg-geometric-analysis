@@ -1,0 +1,165 @@
+\documentclass[11pt]{amsart}
+\usepackage[margin=29mm]{geometry}
+\usepackage{mathtools,amssymb,booktabs,tikz}
+\usepackage[colorlinks=true,linkcolor=blue!50!black,urlcolor=blue!50!black]{hyperref}
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{lemma}[theorem]{Lemma}
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{Definition}
+\DeclareMathOperator{\SL}{SL}
+\newcommand{\abs}[1]{\lvert #1\rvert}
+\newcommand{\bb}{\bar b}
+\newcommand{\repo}{https://github.com/Euricotalavan/atg-geometric-analysis/blob/163db568dfc83718c15e0fdfb8ee351cd938781a}
+\title{Finding a primitive meridian by slides relative to a fixed disk system}
+\date{Working draft 0.1, 20 December 2026}
+\begin{document}
+\begin{abstract}
+Cut a genus-two Heegaard surface along a fixed system of $A$ meridians. We study slides of $B$ meridians whose bands lie in that cut surface. A finite list of bands at each stage suffices to decide whether a primitive meridian can be reached in a prescribed number of slides. For an explicit family of simply connected diagrams, we find the minimum depths $2$, $3$, and $4$ in its first three members, and prove that no member with parameter $m\geq 3$ admits a solution in two slides. These bounds concern the marked disk system and the specified moves.
+\end{abstract}
+\maketitle
+
+\section{The fixed-system problem}
+
+An embedded curve on the boundary of a handlebody is primitive if its free homotopy class is primitive in the free group of the handlebody. For an embedded essential curve this is equivalent to meeting a properly embedded meridian disk once, after choosing the disk and representatives \cite{Gordon,ChoKodaLee}. Thus if a $B$ meridian has primitive class in the $A$ handlebody, the two sides contain a cancelling pair. The dual disk on the $A$ side need not be in the originally marked system.
+
+We ask how many $B$ slides are needed to expose such a curve when the $A$ system is kept fixed. Both choices of which $B$ disk to replace are allowed. The band is an embedded arc with its feet on distinct $B$ boundaries; its interior avoids the two systems, and its feet are away from all marked crossings. The source has a thin parallel copy. At each old $A$ crossing the copy crosses in the same small transverse rectangle, so making the copy adds no other crossings. We do not insert isotopies that pass the $B$ curves across the marked $A$ curves between slides. These conventions matter: a shorter cyclic word need not be a drawing with fewer intersections.
+
+\begin{theorem}\label{thm:main}
+For a finite PL genus-two diagram, the existence of a primitive $B$ meridian after at most $d$ such slides is decidable for each integer $d\geq0$.
+
+There is a marked family $D_m$ of simply connected genus-two diagrams, $m\geq2$, for which the minimum $d(m)$ satisfies
+\[
+ 2\leq d(m)\leq m,\qquad 3\leq d(m)\quad(m\geq3).
+\]
+In particular $d(2)=2$, $d(3)=3$, and $d(4)=4$. The last equality uses an exact finite enumeration; the bound $d(m)\geq3$ is uniform.
+\end{theorem}
+
+The construction lies in a fixed-system problem, not sphere recognition. The point of the examples is that even when the presentation group has already been shown to be trivial, no first slide of this type need expose a primitive curve.
+
+\section{How a face determines its bands}
+
+Cut the surface along the $A$ boundaries and then along the $B$ arcs and any closed $B$ curves that remain. The components are planar. The two copies of the interior of a cut $B$ segment are its \emph{banks}, distinguished by the orientation of the segment. For a closed $B$ curve we keep its two entire banks. A band connects two banks of different $B$ curves in one face. The faces, the directions on the banks, and the marked positions along each curve are all part of the data.
+
+A word read from a foot starts along the oriented $B$ curve at that foot. The class of the joining arc introduces no extra word: after cutting the $A$ handlebody into a ball, the two feet can be connected to a common basepoint within the ball. However, the same conjugacy class read from different feet can give different based words. Those phases cannot be discarded before taking a product. In the regular neighbourhood of the two curves and the band, the two old parallel boundaries belong to a pair of pants. Their induced signs agree if the selected banks are on the same oriented side, and disagree otherwise. If the rooted words are $x,y$, the new third boundary is therefore represented, up to conjugacy and inversion, by $xy$ or $xy^{-1}$, respectively.
+
+\begin{figure}[ht]
+\centering
+\begin{tikzpicture}[x=1.05cm,y=.82cm]
+\draw[rounded corners=6pt,gray] (-2.8,-1.15) rectangle (2.8,1.45);
+\draw[blue!55!black,thick] (-2.8,-.62) -- (2.8,-.62);
+\draw[blue!55!black,thick] (-2.8,.9) -- (2.8,.9);
+\draw[->,blue!55!black] (1.0,-.62) -- (1.68,-.62);
+\draw[->,blue!55!black] (-.9,.9) -- (-1.58,.9);
+\node[above] at (1.93,.9) {$\beta_2$};
+\node[below] at (1.93,-.62) {$\beta_1$};
+\draw[orange!75!black,densely dashed,thick] (0,-.62) -- (0,.9);
+\fill[orange!75!black] (0,-.62) circle (1.7pt) (0,.9) circle (1.7pt);
+\node[right] at (0,.14) {band core};
+\end{tikzpicture}
+\caption{A band joins two specified banks in one face. Its feet determine where
+the two oriented words are read.}
+\end{figure}
+
+\begin{lemma}\label{lem:orbits}
+Fix the two feet in a connected planar face with $b$ boundary components. If the feet lie on different boundary components, all joining arcs belong to one orbit under homeomorphisms fixing the boundary pointwise. If the feet lie on the same component, there are $2^{b-1}$ orbits.
+\end{lemma}
+\begin{proof}
+Take collars of the boundary and a thin neighbourhood of the arc. When the arc joins two different collars, their union with the band is a pair of pants with one inner frontier. There is one complementary planar piece incident with that frontier and the remaining collars. With both feet on one collar there are two inner frontiers. The two intervals of the original boundary between the fixed feet distinguish their sides. Each of the other $b-1$ boundary circles lies on one of these two sides.
+
+Conversely, a prescribed allocation can be realised by attaching a planar piece on each inner frontier with the circles assigned to it. The resulting surface is planar and has the prescribed boundary. Classification of compact planar surfaces, with collar adjustments to fix the prescribed boundary maps, identifies it with the original face. The same argument with one inner frontier gives the unique orbit in the first case. These are homeomorphism orbits, not isotopy classes of arcs. For instance, joins between the boundary circles of an annulus may wind differently and still belong to the same orbit.
+\end{proof}
+
+An orbit representative can replace the original band in a search without losing later moves. Reparametrise an original $B$ segment once to fix its foot, and use the same reparametrisation on both banks. The face equivalences then glue along the labelled banks. They extend over the meridian disks and hence over the balls on both sides. Thin transverse rectangles at the old crossings give the same local slide up to a homeomorphism preserving the marked $A$ system. Consequently the homeomorphism carries any later permitted slide to one of the same kind and preserves primitivity.
+
+This gives a finite branching tree to depth $d$. At a node, choose both disks to replace for each pair and each orbit of joining arcs. Representatives can be found, for example, by enumerating PL arcs in subdivisions of the marked cut face until the requisite boundary allocation is seen. The lemma guarantees termination of this representative search. The child state is its actual marked diagram, not just the resulting group word. Primitivity of its two words is decidable by Whitehead descent \cite{Whitehead}. This proves the decision assertion of Theorem~\ref{thm:main}.
+
+\section{A family with no short initial slide}
+
+\subsection{The diagram}
+Set $P=2m+1$ and $Q=3m+1$. On two flat tori choose the oriented slope pairs
+\[
+ ((2,1),(P,m)),\qquad ((-3,1),(-Q,m)).
+\]
+In each torus the two straight curves through the origin meet there only, by the determinant computations $-1$ and $1$. Remove a small square about that point, chosen separately for each $m$, and glue the boundary circles so that each oriented terminal end meets the initial end of its colour on the other torus. The alternating pins come in opposite orders, so the gluing reverses orientation. On each side the marked meridian is $x=1/2$. We orient the free generators so that the two closed curves have words
+\[
+ S=a^2\bb^3,\qquad T=a^P\bb^Q,
+\]
+where $\bb=b^{-1}$. Their signed exponent columns are independent, hence so are their classes on the surface. If cutting along the curves disconnected the surface, the oriented boundary of a component adjacent to another would give a nonzero homology relation. Capping the connected four-holed sphere and gluing the paired spots constructs the $B$ handlebody with these two meridians. Attaching the $B$ handlebody gives the presentation
+\[
+ a^2=b^3,\qquad a^{2m+1}=b^{3m+1}.
+\]
+Cancelling the $m$th power of the first equation from the second gives $a=b$, and the first relation then gives the trivial group.
+
+\subsection{The first slide}
+In each capped torus, cut along the two slope curves. The parallelogram has longitudinal corners $0,p,q,p+q$, with $(p,q)=(2,P)$ or $(3,Q)$ after reflecting the right longitudinal coordinate. Its short banks project to $[0,p]$ and $[q,p+q]$, and its long banks to $[0,q]$ and $[p,p+q]$. Cutting at half integers divides it into disks. Each pair of banks in the same translate occurs in $p+1$ disks; the two staggered pairs occur in one disk each. The first two kinds yield subtraction and the latter two addition. At the neck, complementary corner slabs are identified. Each gluing joins the incident short banks and the corner-adjacent long banks, so their pair was counted twice. Any extra long banks stay distinct. Two subtractive and two additive pairs are thereby counted twice, leaving twelve subtractive and two additive pairs.
+
+Reading from the actual feet yields, respectively,
+\[
+ a^{P-2}\bb^{Q-3}\qquad\text{and}\qquad a^{P+2}\bb^{Q+3}
+\]
+as cyclic words up to inversion. For completeness, the finite table of marked feet and its phase calculations are given in the source supplement \href{\repo/research/R34-uniform-first-slide-obstruction.md}{R34}. To see the phase calculation, rotate $S$ or $T$ by the number of crossings preceding its foot in that table. The opposite-side products cancel the shared parts of the two same-sign runs, allowing cancellation at the cyclic join. For the two same-side pairs the rooted factors are $\bb^3a^2$ and $a^P\bb^Q$, or $a^2\bb^3$ and $\bb^Qa^P$. In either case the cyclic product joins like letters into two runs. Both powers in each resulting two-block word are at least $2$. Killing such a word has a noncyclic free-product quotient of cyclic groups, whereas killing a primitive in rank two gives an infinite cyclic quotient. This excludes the first slide.
+
+\subsection{A path of length \texorpdfstring{$m$}{m}}
+Use the alternating pins in a neck collar disjoint from $A$, in cyclic order $S_+,T_-,S_-,T_+$. Slide $T$ over a parallel copy of $S$ across the gap from $T_+$ to $S_+$. The band uses the copy's pin near $S_+$; its other pin replaces $T_+$ just after $S_-$. The order persists, so the next band can use a thinner collar inside the previous connectors. This construction removes no old $A$ crossings. After $j$ slides the new cyclic word is $a^{P-2j}\bb^{Q-3j}$. At $j=m$ it is $a\bb$, a primitive word. This proves the upper bound.
+
+\section{The second slide}
+
+Here the raw words provide a useful bound before any large enumeration. A cyclic run is a maximal consecutive block of one signed letter. Taking an inverse preserves the count, and cyclic concatenation adds at most two runs to the sum of the two counts. Deleting an inverse pair cannot increase the count: a new transition between neighbouring letters costs at most the number of transitions along the removed segment. The starting words have two runs each. After one and two slides the upper bounds are six and ten.
+
+Let $u=(2,3)$ and $v=(P,Q)$ in the basis $(a,\bb)$ of the abelianization. Up to overall signs, two signed column additions leave the possible columns among
+\[
+ u,\quad v,\quad v\pm u,\quad v\pm2u,\quad u\pm2v.
+\]
+For $m\geq5$, each column other than $\pm u$ has both absolute coordinates at least $7$, with the second larger than the first. Osborne and Zieschang's classification \cite{OsborneZieschang} represents a cyclic primitive word with two nonzero coordinates by a signed Christoffel word. Its minority letters are separated by nonempty runs of the majority letter. It therefore requires at least fourteen cyclic runs here, more than the ten available.
+
+It remains to rule out a newly created column $\pm u$; the unchanged short curve was already nonprimitive. A newly created $\pm u$ is possible only by retaining the original long curve $T$ in the first slide and using the opposite sign in the second. We use $C_2*C_3=\langle a,\bb\mid a^2=\bb^3=1\rangle$. In this quotient all phases of $S$ vanish. In an untouched parallel digon, a foot on $T$ and the corresponding foot on its copy have the same original phase. In a surviving long--long slab the two original phases differ by a displacement of two $a$ crossings or three $\bb$ crossings within the same generator block. They are also equal in the quotient. The restoring sign therefore cancels the phases in these faces.
+
+The remaining faces come from the ten original mixed faces and the parallel digon adjacent to the first band. Each original mixed face has one short bank. Copying the long curve replaces the long banks on the chosen side by their copies. The splice then splits the chosen outer face and merges the opposite short-bank face with the selected copy digon. In the face permutation these operations are two successor swaps, at the two band feet and at their opposite arc ends. One can therefore carry out this check on fixed symbolic labels rather than on a diagram of size $m$. The replay of the resulting $80$ subtractive-first and $20$ additive-first cases is in \href{\repo/experiments/check_r35_symbolic_small_column.mjs}{the symbolic check}; the labelled faces and phase formulas are in \href{\repo/research/R35-uniform-two-slide-obstruction.md}{the proof supplement}. It gives the identity in $C_2*C_3$ for all one hundred cases. Hence the final word cannot be primitive. The check concerns a finite list of symbolic configurations, not a sample of parameters $m$.
+
+For $m=3$ and $4$ the same lower bound follows from the exact finite checks below. These include the actual ribbon transitions rather than an enumeration of words by exponent alone.
+
+\section{The three small depths}
+
+The scripts store the rotation of each $A$ spot, the involution pairing ends of arcs, and a separate involution for crossings of the paired spots. The latter must reverse the cyclic orders. The slide copies actual pins beside the source and reconnects the two labelled feet. An attempted change of the splice can preserve the face count and the resulting cyclic word but change which band is legal next; comparing the full transition detects it.
+
+\begin{center}
+\begin{tabular}{@{}rlll@{}}
+\toprule
+$m$ & Depth 1 & Depth 2 & Depth 3\\
+\midrule
+2 & 28 tapes, none & 1,232 tapes, 176 succeed & not needed\\
+3 & 28 tapes, none & 1,512 tapes, none & one explicit success\\
+4 & 28 tapes, none & 1,792 tapes, none & 86,704 final pairs, none\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+A tape denotes a sequence of marked band choices, not a distinct diagram. In the last column for $m=4$ the two choices of disk to replace have the same primitive answer for the new curve; the two products are conjugate or inverse. This reduces the last test to $86{,}704$ pairs representing $173{,}408$ directed tapes, without merging any earlier states. There are $34$ terminal cyclic classes: sixteen two-block words ruled out by a noncyclic quotient and eighteen with Whitehead graph $K_4$, ruled out by the cut-vertex criterion \cite{Whitehead}. The checks, including the actual upper paths, are pinned in supplements
+\href{\repo/research/R31-marked-two-slide-replay.md}{R31},
+\href{\repo/research/R32-three-slide-minimum.md}{R32},
+and \href{\repo/research/R33-four-slide-minimum.md}{R33}.
+The explicit length-$m$ path from Section~3 gives the four-slide upper bound in the last row.
+
+\bigskip
+\noindent\textit{Research and verification.}
+The project initiator selected the problem and set its research and verification directions. AI agents carried out the deductions, implementations, and independent checks reported here; AI also prepared this draft. This note distinguishes exact computations from written topological arguments. The verified Lean results concern \href{https://github.com/Euricotalavan/atg-geometric-analysis/actions/runs/50638088887/job/156251792746}{interval and counting arithmetic} and \href{https://github.com/Euricotalavan/atg-geometric-analysis/actions/runs/50637416823/job/156249708919}{finite permutation witnesses}, not a formalization of the geometric theorem.
+
+\begin{thebibliography}{9}
+\bibitem{ChoKodaLee}
+S. Cho, Y. Koda, and J. H. Lee,
+\emph{Disk surgery and the primitive disk complexes of the \(3\)-sphere}, see the primitive-loop criterion in
+\href{https://arxiv.org/abs/1812.10241}{arXiv:1812.10241}, Section 3.
+\bibitem{Gordon}
+C. McA. Gordon,
+\emph{On primitive sets of loops in the boundary of a handlebody},
+Topology Appl. 27 (1987), 285--299.
+\bibitem{OsborneZieschang}
+R. P. Osborne and H. Zieschang,
+\emph{Primitives in the free group on two generators},
+Invent. Math. 63 (1981), 17--24.
+\bibitem{Whitehead}
+J. H. C. Whitehead,
+\emph{On equivalent sets of elements in a free group},
+Ann. of Math. (2) 37 (1936), 782--800.
+\end{thebibliography}
+\end{document}

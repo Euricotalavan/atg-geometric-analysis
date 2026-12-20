@@ -2,6 +2,8 @@
 
 A research series on what actually transfers from arithmetic tensor geometry to geometric analysis. The first benchmark is classical three-dimensional Poincaré, already proved by Perelman. This project does not claim another proof. Read the [first-round research report](RESEARCH-SUMMARY.md).
 
+**Manuscript:** [Finding a primitive meridian by slides relative to a fixed disk system, working draft 0.1](manuscripts/fixed-meridian-systems/v0.1/README.md).
+
 - R01: [Discretization and topological certificates](papers/R01-pachner-barriers.md).
 - R02: [Shared diagonals and total mean curvature](papers/R02-convex-curvature.md), a finite-sampling bound for convex surfaces; nonconvex comparison and prior art included.
 - R03: [Signed local mean curvature from two shared-diagonal prices](papers/R03-local-signed-curvature.md), with convex and nonconvex numerical controls. The analytic argument is not Lean-verified.
