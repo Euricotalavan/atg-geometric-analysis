@@ -1,0 +1,36 @@
+name: Lean finite certificate
+on:
+  push:
+    paths:
+      - 'lean/**'
+      - 'lean-toolchain'
+      - 'experiments/check_pachner.py'
+      - '.github/workflows/lean.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  finite-certificate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          persist-credentials: false
+      - uses: leanprover/lean-action@841eaf6e2f0625d0822542fb7d8c2ebde453927c
+        with:
+          auto-config: 'false'
+          build: 'false'
+          use-mathlib-cache: 'false'
+          use-github-cache: 'false'
+          # No Lake or mathlib is required for the direct Lean invocation.
+      - name: Independent finite enumeration
+        run: python3 experiments/check_pachner.py
+      - name: Lean and transitive-axiom audit
+        shell: bash
+        run: |
+          set -euo pipefail
+          lean --version
+          lean lean/PachnerToy.lean 2>&1 | tee lean-audit.log
+          test "$(grep -c 'does not depend on any axioms' lean-audit.log)" -eq 4
+          ! grep -E "sorryAx|uses 'sorry'" lean-audit.log
