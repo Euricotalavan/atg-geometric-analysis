@@ -24,6 +24,7 @@ A research series on what actually transfers from arithmetic tensor geometry to 
 - [R53: binary matching additive probes do not separate](research/R53-binary-matching-additive-probe-cap.md). Arbitrary local maps allowed in this class; transversal flattenings reduce two-term probes to four-site swaps.
 - [R54: point-gluing obstruction at every radius](research/R54-all-radius-center-deletion-obstruction.md). Analytic bounds at small and large radii with two independently replayed outward interval certificates on the compact middle interval.
 - [R55: exact seven-point spectral restrictions for arbitrary radii](research/R55-seven-point-spectral-restrictions-all-radii.md). A monotone Euclidean-deficit comparison gives both genuine seven-site realizations at one scale, even for any inner-to-outer radius ratio.
+- [R56: two variable-ratio obstruction regions](research/R56-variable-ratio-eight-point-obstruction.md). Analytic gap bounds with arbitrary outer radius and sufficiently small relative inner radius or sufficiently large inner diameter.
 
 ## Earlier geometric and combinatorial notes
 
