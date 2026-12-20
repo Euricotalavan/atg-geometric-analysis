@@ -1,12 +1,17 @@
 import Std
 
--- Bias magnitudes in integer units. Multiplying Richardson by its
--- denominator, the coarse term is moved to the right-hand side.
-theorem richardson_constant_bias (b : Nat) :
-    4 * (4 * b) = 3 * (5 * b) + b := by
+-- Algebra only. Clear the denominator; b is the signed coarse bias.
+theorem richardson_constant_bias (b : Int) :
+    4 * (4 * b) - b = 3 * (5 * b) := by
   calc
-    4 * (4 * b) = (4 * 4) * b := (Nat.mul_assoc _ _ _).symm
-    _ = (3 * 5) * b + b := Nat.succ_mul 15 b
-    _ = 3 * (5 * b) + b := congrArg (fun x => x + b) (Nat.mul_assoc _ _ _)
+    4 * (4 * b) - b = (4 * 4) * b - 1 * b := by
+      rw [Int.mul_assoc, Int.one_mul]
+    _ = (4 * 4 - 1) * b := (Int.sub_mul _ _ _).symm
+    _ = 3 * (5 * b) := by rw [← Int.mul_assoc] <;> rfl
+
+-- Signed coefficient control, evaluated in the kernel without axioms.
+theorem richardson_signed_example :
+    4 * (4 * (-7 : Int)) - (-7) = 3 * (5 * (-7)) := rfl
 
 #print axioms richardson_constant_bias
+#print axioms richardson_signed_example
