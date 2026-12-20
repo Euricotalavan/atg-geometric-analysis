@@ -8,6 +8,8 @@ on:
       - 'experiments/check_pachner.py'
       - 'experiments/check_pachner_peak.mjs'
       - 'experiments/check_pachner_closed_star.mjs'
+      - 'experiments/check_cellular_seam.mjs'
+      - 'experiments/check_planar_frontier_control.mjs'
       - '.github/workflows/lean.yml'
   workflow_dispatch:
 permissions:
@@ -54,4 +56,12 @@ jobs:
           for theorem in matched_face_data complementary_edge_control replacement_control; do
             grep -Fx "'R19ClosedStar.$theorem' does not depend on any axioms" lean-r19-audit.log
           done
-          ! grep -E "sorryAx|uses 'sorry'" lean-audit.log lean-flow-audit.log lean-moment-audit.log lean-richardson-audit.log lean-cap-audit.log lean-r19-audit.log
+          node experiments/check_cellular_seam.mjs
+          node experiments/check_planar_frontier_control.mjs
+          lean lean/R22SpotParity.lean 2>&1 | tee lean-r22-audit.log
+          lean lean/R23ReturningPartition.lean 2>&1 | tee lean-r23-audit.log
+          grep -Fx "'R22SpotParity.accepted_fixture' does not depend on any axioms" lean-r22-audit.log
+          grep -Fx "'R22SpotParity.flipped_parallel_edge_conflict' does not depend on any axioms" lean-r22-audit.log
+          grep -Fx "'R23ReturningPartition.returning_partition_decisions' does not depend on any axioms" lean-r23-audit.log
+          grep -Fx "'R23ReturningPartition.returning_planar_connected' does not depend on any axioms" lean-r23-audit.log
+          ! grep -E "sorryAx|uses 'sorry'" lean-audit.log lean-flow-audit.log lean-moment-audit.log lean-richardson-audit.log lean-cap-audit.log lean-r19-audit.log lean-r22-audit.log lean-r23-audit.log
