@@ -64,9 +64,9 @@ def witness4 : Witness where
     List.replicate 5 Letter.invA ++ List.replicate 4 Letter.b ++
     List.replicate 2 Letter.a ++ List.replicate 4 Letter.b
 
-theorem order_five_fixture : witnessOK witness5 = true := by decide
-theorem order_four_fixture : witnessOK witness4 = true := by decide
+theorem degree_five_fixture : witnessOK witness5 = true := by decide
+theorem degree_four_fixture : witnessOK witness4 = true := by decide
 
-#print axioms order_five_fixture
-#print axioms order_four_fixture
+#print axioms degree_five_fixture
+#print axioms degree_four_fixture
 end R31PermutationWitness
