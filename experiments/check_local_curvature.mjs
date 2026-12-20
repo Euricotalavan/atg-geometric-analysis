@@ -105,7 +105,8 @@ if (process.argv.includes("--normal-bootstrap")) {
   }
 }
 
-if (process.argv.includes("--matched-cloud") || process.argv.includes("--matched-ablation")) {
+if (["--matched-cloud","--matched-ablation","--matched-noise"].some(x=>process.argv.includes(x))) {
+  const noise=process.argv.includes("--matched-noise");
   const ablation=process.argv.includes("--matched-ablation");
   // Identical deterministic, jittered noiseless clouds for both estimators.
   const unit=v=>mul(v,1/norm(v));
@@ -136,8 +137,8 @@ if (process.argv.includes("--matched-cloud") || process.argv.includes("--matched
     if(sum<=0||ys.some(v=>v<0))throw Error("target not in anchor triangle");
     return p.reduce((w,q,i)=>w+q[2]*ys[i]/sum,0);
   }
-  function jet(cloud,e,used){
-    const h=3*e,N=combos.length;
+  function jet(cloud,e,used,step=3*e){
+    const h=step,N=combos.length;
     const M=combos.map(([i,j])=>{
       const p=nearest(cloud,h*i,h*j,used);if(p[3]>e)throw Error("jet fill radius exceeded");
       const x=p[0]/h,y=p[1]/h;
@@ -160,7 +161,7 @@ if (process.argv.includes("--matched-cloud") || process.argv.includes("--matched
     return [mean([coeff(1,0)/h,coeff(0,1)/h],B),condition];
   }
   function atg(cloud,e,used,options={}){
-    const k=.5*e**(2/3),h=.34*e**(1/3);
+    const q=e*e+(options.delta??0), k=.5*q**(1/3),h=.34*q**(1/6);
     const height=(x,y)=>options.exactNormalSites ? options.graph(x,y) : interpolate(cloud,x,y,e,used);
     const n=options.gradient ? unit([-options.gradient[0],-options.gradient[1],1]) : unit([-(height(k,0)-height(-k,0))/(2*k),-(height(0,k)-height(0,-k))/(2*k),1]);
     const t=unit([1,0,-n[0]/n[2]]),s=cross(n,t);
@@ -189,6 +190,28 @@ if (process.argv.includes("--matched-cloud") || process.argv.includes("--matched
     const coarse=E(h), fine=E(h/2), estimate=(4*fine-coarse)/3;
     return options.scales ? [coarse,fine,estimate] : estimate;
   }
+  if(noise) {
+    console.log("shape,spacing,epsilon,delta,pattern,jet_step,jet_radius,atg_radius,jet_n,atg_n,fixed_jet_err,adaptive_jet_err,adaptive_atg_err");
+    const footprint=(cloud,set)=>Math.max(...Array.from(set,i=>Math.hypot(cloud[3*i],cloud[3*i+1])));
+    for(const [name,g,H] of charts)for(const d of [1/256,1/512]){
+      const e=2*d, lim=Math.ceil(.28/d),N=2*lim+1,cloud=new Float64Array(3*N*N);
+      for(const [delta,patterns] of [[0,[0]],[e**4,[1,2,3,4]],[e**2,[1,2,3,4]]])for(const pat of patterns){
+        let z=0,state=(0x1c27ab97+pat*0x9e37)|0;
+        for(let i=-lim;i<=lim;i++)for(let j=-lim;j<=lim;j++){
+          const x=d*(i+.09*Math.sin(19*i+2*j)+.03), y=d*(j+.09*Math.sin(7*i-13*j)-.03);
+          state^=state<<13;state^=state>>>17;state^=state<<5;
+          const sign=pat===4 ? ((i+j)%2===0?1:-1) : (state<0?-1:1);
+          cloud[z++]=x;cloud[z++]=y;cloud[z++]=g(x,y)+delta*sign;
+        }
+        const h=Math.max(3*e,.24*delta**(1/6));
+        const f=new Set(),j=new Set(),a=new Set();
+        const F=jet(cloud,e,f)[0],J=jet(cloud,e,j,h)[0], A=atg(cloud,e,a,{delta});
+        if(!Number.isFinite(F+J+A)) throw Error("invalid noisy estimate");
+        console.log([name,d,e,delta,pat,h,footprint(cloud,j),footprint(cloud,a),j.size,a.size,
+          Math.abs(F-H),Math.abs(J-H),Math.abs(A-H)].join(","));
+      }
+    }
+  } else {
   console.log(ablation ? "shape,spacing,H,original,oracle_curvature,oracle_curvature_and_normal,exact_normal_pass,matched_trace,coarse_increment,fine_increment,extrap_increment" : "shape,spacing,fill_upper,reference_H,jet_H,ATG_H,jet_abs_error,ATG_abs_error,jet_samples,ATG_samples,jet_condition_inf");
   for(const [name,g,H] of charts)for(const d of [1/128,1/256,1/512]){
     const e=2*d,lim=Math.ceil(.28/d),N=2*lim+1, cloud=new Float64Array(3*N*N);
@@ -213,5 +236,6 @@ if (process.argv.includes("--matched-cloud") || process.argv.includes("--matched
       console.log([name,d,H,A,oracle[2],analytic,normalOnly,trace,
         ...original.map((q,i)=>q-oracle[i])].join(","));
     }
+  }
   }
 }
