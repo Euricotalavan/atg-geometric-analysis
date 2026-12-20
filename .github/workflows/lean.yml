@@ -65,3 +65,8 @@ jobs:
           grep -Fx "'R23ReturningPartition.returning_partition_decisions' does not depend on any axioms" lean-r23-audit.log
           grep -Fx "'R23ReturningPartition.returning_planar_connected' does not depend on any axioms" lean-r23-audit.log
           ! grep -E "sorryAx|uses 'sorry'" lean-audit.log lean-flow-audit.log lean-moment-audit.log lean-richardson-audit.log lean-cap-audit.log lean-r19-audit.log lean-r22-audit.log lean-r23-audit.log
+          lean lean/R28StripArithmetic.lean 2>&1 | tee lean-r28-audit.log
+          for theorem in other_parallel_lifts_miss period_translates_disjoint a_pin_positions fixture_determinants; do
+            grep -E "^'R28StripArithmetic.$theorem' (does not depend on any axioms|depends on axioms: \[propext\])$" lean-r28-audit.log
+          done
+          ! grep -E "sorryAx|uses 'sorry'|Lean.ofReduceBool" lean-r28-audit.log
