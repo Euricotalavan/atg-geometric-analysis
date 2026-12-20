@@ -19,7 +19,7 @@ Name the four opposite pairs (a,A),(b,B),(c,C),(d,D). In [s|u], replace s*∂u b
     [ABC|Dd], [AB|Dcd], [AC|Dbd], [A|Dbcd],
     [BC|Dad], [B|Dacd], [C|Dabd].
 
-Its tetrahedron counts are 16→17→16→15→12→11→8→5. The Python face-set checker verifies the finite star conditions and endpoint. The topology-preserving meaning of the operation uses [Pachner's established result](https://doi.org/10.1006/eujc.1991.1031); the numerical replay alone does not formalize that result.
+Its tetrahedron counts are 16→17→16→15→12→11→8→5. The Python face-set checker verifies the finite star conditions and endpoint. The topology-preserving meaning of the operation uses [Pachner's established result](https://www.sciencedirect.com/science/article/pii/S0195669813800807); the numerical replay alone does not formalize that result.
 
 ## 3. A separate information-loss check
 
