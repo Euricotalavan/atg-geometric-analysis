@@ -1,0 +1,10 @@
+# Topology research queue
+
+Aim: test which observable or construction could turn a verified finite simplification into evidence relevant to the global theorem. See [R01](../papers/R01-pachner-barriers.md) for the existing counterexample and finite certificate. Neither candidate below assumes that the input is already known to be a sphere in the target theorem. Known spheres are allowed as test cases only.
+
+| Route | First test | What would count as progress | What would not |
+| --- | --- | --- | --- |
+| T1: Pachner certificates without monotone descent | Compare the same legal move generator with an unweighted baseline and a price-guided priority that permits temporary increases. Include cross-polytope and other published sphere controls. Freeze generators, limits and goal test before comparing. | A reproducible advantage under equal state-expansion budget, or a clear obstruction/counterexample. Independently verify each certificate. | A few successful paths on known spheres as a proof of existence from simple connectedness. |
+| T2: Geometric handle certificates | On explicitly documented Heegaard diagrams, test what information is missing between homological intersection and geometric intersection one. Start with cancelling pairs and an algebraically indistinguishable negative control; any purported witness must have explicit disks and intersections. | A criterion that certifies a genuine canceling pair on specified inputs, or a concrete family showing why an observable cannot certify it. | Treating a symplectic pairing or trivial homology as a substitute for geometric intersection, or assuming every diagram admits an immediately cancelling pair. |
+
+Work order: one person proposes the cards; two do short evidence probes; one chooses which precise statement to pursue; two independently prove/test and challenge the same selected statement. The selection changes only when there is new evidence or a reproducible blocker. Current status: both cards are ready for probes; neither is an established route to a new Poincaré proof.
