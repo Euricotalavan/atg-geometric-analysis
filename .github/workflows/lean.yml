@@ -91,3 +91,6 @@ jobs:
             grep -Fx "'R36RunArithmetic.$theorem' depends on axioms: [propext, Quot.sound]" lean-r36-audit.log
           done
           ! grep -E "sorryAx|uses 'sorry'|Lean.ofReduceBool" lean-r36-audit.log
+          lean lean/R37AlternatingSyllables.lean 2>&1 | tee lean-r37-audit.log
+          grep -E "^'R37AlternatingSyllables.compositional_checks' (does not depend on any axioms|depends on axioms: \[(propext|propext, Quot.sound)\])$" lean-r37-audit.log
+          ! grep -E "sorryAx|uses 'sorry'|Lean.ofReduceBool" lean-r37-audit.log
