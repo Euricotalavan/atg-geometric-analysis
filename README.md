@@ -22,6 +22,7 @@ A research series on what actually transfers from arithmetic tensor geometry to 
 - [R51: exact spectral realizations of two seven-point restrictions](research/R51-two-exact-seven-point-restrictions.md). A three-wire star distinguishes their overlap characters although all overlap shared-label prices agree.
 - [R52: deleting the center does not make point gluing sufficient](research/R52-center-deletion-hilbert-point-gluing-obstruction.md). The eight marks exclude every finite Hilbert point tree, even allowing a skew midpoint offset.
 - [R53: binary matching additive probes do not separate](research/R53-binary-matching-additive-probe-cap.md). Arbitrary local maps allowed in this class; transversal flattenings reduce two-term probes to four-site swaps.
+- [R54: point-gluing obstruction at every radius](research/R54-all-radius-center-deletion-obstruction.md). Analytic bounds at small and large radii with two independently replayed outward interval certificates on the compact middle interval.
 
 ## Earlier geometric and combinatorial notes
 
