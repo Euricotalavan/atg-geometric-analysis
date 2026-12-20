@@ -1,6 +1,6 @@
 # Arithmetic Tensor Geometry and Geometric Analysis
 
-A research series on what actually transfers from arithmetic tensor geometry to geometric analysis. The first benchmark is classical three-dimensional Poincaré, already proved by Perelman. This project does not claim another proof.
+A research series on what actually transfers from arithmetic tensor geometry to geometric analysis. The first benchmark is classical three-dimensional Poincaré, already proved by Perelman. This project does not claim another proof. Read the [first-round research report](RESEARCH-SUMMARY.md).
 
 - R01: [Discretization and topological certificates](papers/R01-pachner-barriers.md).
 - R02: [Shared diagonals and total mean curvature](papers/R02-convex-curvature.md), a finite-sampling bound for convex surfaces; nonconvex comparison and prior art included.
@@ -11,7 +11,8 @@ A research series on what actually transfers from arithmetic tensor geometry to 
 - R06: [Flow consistency and a flat-grid stability obstruction](papers/R06-flow-stability.md). The fourth-order spatial estimate has a stricter time-step limit on the same fine mesh.
 - R07: [Positive-stencil order barrier](papers/R07-positive-stencil-barrier.md) and a control separating temporal from spatial accuracy.
 - R08: [Two-pass normal recovery](papers/R08-normal-bootstrap.md), preserving the fourth-order estimate under coherent re-marking.
-- Open: nonlinear stability, point-cloud reconstruction, and topological certificate extraction.
+- R09: [Marking from a local point cloud](papers/R09-marking-from-a-cloud.md), with a deterministic error bound on an isolated smooth sheet.
+- Open: nonlinear stability, general point-cloud reconstruction, and topological certificate extraction.
 - `experiments/check_pachner.py`: finite certificate checked with Python 3.
 - `lean/PachnerToy.lean`: Four finite theorems verified with Lean 4.19.0 ([build and axiom audit](https://github.com/Euricotalavan/atg-geometric-analysis/actions/runs/50572978961)); see R01 for exact scope. This is not a formalization of Poincaré.
 
