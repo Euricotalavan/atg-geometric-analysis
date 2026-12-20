@@ -20,7 +20,7 @@ In the symmetric anchor \(A=B=t=K/(2-\sqrt2)>1\), the two radius-1 marks have di
 \[
  A_0=\frac{K(4-K)}{2(2-K)}\in(0.8,1).
 \]
-It gives distance \(M=1-A_0+\sqrt{1+A_0^2}\approx1.473407>\sqrt2\) for the same marks. The two mixed radius-1–radius-2 distances are \(H-1\) and \(1+M\), in one order or the other. Consequently these are two distinct full outer spectral points even though all their outer shared-label prices agree. No choice of common scale reconciles the forced interior distances when the outer distances are already fixed.
+It gives distance \(M=1-A_0+\sqrt{1+A_0^2}\approx1.473407>\sqrt2\) for the same marks. The two mixed radius-1–radius-2 distances are \(H-1\) and \(1+M\), in one order or the other. Consequently these are two distinct full outer spectral points even though all their outer shared-label prices agree. In fact the distinct anchored spectra form a continuum: as \(A\) ranges from \(A_0\) to \(t\), take \(B=K+K^2/[2(A-K)]\ge t\). The distance from the radius-2 horizontal point to the radius-1 vertical point is \(3-G(A,1)\), strictly decreasing with \(A\). This distinguishes every member by uniqueness of the anchored hull, even though the shared-label subset data remain fixed.
 
 ## A sharp restricted error bound
 
