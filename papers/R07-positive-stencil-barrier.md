@@ -31,3 +31,5 @@ For heat on a \(2\pi\)-periodic grid the centered Laplacian's Fourier eigenvalue
 Thus Euler with \(c=1/6\) cancels the leading error on modes with one nonzero coordinate, but not e.g. \(k=(1,1)\), where the remaining coefficient is \(-1/6\). Conversely a fourth-order spatial operator with Euler at \(\tau\asymp h^2\) generically shows only second-order accuracy in the combined error. Compare multiple mode directions and separate time discretization, for instance by choosing \(\tau=o(h^4)\) for an Euler reference or using exact semidiscrete Fourier evolution.
 
 The discrete moment inequality has a corresponding [Lean proof](../lean/StencilMoments.lean) for arbitrary finite lists of integer magnitudes and nonnegative integral weights (hence for common-denominator rational weights by scaling). The limits for real weights and the nonlinear discussion are ordinary mathematical arguments, not machine-checked here.
+
+[Lean 4.19.0 CI and axiom audit](https://github.com/Euricotalavan/atg-geometric-analysis/actions/runs/50578247271) passed: `fourth_dominates_second` has no axiom dependencies. Verified source commit: `d77fcc9e1299ce95341b266fee0599bd48deeeda`.
