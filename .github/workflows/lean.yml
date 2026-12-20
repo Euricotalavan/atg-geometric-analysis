@@ -101,3 +101,8 @@ jobs:
             grep -E "^'R41AssistedArithmetic.$theorem' (does not depend on any axioms|depends on axioms: \[(propext|propext, Quot.sound)\])$" lean-r41-audit.log
           done
           ! grep -E "sorryAx|uses 'sorry'|Lean.ofReduceBool" lean-r41-audit.log
+          lean lean/R46DeterminantArithmetic.lean 2>&1 | tee lean-r46-audit.log
+          for theorem in determinant_negative mu_bounds; do
+            grep -E "^'R46DeterminantArithmetic.$theorem' (does not depend on any axioms|depends on axioms: \[(propext|propext, Quot.sound)\])$" lean-r46-audit.log
+          done
+          ! grep -E "sorryAx|uses 'sorry'|Lean.ofReduceBool" lean-r46-audit.log
