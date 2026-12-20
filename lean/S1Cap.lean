@@ -47,7 +47,10 @@ theorem cap_iff {R I : Type} (leq : R → R → Prop)
     · rcases List.mem_cons.mp ht with h | ht'
       · subst x
         exact hcap
-      · exact down_fits trans hdown hcap x ht'
+      · have hb : Fits leq tail cap :=
+          down_fits (leq := leq) (a := raise (w j)) (cap := cap) (xs := tail)
+            (fun hab hbc => trans hab hbc) hdown hcap
+        exact hb x ht'
 
 #print axioms cap_iff
 end S1Cap
