@@ -12,6 +12,7 @@ A research series on what actually transfers from arithmetic tensor geometry to 
 - [R41: nine-point hyperbolic cross and a routing gap](research/R41-hyperbolic-nine-cross-routing-gap.md). An exact metric product and a fixed spectral wedge where general assisted contraction beats independent routing; no common spectral realization of the hyperbolic cross is claimed. [Rational routing checks](experiments/check-r41-nine-cross-routing.mjs).
 - [R42: a binary phase contraction saturates the routing cap](research/R42-binary-phase-routing-cap.md). An explicit two-copy contraction with genuine phase coupling; the dual still rules out improvement by this two-tree construction.
 - [R43: one three-terminal star beats the fixed routing cap](research/R43-single-site-star-routing-gain.md). One phase-only auxiliary covector suffices in some finite power; an explicit table and a hyperbolic spectral realization remain open.
+- [R44: Boolean quadratic phases cannot beat the star cap](research/R44-quadratic-phases-star-cap.md). Exact all-power cap for the stabilizer class, with all 4,096 two-bit cross tables checked.
 
 ## Earlier geometric and combinatorial notes
 
