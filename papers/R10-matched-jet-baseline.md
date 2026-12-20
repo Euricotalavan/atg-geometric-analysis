@@ -1,0 +1,17 @@
+# R10 · A matched local-polynomial baseline
+
+For the same isolated oriented noiseless \(C^{5,1}\) graph patch and known center as [R09](R09-marking-from-a-cloud.md), a fixed-degree jet fit gives a stronger deterministic upper bound in terms of fill distance. This compares proven guarantees only, not measured errors or costs. Local polynomial curvature fitting is established; see [Cazals and Pouget](https://doi.org/10.1016/j.cagd.2004.09.004).
+
+## Upper bound
+
+In the given coarse chart, select a projected cloud point near each of the 21 lattice targets \(h(i,j)\), \(i,j\ge0\), \(i+j\le5\), with \(h=C\varepsilon\) for a sufficiently large fixed \(C\). Require the targets and their \(\varepsilon\)-neighborhoods to remain in the patch. Ambient fill \(\varepsilon\) implies projected fill \(\varepsilon\) by nonexpansion of orthogonal projection; the single-sheet hypothesis identifies the sample heights unambiguously. For \(C>2\) the neighborhoods are disjoint.
+
+In scaled coordinates, use the polynomial basis \(\binom{u}{a}\binom{v}{b}\), \(a+b\le5\) (each binomial is the falling factorial divided by the corresponding factorial). Order both node and basis indices by total degree and break ties in the same order. The unperturbed evaluation matrix is unit lower triangular: a nonzero entry requires \(a\le i\) and \(b\le j\), and equality of degree requires both coordinate equalities. Each selected point differs from its scaled target by at most \(1/C\), so for sufficiently large fixed \(C\), continuity of the matrix inverse gives a uniform bound on the nearby inverses.
+
+Let \(T_5\) be the true Taylor polynomial at the marked center. Each chosen ordinate differs from its value under \(T_5\) by \(O(h^6)\), since the fifth derivatives are Lipschitz and all chosen points have norm \(O(h)\). Solving the evaluation system gives coefficient error \(O(h^6)\) for the scaled fit relative to \(T_5(h\cdot)\). Scaling the derivatives back yields gradient error \(O(h^5)\) and Hessian error \(O(h^4)\). The signed graph mean-curvature formula is smooth in the gradient and Hessian, so the curvature error is \(O(h^4)=O(\varepsilon^4)\). This result has no claim of stability to fixed measurement noise or large fitting radius.
+
+## Matching obstruction in this data model
+
+On a fixed inner patch sampled with margin, use the projected square grid of spacing \(\varepsilon/2\) through the known center. Compare the plane with \(f_\varepsilon(x)=\varepsilon^6\psi(x/\varepsilon)\), where \(\psi\) is smooth, supported in the disk of radius \(1/4\), and has \(\psi(0)=0,\ D\psi(0)=0,\ \Delta\psi(0)\ne0\). Both graphs agree at every sampled site and their common cloud has ambient fill at most \(\varepsilon\) for sufficiently small \(\varepsilon\), because the grid fill is at most \(\sqrt2\,\varepsilon/4\) and the bump height is \(O(\varepsilon^6)\). The graph norms are uniformly \(C^{5,1}\), while their signed mean curvatures at the known center differ by \(\tfrac12|\Delta\psi(0)|\varepsilon^4\). At least one curvature error of any common estimate is half the gap. This supports the fourth-order scale in the restricted graph model only.
+
+R09 proved an upper bound \(O(\varepsilon^{4/3})\) for the ATG route, not a matching lower bound. The same-cloud comparison must still measure both estimators, their constants and sample counts. The 21-node triangular matrix was checked by exact integer enumeration; neither analytic estimate was Lean-formalized here.
