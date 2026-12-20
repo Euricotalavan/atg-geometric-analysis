@@ -66,3 +66,41 @@ if (process.argv.includes("--richardson")) {
     }
   }
 }
+
+if (process.argv.includes("--normal-bootstrap")) {
+  // A tilted polynomial graph with two nonzero cubic coefficients.
+  const graph=(x,y)=>0.24*x-0.16*y-x*x-0.4*y*y+0.35*x*y+0.9*x**3-0.6*y**3+0.4*x**4;
+  const g=[0.24,-0.16], B=[[-2,0.35],[0.35,-0.8]], w=1+dot(g,g);
+  const H=-(B[0][0]+B[1][1]-dot(g,B.map(row=>dot(row,g)))/w)/(2*Math.sqrt(w));
+  const unit=v=>mul(v,1/norm(v)), normal=q=>unit([-q[0],-q[1],1]);
+  const exact=normal(g);
+  const arm=(h,t,n)=>{
+    const b=mul(t,h), F=z=>{const [x,y,z0]=add(b,mul(n,z));return z0-graph(x,y);};
+    let lo=-h,hi=h;
+    if (!(F(lo)<0 && F(hi)>0)) throw Error("surface ray not bracketed");
+    // F is strictly increasing throughout this bracket for these test scales,
+    // as is also verified below by a conservative bound on |Dgraph|.
+    for(let j=0;j<60;j++){const m=(lo+hi)/2;if(F(m)>0)hi=m;else lo=m;}
+    const z=(lo+hi)/2;
+    if(Math.abs(F(z))>1e-14)throw Error("intersection residual");
+    return z;
+  };
+  let previous;
+  console.log("h,normal_chord,raw_error,two_scale_error");
+  for(const h of [1/16,1/32,1/64,1/128]){
+    const n=normal([(graph(h,0)-graph(-h,0))/(2*h),(graph(0,h)-graph(0,-h))/(2*h)]);
+    // On the bracket |x|,|y|<=1/8, componentwise gradient bounds are .60,.35;
+    // n_z exceeds .95 and |n_x|,|n_y|<.25, giving F'(z)>.95-.25*(.60+.35)>0.
+    const t=unit([1,0,-n[0]/n[2]]),s=cross(n,t);
+    const at=d=>{
+      const base=[t,mul(t,-1),s,mul(s,-1)].map((a,i)=>[
+        i===0?1:i===1?-1:0, i===2?1:i===3?-1:0, arm(d,a,n)/d]);
+      return (price([...base,[0,0,1]])-price([...base,[0,0,-1]]))/(C*d);
+    };
+    const coarse=at(h), raw=coarse-H, ext=(4*at(h/2)-coarse)/3-H, chord=norm(sub(n,exact));
+    console.log([h,chord,raw,ext].join(","));
+    if(previous && !(previous[0]/chord>3.9 && Math.abs(previous[1]/raw)>3.7
+                               && Math.abs(previous[2]/ext)>13))throw Error("unexpected R08 convergence");
+    previous=[chord,raw,ext];
+  }
+}
