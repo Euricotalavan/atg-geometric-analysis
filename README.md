@@ -25,6 +25,7 @@ A research series on what actually transfers from arithmetic tensor geometry to 
 - [R54: point-gluing obstruction at every radius](research/R54-all-radius-center-deletion-obstruction.md). Analytic bounds at small and large radii with two independently replayed outward interval certificates on the compact middle interval.
 - [R55: exact seven-point spectral restrictions for arbitrary radii](research/R55-seven-point-spectral-restrictions-all-radii.md). A monotone Euclidean-deficit comparison gives both genuine seven-site realizations at one scale, even for any inner-to-outer radius ratio.
 - [R56: point-gluing obstruction for every inner-to-outer ratio](research/R56-variable-ratio-eight-point-obstruction.md). A uniform analytic proof closes the variable-ratio center-deletion question for finite point-glued Hilbert blocks, without an interval computation.
+- [R57: two-point overlap is not full spectral amalgamation](research/R57-segment-overlap-and-full-price-extension.md). The verified triangle rule handles the inner cross but its saturation fails at the first outboard mark.
 
 ## Earlier geometric and combinatorial notes
 
