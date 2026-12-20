@@ -29,4 +29,6 @@ v=V/r=K+\frac{K^2}{2(u-K)}.
 \]
 These satisfy \(0<u<2,\ K<u,\ 1<v<2\) without a numerical radius range. The short-axis cap need not be below 1; there are no retained inner marks on that axis.
 
+**Arbitrary inner radius.** The same construction works for any inner radius \(0<a<T\), not only \(a=T/2\). First match \(g(a,U)=E(a)\) with \(0<U<T\). The same derivative comparison gives \(E(a)<E(T)<g(T,U)\), so the long cap \(V\) lies strictly between \(a\) and \(T\). The seven-label construction and its physical scale \(2h(T,T)\) are unchanged.
+
 This extends the exact positive local controls to all \(r>0\). In particular, any wire-only additive exclusion at their common scale that omits one entire inner axis still has an exact spectral countercontrol at every radius. It gives no compatibility between the full overlap price systems, and does not establish any eight- or nine-point spectrum. The derivative proof was independently checked; this note is not a Lean formalization.
