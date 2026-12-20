@@ -32,3 +32,7 @@ Indeed \(a a^p=b b^q\) forces \(a=b\) after cancelling the common power on the r
 ## Relation to the selected local rule
 
 This family tests an embedded positive branch and a negative control for the residual step. It disproves only the claim that triviality forces a primitive word in an arbitrary *chosen B-side system*; it does not disprove a move after a slide, or rule out a candidate in the original A-side system. The classical primitive-curve criterion ([Cho–Koda–Lee, Lemma 3.1, citing Gordon](https://top.jbnu.ac.kr/CrossEditor/binary/files/000007/primitive_revision.pdf#page=4)) is a separate way to get an opposite-side disk once there is a primitive word. Likewise returning-arc surgery for a cut system is classical ([Hensel, §2.2, Lemma 2.1](https://arxiv.org/pdf/1901.04387#page=4)). The experiment does not resolve how to find an initial embedded move from simple connectivity on unrestricted diagrams.
+
+## Relation to the established diagram literature
+
+[Osborne, *The simplest closed 3-manifolds*, pp. 490–491](https://msp.org/pjm/1978/74-2/pjm-v74-n2-p19-s.pdf#page=12) already gives the R–R diagram presentation family and explicitly identifies the (p,q)=(2,3) example (up to inverting a generator) as a spine of the three-sphere. Our use of it is a replay control for the indicated embedded moves, not a claim to a new sphere, a new diagram class, or priority over the R–R methods.
