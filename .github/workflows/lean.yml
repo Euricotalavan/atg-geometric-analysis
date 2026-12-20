@@ -44,4 +44,7 @@ jobs:
           grep -Fx "'richardson_constant_bias' depends on axioms: [propext]" lean-richardson-audit.log
           grep -Fx "'richardson_signed_example' does not depend on any axioms" lean-richardson-audit.log
           test "$(grep -c 'depends on axioms' lean-richardson-audit.log)" -eq 1
-          ! grep -E "sorryAx|uses 'sorry'" lean-audit.log lean-flow-audit.log lean-moment-audit.log lean-richardson-audit.log
+          node experiments/check_pachner_peak.mjs
+          lean lean/S1Cap.lean 2>&1 | tee lean-cap-audit.log
+          grep -E "'S1Cap.cap_iff' (does not depend on any axioms|depends on axioms: \[propext\])" lean-cap-audit.log
+          ! grep -E "sorryAx|uses 'sorry'" lean-audit.log lean-flow-audit.log lean-moment-audit.log lean-richardson-audit.log lean-cap-audit.log
