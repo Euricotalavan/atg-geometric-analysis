@@ -4,6 +4,7 @@ on:
     paths:
       - 'lean/**'
       - 'lean-toolchain'
+      - 'lake-manifest.json'
       - 'experiments/check_pachner.py'
       - '.github/workflows/lean.yml'
   workflow_dispatch:
@@ -23,7 +24,7 @@ jobs:
           build: 'false'
           use-mathlib-cache: 'false'
           use-github-cache: 'false'
-          # No Lake or mathlib is required for the direct Lean invocation.
+          # The empty Lake manifest configures this action; proofs use only Std.
       - name: Independent finite enumeration
         run: python3 experiments/check_pachner.py
       - name: Lean and transitive-axiom audit
