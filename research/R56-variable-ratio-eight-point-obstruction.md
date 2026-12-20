@@ -1,6 +1,6 @@
-# R56: Eight-point obstruction at variable inner-to-outer ratios, two analytic regions
+# R56: The center-deleted point-gluing obstruction at every inner-to-outer ratio
 
-Take signed inner marks at radius \(a\) and outer marks at radius \(T\) on two perpendicular hyperbolic axes, \(0<a<T\), omitting the center. The structural argument of [R52](R52-center-deletion-hilbert-point-gluing-obstruction.md) applies to this table with the unit increments replaced by \(T-a\). We prove the resulting strict no-go for finite trees of point-glued Hilbert blocks in two regions: either \(a\le(2/5)\tanh T\), or \(h(a,a)\ge(3+2\sqrt2)/4\). The separate [R54 theorem](R54-all-radius-center-deletion-obstruction.md) covers every radius on the line \(T=2a\). General intermediate ratios remain open in this note.
+Take signed inner marks at radius \(a\) and outer marks at radius \(T\) on two perpendicular hyperbolic axes, \(0<a<T\), omitting the center. The structural argument of [R52](R52-center-deletion-hilbert-point-gluing-obstruction.md) applies to this table with the unit increments replaced by \(T-a\). We prove the resulting strict no-go for finite trees of point-glued Hilbert blocks for **every \(0<a<T\)**. On the ratio \(T=2a\) there is also the separate certified argument of [R54](R54-all-radius-center-deletion-obstruction.md).
 
 Write \(x=h(a,a), y=h(T,T), J=h(a,T)\), \(z^2=x^2-2a^2\), \(K=2T-y\). Here \(h(u,v)=\operatorname{arcosh}(\cosh u\cosh v)\). Strict triangle inequalities give \(x<2a\) and \(J<x+T-a\), and strict convexity of \(\log\cosh\) gives \(x+y<2J\) because \(\cosh^2J=\cosh x\cosh y\). These give the respective contradictions to the mixed 2–2 split, the 1–3 branch, and the axial 2–2 split in R52. Hence all four inner marks are in one Hilbert block. Sign equalities force perpendicular inner axis directions and orthogonal midpoint offset of length \(z\); the symmetric mixed distances force a common exit cap \(t\). The remaining equations are exactly
 \[
@@ -9,7 +9,48 @@ Write \(x=h(a,a), y=h(T,T), J=h(a,T)\), \(z^2=x^2-2a^2\), \(K=2T-y\). Here \(h(u
 \]
 A successful realization would require \(J=J_*\). We always have \(a<t<T\): \(2s-h(s,s)\) increases strictly in \(s>0\), and \(h(s,s)^2-2s^2\) does as well, since \(h(s,s)>\sqrt2s\) and its derivative is \(2\cosh s/\sqrt{\cosh^2s+1}>\sqrt2\). The increasing function \(2t-\sqrt{2t^2+z^2}\) is thus smaller than \(K\) at \(a\) and greater than \(K\) at \(T\).
 
-## Small inner radius relative to the outer radius
+## All ratios: comparison of the actual and required caps
+
+Fix \(a>0\), vary \(T\ge a\), and put \(W=x^2-a^2\) with \(x=h(a,a)\) fixed. Set
+\[
+ E=h(a,T)-T,\quad k=\tanh T,\quad b=\sqrt{2-k^2},\quad
+ Q=\frac{W-E^2}{2E}.
+\]
+The mixed distance would match at cap \(Q\), i.e. \(J=T-Q+\sqrt{Q^2+W}\). The actual outer-pair cap \(t(K)=K+\sqrt{(K^2+z^2)/2}\) is strictly convex in \(K\). We show \(Q\) is strictly concave in the same variable, and has the same value and tangent at \(T=a\).
+
+The defining hyperbolic equation is \(\cosh a=\cosh E+k\sinh E\). It gives \(E_k=-1/(1+k c)\) for \(c=\coth E\), while \(K_k=2/[b(b+1)]\) by diagonal differentiation. In particular \(K\) increases. One has
+\[
+ Q_K=\frac{(1+W/E^2)b(b+1)}{4(1+kc)}>0,\quad
+ \frac{d}{dk}\log Q_K
+ =\frac{\Lambda-c}{1+kc}
+ -\frac{k(c^2-1)}{(1+kc)^2}
+ -\frac{k(2b+1)}{b^2(b+1)},
+ \qquad
+ \Lambda=\frac{2W}{E(E^2+W)}.
+\]
+We bound the first two terms from above. The function \(h(a,T)^2-T^2\) increases with \(T\): its derivative is positive because \(h_T=\tanh T/\tanh h\) and the function \(u/\tanh u\) increases strictly for \(u>0\). Evaluating at \(T=a\) yields \(W\le E(E+2T)\), hence \(\Lambda\le 2/E-1/(E+T)\). For fixed \(\Lambda\), the sum of the first two terms decreases with \(c\): its derivative is
+\[
+-\frac{1+k\Lambda}{(1+kc)^2}
+-\frac{2k(c+k)}{(1+kc)^3}<0.
+\]
+Using \(c=\coth E\ge1/E\), the resulting upper bound for those terms is
+\[
+\frac{E}{(E+k)^2}\left(\frac{T-k}{E+T}+kE\right)
+\le \frac{T-k}{4kT}+k\left(\frac{T}{T+k}\right)^2.
+\]
+Here \(E/(E+k)^2\le1/(4k)\), and \(0<E<a\le T\) by the triangle inequality. Now \(T/k=\operatorname{artanh}(k)/k\le 1/(1-k^2)\), by bounding the increasing integrand of \(\operatorname{artanh}\). It follows that the preceding upper bound, divided by \(k\), is at most
+\[
+\frac14+\frac1{b^4}
+  <\frac{3}{2b^2}
+  \le\frac{2b+1}{b^2(b+1)}.
+\]
+The strict inequality is immediate from \(6u-u^2-4>0\) for \(1\le u=b^2\le2\). This proves the logarithmic derivative negative. Since \(K_k>0\), the function \(Q\) is strictly concave in \(K\).
+
+At \(T=a\), \(J=x\), \(E=x-a\) and \(Q=t=a\). The identity \(K=2t-\sqrt{2t^2+z^2}\) gives \(t_T(1-a/x)=K_T/2\) there. Also \(K_T=2-2\,\partial_2 h(a,a)\) by diagonal symmetry. Thus the derivative at \(T=a\) of \(T-t+\sqrt{t^2+W}\) is \(1-K_T/2=\partial_2 h(a,a)\), the same as the derivative of \(J\). The derivative of \(-t+\sqrt{t^2+W}\) in \(t\) is nonzero, so the cap derivatives \(Q_T,t_T\), and hence their derivatives in \(K\), agree at that endpoint. Strict convexity and strict concavity give \(t(K)>Q(K)\) for every \(T>a\). The mixed expression strictly decreases with the cap, so \(J_*(t)<J\) for every \(0<a<T\).
+
+This is a uniform analytic proof, with no interval sweep or restriction on the ratio. It is an obstruction only for the center-deleted table in the finite point-gluing architecture already specified. The two shorter local estimates below are independent checks in their stated ranges.
+
+## An independent bound when the inner radius is small
 
 Let \(b=\tanh T,\ c_0=2-\sqrt2\) and \(t_0=K/c_0\le t\). Under the substitution \(w=\tanh s\), \(K\) is the integral from 0 to \(b\) of \(F(w^2)=2/[R(R+1)]\), \(R=\sqrt{2-w^2}\). This follows by differentiating \(2s-h(s,s)\). For \(0\le v<1\), \(F'(v)=(2R+1)/(R^3(R+1)^2)>1/5\): the expression decreases as \(R\) increases up to \(\sqrt2\), and its value there exceeds \(1/5\). Since \(F(0)=c_0<3/5\), integration gives
 \[
@@ -37,4 +78,4 @@ J_*-m=\operatorname{RMS}(x,s)-\operatorname{AM}(x,s)
 \]
 Because \(s>x\), this is strictly below \(\theta^2/2\) whenever \(x\ge(3+2\sqrt2)/4\). It follows that \(J>J_*\) in this second region too.
 
-Both conclusions are analytic and exclude a named finite point-gluing class only. There is no claim about arbitrary spectral points or that the two regions cover all variable ratios.
+All conclusions exclude the specified point-gluing class only, not arbitrary spectral points. No Lean formalization of the geometric or differential argument is claimed.
