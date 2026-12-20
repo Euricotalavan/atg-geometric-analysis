@@ -17,3 +17,5 @@ A stronger pair holds global counts fixed:
 Consequently a rule seeing only these inputs cannot simultaneously be sound and complete for this local move legality, even with the promise \(\pi_1=1\). This does **not** rule out a sound incomplete rule, data including a global edge index, a larger local neighborhood, other moves, or the larger Poincaré program. It says precisely what additional combinatorial datum this move must query; it does not construct a move from simple connectivity.
 
 The [replay script](../experiments/check_pachner_closed_star.mjs) computes the facet lists, both decisions, the new edge link in the small positive case, and the matching \(f\)-vectors. Executed in V8; the PL-topological argument above is mathematical and was not formalized in Lean.
+
+Lean status: [CI run 50633848301](https://github.com/Euricotalavan/atg-geometric-analysis/actions/runs/50633848301) checked three Boolean finite certificates without axioms: the matching vertex lists, face counts and closed stars, the opposite-edge contrast, and the replacement/output data. The mathematical PL justification of these checks is not a Lean theorem.
