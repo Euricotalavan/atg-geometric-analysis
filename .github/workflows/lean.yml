@@ -7,6 +7,7 @@ on:
       - 'lake-manifest.json'
       - 'experiments/check_pachner.py'
       - 'experiments/check_pachner_peak.mjs'
+      - 'experiments/check_pachner_closed_star.mjs'
       - '.github/workflows/lean.yml'
   workflow_dispatch:
 permissions:
@@ -48,4 +49,9 @@ jobs:
           node experiments/check_pachner_peak.mjs
           lean lean/S1Cap.lean 2>&1 | tee lean-cap-audit.log
           grep -E "'S1Cap.cap_iff' (does not depend on any axioms|depends on axioms: \[propext\])" lean-cap-audit.log
-          ! grep -E "sorryAx|uses 'sorry'" lean-audit.log lean-flow-audit.log lean-moment-audit.log lean-richardson-audit.log lean-cap-audit.log
+          node experiments/check_pachner_closed_star.mjs
+          lean lean/R19ClosedStar.lean 2>&1 | tee lean-r19-audit.log
+          for theorem in matched_face_data complementary_edge_control replacement_control; do
+            grep -Fx "'R19ClosedStar.$theorem' does not depend on any axioms" lean-r19-audit.log
+          done
+          ! grep -E "sorryAx|uses 'sorry'" lean-audit.log lean-flow-audit.log lean-moment-audit.log lean-richardson-audit.log lean-cap-audit.log lean-r19-audit.log
