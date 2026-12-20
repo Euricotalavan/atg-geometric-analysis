@@ -105,7 +105,8 @@ if (process.argv.includes("--normal-bootstrap")) {
   }
 }
 
-if (process.argv.includes("--matched-cloud")) {
+if (process.argv.includes("--matched-cloud") || process.argv.includes("--matched-ablation")) {
+  const ablation=process.argv.includes("--matched-ablation");
   // Identical deterministic, jittered noiseless clouds for both estimators.
   const unit=v=>mul(v,1/norm(v));
   const combos=[];for(let d=0;d<=5;d++)for(let x=0;x<=d;x++)combos.push([x,d-x]);
@@ -158,24 +159,37 @@ if (process.argv.includes("--matched-cloud")) {
     const condition=Math.max(...scaleNorm)*Math.max(...A.map(row=>row.slice(N+1).reduce((s,x)=>s+Math.abs(x),0)));
     return [mean([coeff(1,0)/h,coeff(0,1)/h],B),condition];
   }
-  function atg(cloud,e,used){
+  function atg(cloud,e,used,options={}){
     const k=.5*e**(2/3),h=.34*e**(1/3);
-    const height=(x,y)=>interpolate(cloud,x,y,e,used);
-    const n=unit([-(height(k,0)-height(-k,0))/(2*k),-(height(0,k)-height(0,-k))/(2*k),1]);
+    const height=(x,y)=>options.exactNormalSites ? options.graph(x,y) : interpolate(cloud,x,y,e,used);
+    const n=options.gradient ? unit([-options.gradient[0],-options.gradient[1],1]) : unit([-(height(k,0)-height(-k,0))/(2*k),-(height(0,k)-height(0,-k))/(2*k),1]);
     const t=unit([1,0,-n[0]/n[2]]),s=cross(n,t);
     const a=new Float64Array(cloud.length);
     for(let i=0;i<cloud.length;i+=3){
       const p=[cloud[i],cloud[i+1],cloud[i+2]];
       a[i]=dot(t,p);a[i+1]=dot(s,p);a[i+2]=dot(n,p);
     }
+    function markedHeight(d,x,y){
+      if(!options.exactCurvatureSites) return interpolate(a,d*x,d*y,e,used);
+      const b=mul(add(mul(t,x),mul(s,y)),d);
+      const F=z=>{const p=add(b,mul(n,z));return p[2]-options.graph(p[0],p[1]);};
+      let lo=-d, hi=d;
+      if(!(F(lo)<0&&F(hi)>0))throw Error("oracle bracket");
+      for(let j=0;j<55;j++){const z=(lo+hi)/2;if(F(z)>0)hi=z;else lo=z;}
+      const z=(lo+hi)/2;
+      if(Math.abs(F(z))>1e-13)throw Error("oracle residual");
+      return z;
+    }
     const E=d=>{
-      const base=[[1,0],[-1,0],[0,1],[0,-1]].map(([x,y])=>[x,y,interpolate(a,d*x,d*y,e,used)/d]);
+      const base=[[1,0],[-1,0],[0,1],[0,-1]].map(([x,y])=>[x,y,markedHeight(d,x,y)/d]);
+      if(options.trace)return -base.reduce((r,q)=>r+q[2],0)/(2*d);
       const plus=price([...base,[0,0,1]]),minus=price([...base,[0,0,-1]]);
       return (plus-minus)/(C*d);
     };
-    return (4*E(h/2)-E(h))/3;
+    const coarse=E(h), fine=E(h/2), estimate=(4*fine-coarse)/3;
+    return options.scales ? [coarse,fine,estimate] : estimate;
   }
-  console.log("shape,spacing,fill_upper,reference_H,jet_H,ATG_H,jet_abs_error,ATG_abs_error,jet_samples,ATG_samples,jet_condition_inf");
+  console.log(ablation ? "shape,spacing,H,original,oracle_curvature,oracle_curvature_and_normal,exact_normal_pass,matched_trace,coarse_increment,fine_increment,extrap_increment" : "shape,spacing,fill_upper,reference_H,jet_H,ATG_H,jet_abs_error,ATG_abs_error,jet_samples,ATG_samples,jet_condition_inf");
   for(const [name,g,H] of charts)for(const d of [1/128,1/256,1/512]){
     const e=2*d,lim=Math.ceil(.28/d),N=2*lim+1, cloud=new Float64Array(3*N*N);
     let z=0;
@@ -185,6 +199,19 @@ if (process.argv.includes("--matched-cloud")) {
     }
     const uj=new Set(),ua=new Set(),[J,cond]=jet(cloud,e,uj),A=atg(cloud,e,ua);
     if(!Number.isFinite(J+A+cond)||uj.size!==21||ua.size>36)throw Error("unexpected benchmark output");
-    console.log([name,d,e,H,J,A,Math.abs(J-H),Math.abs(A-H),uj.size,ua.size,cond].join(","));
+    if(!ablation)console.log([name,d,e,H,J,A,Math.abs(J-H),Math.abs(A-H),uj.size,ua.size,cond].join(","));
+    else{
+      const original=atg(cloud,e,new Set(),{scales:true});
+      const oracle=atg(cloud,e,new Set(),{graph:g,exactCurvatureSites:true,scales:true});
+      const analytic=atg(cloud,e,new Set(),{graph:g,exactCurvatureSites:true,
+        gradient:name==="tilted-polynomial"?[.24,-.16]:[0,0]});
+      const normalOnly=atg(cloud,e,new Set(),{graph:g,exactNormalSites:true});
+      const trace=atg(cloud,e,new Set(),{trace:true});
+      if(Math.abs(A-original[2])>4e-13||Math.abs(oracle[2]-H)>5.7e-5||
+         Math.abs(analytic-H)>1.6e-6||Math.abs(normalOnly-A)>.00373||
+         Math.abs(trace-A)>.00583)throw Error("ablation control failed");
+      console.log([name,d,H,A,oracle[2],analytic,normalOnly,trace,
+        ...original.map((q,i)=>q-oracle[i])].join(","));
+    }
   }
 }
