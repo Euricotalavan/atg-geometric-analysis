@@ -6,10 +6,13 @@ namespace R19ClosedStar
 abbrev Face := List Nat
 abbrev Facets := List Face
 def subset (a b : Face) : Bool := a.all (fun v => b.contains v)
-def sortFace (a : Face) : Face := a.mergeSort (fun x y => decide (x ≤ y))
+def insertBy {α : Type} (le : α → α → Bool) (x : α) : List α → List α
+  | [] => [x]
+  | y :: ys => if le x y then x :: y :: ys else y :: insertBy le x ys
+def sortFace (a : Face) : Face := a.foldl (fun k x => insertBy (fun u v => decide (u ≤ v)) x k) []
 def faceKey (a : Face) : Nat := a.foldl (fun k v => 9*k + v) 1
 def ordered (k : Facets) : Facets :=
-  k.mergeSort (fun a b => decide (faceKey a ≤ faceKey b))
+  k.foldl (fun l x => insertBy (fun a b => decide (faceKey a ≤ faceKey b)) x l) []
 def boundary (s : Face) : Facets := s.map fun v => s.filter (· != v)
 def distinct (k : Facets) : Facets :=
   k.foldl (fun seen t => if seen.contains t then seen else t :: seen) []
@@ -37,16 +40,16 @@ def markedFace : Face := [0,1,2]
 def oppositeEdge : Face := [3,4]
 
 theorem matched_face_data :
-    (vertices c, vertices d, fVector c, fVector d,
-     star c markedFace, star d markedFace) =
-    ([0,1,2,3,4,5,6,7], [0,1,2,3,4,5,6,7],
-     [8,23,30,15], [8,23,30,15],
-     [[0,1,2,3],[0,1,2,4]], [[0,1,2,3],[0,1,2,4]]) := by decide
+    ((vertices c == [0,1,2,3,4,5,6,7]) &&
+     (vertices d == [0,1,2,3,4,5,6,7]) &&
+     (fVector c == [8,23,30,15]) && (fVector d == [8,23,30,15]) &&
+     (star c markedFace == [[0,1,2,3],[0,1,2,4]]) &&
+     (star d markedFace == [[0,1,2,3],[0,1,2,4]])) = true := by decide
 
 theorem complementary_edge_control :
-    (star seed [3,4], star seed [3,5], present c oppositeEdge, present d oppositeEdge) =
-    ([[0,2,3,4],[0,3,4,5],[1,2,3,4],[1,3,4,5]],
-     [[0,3,4,5],[0,3,5,6],[1,3,4,5],[1,3,5,6]], true, false) := by decide
+    ((star seed [3,4] == [[0,2,3,4],[0,3,4,5],[1,2,3,4],[1,3,4,5]]) &&
+     (star seed [3,5] == [[0,3,4,5],[0,3,5,6],[1,3,4,5],[1,3,5,6]]) &&
+     present c oppositeEdge && !(present d oppositeEdge)) = true := by decide
 
 -- An abstract finite implementation, not a formal theorem of PL topology.
 def twoThree (k : Facets) (s : Face) : Option Facets :=
@@ -63,10 +66,13 @@ def twoThree (k : Facets) (s : Face) : Option Facets :=
   | _ => none
 def edgeLink (k : Facets) (e : Face) : Facets :=
   ordered ((star k e).map (fun t => t.filter (fun v => !(e.contains v))))
-theorem replacement_control :
-    (twoThree c markedFace,
-     (twoThree d markedFace).map (fun k => (fVector k, edgeLink k oppositeEdge))) =
-    (none, some ([8,24,32,16], [[0,1],[0,2],[1,2]])) := by decide
+def replacementOK : Bool :=
+  match twoThree c markedFace, twoThree d markedFace with
+  | none, some k => (fVector k == [8,24,32,16]) &&
+      (edgeLink k oppositeEdge == [[0,1],[0,2],[1,2]])
+  | _, _ => false
+
+theorem replacement_control : replacementOK = true := by decide
 
 #print axioms matched_face_data
 #print axioms complementary_edge_control
