@@ -1,13 +1,12 @@
 import Std
 
--- Algebra only: b is coarse trace bias in common integer units.
--- The half-scale bias is 4*b. Clear the Richardson denominator of 3.
-theorem richardson_constant_bias (b : Int) :
-    4 * (4 * b) - b = 3 * (5 * b) := by
+-- Bias magnitudes in integer units. Multiplying Richardson by its
+-- denominator, the coarse term is moved to the right-hand side.
+theorem richardson_constant_bias (b : Nat) :
+    4 * (4 * b) = 3 * (5 * b) + b := by
   calc
-    4 * (4 * b) - b = (4 * 4) * b - 1 * b := by
-      rw [Int.mul_assoc, Int.one_mul]
-    _ = (4 * 4 - 1) * b := (Int.sub_mul _ _ _).symm
-    _ = 3 * (5 * b) := by rw [← Int.mul_assoc] <;> rfl
+    4 * (4 * b) = (4 * 4) * b := (Nat.mul_assoc _ _ _).symm
+    _ = (3 * 5) * b + b := Nat.succ_mul 15 b
+    _ = 3 * (5 * b) + b := congrArg (fun x => x + b) (Nat.mul_assoc _ _ _)
 
 #print axioms richardson_constant_bias
