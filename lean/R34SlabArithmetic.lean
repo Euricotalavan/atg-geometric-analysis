@@ -26,9 +26,13 @@ theorem four_overlap_profile {p q : Nat} (hpq : p ≤ q) :
       Nat.min_self, Nat.max_eq_left hpq]
     omega
   · unfold overlap
-    rw [Nat.max_eq_right (Nat.zero_le p), Nat.min_eq_left hp, pd] <;> rfl
+    rw [Nat.max_eq_right (Nat.zero_le p), Nat.min_eq_left hp]
+    change (List.range (p+1-p)).map (fun j => p+j) = [p]
+    rw [pd] <;> rfl
   · unfold overlap
-    rw [Nat.max_eq_left (Nat.zero_le q), Nat.min_eq_right hq, qd] <;> rfl
+    rw [Nat.max_eq_left (Nat.zero_le q), Nat.min_eq_right hq]
+    change (List.range (q+1-q)).map (fun j => q+j) = [q]
+    rw [qd] <;> rfl
 
 theorem corner_order {p q : Int} (hp : 0 < p) (hpq : p < q) :
     (-1 : Int) < p-1 ∧ p-1 < q-1 ∧ q-1 < p+q-1 := by
@@ -60,7 +64,7 @@ def capSigned (p q : Nat) : Nat × Nat :=
 private theorem cap_signed_tally {p q : Nat} (hpq : p ≤ q) :
     capSigned p q = ((p+1)+(p+1),2) := by
   rcases four_overlap_profile hpq with ⟨a,b,c,d⟩
-  rw [capSigned,a,b,c,d]
+  rw [capSigned,a,b,c,d] <;> simp
 
 def familyCounts (m : Nat) : (Nat × Nat) × Nat × Nat :=
   let l := capSigned 2 (2*m+1)
