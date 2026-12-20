@@ -28,3 +28,15 @@ Replace `c` by `c₀=(zᵢ−zⱼ)ξ₃`: the change is `O(δ²)` since g is uni
 The even term Q cancels from `F(z)−F(−z)`. The symmetric four-point graph stencil cancels the odd cubic Taylor terms; specifically `Σ zᵢ=−2hH+O(h^{2+α})` and `δ=O(h)`. Hence multiplying the price difference by `h/(Ch²)` gives `H+O(h^{1+α}+h²)`. The constants require uniform chart bounds for a uniform conclusion. No better noise term follows: at site error η with exact marking, the earlier deterministic bound `8η/(Ch²)` still applies. In the `C^{3,1}` regime this makes `h` of order `η^{1/4}` a balance of the two upper bounds, not an optimality claim.
 
 This does not recover normals or area weights from unstructured data and does not imply a new global curvature inequality.
+
+## Sharpness on the unit sphere
+
+For the outward unit sphere, all four base heights in scaled coordinates equal `z=(√(1−h²)−1)/h=−h/2−h³/8+O(h⁵)`. If B(a) is the price of the flat unit diamond with upward apex at height a, translation and reflection give `F(z)=B(1−z)` for the common-height stencil. The same projected-cap integral used in R03 gives
+```text
+ B′(a)=(4/π)∫₀^{π/4} a²/(a²+cos²θ) dθ,     B′(1)=C.
+```
+For the sphere the estimator is therefore
+```text
+ [B(1−z)−B(1+z)]/(Ch) = 1 + [1/4+B‴(1)/(24C)] h² + O(h⁴).
+```
+The ratio B‴(1)/C is the weighted average of `2d(d−3)/(1+d)²` over d=cos²θ∈[1/2,1], with strictly positive weight proportional to `1/(1+d)`. That rational function belongs to [−9/8,−1] (its minimum is at d=3/5), so the coefficient of h² belongs to [13/64,5/24]. In particular the noiseless second-order rate is sharp for this estimator even for an analytic surface. This does not rule out a different estimator or extrapolation.
