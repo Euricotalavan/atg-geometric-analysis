@@ -1,39 +1,22 @@
-# R38 — Two slides leave one possible exponent column
+# R38 — No two unrestricted B slides in the marked family
 
-In the R34 family, let $m\geq3$ and allow two ordinary $B$ slides with arbitrary crossings of the $A$ system. If they expose a primitive boundary, the first must retain the old long meridian, and the final primitive curve must have exponent column $\pm(2,3)$ in the original basis $(a,B)$. This is a necessary condition, not a positive example or a complete two-slide obstruction.
+**Theorem.** For the R34 signed-slope family with $m\geq3$, no sequence of at most two ordinary B disk slides exposes a primitive B meridian. The bands may cross the old A boundaries arbitrarily; a change of the A markers does not affect the obstruction. This does not bound longer sequences. At $m=2$ there is a two-slide success (R31).
 
-Write $x=a^2B^3$, $y=a^{2m+1}B^{3m+1}$ and let $u=[x]$, $v=[y]$ denote their abelianizations. Keep the quotient $q:F(a,B)\to C_2*C_3$ from R37, with $q(x)=1$, $q(y)=w=aB$. Also keep the free basis $(p,w)$ with $p=w^2B$. The primitive conjugacy class of a given oriented exponent vector, when it exists in rank two, is unique; see [Clay–Conant–Ramasubramanian, Cor. 4.4](https://msp.org/involve/2014/7-4/involve-v7-n4-p01-p.pdf#page=18). We may orient words and use arbitrary conjugators in the pair-of-pants product; this grants more possibilities than actual embedded bands.
-
-## If the first slide keeps \(x\)
-
-Orient its new word $z$ so that $[z]=v+s u$, $s=\pm1$. In the quotient it is conjugate to $w$. A newly formed word at the second slide consequently has exponent $v+(s+t)u$ up to inversion, $t=\pm1$, and still maps to a conjugate of $w$ or $w^{-1}$. A retained $z$ has the same conclusion with $s+t$ replaced by $s$. The corresponding primitive is $p^k w$, with $k\in\{m-2,m-1,m,m+1,m+2\}$. For $m\geq3$ these values are positive. In the quotient it has cyclic syllable length $4k+2$, whereas the actual word has length 2, as in R37. An unchanged $x$ is nonprimitive. This excludes this first choice. For $m=2$, the $k=0$ exception is real: the two-band example can keep $x$ at the first step.
-
-## If the first slide keeps \(y\)
-
-Again $[z]=v+s u$ and $q(z)$ is conjugate to $w$. A second slide combining the two words either gives $\pm u$ (opposing long coefficients), or gives $2v+s u$ up to inverse (same-sign long coefficients). A retained old curve is excluded by R37. In the large-column case choose the final orientation with coefficient $+2$ on $v$. The image is a product of two conjugates of $w$ with the same sign.
-
-Take a representation of $C_2*C_3$ in $\mathrm{PSL}_2(\mathbb Z)$:
+The proof is algebraic. Let
 $$
- a\longmapsto
- S=\begin{pmatrix}0&-1\\1&0\end{pmatrix},\qquad
- B\longmapsto S^{-1}T,\qquad
- T=\begin{pmatrix}1&1\\0&1\end{pmatrix}.
+ x=a^2B^3,\quad y=a^{2m+1}B^{3m+1},\quad
+ u=[x]=(2,3),\quad v=[y]=(2m+1,3m+1).
 $$
-The lift satisfies $S^2=-I$ and $(S^{-1}T)^3=I$. Thus $w$ maps to $T$, and $p$ maps to $P=\left(\begin{smallmatrix}2&1\\1&1\end{smallmatrix}\right)$ up to the central sign. A product of two same-sign conjugates of $w$ has an $\mathrm{SL}_2$ lift with trace
-$$
- \operatorname{tr}(TGTG^{-1})=2-c^2,\qquad c=G_{21}\in\mathbb Z.
-$$
-This follows by multiplication with $T=I+E_{12}$; changing both signs gives the same trace formula.
+A slide gives a product of arbitrarily conjugated, oriented versions of the two old words, and retains one of them. Thus it suffices to exclude primitive words in the larger algebraic set, without deciding which conjugations are induced by actual bands. We use two complementary quotients, killing whichever original curve the first move retains. Write $w=aB$, $p=w^2B=aBaB^2$; $(p,w)$ is a free basis by two Nielsen moves. We use uniqueness of primitive conjugacy class with a given oriented rank-two exponent vector, as in [Clay–Conant–Ramasubramanian, Corollary 4.4](https://msp.org/involve/2014/7-4/involve-v7-n4-p01-p.pdf#page=18).
 
-On the other hand put $k=m$ if $s=+1$, $k=m-1$ otherwise. The primitive class having exponent $2v+s u$ is represented by $p^kwp^{k+1}w$. To see primitivity, write $h=p^kw$: the word $hph$ is cyclically $ph^2$, which is primitive in the basis $(p,h)$. Its matrix is $A P A$ up to sign with $A=P^kT$. By induction
-$$
- A=\begin{pmatrix}e&f\\f-e&e\end{pmatrix},\quad
- f\geq1,\quad e^2+ef-f^2=1 .
-$$
-The shape holds for $e=f=1$ and is preserved by left multiplication by $P$. Multiplication gives $\operatorname{tr}(A P A)=4f^2+1$. Equality in absolute trace would require $c^2=(2f)^2+3$, strictly between $(2f)^2$ and $(2f+1)^2$. This is impossible. Thus neither large column works.
+## First move keeps the short curve
 
-## Why the small column is not settled
+Use $C_2*C_3$, where $x$ vanishes and $y$ maps to $w$. The new curve after the first move is, up to orientation, of vector $v+s u$ for $s=\pm1$, and its quotient image is conjugate to $w$ up to inversion. After the second move either a first-stage curve remains, or the new vector is $v+(s+t)u$ up to sign, $t=\pm1$. The quotient of the new word likewise has stable syllable length two: it was formed by multiplying conjugates of the previous new word and $x^{\pm1}$, and the latter factor vanishes. If the vector is $v+(s+t)u$, the primitive representative is $p^kw$, $k=m+s+t$. With the possible retained first-stage curve use $k=m+s$ instead. For $m\geq3$, all these $k$ are at least 1. The quotient image $(aBaB^2)^k aB$ has stable length $4k+2>2$ by free-product normal form, a contradiction. The retained $x$ itself is nonprimitive. The endpoint $k=0$ at $m=2$ explains why this argument leaves the known two-step positive control.
 
-The opposing-sign branch is not obstructed by this quotient. For example at the purely algebraic level put $z=x^{-1}y$ and consider $f=yaz^{-1}a^{-1}$. This has exponent $u$. In the quotient it maps to $waw^{-1}a^{-1}=aBaB^2=q(p)$, the same image as the primitive of exponent $u$. Yet in the free group the cyclic reduction of $f$ has opposite signs of $B$ (it rotates to $a^{P_0-1}B^{Q_0}aB^{-Q_0}a^{2-P_0}B^3$, with $P_0=2m+1,Q_0=3m+1$). It is therefore not the signed Christoffel primitive class. This test shows precisely why quotient compatibility supplies neither an embedded band nor a proof of primitive output.
+## First move keeps the long curve
 
-The trace obstruction and this countercontrol were independently checked by two readers through separate calculations. They leave a single type of possible two-step solution, but no solution of that type has been exhibited.
+Use instead $C_{2m+1}*C_{3m+1}$, where $y$ vanishes and $x$ maps to $a^2B^3$, a cyclically alternating word of length two. After the first slide the new word has vector $v+s u$, $s=\pm1$, after choosing orientation. Its image is a conjugate of $x$ or $x^{-1}$ in this quotient. A second slide combines it with the vanished long curve, so the new image still has stable syllable length two. Its vector is either $\pm u$ or, up to orientation, $2v+s u$. The original long curve and the unchanged first-stage curve are already excluded by R37.
+
+For vector $u$ the primitive representative is $p$. Its image has length 4: $a,B,B^2$ are all nonidentity in the larger cyclic factors. For vector $2v+s u$, put $k=m$ for $s=+1$ and $k=m-1$ for $s=-1$. The primitive representative is $p^kwp^{k+1}w$. Indeed, with $h=p^kw$ the word is $hph$, conjugate to $ph^2$, which is primitive because $(p,h)$ is a basis. Its image in the larger free product is cyclically alternating of length $(4k+2)+(4k+6)=8k+8>2$. Inverses preserve the comparison. This excludes both possibilities.
+
+All comparisons use stable syllable length, which is independent of arbitrary conjugation (see R37). The complementary quotient is essential to the small-column comparison: in $C_2*C_3$, if $z=x^{-1}y$, the product $yaz^{-1}a^{-1}$ has vector $u$ and maps to $aBaB^2$, just as the primitive $p$ does. This does not make the product primitive in the free group. The larger quotient separates them. The two-quotient argument closes the two-slide obstruction without using a trace computation, a crossing budget, or a finite enumeration.
