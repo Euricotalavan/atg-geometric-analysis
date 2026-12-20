@@ -40,3 +40,14 @@ For the sphere the estimator is therefore
  [B(1−z)−B(1+z)]/(Ch) = 1 + [1/4+B‴(1)/(24C)] h² + O(h⁴).
 ```
 The ratio B‴(1)/C is the weighted average of `2d(d−3)/(1+d)²` over d=cos²θ∈[1/2,1], with strictly positive weight proportional to `1/(1+d)`. That rational function belongs to [−9/8,−1] (its minimum is at d=3/5), so the coefficient of h² belongs to [13/64,5/24]. In particular the noiseless second-order rate is sharp for this estimator even for an analytic surface. This does not rule out a different estimator or extrapolation.
+
+## An exact identity special to the diamond stencil
+
+This gives a separate, shorter cross-check for the cubic odd remainder. The integral of the base-only support is invariant under reversing all heights (vertical reflection). For the upper apex, when |zᵢ|<1 its support contribution above the base is zero on the lower hemisphere, by comparing to the average of either opposite pair. On the upper hemisphere use x=u₁/u₃, y=u₂/u₃; then u₃dσ=(1+x²+y²)⁻² dxdy. The excess is the weighted integral of (1−max(x+z₁,−x+z₂,y+z₃,−y+z₄))₊, times 1/π.
+
+Put a=(z₁+z₂)/2 and b=(z₃+z₄)/2. Let J(t,z) be the *oriented* double integral of (1+x²+y²)⁻² over the product of intervals [−t+z₂,t−z₁] × [−t+z₄,t−z₃] (if endpoints are reversed, keep the sign). The layer-cake formula represents the upper excess as π⁻¹∫ₘ¹J(t,z)dt for m=max(a,b). Reflection of both coordinates and reversal of both oriented intervals give J(t,−z)=J(−t,z). Subtracting the reversed-height excess gives the exact identity
+```text
+π [F(z)−F(−z)] = ∫₀¹ J(t,z)dt − ∫₋₁⁰ J(t,z)dt
+                 − ∫₀ᵃ J(t,z)dt − ∫₀ᵇ J(t,z)dt.
+```
+The right side is smooth in z near 0 even at a=b. The left side is odd, so with the first derivative from R03 it gives a cubic remainder directly. This argument uses the special rectangular support inequalities of the marked stencil, not arbitrary configurations.
