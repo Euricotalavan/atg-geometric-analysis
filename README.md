@@ -18,6 +18,7 @@ A research series on what actually transfers from arithmetic tensor geometry to 
 - [R47: two finite probes for a spectral lift](research/R47-two-finite-spectral-lift-probes.md). A sufficient dihedral test for the nine marks and a different necessary test for preserving the entire three-tree hull.
 - [R48: full spectral symmetry of the Euclidean wedge](research/R48-full-dihedral-wedge-spectral-point.md). Over the complex field the actual outer point is dihedrally invariant and the midpoints meet, but the two representative hyperbolic distances still miss.
 - [R49: dihedral symmetry needs four tree factors](research/R49-dihedral-symmetry-needs-four-trees.md). Exact lower and upper bounds for the symmetric metric hull; spectral compatibility is still unproved.
+- [R50: direct interpolation obstructions](research/R50-obstructions-to-direct-anchor-interpolation.md). Averages of full prices fail additivity, a sparse padded wire average fails CAT(0), and singleton interpolation cannot move between the distinct equal-wire anchors.
 
 ## Earlier geometric and combinatorial notes
 
