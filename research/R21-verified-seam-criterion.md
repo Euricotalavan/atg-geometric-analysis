@@ -25,3 +25,5 @@ The proof starts with a **verified separating A disk** and two short arc systems
 ## Relation to the established diagram literature
 
 [Osborne, *The simplest closed 3-manifolds*, pp. 490–491](https://msp.org/pjm/1978/74-2/pjm-v74-n2-p19-s.pdf#page=12) already gives the R–R diagram presentation family and explicitly identifies the (p,q)=(2,3) example (up to inverting a generator) as a spine of the three-sphere. Our use of it is a replay control for the indicated embedded moves, not a claim to a new sphere, a new diagram class, or priority over the R–R methods.
+
+**Sharper scope.** With the seam conditions alone, the left capped basis implies that the gcd of its two longitude coefficients is one. Column operations on that row produce ((1,0)), and the same annulus construction gives one destabilization without (H_1=0). Thus the entire verified-seam class already has Heegaard genus at most one. The homology hypothesis serves to finish the last genus-one cancellation, not to produce the first move or the seam.
