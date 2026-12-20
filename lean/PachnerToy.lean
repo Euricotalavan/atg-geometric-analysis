@@ -6,12 +6,20 @@ namespace ATGGeometry
 
 abbrev Simplex := List Nat
 abbrev Facets := List Simplex
-def contains (a b : Simplex) : Bool := a.all (fun v => b.contains v)
-def sortFace (a : Simplex) : Simplex := a.mergeSort (fun x y => decide (x ≤ y))
+def has (b : Simplex) (v : Nat) : Bool := b.any (fun w => v == w)
+def contains (a b : Simplex) : Bool := a.all (has b)
+def insertBy {α : Type} (key : α → Nat) (v : α) : List α → List α
+  | [] => [v]
+  | x :: xs =>
+    if (key v).ble (key x) then v :: x :: xs else x :: insertBy key v xs
+def sortBy {α : Type} (key : α → Nat) : List α → List α
+  | [] => []
+  | x :: xs => insertBy key x (sortBy key xs)
+def sortFace (a : Simplex) : Simplex := sortBy id a
 def faceHull (a : Simplex) : List Simplex := a.map (fun v => a.filter (· != v))
 def join (a b : Simplex) : Simplex := sortFace (a ++ b)
 def faceKey (a : Simplex) : Nat := a.foldl (fun i v => 8*i + v) 0
-def normalized (f : Facets) : Facets := f.mergeSort (fun a b => decide (faceKey a ≤ faceKey b))
+def normalized (f : Facets) : Facets := sortBy faceKey f
 
 def octahedral : Facets :=
   [0,4].flatMap fun a => [1,5].flatMap fun b =>
@@ -42,17 +50,17 @@ def replay (f : Facets) (moves : List (Simplex × Simplex)) :
 
 def incident (f : Facets) (s : Simplex) : Nat := (f.filter (contains s)).length
 def allEdges : List Simplex :=
-  (List.range 8).flatMap fun x =>
-    ((List.range 8).filter fun y => x < y).map fun y => [x,y]
+  ([0,1,2,3,4,5,6,7] : List Nat).flatMap fun x =>
+    (([0,1,2,3,4,5,6,7] : List Nat).filter fun y => (x + 1).ble y).map fun y => [x,y]
 
-theorem facet_count : octahedral.length = 16 := by decide
+theorem facet_count : octahedral.length = 16 := rfl
 theorem vertex_incidence :
-    ((List.range 8).map fun v => incident octahedral [v]).all (· == 8) = true := by decide
+    (([0,1,2,3,4,5,6,7] : List Nat).map fun v => incident octahedral [v]).all (· == 8) = true := rfl
 theorem edge_incidence :
-    (allEdges.map (incident octahedral)).all (fun n => n == 0 || n == 4) = true := by decide
+    (allEdges.map (incident octahedral)).all (fun n => n == 0 || n == 4) = true := rfl
 theorem checked_chain :
     (replay octahedral chain).map (fun x => (normalized x.1, x.2)) =
-      some (normalized simplexBoundary, [16,17,16,15,12,11,8,5]) := by decide
+      some (normalized simplexBoundary, [16,17,16,15,12,11,8,5]) := rfl
 
 #print axioms facet_count
 #print axioms vertex_incidence
