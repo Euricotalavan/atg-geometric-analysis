@@ -27,6 +27,7 @@ A research series on what actually transfers from arithmetic tensor geometry to 
 - [R56: point-gluing obstruction for every inner-to-outer ratio](research/R56-variable-ratio-eight-point-obstruction.md). A uniform analytic proof closes the variable-ratio center-deletion question for finite point-glued Hilbert blocks, without an interval computation.
 - [R57: two-point overlap is not full spectral amalgamation](research/R57-segment-overlap-and-full-price-extension.md). The verified triangle rule handles the inner cross but its saturation fails at the first outboard mark.
 - [R58: a five-site test for the three-page Euclidean book](research/R58-five-site-test-for-three-page-book.md). Three genuine Euclidean charts agree in full on overlaps; a single five-site spectrum is not yet known.
+- [R59: cut diversities cannot price the book](research/R59-five-site-book-excludes-cut-diversities.md). Original distances admit cut weights, but the forced canonical hull prevents a spectral shared-label cut price; general existence remains open.
 
 ## Earlier geometric and combinatorial notes
 
