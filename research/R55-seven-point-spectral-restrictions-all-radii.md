@@ -31,4 +31,21 @@ These satisfy \(0<u<2,\ K<u,\ 1<v<2\) without a numerical radius range. The shor
 
 **Arbitrary inner radius.** The same construction works for any inner radius \(0<a<T\), not only \(a=T/2\). First match \(g(a,U)=E(a)\) with \(0<U<T\). The same derivative comparison gives \(E(a)<E(T)<g(T,U)\), so the long cap \(V\) lies strictly between \(a\) and \(T\). The seven-label construction and its physical scale \(2h(T,T)\) are unchanged.
 
-This extends the exact positive local controls to all \(r>0\). In particular, any wire-only additive exclusion at their common scale that omits one entire inner axis still has an exact spectral countercontrol at every radius. It gives no compatibility between the full overlap price systems, and does not establish any eight- or nine-point spectrum. The derivative proof was independently checked; this note is not a Lean formalization.
+## Their full overlap prices differ at every radius
+
+The two anchors cannot be glued while retaining their complete overlap price systems. This holds even for arbitrary \(0<a<T\). To see this, first \(U<\tanh T\), by comparing the integral for \(E(a)\) to \(g(a,\tanh T)\). If \(F(T)=2T-h(T,T)\) and \(C=\cosh T\), then
+\[
+C^2F'(T)=\frac{2}{\sqrt{1+C^{-2}}(\sqrt{1+C^{-2}}+1)}>2-\sqrt2
+\]
+for \(T>0\). Integration gives \(E(T)=F(T)>(2-\sqrt2)\tanh T>g(U,U)\); since \(E(T)=g(V,U)\), this proves \(V>U\).
+
+Use the same three-wire star as R51, to outer terminals \(X_+,Y_+,Y_-\), with the other's outer slot scalar. The minimizing auxiliary site is in the core (moving in along a tail does not increase the sum) and can be put on the positive horizontal axis by reflection and convexity. For horizontal cap \(A\) and vertical cap \(B\) the distance sum there is \(3T-2B-x+2\sqrt{x^2+B^2}\) for \(0\le x\le A\). In the \(X\)-long chart the optimum is interior and has value \(D_1=3T-(2-\sqrt3)U\). For the axis-swapped chart it is \(D_2=3T-(2-\sqrt3)V<D_1\) if \(V/\sqrt3\le U\). Otherwise the optimum is at the attachment point and \(D_2=3T+U-2E(T)\). In this latter case
+\[
+ D_1-D_2=2E(T)-(3-\sqrt3)U
+        >(3\sqrt3-5)U>0,
+\]
+using \(E(T)=g(U,V)>g(U,\sqrt3 U)=(\sqrt3-1)U\). By Zhou's graph-location theorem these are the physical assisted prices for the same outer experiment on the two charts, and the common scale is \(2h(T,T)\). Thus the full outer price systems differ at every radius despite their identical shared-label prices on the overlap (the half-perimeter and tail argument of R51 applies unchanged).
+
+Nor can either chosen anchor be completed just by marking the missing two inner points along its own short axis. The inner–inner cross distance here would be \(\sqrt2 a\) when \(U\ge a\), or \(h(a,T)-T+a\) when \(U<a\). Both are strictly smaller than \(h(a,a)\), by the hyperbolic comparison with the Euclidean right-angle distance and the strict triangle inequality along the other ray, respectively. A different spectral anchor is not excluded.
+
+This extends the exact positive local controls to all \(r>0\). In particular, any wire-only additive exclusion at their common scale that omits one entire inner axis still has an exact spectral countercontrol at every radius. It separates these two full overlap price systems without excluding other possible anchors, and does not establish any eight- or nine-point spectrum. The derivative proof was independently checked; this note is not a Lean formalization.
