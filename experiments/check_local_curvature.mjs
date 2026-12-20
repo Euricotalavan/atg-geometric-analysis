@@ -105,8 +105,9 @@ if (process.argv.includes("--normal-bootstrap")) {
   }
 }
 
-if (["--matched-cloud","--matched-ablation","--matched-noise"].some(x=>process.argv.includes(x))) {
-  const noise=process.argv.includes("--matched-noise");
+if (["--matched-cloud","--matched-ablation","--matched-noise","--equal-footprint"].some(x=>process.argv.includes(x))) {
+  const equalFootprint=process.argv.includes("--equal-footprint");
+  const noise=equalFootprint||process.argv.includes("--matched-noise");
   const ablation=process.argv.includes("--matched-ablation");
   // Identical deterministic, jittered noiseless clouds for both estimators.
   const unit=v=>mul(v,1/norm(v));
@@ -191,7 +192,9 @@ if (["--matched-cloud","--matched-ablation","--matched-noise"].some(x=>process.a
     return options.scales ? [coarse,fine,estimate] : estimate;
   }
   if(noise) {
-    console.log("shape,spacing,epsilon,delta,pattern,jet_step,jet_radius,atg_radius,jet_n,atg_n,fixed_jet_err,adaptive_jet_err,adaptive_atg_err");
+    console.log(equalFootprint ?
+      "shape,spacing,epsilon,delta,pattern,common_cap,jet_step,jet_radius,atg_radius,jet_n,atg_n,cap_points,jet_error,atg_error,jet_condition_inf" :
+      "shape,spacing,epsilon,delta,pattern,jet_step,jet_radius,atg_radius,jet_n,atg_n,fixed_jet_err,adaptive_jet_err,adaptive_atg_err");
     const footprint=(cloud,set)=>Math.max(...Array.from(set,i=>Math.hypot(cloud[3*i],cloud[3*i+1])));
     for(const [name,g,H] of charts)for(const d of [1/256,1/512]){
       const e=2*d, lim=Math.ceil(.28/d),N=2*lim+1,cloud=new Float64Array(3*N*N);
@@ -202,6 +205,24 @@ if (["--matched-cloud","--matched-ablation","--matched-noise"].some(x=>process.a
           state^=state<<13;state^=state>>>17;state^=state<<5;
           const sign=pat===4 ? ((i+j)%2===0?1:-1) : (state<0?-1:1);
           cloud[z++]=x;cloud[z++]=y;cloud[z++]=g(x,y)+delta*sign;
+        }
+        if(equalFootprint){
+          const au=new Set(), A=atg(cloud,e,au,{delta});
+          const cap=footprint(cloud,au), t=(cap-e)/5;
+          if(!(t>0))throw Error("nonpositive footprint-matched step");
+          const crop=[];
+          for(let i=0;i<cloud.length;i+=3){
+            if(Math.hypot(cloud[i],cloud[i+1])<=cap)
+              crop.push(cloud[i],cloud[i+1],cloud[i+2]);
+          }
+          const cropped=Float64Array.from(crop), ju=new Set(), ar=new Set();
+          const Ac=atg(cropped,e,ar,{delta}),[J,cond]=jet(cropped,e,ju,t);
+          if(Ac!==A||ar.size!==au.size||ju.size!==21||!Number.isFinite(J+A+cond)||
+             footprint(cropped,ju)>cap||footprint(cropped,ar)!==cap)
+            throw Error("unequal or nonreproducing footprint control");
+          console.log([name,d,e,delta,pat,cap,t,footprint(cropped,ju),footprint(cropped,ar),
+            ju.size,ar.size,cropped.length/3,Math.abs(J-H),Math.abs(A-H),cond].join(","));
+          continue;
         }
         const h=Math.max(3*e,.24*delta**(1/6));
         const f=new Set(),j=new Set(),a=new Set();
