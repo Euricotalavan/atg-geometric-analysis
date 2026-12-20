@@ -1,0 +1,17 @@
+# R44: Binary quadratic phases cannot realize the R43 star gain
+
+In [R43](R43-single-site-star-routing-gain.md), one three-terminal star covector made of dyadic phases suffices to beat the fixed-resource routing bound, for some unspecified finite dimension. Here we exclude a natural class of phase tables in **every** power.
+
+Fix the same complex wedge anchor. For the three star terminals \(A=X_+, B=Y_+, C=Y_-\), the distances are \(d_{AB}=d_{AC}=H\), \(d_{BC}=4\), and the binary shared-label price is \(H+2\). The latter is half the triangular perimeter, including the three pendant tails. Put \(r_A=H-2\), \(r_B=r_C=2\). Then the pair distances equal \(r_i+r_j\), and the three-way price is \(r_A+r_B+r_C\).
+
+Consider the tensor whose coefficient at \(x,y,z\in\mathbb F_2^N\) is \((-1)^{Q(x,y,z)}\), where \(Q\) is Boolean of degree at most two. Terms internal to one party multiply by a local diagonal matrix, and a constant changes a nonzero scalar only. The remaining cross terms are precisely controlled-sign phases, so, up to normalization, the coefficient vector is the \(3N\)-qubit graph state with those cross edges. The tripartite stabilizer normal form ([Bravyi, Fattal and Gottesman, §VI, Theorem 5](https://arxiv.org/pdf/quant-ph/0504208#page=8)) decomposes it by invertible local maps on the three parties into binary pair states, binary shared-label states, and local vectors. This is an exact restriction in both directions; the fourth terminal, when needed for the original anchor, has a scalar leg.
+
+Let \(\nu_i\) be the base-two log of the local cut rank. Each pair factor contributes one to \(\nu_i\) at its two attached ends, and a shared-label factor contributes one at each of the three. Multiplicativity and the above wedge prices therefore give the exact physical value
+\[
+p_{\mathrm{physical}}(Q)=(H-2)\nu_A+2\nu_B+2\nu_C\le N(H+2).
+\]
+Equality holds precisely when all three local ranks have their full value \(2^N\), since all three radii are positive. The right side is the ordinary route allowance of the three star wires. Hence no table of this form can give the strict gain of R43, even for unbounded \(N\). This excludes Boolean quadratic \(\pm1\) phases only, not higher-degree phases, more general roots of unity, or all \(4\times4\times4\) arrays.
+
+For \(N=2\), there are three \(2\times2\) binary cross blocks, hence \(2^{12}=4096\) choices after removing all party-local terms. The local log-rank is the binary rank of the concatenation of the two cross blocks incident at that party (transpose a block if necessary). Indeed, rows of the corresponding complex flattening indexed by a party are Walsh characters on the other two parties: distinct characters are orthogonal and equal characters give repeated rows. The [exact enumeration](../experiments/check-r44-quadratic-phases.mjs) gives 2,484 tables with all ranks full, 1,612 strictly below the allowance, and none above. For example, \(Q=x_1y_1+x_2z_1+y_2z_2\) has full ranks and attains the cap. It is one binary pair state on each pair of parties.
+
+The enumeration is a finite check, not a Lean proof. The all-power claim uses the cited stabilizer normal form and ordinary multiplication of the fixed anchor's prices. The first explicit phase table beating the allowance is still unknown here, and none of these statements determines whether the original nine hyperbolic points have a common spectral realization.
