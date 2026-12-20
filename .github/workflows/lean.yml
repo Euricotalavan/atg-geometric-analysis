@@ -66,9 +66,12 @@ jobs:
           grep -Fx "'R23ReturningPartition.returning_planar_connected' does not depend on any axioms" lean-r23-audit.log
           ! grep -E "sorryAx|uses 'sorry'" lean-audit.log lean-flow-audit.log lean-moment-audit.log lean-richardson-audit.log lean-cap-audit.log lean-r19-audit.log lean-r22-audit.log lean-r23-audit.log
           lean lean/R28StripArithmetic.lean 2>&1 | tee lean-r28-audit.log
-          for theorem in other_parallel_lifts_miss period_translates_disjoint a_pin_positions fixture_determinants; do
-            grep -E "^'R28StripArithmetic.$theorem' (does not depend on any axioms|depends on axioms: \[propext\])$" lean-r28-audit.log
+          # The three symbolic arithmetic proofs use Std's omega; audit their actual
+          # transitive standard axioms separately from the closed determinant check.
+          for theorem in other_parallel_lifts_miss period_translates_disjoint a_pin_positions; do
+            grep -Fx "'R28StripArithmetic.$theorem' depends on axioms: [propext, Quot.sound]" lean-r28-audit.log
           done
+          grep -Fx "'R28StripArithmetic.fixture_determinants' does not depend on any axioms" lean-r28-audit.log
           ! grep -E "sorryAx|uses 'sorry'|Lean.ofReduceBool" lean-r28-audit.log
           node experiments/check_r31_two_slide_tapes.mjs
           lean lean/R31PermutationWitness.lean 2>&1 | tee lean-r31-audit.log
