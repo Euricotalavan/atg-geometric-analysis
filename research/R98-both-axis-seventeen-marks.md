@@ -2,7 +2,7 @@
 
 **Theorem.** In curvature-\(-1\) hyperbolic space, take the origin and the signed sites of radii \(1,2,3,3+\varepsilon\) on two perpendicular axes. For **every sufficiently small positive** \(\varepsilon\), the resulting 17 sites have all 136 distances in a single scaled tensor spectral point, under the same geometric price inputs and admitted finite prime fields as [R90](R90-thirteen-mark-cross.md).
 
-Each \(\varepsilon\) gets its own selected price point. No explicit upper endpoint of the interval, fourth radius 4, simultaneous continuum, or whole-plane embedding is asserted here.
+Each \(\varepsilon\) gets its own selected price point. No explicit upper endpoint of the interval, fourth radius 4, simultaneous continuum, or whole-plane embedding is asserted here. A separate exact check below covers the explicit fourth radius 3.000001.
 
 ## 1. Give the earlier controller an edge on which a contact can slide
 
@@ -78,3 +78,7 @@ Fix the geometry at the slider value just obtained. Include all needed physical 
 All of the short lengths can be chosen proportional to \(\varepsilon\) with a small positive multiplier: the new scaled legs have positive lower bounds and the old legs have positive baseline lengths. The strict support tests survive the small differences in incoming guard directions. Each guard gives exact local continuation by triangle equality, hence global geodesicity in the CAT(0) hull. The two new axial distances and all seven additional cross-axis distances are consequently the exact hyperbolic target. One selected spectral point gives the nine positive-quadrant sites, not separate points for each support.
 
 The true original initial angle at the off-spine \(O\) remains obtuse. The same projection and evenness arguments as R90 let one copy each outer endpoint, in sequence with the full prescribed priced seam. Canonical priced hulls transport all their intermediate arclength marks. There are now 17 sites and 136 distances at the one resulting scale. The geometric pricing proof is not fully Lean-formalized; the previously verified reflection sublemma covers only its stated hypotheses.
+
+## Explicit instance: \(\varepsilon=10^{-6}\)
+
+The [standalone finite replay](../experiments/check-r98-explicit-3p000001.mjs) proves the same theorem for the explicit common fourth radius \(3.000001\), without inferring the size of the qualitative interval above. It evaluates the exact ellipse-ray formula at this \(\varepsilon\), using outward BigInt intervals at scale \(10^{-54}\). The \(\theta\) interval is covered by 1024 closed cells. Every cell certifies the strict finite supports of the two caps, the extra guards for the actual mixed path, the old reflected crossing and upstream supports, and the required short-arm lengths (\(\varepsilon/10\) probes). The three actual reflection crossings stay strictly inside the added tangent edge across the whole slider. The residual at the lower endpoint is in \((-3.801781201359,-3.801781201357)\,10^{-17}\), and at the upper endpoint in \((3.605795571377,3.605795571380)\,10^{-17}\). Thus interval arithmetic certifies the two opposite signs and the intermediate value theorem gives an exact root; it does not just round a small residual to zero. An independent calculation at scale \(10^{-60}\) checked the same explicit instance with a different slider cover.
