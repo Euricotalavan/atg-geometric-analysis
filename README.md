@@ -71,6 +71,7 @@ A research series on what actually transfers from arithmetic tensor geometry to 
 - [From a fixed portal to a convex seam](research/one-source-convex-hyperbolic-seam.md). One fixed portal fits three radii but not four; moving contacts on a single convex seam reproduce arbitrary finite radial data for one source in a two-page comparison metric.
 - [R104: three separate terminal routes with the same distances](research/R104-three-contact-terminal-split.md). Reselection keeps the asymmetric 19-site cross while opening distinct arrivals at the last Y mark.
 - [R108: twenty-one exact hyperbolic marks](research/R108-twenty-one-hyperbolic-marks.md). One common planar reflector realizes all 210 distances; outer radii 5 and 4.00000005, not 5 on both axes.
+- [R109: a short cap and single-point tail](research/R109-short-cap-point-tail.md). Exact 21-point witnesses up to the tested radius 4.03 on Y, reselecting the old core. A separate [two-bank construction](research/R109-two-fixed-banks.md) reaches 4.012 without a tail.
 - [Continuum scope](research/fixed-finite-atlas-continuum-scope.md). A fixed finite intrinsic Euclidean atlas cannot match infinitely many radii; this is not a general spectral obstruction.
 
 ## Earlier geometric and combinatorial notes
