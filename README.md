@@ -51,6 +51,8 @@ A research series on what actually transfers from arithmetic tensor geometry to 
 
 - [R79: all 21 distances in one mixed-outer seven-mark spectrum](research/R79-seven-mixed-marks-one-spectrum.md). Over finite prime fields, Chessa v4 jointly certifies the two endpoint probes and the normal wire while keeping the old R75 prices. This does not resolve the nine-mark cross.
 
+- [R80: exact nine-mark metric from two capped tree factors](research/R80-two-tree-nine-mark-metric.md). Two cap parameters have exact certificates; one-tree point-glued blocks cannot fit the mixed eight. The nine-mark core is not priced, and R79’s full seven-site price character cannot extend by either omitted point.
+
 ## Earlier geometric and combinatorial notes
 
 - R01: [Discretization and topological certificates](papers/R01-pachner-barriers.md).
