@@ -71,3 +71,8 @@ Finally the hyperbolic cosine-law expression is uniformly Lipschitz in the two s
 
 Run <code>node experiments/r140-fixed-seed-global-singleton-q54.mjs</code> from the repository root.
 
+
+
+## Localization of the original closure bracket
+
+The separate exact checker <code>node experiments/r140-all-original-spine-roots-localized-q54.mjs</code> propagates all 128 initial closed intervals covering $[1,1.25]$. It discards a box only when the entire interval for $g_a+g_b-g_c$ has strict sign. Both halves of each split are retained; all eight terminal unresolved boxes lie in the narrow bracket used above. The 12,266 visits and 6,189 strict rejections reproduce the whole cover. Therefore the obstruction applies to every original closure root for this prescribed 2:3:4 family and horizontal order, not just to a root chosen in the narrow bracket. The argument still does not cover other side ratios or other marked placements.
