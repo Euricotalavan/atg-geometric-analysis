@@ -79,3 +79,16 @@ const shortArmBounds=[norm(sub(x3,x2)),norm(sub(TX,x3)),norm(sub(contacts[0][0],
 if(shortArmBounds.some(v=>v[0]<=q('.0000000005')))throw Error('local guard length');
 const answer={margins,old,roots:contacts.map(x=>x[2]),distances:targets};
 console.log(JSON.stringify(answer,(_,x)=>typeof x==='bigint'?String(x):x));
+
+const c3=ch(I(3)),s3=R(M(Q(c3),o));
+const aG=FF.map(f=>unit(sub(x3,f)));
+const beta=[1,2,3].map(i=>{const ci=ch(I(i));return D(X(s3,ci),R(M(Q(X(c3,ci)),o)));});
+const denom=aG.map((a,i)=>M(o,dot(a,ds[i]))),qq=aG.map((a,i)=>M(beta[i],dot(a,wX)));
+const scaledDenom=denom.reduce((a,b)=>a[0]<b[0]?a:b);
+if(scaledDenom[0]<=q('.0000002427')||qq.some(v=>v[0]<=q('.000003605')))throw Error('strict limits');
+const scRoot=qq.map((x,i)=>D(x,denom[i]));
+const zero=[z,z],loc=[zero,...scRoot.map((r,i)=>sub(wX,sc(ds[i],r)))];
+const limitNormals=[sub(basis,wX),...aG.map((a,i)=>sub(a,ds[i]))];
+const limitDot=limitNormals.map((n,i)=>minDot(n,loc[i],loc.filter((_,j)=>j!==i)));
+if(limitDot.some(x=>x<=q('.0000057273')))throw Error('scaled support');
+console.log(JSON.stringify({limitSupportLower:limitDot.map(String)}));
