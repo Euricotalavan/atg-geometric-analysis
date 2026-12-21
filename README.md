@@ -45,6 +45,7 @@ A research series on what actually transfers from arithmetic tensor geometry to 
 - [R74: adding an exact outer diameter](research/R74-capped-book-hyperbolic-outer-marks.md). Seven marks (all inners, center, one outer diameter) have an exact spectrum over every field. A capped four-page book has 32 of 36 exact, or max error about 0.00145 at radii 1 and 2 when its cap is balanced.
 - [R75: six exact marks with outer points on different axes](research/R75-offspine-six-mark-realization.md). One off-spine three-page book and point tails realizes all 15 distances at radii 1,2, omitting one inner mark from the distinct-outer seven-site test.
 - [R76: a positive-length seam for the mixed-outer seven marks](research/R76-seven-mark-positive-length-seam.md). Two genuinely priced pieces agree on the entire length-3 segment and glue metrically to all 21 exact wires. Point-gluing book or Hilbert blocks is insufficient; spectral price gluing on the segment remains unproved.
+- [R77: a genuine normal-copy extension of the R75 point](research/R77-relative-normal-probe.md). Retains full old prices and realizes 19 of 21 target wires; two endpoint-clamping inequalities fail in the long-square construction.
 
 ## Earlier geometric and combinatorial notes
 
