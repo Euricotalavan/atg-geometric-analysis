@@ -69,6 +69,8 @@ A research series on what actually transfers from arithmetic tensor geometry to 
 - [R102: an exact fifth radius on one axis](research/R102-one-axis-fifth-radius.md). Jointly reselected spectral prices give all 171 distances among 19 points, with radii 1–5 on X and 1–4 on Y.
 - [R103: independent perturbations of nine radii](research/R103-independent-nine-radii.md). The 19-site asymmetric cross persists on an open parameter set, with a reselected spectrum for each tuple.
 - [From a fixed portal to a convex seam](research/one-source-convex-hyperbolic-seam.md). One fixed portal fits three radii but not four; moving contacts on a single convex seam reproduce arbitrary finite radial data for one source in a two-page comparison metric.
+- [R104: three separate terminal routes with the same distances](research/R104-three-contact-terminal-split.md). Reselection keeps the asymmetric 19-site cross while opening distinct arrivals at the last Y mark.
+- [R108: twenty-one exact hyperbolic marks](research/R108-twenty-one-hyperbolic-marks.md). One common planar reflector realizes all 210 distances; outer radii 5 and 4.00000005, not 5 on both axes.
 - [Continuum scope](research/fixed-finite-atlas-continuum-scope.md). A fixed finite intrinsic Euclidean atlas cannot match infinitely many radii; this is not a general spectral obstruction.
 
 ## Earlier geometric and combinatorial notes
