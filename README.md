@@ -74,6 +74,7 @@ A research series on what actually transfers from arithmetic tensor geometry to 
 - [R109: a short cap and single-point tail](research/R109-short-cap-point-tail.md). Exact 21-point witnesses up to the tested radius 4.03 on Y, reselecting the old core. A separate [two-bank construction](research/R109-two-fixed-banks.md) reaches 4.012 without a tail.
 - [R110: a two-bank retune reaches 4.06](research/R110-fifth-radius-4p06.md). Independent exact forward and inverse constructions, with local openness about the certified radius.
 - [R111–R112: moving a real relay and its supporting line](research/R112-rotated-earlier-support-4p09.md). The 21-mark cross has all 210 exact distances at outer radii 5 and 4.10; the symmetric fifth-level case remains open.
+- [R113: the shorter axis reaches 4.20](research/R113-widened-earlier-k3-4p15.md). One enlarged earlier support segment yields an exact 21-site cross at tested outer radii 5 and 4.20; no continuous interval to 5 is established.
 - [Continuum scope](research/fixed-finite-atlas-continuum-scope.md). A fixed finite intrinsic Euclidean atlas cannot match infinitely many radii; this is not a general spectral obstruction.
 
 ## Earlier geometric and combinatorial notes
