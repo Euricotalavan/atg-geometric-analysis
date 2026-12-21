@@ -67,6 +67,8 @@ A research series on what actually transfers from arithmetic tensor geometry to 
 - [R100: the evenly spaced four-level cross](research/R100-evenly-spaced-four-level-cross.md). One scaled spectrum for 17 sites and all 136 distances at radii 1, 2, 3 and 4 on both axes. Two exact replays: a bracketed slider and a single algebraic tuple.
 - [R101: independent perturbations of eight radii](research/R101-independent-eight-radii.md). An open box around the four-level cross, with opposite marks remaining symmetric on each axis.
 - [R102: an exact fifth radius on one axis](research/R102-one-axis-fifth-radius.md). Jointly reselected spectral prices give all 171 distances among 19 points, with radii 1–5 on X and 1–4 on Y.
+- [R103: independent perturbations of nine radii](research/R103-independent-nine-radii.md). The 19-site asymmetric cross persists on an open parameter set, with a reselected spectrum for each tuple.
+- [From a fixed portal to a convex seam](research/one-source-convex-hyperbolic-seam.md). One fixed portal fits three radii but not four; moving contacts on a single convex seam reproduce arbitrary finite radial data for one source in a two-page comparison metric.
 - [Continuum scope](research/fixed-finite-atlas-continuum-scope.md). A fixed finite intrinsic Euclidean atlas cannot match infinitely many radii; this is not a general spectral obstruction.
 
 ## Earlier geometric and combinatorial notes
