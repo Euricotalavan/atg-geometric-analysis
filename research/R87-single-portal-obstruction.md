@@ -36,3 +36,20 @@ If the first and third diagonal targets are exact, every \(p\in K\) has \(F_1,F_
 Therefore \(d_{22}\ge2\sqrt{A_2^2+\Gamma}> h_{22}\). No assumption that the portal infimum is attained was needed.
 
 This excludes the single registered portal model for the \(1,2,3\) positive quadrant, before testing any off-diagonal requirements. It uses neither a restriction on the folded angle nor any conjecture about general spectral points. It does not exclude more than two pages, different portal registers, or a joint price realization of all thirteen marks.
+
+## Extension: arbitrary three levels at or above 2
+
+The same obstruction holds for any \(r_1<r_2<r_3\) with \(r_1\ge2\), not just equal spacing. Let \(A(r)=h(r,r)/2=\operatorname{arsinh}(\sinh r/\sqrt2)\). We show \(G(r)=A(r)^2-r^2\) and \(M(r)=r^2/A(r)^2\) strictly convex on \([2,\infty)\). Write \(j=A'=\cosh r/\sqrt{\cosh^2r+1}\) and \(k=A''=\sinh r/(\cosh^2r+1)^{3/2}\). Then
+\[
+ G''=\frac{2}{\cosh^2r+1}\left(\frac{A(r)\sinh r}{\sqrt{\cosh^2r+1}}-1\right)>0.
+\]
+Both factors in the product inside parentheses increase for \(r\ge2\), and at 2 they exceed \(1.65\) and \(.92\). For \(M\),
+\[
+ M''=\frac{2}{A^4}\left[(rj-A)(3rj-A)-r^2Ak\right].
+\]
+Set \(P=rj-A-r^2k/2\). We have
+\(P'=-r^2A'''/2>0\) on this interval, since
+\(A'''=2\cosh r(2-\cosh^2r)/(\cosh^2r+1)^{5/2}<0\).
+At \(r=2\), \(j>.96,\ A<1.68,\ k<.076\), so \(P>.088\). These elementary endpoint bounds follow by the same rational Taylor tests above. Hence \(rj-A>r^2k/2\) and \(3rj-A>2A\), giving \(M''>0\).
+
+With \(r_2=\lambda r_1+(1-\lambda)r_3\), apply the same \(F_r\) at these three levels. The difference \(F_{r_2}-\lambda F_{r_1}-(1-\lambda)F_{r_3}\) equals the positive convexity gap for \(G\) plus \(u^2\xi^2\) times the positive convexity gap for \(M\). This is the same contradiction and yields a uniform positive error as for the three levels 1,2,3. The argument makes no assertion for other triples below 2 beyond those for which these two explicit divided-difference signs hold.
