@@ -106,3 +106,9 @@ jobs:
             grep -E "^'R46DeterminantArithmetic.$theorem' (does not depend on any axioms|depends on axioms: \[(propext|propext, Quot.sound)\])$" lean-r46-audit.log
           done
           ! grep -E "sorryAx|uses 'sorry'|Lean.ofReduceBool" lean-r46-audit.log
+          node experiments/check-r68-three-page-slots.mjs
+          lean lean/R68CycleIndex.lean 2>&1 | tee lean-r68-audit.log
+          for theorem in cycleFiberEquiv taggedCycleFiberEquiv; do
+            grep -E "^'R68CycleIndex.$theorem' (does not depend on any axioms|depends on axioms: \[(propext|Quot.sound|propext, Quot.sound)\])$" lean-r68-audit.log
+          done
+          ! grep -E "sorryAx|uses 'sorry'|Lean.ofReduceBool" lean-r68-audit.log
