@@ -26,7 +26,7 @@ A research series on what actually transfers from arithmetic tensor geometry to 
 - [R55: exact seven-point spectral restrictions for arbitrary radii](research/R55-seven-point-spectral-restrictions-all-radii.md). A monotone Euclidean-deficit comparison gives both genuine seven-site realizations at one scale, even for any inner-to-outer radius ratio.
 - [R56: point-gluing obstruction for every inner-to-outer ratio](research/R56-variable-ratio-eight-point-obstruction.md). A uniform analytic proof closes the variable-ratio center-deletion question for finite point-glued Hilbert blocks, without an interval computation.
 - [R57: two-point overlap is not full spectral amalgamation](research/R57-segment-overlap-and-full-price-extension.md). The verified triangle rule handles the inner cross but its saturation fails at the first outboard mark.
-- [R58: a five-site test for the three-page Euclidean book](research/R58-five-site-test-for-three-page-book.md). Three genuine Euclidean charts agree in full on overlaps; a single five-site spectrum is not yet known.
+- [R58: a five-site test for the three-page Euclidean book](research/R58-five-site-test-for-three-page-book.md). Three genuine Euclidean charts agree in full on overlaps. R68 subsequently realizes the five sites over finite prime fields.
 - [R59: cut diversities cannot price the book](research/R59-five-site-book-excludes-cut-diversities.md). Original distances admit cut weights, but the forced canonical hull prevents a spectral shared-label cut price; general existence remains open.
 - [R60: all central values survive the seven-site scalar checks](research/R60-seven-site-noncut-scalar-relaxation.md). Explicit non-cut profiles and exact integer tests; no single spectral point inferred.
 - [R61: a sharp five-party slice-rank test](research/R61-slice-rank-book-additive-probe.md). Non-target partition resources need at least q direct-sum terms, and this count is attained; a sum of mixed products is outside the proof.
@@ -36,6 +36,7 @@ A research series on what actually transfers from arithmetic tensor geometry to 
 - [R65: compatible Euclidean charts with no global extension](research/R65-euclidean-chart-nonamalgamation.md). All five four-site charts can agree on full overlap prices and still fail to extend; three of them suffice, although any pair of those three extends when the omitted wire is free.
 - [R66: a page-resource envelope with exact wires but the wrong tripod price](research/R66-page-resource-envelope.md). A restricted fibre-label repair preserves all wires and changes the central three-tip price from 3 to 8/3 without establishing spectrality.
 - [R67: four sites and two star costs characterize the exact book](research/R67-four-sites-two-star-criterion.md). The two tests are equivalent to the five-site existence problem for a genuine four-label spectrum; neither of the known Euclidean or tree controls passes both.
+- [R68: positive spectral realization of the three-page book](research/R68-three-page-spectral-realization.md). One six-site spectral point over a finite prime field retains all three individual page prices and gives all three tip distances exactly. Two independent audits passed; the full proof is not formalized in Lean.
 
 ## Earlier geometric and combinatorial notes
 
