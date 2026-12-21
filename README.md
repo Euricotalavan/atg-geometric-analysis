@@ -72,6 +72,8 @@ A research series on what actually transfers from arithmetic tensor geometry to 
 - [R104: three separate terminal routes with the same distances](research/R104-three-contact-terminal-split.md). Reselection keeps the asymmetric 19-site cross while opening distinct arrivals at the last Y mark.
 - [R108: twenty-one exact hyperbolic marks](research/R108-twenty-one-hyperbolic-marks.md). One common planar reflector realizes all 210 distances; outer radii 5 and 4.00000005, not 5 on both axes.
 - [R109: a short cap and single-point tail](research/R109-short-cap-point-tail.md). Exact 21-point witnesses up to the tested radius 4.03 on Y, reselecting the old core. A separate [two-bank construction](research/R109-two-fixed-banks.md) reaches 4.012 without a tail.
+- [R110: a two-bank retune reaches 4.06](research/R110-fifth-radius-4p06.md). Independent exact forward and inverse constructions, with local openness about the certified radius.
+- [R111–R112: moving a real relay and its supporting line](research/R112-rotated-earlier-support-4p09.md). The 21-mark cross has all 210 exact distances at outer radii 5 and 4.10; the symmetric fifth-level case remains open.
 - [Continuum scope](research/fixed-finite-atlas-continuum-scope.md). A fixed finite intrinsic Euclidean atlas cannot match infinitely many radii; this is not a general spectral obstruction.
 
 ## Earlier geometric and combinatorial notes
