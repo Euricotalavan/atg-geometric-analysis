@@ -29,8 +29,11 @@ jobs:
         working-directory: lean-analysis
         run: |
           set -euo pipefail
-          lake update
+          MATHLIB_NO_CACHE_ON_UPDATE=1 lake update
           lake exe cache get
           lake env lean R90Reflection.lean 2>&1 | tee r90-lean-audit.log
           test "$(grep -E -c "^'R90Reflection\\.(reflection_lower|reflection_edge|reflected_detour_minimum)' (does not depend on any axioms|depends on axioms:)" r90-lean-audit.log)" -eq 3
           if grep -E 'sorryAx|uses .*sorry|Lean.ofReduceBool' r90-lean-audit.log; then exit 1; fi
+          lake env lean R98Rectangle.lean 2>&1 | tee r98-lean-audit.log
+          test "$(grep -E -c "^'R98Rectangle\\.(cancelArms|existsExactFromRectangle)' (does not depend on any axioms|depends on axioms:)" r98-lean-audit.log)" -eq 2
+          if grep -E 'sorryAx|uses .*sorry|Lean.ofReduceBool' r98-lean-audit.log; then exit 1; fi
