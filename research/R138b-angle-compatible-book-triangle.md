@@ -1,6 +1,6 @@
 # R138: global double-page incidence and an angle-compatible seed
 
-## 1. All finite tournaments occur in a genuine book
+## 1. All three-vertex tournaments occur in a genuine book
 
 For three double pages with varying heights, write the line through page \(i\)'s two marks as \(x=a_i+b_i h\), relative to the common spine, and use \(i\to j\) if the first line in the unfolded two-page plane meets the open finite segment in page \(j\). In the absence of collinear four-mark unions, exact hyperbolic matching requires exactly one direction for each pair (R137). When \(b_i+b_j\ne0\), the test is
 \[
@@ -9,7 +9,7 @@ For three double pages with varying heights, write the line through page \(i\)'s
 \]
 When the denominator vanishes, the two lines are either parallel or identical and cannot give a single strict intersection.
 
-Conversely this necessary finite incidence condition alone forces neither transitivity nor a large height spread. Given **any** tournament, take distinct real intercepts \(a_i\) and \(h_0>\epsilon>0\). For each arrow \(i\to j\), set a symmetric number \(S_{ij}=S_{ji}=(a_i-a_j)/h_0\), and set
+Conversely this necessary finite incidence condition alone forces neither transitivity nor a large height spread. Given any tournament on the three double pages, take distinct real intercepts \(a_i\) and \(h_0>\epsilon>0\). For each arrow \(i\to j\), set a symmetric number \(S_{ij}=S_{ji}=(a_i-a_j)/h_0\), and set
 \(b_i=(S_{ij}+S_{ik}-S_{jk})/2\), with \(\{i,j,k\}=\{1,2,3\}\).
 Take the two marks in page \(i\) at heights \(h_0-\epsilon,h_0+\epsilon\) on its line. Every intended intersection is at \(h_0\); the reverse ratio is \(-h_0\) and is inadmissible. A positive-height singleton in a fourth page may be arbitrary. For a directed 3-cycle one explicit choice is intercepts \((0,1,2)\), slopes \((-1,2,-1)\), heights \((.9,1.1)\) in each page. For a transitive tournament use slopes \((1,0,1)\) with the same intercepts and heights. These are exact rational book-only controls, not hyperbolic seven-site tables.
 
