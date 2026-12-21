@@ -28,4 +28,16 @@ jobs:
           lake exe cache get
           lake env lean ResidualGate.lean | tee axioms.txt
           test "$(grep -Ec '^.ATG.ResidualGate\.(outerProduct|zeroOfOne)' axioms.txt)" -eq 2
-          ! grep -E 'sorryAx|Lean.ofReduceBool' axioms.txt
+          python3 - <<'PY'
+          import re
+          from pathlib import Path
+          lines = [line for line in Path("axioms.txt").read_text().splitlines() if line.startswith("'ATG.ResidualGate.")]
+          allowed = {"propext", "Classical.choice", "Quot.sound"}
+          assert len(lines) == 2, lines
+          for line in lines:
+              if "does not depend on any axioms" in line:
+                  continue
+              m = re.search(r"\[([^\]]*)\]", line)
+              assert m is not None, line
+              assert {v.strip() for v in m.group(1).split(",") if v.strip()} <= allowed, line
+          PY
