@@ -28,3 +28,7 @@ and the bounds on the two \(\ell_i\) give
 This bound is uniform in the direction \(w\).
 
 Take \(E=0.0026638\). The [exact outward interval checker](../experiments/check-r127-frozen-flat-radius-obstruction.mjs) bounds the denominator above by \(0.001068113188\), the determinant strictly away from zero, and a lower bound for the quotient of \(0.00266388232798\). Therefore \(\varepsilon>E\), a contradiction. This excludes every new radius in \((0,E]\) under the actual frozen-germ hypothesis, with no constraint on where the new point lies or on the number of new stages. The old nine terminal distances by themselves do not determine these actual directions. This is not a sharp cutoff, nor an obstruction to reselecting the old geometric configuration.
+
+## Lean check of the planar determinant step
+
+The squared inverse identity and squared bound are formalized in [R127Determinant.lean](https://github.com/Euricotalavan/atg-geometric-analysis/blob/9e1e089e530831c1928963cae783852c7fe26394/lean-analysis/R127Determinant.lean). Both statements passed [pinned Mathlib CI](https://github.com/Euricotalavan/atg-geometric-analysis/actions/runs/50806628989/job/156793940643); the audit lists only `propext`, `Classical.choice`, and `Quot.sound`. This validates the scalar determinant step, not the CAT(0) argument, the interval calculation, or any complete spectral realization.
