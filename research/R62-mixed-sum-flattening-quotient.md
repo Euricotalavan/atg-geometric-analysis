@@ -14,7 +14,7 @@ For the hypothetical book prices let \(s\) be the full scale and \(c\) the three
 \[
  (1+2\sqrt2)\log_2(n^2)+s\log_2 3 ,
 \]
-whereas the target costs \((2+c)\log_2(n^2)\). At \(n=23\) the source cost is smaller throughout \(8/3\le c\le2\sqrt2,\ 2\sqrt2\le s\le3\sqrt2-1\). Indeed the target's coefficient advantage is at least \(11/3-2\sqrt2>4/5\), \(\log_2(529)>9\), and \(s\log_2 3<(13/4)(8/5)=26/5\). The price comparison would therefore be informative **if** the restriction existed.
+whereas the target costs \((2+c)\log_2(n^2)\). Already at \(n=9\) the source cost is smaller throughout \(8/3\le c\le2\sqrt2,\ 2\sqrt2\le s\le3\sqrt2-1\). Indeed \(81=3^4\) and \(4(11/3-2\sqrt2)>3\sqrt2-1\), since \(47^2>2\cdot33^2\). The bound therefore holds for larger \(n\) as well. The price comparison would therefore be informative **if** the restriction existed.
 
 ## A quotient of the flattening remembers more than its rank
 
