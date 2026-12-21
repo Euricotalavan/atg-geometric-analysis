@@ -39,6 +39,7 @@ A research series on what actually transfers from arithmetic tensor geometry to 
 - [R68: positive spectral realization of the three-page book](research/R68-three-page-spectral-realization.md). One six-site spectral point over a finite prime field retains all three individual page prices and gives all three tip distances exactly. Two independent audits passed; the full proof is not formalized in Lean.
 - [R69: an exact polyhedral metric model for the hyperbolic cross](research/R69-polyhedral-hyperbolic-cross.md). A 20-face CAT(0) disk retains all 36 lengths. Finite point-gluing of Hilbert and three-page book blocks cannot do so; spectral prices on the disk are not established.
 - [R70: an exact four-page book spectrum](research/R70-four-page-book-spectrum.md). A single fixed six-wire test preserves the four page charts and realizes the four tips at mutual distance 2 over finite prime fields; the hyperbolic outer marks remain open.
+- [R71: seven marks distinguish an angle-surplus cone](research/R71-seven-mark-surplus-cone-probe.md). Two midpoint checks rule out every finite point-glued tree of finite-page books and Hilbert pieces for this cone probe. No general spectral obstruction.
 
 ## Earlier geometric and combinatorial notes
 
