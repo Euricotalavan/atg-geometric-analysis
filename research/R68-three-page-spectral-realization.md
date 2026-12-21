@@ -79,3 +79,5 @@ By the page proportionality result (16.2), almost every point in this measure is
 ## Finite bookkeeping check
 
 Run `node experiments/check-r68-three-page-slots.mjs` at the repository root. It uses the field with two elements and an explicit varying arrangement of four tags, checks the two lane-block bijections relative to page 1, and verifies 49,152 edge coefficients over 16,384 blocks (32,768 lanes) per page. Replacing the incoming transpose convention with the wrong one causes a coefficient check to fail. This is only a finite check of the matching argument.
+
+**Lean scope.** [`lean/R68CycleIndex.lean`](../lean/R68CycleIndex.lean) proves the finite equivalence between fixing the incoming and outgoing indices at one vertex and choosing the remaining edge index, including its tagged version. [Lean 4.19.0 CI and axiom audit](https://github.com/Euricotalavan/atg-geometric-analysis/actions/runs/50718830618/job/156506126857) passed for both declarations; each uses only `Quot.sound`. This does not formalize the tensor price comparison, limiting arguments, extraction, or the full realization theorem.
