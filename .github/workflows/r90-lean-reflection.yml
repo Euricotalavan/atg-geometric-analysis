@@ -43,3 +43,6 @@ jobs:
           lake env lean R104AlignedTips.lean 2>&1 | tee r104-aligned-tip-audit.log
           grep -E "^'R104\\.alignedTipArms_iff' (does not depend on any axioms|depends on axioms:)" r104-aligned-tip-audit.log
           if grep -E 'sorryAx|uses .*sorry|Lean.ofReduceBool' r104-aligned-tip-audit.log; then exit 1; fi
+          lake env lean R127Determinant.lean 2>&1 | tee r127-determinant-audit.log
+          test "$(grep -E -c "^'R127Determinant\\.(inverse_norm_identity|determinant_sq_le)' (does not depend on any axioms|depends on axioms:)" r127-determinant-audit.log)" -eq 2
+          if grep -E 'sorryAx|uses .*sorry|Lean.ofReduceBool' r127-determinant-audit.log; then exit 1; fi
