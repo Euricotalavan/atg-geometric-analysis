@@ -40,6 +40,7 @@ A research series on what actually transfers from arithmetic tensor geometry to 
 - [R69: an exact polyhedral metric model for the hyperbolic cross](research/R69-polyhedral-hyperbolic-cross.md). A 20-face CAT(0) disk retains all 36 lengths. Finite point-gluing of Hilbert and three-page book blocks cannot do so; spectral prices on the disk are not established.
 - [R70: an exact four-page book spectrum](research/R70-four-page-book-spectrum.md). A single fixed six-wire test preserves the four page charts and realizes the four tips at mutual distance 2 over finite prime fields; the hyperbolic outer marks remain open.
 - [R71: seven marks distinguish an angle-surplus cone](research/R71-seven-mark-surplus-cone-probe.md). Two midpoint checks rule out every finite point-glued tree of finite-page books and Hilbert pieces for this cone probe. No general spectral obstruction.
+- [R72: genuine spectral prices on two cone bands and a ray](research/R72-partial-cone-band-embedding.md). The sharp symmetric width in a finite-page book is (π−θ)/2; thickening all three short-gap directions fails by an odd-cycle sign condition.
 
 ## Earlier geometric and combinatorial notes
 
