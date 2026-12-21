@@ -1,0 +1,38 @@
+name: R144 metric sublemma audit
+on:
+  push:
+    branches: [r144-lean-metric-sublemmas]
+    paths: ['formal-r144/**', '.github/workflows/r144-metric-audit.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  r144:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          persist-credentials: false
+      - uses: leanprover/lean-action@841eaf6e2f0625d0822542fb7d8c2ebde453927c
+        with:
+          auto-config: 'false'
+          build: 'false'
+          use-mathlib-cache: 'false'
+          use-github-cache: 'false'
+      - name: Check finite page-count reduction
+        run: |
+          set -euo pipefail
+          lean --version
+          lean formal-r144/R144Counts.lean | tee native-axioms.txt
+          grep -F 'ATG.R144.Native.exact_seven_counts' native-axioms.txt
+          ! grep -E 'sorryAx|Lean.ofReduceBool' native-axioms.txt
+      - name: Check Mathlib metric sublemmas
+        working-directory: formal-r144
+        run: |
+          set -euo pipefail
+          lake update
+          lake exe cache get
+          lake env lean R144MetricSublemmas.lean | tee mathlib-axioms.txt
+          test "$(grep -Ec '^.ATG.R144\.' mathlib-axioms.txt)" -eq 5
+          ! grep -E 'sorryAx|Lean.ofReduceBool' mathlib-axioms.txt
