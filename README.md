@@ -49,6 +49,8 @@ A research series on what actually transfers from arithmetic tensor geometry to 
 
 - [R78: exact CAT(0) range of the two endpoint distances](research/R78-endpoint-clamp-rectangle.md). Both remaining distances vary independently with the old metric and kite fixed; one cross-wire equality never certifies both in this class. The two-probe condition is quantitative, not a spectral gluing result.
 
+- [R79: all 21 distances in one mixed-outer seven-mark spectrum](research/R79-seven-mixed-marks-one-spectrum.md). Over finite prime fields, Chessa v4 jointly certifies the two endpoint probes and the normal wire while keeping the old R75 prices. This does not resolve the nine-mark cross.
+
 ## Earlier geometric and combinatorial notes
 
 - R01: [Discretization and topological certificates](papers/R01-pachner-barriers.md).
