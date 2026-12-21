@@ -3,7 +3,8 @@ import Mathlib
 namespace ATG.ResidualGate
 
 /-- Three of the two row and two column annihilation equations already
-determine a two-by-two block, when the two pivot heights are nonzero. -/
+determine a two-by-two block as a scalar outer product, when the two pivot heights are nonzero.
+This checks only scalar algebra, not the geometric reduction to a block. -/
 theorem outerProduct {K : Type*} [Field K]
     {a b c d x y u v : K}
     (hy : y ≠ 0) (hv : v ≠ 0)
