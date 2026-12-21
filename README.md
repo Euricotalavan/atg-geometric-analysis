@@ -32,6 +32,7 @@ A research series on what actually transfers from arithmetic tensor geometry to 
 - [R61: a sharp five-party slice-rank test](research/R61-slice-rank-book-additive-probe.md). Non-target partition resources need at least q direct-sum terms, and this count is attained; a sum of mixed products is outside the proof.
 - [R62: a mixed direct sum that defeats ordinary flattenings](research/R62-mixed-sum-flattening-quotient.md). An intersection with the target column space bounds the image on the common kernel and rules out the rank-feasible three-term source for n ≥ 3.
 - [R63: singular tip contractions exclude the cyclic book source at every size](research/R63-cyclic-book-singular-tip-obstruction.md). A determinant argument handles the missing size n = 2 over all fields, without assuming anything about a book spectrum.
+- [R64: exact routing with fixed portals](research/R64-exact-portal-routing-obstruction.md). Three portals suffice and are necessary for the protected-core five-site model; two fixed hinge ports have a sharp positive row error.
 
 ## Earlier geometric and combinatorial notes
 
