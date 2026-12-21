@@ -10,7 +10,7 @@ An anonymous, 15-page manuscript in metric geometry. A Euclidean book consists o
 - **Triangle calibration.** Fix strict side ratios. A book with at least three pages can match both the sides and the angles of the hyperbolic triangle at some scale exactly when one side is uniquely longest. The positive scale is unique, simple and real analytic in the ratios.
 - **Local classification.** Split each vertex into a labelled center and companion. Fix the ratios above with a unique longest side, and allow the center scale to vary in a fixed compact subinterval of $(0,\infty)$ containing the calibration scale in its interior. Every sufficiently small positive triple of independently prescribed pair lengths gives precisely **128 labelled distance matrices** realized in both spaces for three pages. The page assignment follows from the distances. The count retains all six labels.
 
-Section 7 gives a numerical illustration and asks whether seven noncollinear points can be realized in four pages. The paper concerns the usual book metric. It makes no assertion about spectral realization or pricing.
+Section 7 gives a numerical illustration and records the four-page question as it stood when this version was written. The later [R147 certificate](../../research/R147-seven-hyperbolic-points-in-four-euclidean-pages.md) realizes seven points in general position in four pages, matching all 21 distances. Whether eight points fit remains open. The PDF and TeX are unchanged; this status note concerns the usual book metric, not simultaneous spectral pricing.
 
 ## Reproduction
 
