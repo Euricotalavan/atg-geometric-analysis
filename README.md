@@ -37,6 +37,7 @@ A research series on what actually transfers from arithmetic tensor geometry to 
 - [R66: a page-resource envelope with exact wires but the wrong tripod price](research/R66-page-resource-envelope.md). A restricted fibre-label repair preserves all wires and changes the central three-tip price from 3 to 8/3 without establishing spectrality.
 - [R67: four sites and two star costs characterize the exact book](research/R67-four-sites-two-star-criterion.md). The two tests are equivalent to the five-site existence problem for a genuine four-label spectrum; neither of the known Euclidean or tree controls passes both.
 - [R68: positive spectral realization of the three-page book](research/R68-three-page-spectral-realization.md). One six-site spectral point over a finite prime field retains all three individual page prices and gives all three tip distances exactly. Two independent audits passed; the full proof is not formalized in Lean.
+- [R69: an exact polyhedral metric model for the hyperbolic cross](research/R69-polyhedral-hyperbolic-cross.md). A 20-face CAT(0) disk retains all 36 lengths. Finite point-gluing of Hilbert and three-page book blocks cannot do so; spectral prices on the disk are not established.
 
 ## Earlier geometric and combinatorial notes
 
