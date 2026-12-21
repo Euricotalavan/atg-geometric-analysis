@@ -40,3 +40,6 @@ jobs:
           lake env lean R98IteratedFTC.lean 2>&1 | tee r98-ftc-audit.log
           grep -E "^'R98Rectangle\\.rect_eq_iteratedIntegral' (does not depend on any axioms|depends on axioms:)" r98-ftc-audit.log
           if grep -E 'sorryAx|uses .*sorry|Lean.ofReduceBool' r98-ftc-audit.log; then exit 1; fi
+          lake env lean R104AlignedTips.lean 2>&1 | tee r104-aligned-tip-audit.log
+          grep -E "^'R104\\.alignedTipArms_iff' (does not depend on any axioms|depends on axioms:)" r104-aligned-tip-audit.log
+          if grep -E 'sorryAx|uses .*sorry|Lean.ofReduceBool' r104-aligned-tip-audit.log; then exit 1; fi
