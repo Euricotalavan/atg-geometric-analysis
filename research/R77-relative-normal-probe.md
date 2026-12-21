@@ -38,3 +38,11 @@ Use Chessa with \(\{A,B\}\) and one formal copy \(V'\). It gives the matched dis
 The new altitude position is exactly \(V'=O-ty\) in the reflected planar coordinates, where \(y\) is the positive \(Y\) unit direction at \(O\). As \(O\) is internal to the seam, the same local antipodal-germ argument applies without any assumption about prices outside the kite. After adding one tail of length \(1-t\) at \(V'\), the 19 exact wires survive. The two seam endpoints now give the correct target **upper** bounds to \(X_-\) and \(\widehat X_+\), respectively \(L,J\). The long-square shortcuts are no longer furnished by the guaranteed kite.
 
 This is actual joint pricing of the old system and the intended short triangle plus its tail, but not an isometric convex-segment amalgam: the common point can still have shorter routes to old marks *outside* the controller. The two endpoint lower bounds remain open. No full Lean formalization is claimed.
+
+There are rigorous lower bounds even without an endpoint theorem. On the old full line segment, \(F(s)=d(V',X_s)^2-s^2\) is convex by the CAT(0) squared-distance inequality. On the short flat seam its exact value is \(t^2+2kts\). Extending that affine supporting bound outside the seam and then adding the new tail gives
+\[
+ 1-t+\sqrt{1+t^2-2kt}\ \le\ d(Y_-,X_-)\ \le L,
+ \qquad
+ 1-t+\sqrt{4+t^2+4kt}\ \le\ d(Y_-,\widehat X_+)\ \le J.
+\]
+These bounds do not collapse to equality. A future finite sufficient test is to mark two points at the same small distance \(\varepsilon\) from each seam endpoint, one on the attached gate's segment and one on the old exterior \(X\) segment. A single lower bound \(4\varepsilon\) on the sum of the two resulting cross wires forces both to equal their upper bound \(2\varepsilon\). Then the two local continuations through each endpoint would be geodesic, hence so would the two long ones. This is a geometric reduction, not an available spectral lower bound.
