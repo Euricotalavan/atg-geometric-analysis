@@ -60,6 +60,12 @@ A research series on what actually transfers from arithmetic tensor geometry to 
 - [R82–R82b: variable radii and a movable seam](research/R82b-near-diagonal-free-cap.md). The exact nine-mark construction works for every inner radius when the outer radius is sufficiently close. [Fixed and moving cap checks](research/R82-variable-radii-and-mixed-wire.md).
 - [R83: all outer radii in two inner-radius ranges](research/R83-all-outer-radii.md). The proof covers inner radii 0.9–1.1 and 3 or above, with separate realizations for the radius pairs. [Exact interval replay](experiments/check-r83-concavity.mjs).
 
+- [R84: two positive radii, arbitrary](research/R84-all-positive-radius-pairs.md). One spectrum for each nine-mark cross, exact 36 distances.
+- [R90: three simultaneous levels](research/R90-thirteen-mark-cross.md). 13 marks at 1, 2 and 3. [Lean reflection sublemma only](https://github.com/Euricotalavan/atg-geometric-analysis/actions/runs/50761599623/job/156642087870). [R91: open families](research/R91-open-three-radius-family.md).
+- [R92: a fourth level on one axis](research/R92-fifteen-mark-unequal-cross.md). 15 marks at 1, 2, 3, 4 on one axis and 1, 2, 3 on the other.
+- [R98: four simultaneous levels on both axes](research/R98-both-axis-seventeen-marks.md). 17 marks at 1, 2, 3, 3.000001, with an exact finite checker and a separate theorem for every sufficiently small positive increment above 3. Separate radius choices may use different spectra.
+- [Continuum scope](research/fixed-finite-atlas-continuum-scope.md). A fixed finite intrinsic Euclidean atlas cannot match infinitely many radii; this is not a general spectral obstruction.
+
 ## Earlier geometric and combinatorial notes
 
 - R01: [Discretization and topological certificates](papers/R01-pachner-barriers.md).
