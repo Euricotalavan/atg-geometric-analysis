@@ -7,3 +7,8 @@ The active K3 tangent endpoint is now at arclength \(.15\) from \(r_3\). Use rot
 The [directed Q54 replay](../experiments/check-r113-widened-k3-4p15.mjs) verifies the prior \(Y_3\) row, physical K4 and K5 feeder support, and the final perpendicular-bisector and axial guards. The smallest new physical arm exceeds \(.00632285\). The cap length \(.10400842263130720\) and the positive single-point tail \(.04599157736869280\) sum exactly to \(.15\). The five adjusted mixed lengths and the radial length are obtained by the same unsquared steering equalities, genuine reflector intersections and [single-point gluing](R109-short-cap-point-tail.md). The two unequal signed copies are then taken using the actual tail endpoint.
 
 This is an explicit \(4.15\) witness, not a maximality result, an interval reaching \(4.15\), or a proof of a balanced fifth radius.
+
+
+## Retuned instance at \(4.175\)
+
+The [4.175 checker](../experiments/check-r113-widened-k3-4p175.mjs) uses the same K3 endpoint parameter \(.15\) and unchanged K2 supporting lines and P3 segment. It retunes the actual K3 line by \(-.0003544878021860057\) radians, moves the real \(P_{54}\) relay by \(-.000024747012142264206\) radians, and recomputes the K2 donors on their existing lines. The cap length \(.13504157371732456\) and tail \(.03995842628267544\) sum to \(.175\). The shortest checked physical arm exceeds \(.00567737\), K4 feeder support exceeds \(3.78648\cdot10^{-9}\), and the retained Y3 support exceeds \(1.03909\cdot10^{-6}\). Joint pricing and both copies are unchanged; this gives all 210 distances at the larger explicit radius.
