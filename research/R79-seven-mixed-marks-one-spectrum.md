@@ -54,6 +54,10 @@ At the left end, \(d(K_-,V')=\varepsilon+|A-V|\) equals the sum of the two legs 
 \]
 Finally attach at \(V'\) a genuinely priced point tail of length \(1-t\) by [Grenfell's one-point result](https://hexagonmath.org/pdf/2612.03435v1#page=21). Its tip is \(Y_{-1}\). The two exterior distances become \(L,J\) by the defining equations of R75–R76, and the distances to \(O,Y_{+1},Y_{+2},X_{+1}\) become \(1,2,3,L\). The 15 old distances remain unchanged. Thus \(15+6=21\) target distances are realized at one scale.
 
+## Why the two old gates cannot remain fixed in an eight-point extension
+
+Keep either negative inner mark \(N\) and its auxiliary tail gate \(G\) at radius \(t<1\), and let \(P\) be the positive inner mark of the other axis. The present construction has \(d(P,N)=L\) and \(d(P,G)=L-(1-t)\). If an added outer mark \(N_2\) has the required axial distances, then \(O,G,N,N_2\) lie in that order on the same geodesic. Convexity of distance to \(P\) makes the slope from radius 1 to 2 at least the slope from \(t\) to 1, which is already 1. Thus \(d(P,N_2)=L+1>J\). This argument excludes any CAT(0) extension retaining these auxiliary gate data, not just extensions by a second tail. Even if the same gate radius is kept in a redesigned model, its distance to \(P\) must increase by at least \((1-t)(1+L-J)\), by comparing the two secant slopes. This leaves open an extension of the seven **main** marks in a different geometry.
+
 ## Scope
 
 This argument uses the finite-field planar inputs of Chessa v4, the R75 off-spine construction, and one priced point attachment. It does not extend a generic spectral point with prescribed metric data alone. It also does not say that every short-seam metric gluing admits a common spectral price, or that one can glue across additional seams incident to the omitted marks. The proof is analytic and algebraic; the full statement has not been checked in Lean.
