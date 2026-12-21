@@ -75,3 +75,9 @@ On the box \(|x-L|,|y-U|\le0.001\), the certified brackets above give \(\sqrt2<x
  t_0=2x-x^2/2-1,
 \]
 because \(t_0-(x-1)=x(2-x)/2>0\). Thus for tolerance \(e\le0.001\) the greatest available mixed length is \(F(L+e,U+e)\). It increases strictly with \(e\), while \(J-e\) strictly decreases. The already bracketed balance is their unique intersection. Below it the mixed constraint fails, and at it all three constraints hold. This does not establish optimality among unequal cap radii or arbitrary spectra.
+
+The same lower bound also holds in a slightly larger **centered-cone with independent terminal tails** model at these radii. Allow different cap radii for each ray and a different cone angle for each mixed sign pair. Require all axial distances to be exact and allow each tail to meet the core only at its own cap; the tails of different rays are disjoint. A cap at or below radius \(1\) would make a matching outer–inner wire exactly the corresponding inner–inner wire plus \(1\), forcing maximum error at least \((L+1-J)/2>0.03\). Thus in the only relevant regime \(e<0.001\), each cap is above \(1\). For a mixed pair with cap radii \(v_1,v_2\), coefficient \(\kappa=x^2/2-1\), and outer–outer length \(y\), the formula
+\[
+ 4-v_1-v_2+\sqrt{v_1^2+v_2^2+2\kappa v_1v_2}
+\]
+is strictly decreasing in either cap. There is therefore an equal cap \(v\) between \(v_1\) and \(v_2\) with that same \(y\). The equal-cap mixed-radius length lies between the two original mixed-radius lengths by monotonicity of \(2-v+C(v,1)\). Balancing this one pair could not increase its maximum error, so the equal-cap lower bound already applies to it. The R70 construction attains that bound for all sign pairs simultaneously. Off-center cone cores and genuinely nonconical cores are not covered.
