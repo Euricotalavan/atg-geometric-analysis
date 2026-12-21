@@ -32,7 +32,7 @@ The completed fourth-stage minimum checked geometric margin exceeds \(.006701017
 
 Run `node code/atg-r151-cubic-full-tenth-q36.cjs` to replay the partition. The [checker source](../code/atg-r151-cubic-full-tenth-q36.cjs) defaults to exactly this partition. The [archived job output](../code/atg-r151-cubic-full-tenth-exact-macros.ndjson) contains the 50 successful raw rows. The original scalar and physical derivative-tube method notes explain how the finite root and sign enclosures imply continuous supports; no floating numerical residual qualifies as a proof. The closed ledger combines the archived early jobs and the completed later jobs; its exact endpoints, counts and positive margins were separately checked. The earlier [R150 method and certificate](R150-cubic-closed-central-interval.md) document the prefix.
 
-Here the benchmark is \(|t|\le1/10\); no larger explicit numerical central window is being asserted. In particular the old literal detached \(t=.2\) R148b shell cannot simply be superposed: the required cubic \(t=.1\) first-bank feeder has abscissa in \((.1963004397657,.1963004397988)\) and its supporting tangent sees all four old shell first-bank contacts strictly exterior (for the first, the checked inward product is below \(-.000103765682\)). This is a localized incompatibility of the **literal** tapes, not a general no-go for jointly retuning or using a different relay.
+Here the benchmark is \(|t|\le1/10\); no larger explicit numerical central window is being asserted. The old detached shell construction is not included: this theorem makes no assertion about simultaneous realization of a shell at \(t=.2\).
 
 ## Tail coexistence and price scope
 
