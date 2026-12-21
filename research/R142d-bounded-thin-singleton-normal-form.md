@@ -78,6 +78,17 @@ This follows by expanding the exact Fermi cosine
 $\cosh(\Delta t)\cosh(\delta a_i)\cosh(\delta v)-\sinh(\delta a_i)\sinh(\delta v)$.
 Both even functions $J,S$ include zero axial gap without singularity. The first nontrivial book corrections are its axial changes $p_i,\xi$ and its genuine cross-page vertical sum $q+H_i$.
 
+**Distance sign convention (R142b check).** The singleton station shift is book minus hyperbolic, $\xi=(X_U-T)/Z$, and $s_i=T-t_i$ is signed. The book-minus-hyperbolic longitudinal term is $2s_i(\xi-p_i+u_i)$. In the opposite convention let $G_i$ denote hyperbolic minus book at $\xi=0$:
+$$
+G_i=J(s_i)(v^2+a_i^2)-2S(s_i)va_i+2s_i(p_i-u_i)-(q+H_i)^2.
+$$
+The full hyperbolic-minus-book row is $G_i-2s_i\xi$. As $s_B-s_A=-c_*$, row B minus row A is $G_B-G_A+2c_*\xi$, so $\xi=(G_A-G_B)/(2c_*)$. Substitution leaves the two exact residuals used by the R142b checker:
+$$
+G_A+\frac{T}{c_*}(G_B-G_A),
+\qquad
+G_C-G_A-\frac{X}{c_*}(G_B-G_A).
+$$
+
 For an outgoing edge $i\to j$, let $L=|t_j-t_i|$, $s=\operatorname{sgn}(t_j-t_i)(T-t_i)$ and
 $$
 a_{ij}(T)=\frac{a_i\sinh(t_j-T)+a_j\sinh(T-t_i)}{\sinh(t_j-t_i)},\qquad
@@ -103,6 +114,17 @@ $$
 When the three leading center-distance rows are satisfied this is equivalent, up to the finite sign choice, to the leading angular-remainder equations. This equivalence follows either from the two cosine expansions or the exact unfolded cosine identity with the center rows subtracted. It does not impose equality of signed transverse angles between the geometries.
 
 The two-column coefficient matrix always has rank two: $S(s)>0$ strictly decreases in $|s|$, and three distinct axial stations cannot all be equidistant from $T$. Hence each sign branch solves $q,v$ from a nonparallel pair of rows, with a third scalar check and the strict condition $q>0$. Eliminate $\xi$ by any distance row with nonzero $s_i$. Using $X=X_0(Y)$ from center closure, the remaining system is exactly **three scalar residuals in $(Y,T)$**: one linear angular consistency and two distance residuals. At an axial collision use the analytic remainder system instead, not the divided slope notation.
+
+## 5. Exact finite continuation of the separated sign branches
+
+The eight sign sectors can be used for analytic residuals at **positive** $Z$, not just at leading order. In either geometry use a local orthonormal axial and transverse frame and define the actual small slope angle $\omega_{ij}$ as $\arctan$ of transverse component divided by signed axial component of the direction, and similarly $\omega_{iU}$. All these axial components stay away from zero in the separated sector. In the book this ratio is the negative sum of the relevant two heights divided by the signed station difference; in the hyperboloid it is $\langle p_j,e_{\eta,i}\rangle/\langle p_j,e_{t,i}\rangle$ for the local unit Fermi axes (use the singleton vector in its place). Reflection of all normal coordinates with $\delta\mapsto-\delta$ makes the angles odd analytic in $\delta$. The signs of the leading axial components agree in both geometries. Exact equality of the outgoing cosines is therefore equivalent to one of the eight equations
+$$
+(\omega_{iU}^{\rm book}-\omega_{ij}^{\rm book})/\delta
+=\varepsilon_i(\omega_{iU}^{\mathbb H}-\omega_{ij}^{\mathbb H})/\delta
+$$
+at each vertex. Here $\cos a=\cos b$ with both reduced angles near zero means $a=b$ or $a=-b$; no additional period occurs. The quotients are analytic in $Z$, and at zero these are the linear branches above up to nonzero row scalings. This regularity holds even if the small angles vanish at leading order; one need not differentiate their squares.
+
+At a separated base solution of the selected rows, their rank-two coefficient matrix solves $q,v$ analytically from two rows. At $Z=0$ they have no dependence on $\xi$. Hence one divided distance row, whose leading $\xi$-derivative is $2s_i\ne0$, then eliminates $\xi$ analytically. The third angular consistency and two remaining distances give three exact analytic rows in $(Y,T,Z)$ after the true center closure $X=X(Y,Z)$. Positivity and separation remain strict locally. This is a finite local reduction for testing positive $Z$, not a positive solution.
 
 ## Evidence and unresolved scope
 
