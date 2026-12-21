@@ -53,6 +53,8 @@ A research series on what actually transfers from arithmetic tensor geometry to 
 
 - [R80: exact nine-mark metric from two capped tree factors](research/R80-two-tree-nine-mark-metric.md). Two cap parameters have exact certificates; one-tree point-glued blocks cannot fit the mixed eight. The nine-mark core is not priced, and R79’s full seven-site price character cannot extend by either omitted point.
 
+- [R81: all nine marks in one spectral realization](research/R81-nine-mark-spectral-cross.md). At radii 1 and 2 over finite prime fields, one jointly priced trapezoid and two axis copies give all 36 lengths. This does not price the whole hyperbolic plane or prove a general gluing theorem; the prose proof uses the cited preprints and is not fully Lean-verified.
+
 ## Earlier geometric and combinatorial notes
 
 - R01: [Discretization and topological certificates](papers/R01-pachner-barriers.md).
