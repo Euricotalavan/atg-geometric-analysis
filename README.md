@@ -42,6 +42,7 @@ A research series on what actually transfers from arithmetic tensor geometry to 
 - [R71: seven marks distinguish an angle-surplus cone](research/R71-seven-mark-surplus-cone-probe.md). Two midpoint checks rule out every finite point-glued tree of finite-page books and Hilbert pieces for this cone probe. No general spectral obstruction.
 - [R72: genuine spectral prices on two cone bands and a ray](research/R72-partial-cone-band-embedding.md). The sharp symmetric width in a finite-page book is (π−θ)/2; thickening all three short-gap directions fails by an odd-cycle sign condition.
 - [R73: sharp centered-cone approximation to the nine marks](research/R73-centered-cone-minimax.md). With exact axial distances, a four-page spectrum attains the optimal radius-1/2 max wire error, approximately 0.10505; the bound is limited to metric cones centered at O.
+- [R74: adding an exact outer diameter](research/R74-capped-book-hyperbolic-outer-marks.md). Seven marks (all inners, center, one outer diameter) have an exact spectrum over every field. A capped four-page book has 32 of 36 exact, or max error about 0.00145 at radii 1 and 2 when its cap is balanced.
 
 ## Earlier geometric and combinatorial notes
 
