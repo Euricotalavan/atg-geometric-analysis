@@ -63,7 +63,7 @@ const tails=[norm(sub(y1,F[0])),z,norm(sub(W,F[2]))];
 const lev=[H14,H24,H34].map((d,i)=>M(d,tails[i]));
 const contacts=[267.77,239.8,199.455].map((angle,i)=>ell(F[i],T,lev[i],angle));
 const points=contacts.map(o=>o[0]);
-const K3=[x3,...points],normals3=[sub(unit(sub(x3,x2)),tr(184.509)),...contacts.map(o=>o[1])];
+const K3=[x3,...points],normals3=[sub(unit(sub(x3,x2)),tr(184.5055)),...contacts.map(o=>o[1])];
 const minDot=(normal,origin,others)=>others.map(p=>dot(normal,sub(p,origin))[0]).reduce((a,b)=>a<b?a:b);
 const m3=normals3.map((n,i)=>minDot(n,K3[i],K3.filter((_,j)=>j!==i)));
 const supportPast=(focus,gate,portal,verts)=>minDot(add(unit(sub(gate,focus)),unit(sub(gate,portal))),gate,verts.filter(p=>p!==gate));
