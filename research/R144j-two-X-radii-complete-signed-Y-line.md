@@ -33,3 +33,10 @@ The bounded and tail certificates together give a single strictly concave upper 
 The signed line is unbounded in the common physical unit; its finite subsets normalize by their own diagonal widths. We neither claim that the construction supplies any third X magnitude nor that all intermediate X-axis points have hyperbolic mixed distances. The added degree of freedom is a genuinely different second planar bank with real first-face feeds, not an evasion of the same-bank obstruction by independent prices.
 
 Both outward interval programs, the contact geometry and the selection/completion argument were independently checked. This is not a Lean formalization of the optical inequalities.
+
+
+### Stability with respect to the two magnitudes
+
+The same conclusion persists for all $(a,b)$ in some neighborhood of $(1,2)$, using the same stated field and replacing the four fixed $X$ labels by $X_{\pm a}, X_{\pm b}$. This is a qualitative open-neighborhood statement, not a certified numerical radius.
+
+Indeed, freeze the finite closed cover in the two replayers and the finitely many rational incidence bracket endpoints used on it. Every bracket endpoint away from $t=0$ has an exact strict sign, and the seven derivative, orientation and arm inequalities have strict lower bounds on the compact enclosures. All normalized formulas and their required positive denominators depend continuously on $(a,b)$ on these sets. Thus the simultaneous bounds persist in a sufficiently small neighborhood; at $t=0$ the root remains exactly $q(0)=p_a(0)$ for all those parameters. The earlier uniqueness and monotonicity of the intended first hit apply for $b>a>0$ and transfer the brackets to the actual branch. The axial order remains strict, and the right-angle germ and finite-to-complete price construction are unchanged. This does not allow an arbitrary prescribed second magnitude or a third magnitude.
