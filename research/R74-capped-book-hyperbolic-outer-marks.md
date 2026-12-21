@@ -65,4 +65,13 @@ Keep the axial distances exact, but replace the four inner mixed lengths \(L\) b
 \[
  2-v+\sqrt{(v-1)^2+vx^2}=J-e .
 \]
-The [integer bracket check](../experiments/check-r74-submillimeter-cap.mjs) gives opposite signs for the two sides' difference at \(e=0.0009627\) and \(0.0009629\), with \(1<v<2\) and \(0<x^2/2-1<1\) across that interval. Continuity gives a point with maximum error below \(0.001\), in the same genuinely priced geometry. This is an attained upper bound with the 20 axial distances exact, not a claimed optimum with both parameters free.
+The [integer bracket check](../experiments/check-r74-submillimeter-cap.mjs) gives opposite signs for the two sides' difference at \(e=0.0009627\) and \(0.0009629\), with \(1<v<2\) and \(0<x^2/2-1<1\) across that interval. Continuity gives a point with maximum error below \(0.001\), in the same genuinely priced geometry. This retains the 20 axial distances exactly. In fact the balanced error is optimal in the **common-cap, variable-inner** family. Let \(y\) be its outer–outer length, and write
+\[
+ v=\frac{4-y}{2-x},\qquad D=\sqrt{(v-1)^2+vx^2},\qquad F(x,y)=2-v+D .
+\]
+On the box \(|x-L|,|y-U|\le0.001\), the certified brackets above give \(\sqrt2<x<2\) and \(1<v<2\). For fixed \(x\), \(\partial_vD=(v+\kappa)/D<1\), so \(F_y>0\). Also \(D-v\le x-1\) since it decreases in \(v\) and \(D=x\) at \(v=1\). At fixed \(y\),
+\[
+ \frac{(2-x)D}{v}F_x = t_0-(D-v)>0,\qquad
+ t_0=2x-x^2/2-1,
+\]
+because \(t_0-(x-1)=x(2-x)/2>0\). Thus for tolerance \(e\le0.001\) the greatest available mixed length is \(F(L+e,U+e)\). It increases strictly with \(e\), while \(J-e\) strictly decreases. The already bracketed balance is their unique intersection. Below it the mixed constraint fails, and at it all three constraints hold. This does not establish optimality among unequal cap radii or arbitrary spectra.
