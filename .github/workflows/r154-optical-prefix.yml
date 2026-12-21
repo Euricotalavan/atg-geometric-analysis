@@ -1,0 +1,43 @@
+name: R154 optical prefix stationarity audit
+on:
+  push:
+    branches: [r154-lean-optical-prefix]
+    paths: ['formal-r149/OpticalPrefix.lean', '.github/workflows/r154-optical-prefix.yml']
+permissions:
+  contents: read
+jobs:
+  optical-prefix:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          persist-credentials: false
+      - uses: leanprover/lean-action@841eaf6e2f0625d0822542fb7d8c2ebde453927c
+        with:
+          auto-config: 'false'
+          build: 'false'
+          use-mathlib-cache: 'false'
+          use-github-cache: 'false'
+      - name: Compile optical prefix algebra and list axioms
+        working-directory: formal-r149
+        run: |
+          set -euo pipefail
+          lean --version
+          lake update
+          lake exe cache get
+          lake env lean OpticalPrefix.lean | tee axioms.txt
+          test "$(grep -Ec '^.ATG.OpticalPrefix\.(equal_projection_of_normal_jump|remaining_budget_rate)' axioms.txt)" -eq 2
+          python3 - <<'PY'
+          import re
+          from pathlib import Path
+          lines = [line for line in Path("axioms.txt").read_text().splitlines() if line.startswith("'ATG.OpticalPrefix.")]
+          allowed = {"propext", "Classical.choice", "Quot.sound"}
+          assert len(lines) == 2, lines
+          for line in lines:
+              if "does not depend on any axioms" in line:
+                  continue
+              m = re.search(r"\[([^\]]*)\]", line)
+              assert m is not None, line
+              assert {v.strip() for v in m.group(1).split(",") if v.strip()} <= allowed, line
+          PY
