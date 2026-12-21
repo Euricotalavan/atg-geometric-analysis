@@ -24,3 +24,47 @@ The first factor after $q$ is positive (because $f'(z)<0$) and strictly increasi
 Neither $C$-wire matches. The distinct book pages have $(0,k)$ twice and hence distance $2k>0$. The hyperbolic wire is $0$ for $P=C$, or $2D$ for the reflection. To show $D>k$, unfold the true book pages of $A,C$ and regard $(0,0)$ on the spine as the midpoint of old $A,B$ (also follows by the two-page straight segment). The ray $A\to(0,0)$ is exactly the local unfolded old $A\to B$, both having vector proportional to $(u,h)$ in the local orientation. Thus the flat triangle with $A,\,(0,0),\,C$ has the same two legs $q,a$ and nondegenerate angle at $A$ as the hyperbolic triangle $A,M,C$. Strict hyperbolic hinge comparison makes the opposite hyperbolic side $D$ strictly longer than the flat opposite side $k$. If $s=0$, A/B distances instead force $H=0$, and the prospective $C$-wire would be $k<D$ again. This also covers a spine boundary candidate at the symmetry point.
 
 There is no additional $X=0$ orientation branch. Reversing cyclic orientation exchanges $A,B$ and reflects $X$, so for general $X$ injective solutions come in corresponding chirality-reflected possibilities; this by itself does not imply $X=0$ or any uniqueness.
+
+
+## Coalescing axial station in the isosceles sliver, with finite symmetry breaking allowed
+
+There is also a separate obstruction in a boundary sliver. Suppose the old triangle semiperimeter gaps satisfy $X,Y\to x>0$ and $Z=\delta^2\downarrow0$, with ordinary cyclic local angle matching. Keep the base endpoints $A,B$ on a hyperbolic geodesic, at arclengths $0,L$ with $L=X+Y\to2x$, and hyperbolic $C$ on the positive Fermi side. The book endpoint heights have the common limiting scale $\delta h+o(\delta)$, and the book $C$ height is $\delta k+o(\delta)$, $h,k>0$. The hyperbolic $C$ altitude is $\delta a_C+o(\delta)$, $a_C>0$. Its limiting axial coordinate, in both geometries, is $x$. These height scales follow from the old isosceles semiperimeter limit and apply also if $X-Y\to0$ without equality at finite $\delta$. For bounded exact candidates, [the normal-form lemma](R142d-bounded-thin-singleton-normal-form.md) gives normal size of order at most $\delta$, with book height $\delta q+o(\delta)$, $q\ge0$, hyperbolic signed Fermi altitude $\delta v+o(\delta)$, and its axial coordinates tend to the same station $x$. We do not assume they equal the old $C$ coordinate or that the finite configurations are symmetric.
+
+As before use cyclic outgoing edge $A\to B$; reverse orientation is equivalent by swapping reflection labels. The leading target angle to the singleton is $\delta |v|/\sinh x+o(\delta)$: with A at the Fermi origin, the transverse projection of the hyperboloid singleton is $\sinh(\delta v+o(\delta))$, to be divided by the hyperbolic sine of its distance to $A$. The corresponding unfolded book angular deviation is $\delta q/x+o(\delta)$, since the slopes of $A\to B$ and $A\to S$ are $-\delta h/x+o(\delta)$ and $-\delta(h+q)/x+o(\delta)$. Angular matching gives
+$$
+ \frac{|v|}{\sinh x}=\frac{q}{x}.
+$$
+
+The sum of the two exact $A,B$ wires cancels the singleton axial coordinate. In hyperbolic space the $A,B$ sum is
+$$
+ L+\delta^2 v^2\coth x+o(\delta^2),
+$$
+using $\cosh d=\cosh(\delta v+o(\delta))\cosh(\text{axial gap})$ for each center. In the book the two endpoint horizontal gap is $L-\delta^2 h^2/x+o(\delta^2)$ by the old base-wire equation, while the two legs' height corrections sum to $\delta^2(h+q)^2/x+o(\delta^2)$. Thus
+$$
+ v^2\coth x=\frac{2h q+q^2}{x}.
+$$
+If $q=0$, these equations give $v=0$. Otherwise they give the unique positive value
+$$
+ q=\frac{2h}{(\sinh x\cosh x)/x-1}.
+$$
+The known old vertex $C$ satisfies the same two equations when substituted in place of the singleton in them, using its exact $A,B$ wires and its exact old $A$-angle. So $q=k,\ |v|=a_C$ in the positive case, with $k/a_C=x/\sinh x<1$.
+
+It remains to check the actual $C$-wire, even if the two axial stations approach at a nonstandard rate. The exact $A$-wire implies that, at axial stations near $x>0$, the hyperbolic and book axial coordinates of the singleton differ by $O(\delta^2)$, by the same Fermi and Euclidean leg expansions. They differ by $O(\delta^2)$ for $C$ as well. Therefore their two squared axial gaps between singleton and $C$ differ by $o(\delta^2)$, because both gaps tend to zero. The hyperbolic squared wire is its squared axial gap plus $\delta^2(v-a_C)^2+o(\delta^2)$. To see uniformity as the axial gap vanishes, expand the hyperbolic cosine law
+$$
+ \cosh d=\cosh(\delta v+o(\delta))\cosh(\delta a_C+o(\delta))\cosh(\text{axial gap})
+          -\sinh(\delta v+o(\delta))\sinh(\delta a_C+o(\delta))
+$$
+and use the analytic inverse of $d^2\mapsto\cosh d$ at zero. The book normal term adds rather than subtracts because the two points are in different pages, giving $\delta^2(q+k)^2+o(\delta^2)$. Thus equality would force $|v-a_C|=q+k$, which is impossible for $(q,v)=(0,0)$, or $q=k,v=\pm a_C$, since $a_C>k>0$. No rate for the axial collision or orientation of the exterior target was assumed. Other axial stations and unbounded scaled normal sizes are outside this argument.
+
+
+### A genuine old family approaching this sliver
+
+For equal semiperimeter gaps $X=Y=x$ and $Z=\delta^2$, let the three $R_i$ be the half-angle factors of R138. They have $R_A=R_B\to R=1-2x/\sinh(2x)$ and $R_C/Z\to g=2(\coth x-1/x)>0$. All defining functions are analytic in $x,Z$ near any positive $x$ and $Z=0$; divisibility of $R_C$ by $Z$ follows from $R_C(x,0)=0$. The old height formulas are $h_A=h_B=x\sqrt{R_C}$ and $h_C=ZR_A/\sqrt{R_C}$. Positivity of all proposed horizontal gap radicands holds for small $Z>0$ near a fixed positive $x$. The old horizontal closure $g_{AB}=2g_{AC}$ therefore equivalently follows from its squared version
+$$
+ h_C(2h_A+h_C)=2x Z+Z^2.
+$$
+After division by $xZ$, the analytic closure function is
+$$
+ \Phi(x,Z)=2R_A+\frac{R_A^2}{x(R_C/Z)}-2-\frac Zx.
+$$
+Its zero-$Z$ function is $J(x)=2R+R^2/(xg)-2$. The [standalone integer script](../experiments/r142-isosceles-sliver-closure-q54.mjs) verifies $J(1.878)<-.00041260$, $J(1.880)>.00043215$, and $J'\in(.41252,.43220)$ on the whole bracket. Thus there is one exact simple root in $(1.878,1.880)$; by IFT, it has an exact finite analytic continuation $x(Z)$ for all sufficiently small $Z\ge0$. For $Z>0$ these are true old matched-angle book triangles. Their normal heights are proportional to $\delta=\sqrt Z$; a hyperbolic Fermi cosine expansion gives the same positive altitude order for $C$. This is an actual family on which the axial-collision exclusion applies, not an assumption that other shapes admit old continuations.
