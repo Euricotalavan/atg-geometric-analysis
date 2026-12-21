@@ -1,0 +1,9 @@
+# R126b: three independently variable inputs for the antipodal construction
+
+In [R126](R126-nine-marks-four-off-axis-directions.md), let the first radius and the two direction cosines vary independently in the closed box of half-width \(10^{-10}\) about \((r_A,c_A,c_B)=(0.12,-0.7,-0.98)\). Keep the antipodal pairing. For every such input there is a unique pair \((t,r_B)\) in the closed box of half-width \(2\cdot10^{-6}\) about \((0.8071819075562382,0.16314801618654648)\) solving the two R126 calibration equations. The original six reflector normals, \(s=0.999\), and \(d=0.1\) can be kept. In particular each input gives its own exact 36-distance realization under R126’s pricing hypotheses.
+
+## Certificate
+
+Use the same rational preconditioner \(C\) and the map \(z\mapsto z-CF(z;r_A,c_A,c_B)\). The [exact interval checker](../experiments/check-r126b-uniform-antipodal-continuation.mjs) treats the three polar quantities as constant with respect to \(z=(t,r_B)\), but uses their full box for all values and center evaluations. Centered mean-value enclosures are applied along segments in the \(z\)-box for each fixed external input, so the bounds cover every triple. For the infinity norm the derivative bound is \(0.331339\), and the center displacement is less than \(8.911\cdot10^{-7}\). Their contraction/self-map estimate is less than \(1.554\cdot10^{-6}\), strictly inside the box radius. The derivative bound makes the square preconditioner invertible, so the unique fixed point is an actual zero of \(F\).
+
+All tails are strictly positive and the signed support checks retain margin above \(0.00021827\). R126’s two relative selections and final point tails therefore apply at each root. This certifies a finite family, not one price realizing the union of all its configurations. In particular \(r_B\) is solved, not independently varied. The arithmetic check is not a Lean formalization.
