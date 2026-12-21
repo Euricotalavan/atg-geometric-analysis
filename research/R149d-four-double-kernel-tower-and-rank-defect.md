@@ -28,6 +28,8 @@ The kernel B vanishes off [t₁,t₄]. Its first and last pieces are the positiv
 
 The row equation is equivalent to `I(s)=∫ B(s+u)K_r(u)du=0`. It cannot hold outside the open tower interval, by the strict sign of `K_r` and positive support of B. At `s=t_1`, I is positive; at `s=t_4`, I is negative, so a zero exists by continuity. For two interior parameters `s_1<s_2`, on common support the ratio `B(s_2+u)/B(s_1+u)` is strictly decreasing in u, and equals `b=B(s_2)/B(s_1)` at u=0. Since `K_r` has the sign of u, the integrand in `I(s_2)−bI(s_1)` is strictly negative on common support aside from u=0. The support moves left as s increases; gained points therefore have u<0, and lost points have u>0, and both make nonpositive contributions. Hence `I(s_2)<b I(s_1)`, and the zero is unique. In particular there are at most two other sites with any given absolute altitude, and two necessarily constitute a Fermi mirror pair (same foot on opposite sides). This is not a claim that their joint placement in the book exists.
 
+The root is simple. Since `B` is compactly supported and `C¹`, differentiate the convolution. At an interior root, subtract `(log B)'(s)I(s)=0` from `I'(s)`. On the support the remaining integrand is `B(s+u)[(log B)'(s+u)−(log B)'(s)]K_r(u)`, strictly negative for nonzero `u` there. Thus `I'(s)<0`. The original finite row equation is real-analytic for `r>0` and strictly ordered knots, so its unique root depends locally real-analytically on these variables.
+
 ## II. Exact degeneracy types of the four-page algebraic lift
 
 Use coordinates `(u,x,H,q)` on R⁷. The form
