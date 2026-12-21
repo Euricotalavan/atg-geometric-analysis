@@ -1,0 +1,16 @@
+# R157h: alternate signed serial controllers force the old reflected branch
+
+The [three-sweep](R157f-three-sweep-guard-collision.md) and [six-sweep](R157f-forced-physical-feed-propagation.md) contradictions also apply under a geometric sign condition **without assuming** the earlier specular choices. Keep the genuine serial Euclidean gluing with the prescribed strictly alternating signed controller half-planes in the common folded coordinate system (\(K_1\) positive ordinate, \(K_2\) negative, etc.). Require the mixed distances to be the intrinsic serial-chain distances; arbitrary separately selected spectral extensions still need not have these distances. Keep the same named old central main arcs and the same one outer guard.
+
+For the open phase intervals of each sweep, the strict reference phase advancement and strict endpoint-cap inequalities put previously locked hits in the interior of their \(C^1\) arcs. Use uniqueness of the tangent there, then close the sweep endpoints by continuity.
+
+Consider an earlier already locked reference contact \(p\) reached by the known incoming unit ray \(Q+\ell e\). Its nonzero inward incidence and locked halfplane exclude all earlier points of that ray. If a minimizing serial itinerary instead takes a later handoff \(q=Q+\ell' e\), hold its actual next handoff \(S\) fixed in the opposite signed half-plane. On the whole portion between \(p\) and \(q\),
+\[
+ \frac{d}{d\ell}\bigl(\ell+|Q+\ell e-S|\bigr)
+  =1+e\cdot\frac{Q+\ell e-S}{|Q+\ell e-S|}>0 .
+\]
+The vertical component of \(e\) points toward the current bank's side, and the ordinate of \(Q+\ell e-S\) has that same strict sign. The indicated unit vectors therefore cannot be negatives; strictness also holds in the collinear case. Replacing a later \(q\) by \(p\) strictly shortens the actual two adjacent chart legs, contradicting optimality. Thus the minimizing handoff must be the **first** locked \(p\). Since \(S\) is on the opposite vertical side, its outgoing ray is nontrivially deflected from \(e\). The differentiable two-arm norm gradient at \(p\) is the incoming minus outgoing unit directions; it must be inward normal to the smooth locked arc (its tangent is the only possible support line there). Unit lengths then give the unique reflected direction \(e-2(e\cdot n)n\) in the actual locked tangent. Hence no independent specular assumption or assumption that an optimum could not take a straight overlap passage is needed at those earlier locks.
+
+The first direction for a positive initial leg still comes from the touching-upper-comparison derivative of the exact \(H_j(t)\). Signed \(K_1\) lies strictly above the horizontal \(Y\) line, so that leg cannot vanish. The penultimate-hit forcing lemma, the exact sweep ledger, and the outer cubic/halfplane collision are unchanged. If one permits overlap geometry outside the alternating signed serial setup, moving physical central main paths, another outer guard, or intrinsic mixed shortcuts not governed by the stated chain, this addendum makes no claim.
+
+The sign and stationary reflection argument was independently reviewed. The result only concerns intrinsic distances of the specified serial chain, not all simultaneous spectral prices.
