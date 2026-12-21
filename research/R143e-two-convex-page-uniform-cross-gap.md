@@ -54,3 +54,7 @@ This result is independent of the existing [fixed finite semialgebraic atlas obs
 
 
 The analytic argument was independently checked. For the distinct positive direction, see [the fixed-field spectral completion criterion](R143b-finite-approximation-to-spectral-completion.md): it remains open whether less restrictive jointly priced architectures can supply its finite witnesses.
+
+### Closed seams
+
+The metric argument in fact needs only a nonempty closed seam containing the origin, with its two identifications related by a Euclidean isometry. The fold is 1-Lipschitz for the intrinsic gluing length metric; any cross-page path hits the closed seam, and the two straight arms give the matching upper bound. The contact minimum and its perturbation bound are unchanged. For compactness after truncation use all nonempty compact subsets of the fixed ball containing the origin, not just convex ones. Thus convexity is unnecessary for this metric obstruction. This does not claim that nonconvex seams produce CAT(0) or compatibly priced spaces.
