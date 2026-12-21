@@ -65,6 +65,8 @@ A research series on what actually transfers from arithmetic tensor geometry to 
 - [R92: a fourth level on one axis](research/R92-fifteen-mark-unequal-cross.md). 15 marks at 1, 2, 3, 4 on one axis and 1, 2, 3 on the other.
 - [R98: four simultaneous levels on both axes](research/R98-both-axis-seventeen-marks.md). 17 marks at 1, 2, 3, 3.000001, with an exact finite checker and a separate theorem for every sufficiently small positive increment above 3. Separate radius choices may use different spectra.
 - [R100: the evenly spaced four-level cross](research/R100-evenly-spaced-four-level-cross.md). One scaled spectrum for 17 sites and all 136 distances at radii 1, 2, 3 and 4 on both axes. Two exact replays: a bracketed slider and a single algebraic tuple.
+- [R101: independent perturbations of eight radii](research/R101-independent-eight-radii.md). An open box around the four-level cross, with opposite marks remaining symmetric on each axis.
+- [R102: an exact fifth radius on one axis](research/R102-one-axis-fifth-radius.md). Jointly reselected spectral prices give all 171 distances among 19 points, with radii 1–5 on X and 1–4 on Y.
 - [Continuum scope](research/fixed-finite-atlas-continuum-scope.md). A fixed finite intrinsic Euclidean atlas cannot match infinitely many radii; this is not a general spectral obstruction.
 
 ## Earlier geometric and combinatorial notes
