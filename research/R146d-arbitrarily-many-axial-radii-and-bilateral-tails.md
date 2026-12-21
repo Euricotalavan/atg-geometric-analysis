@@ -4,7 +4,7 @@
 $$
  \{O\}\ \cup\ \{X_{\pm a_j}:1\le j\le N\}\ \cup\ \{Y_t:|t|\ge T\}.
 $$
-In contrast to the arbitrary-radii horizon theorem, this includes the center and **all** X–X axial wires, but permits choosing large gaps in the X list. No claim is made for the omitted compact Y interval, for an arbitrary prescribed radius list, or for cofinal dense X approximants.
+In contrast to the arbitrary-radii horizon theorem, this includes the center and **all** X–X axial wires, but permits choosing large gaps in the X list. No claim is made for the omitted compact Y interval, for an arbitrary prescribed radius list, or for cofinal approximation of the full cross. A separately chosen starter allows arbitrarily fine finite X meshes, proved in §4.
 
 ## 1. Two sufficient checks for attaching the zero contact
 
@@ -57,6 +57,19 @@ At each stage use the new zero point and a sufficiently late portion of the actu
 
 After choosing all finitely many radii, let $T$ dominate all their mixed tail cutoffs. The $Y$-ray belongs to the actual starting plane. At $O$ the actual ray to $X_{a_N}$ has a positive vertical initial segment in that plane; its true angle to positive Y is $\pi/2$. For any finite Y window containing the required radii and endpoint $Y_R$, CAT(0) first variation and convexity make $O$ nearest to $X_{a_N}$ on the entire $[O,Y_R]$. Use the R81b one-site copy over this real segment (retain every needed finite old price); the midpoint of the two outer X marks is $O$, and the canonical hull correspondence fixes the full Y segment and transports the old X fractions. Their true signed diameter has all exact X radial/axial rows. The reflection of this diameter exchanging its halves fixes $Y_R$ on the respective canonical hulls, so $d(Y_R,\cdot)$ is even and convex along the diameter, with minimum at $O$. Copy $Y_R$ over that actual X diameter and transport Y fractions along the copied segment. This restores both signs to all required Y-tail profiles without any need for the missing interior mixed rows. Finally take growing finite windows at one fixed admitted field, and take the fixed-field physical price limit and completion as in R144j. All asserted signed distances are retained.
 
+## 4. Arbitrarily fine X meshes, still only sufficiently far Y
+
+The radius-selection rule also permits fine X meshes; the growing Y cutoff is the remaining caveat. Let the axial deficit be $d_a=a-\gamma_a>0$, and define
+$$
+ \Delta(a,b)=a+b-2\operatorname{artanh}
+       \!\left(\frac{c_b-c_a}{b-a}\right).
+$$
+It is strictly positive for $0\le a<b$ and tends to zero as $b\downarrow a$: the argument of $\operatorname{artanh}$ is the mean of the strictly concave function $\tanh$ on $[a,b]$, hence is strictly less than $\tanh((a+b)/2)$. The exact axial recurrence gives $d_b=\Delta(a,b)-d_a$.
+
+Fix a desired X window $[0,R]$ and gap $h>0$. The minimum of $\Delta(a,a+h)$ over $a\in[0,R]$ is strictly positive by continuity and compactness. For $R>0$ choose a new starter $0<a_1<\min(h,R)$ so small that twice its strictly positive $d_{a_1}=\eta$ is below that minimum; the starter formula above gives $d_{a_1}\to0$. At each $a\le R$ select $b\in(a,a+h)$ with $\Delta(a,b)=2\eta$ by IVT. The new deficit is again $\eta$, hence the zero+tail bank construction remains admissible. Uniform continuity of $\Delta$ at the diagonal on the compact box $0\le a\le R,\ a\le b\le a+h$ bounds these positive gaps away from zero for this fixed $\eta$. Thus finitely many steps reach or cross $R$, all gaps $<h$. If the last radius overshoots $R$, retain it only as an auxiliary outer endpoint and restrict to the labeled mesh inside the window. This gives an arbitrarily fine X radius mesh on every fixed finite X window, with one compatible exact spectral price for its center, signed X axis, and Y beyond some mesh-dependent bilateral cutoff.
+
+The old patterns are reselected when refining the desired mesh. There is no uniform Y cutoff across shrinking $h$, no guarantee that any prescribed bounded Y values are among the verified mixed wires, and no conclusion that this alone is a cofinal approximation to the complete cross. In particular refinement of **only** the X labels and simultaneous movement of Y farther away do not meet the fixed-field finite approximation hypothesis for the whole cross.
+
 **Further partial consequence.** One can choose an unbounded increasing radius sequence recursively, leaving old controllers fixed, with a separate cutoff $T_j$ for each radius. The positive price system on the increasing union is compatible. A cofinal pair of sign-copy steps on finite old menus, with outer $a_N$ and $Y_{R_N}$ tending to infinity, produces one compatible price keeping both signed axes and the scheduled exact mixed wires for $X_{\pm a_j}$ and $|t|\ge T_j$ (all fixed placements have transport bounds). This does not assert a uniform cutoff for infinitely many X radii, any exact value of their missing mixed wires, or density of the selected radii. The proved arbitrary-$N$ target with a common cutoff is the finite theorem above.
 
-The exact axial recurrence, strict separated supports, sign copies and nested-price argument were independently checked. An omitted central interval is essential to the asserted scope.
+Both the separated choice and the fine-grid IVT recurrence, axial order, sign copies and nested-price argument were independently checked. No bound on the Y cutoff as the X mesh refines is asserted.
