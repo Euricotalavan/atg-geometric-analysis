@@ -1,0 +1,63 @@
+# R145: recursive planar banks, and exact gluing at disjoint consecutive seams
+
+## Full adjacent attachment, without a remote metric claim
+
+**Lemma 1.** Fix an admitted field and an admissible Euclidean tensor price $J$ for Chessa's planar theorem. Suppose the old compatible spectral host contains an actual whole Euclidean plane $P$ with full price $J$ in registered coordinates. For nonempty closed convex $K\subset P$ of positive diameter, it has an extension preserving **all** old prices and containing a second Euclidean plane $P'$ with the same full pure price $J$, shared with $P$ precisely on $K$, with
+$$
+ d(x,y')=\min_{p\in K}(|x-p|+|p-y|)\qquad(x\in P,\ y'\in P').
+ \tag{1}
+$$
+No distance from a remote old point outside $P$ is prescribed by this assertion alone. Both pure pages must be copies of the *same* $J$; this is not amalgamation of independently given plane prices.
+
+**Proof.** For a finite old menu enlarge it to contain every required physical point in $P$ and the folds of every proposed new pure-page label. Choose finite controller samples $S_n\subset K$ growing from two points to a dense subset, $K_n=\operatorname{conv}S_n$. Use [Chessa v4 Theorem 23](https://hexagonmath.org/pdf/2612.02196v4#page=18) only on mixed wire products whose folded slots all lie in the actual $P$ with its admissible $J$. The theorem gives the required joint product identities with repetitions for a finite list of all the desired adjacent wires. Apply the [R81 multi-label finite relative selector](https://github.com/Euricotalavan/atg-geometric-analysis/blob/main/research/R81-nine-mark-spectral-cross.md#relative-selection-with-a-common-index-and-finite-pages) on the true old host, keeping all of its finite prices and all copied pure prices, and fixing the mixed detour values through $K_n$ simultaneously. The finite second page folds injectively into the actual old price placement; collisions outside designated shared $S_n$ keep their separate abstract slots. This is **not** applying the planar Corollary 28 to the old nonplanar host.
+
+Take growing finite old menus and new dense samples (directed finite old supports for a nonseparable old host). Sites designated shared in $K$ are included among $S_n$, not duplicated. The distances of each finite adjacent pair decrease to the detour through $K$, using density and continuity in a contact. An old point is bounded from a fixed shared basepoint by its old true distance and a new point by its pure Euclidean distance. The common physical price limits are the [fixed-field Euclidean geometry §2.3 limit](https://mathcommunity.github.io/oai-math-revised/papers/Euclidean-geometry-in-the-asymptotic-spectrum-of-tensors-November-24-2026/paper.pdf#page=10): bounded placement transport and each finite diagonal normalizer give simultaneous full spectral values, not just distances. Every finite old restriction stays identical, and the copied pure restriction is exactly $J$; dense completion supplies the whole plane. Matching coordinate points of $K$ agree by completion from shared samples; matching points outside $K$ have distance $2d(y,K)>0$; different coordinates have positive folded chord distance. This proves (1). Possible accidental identifications of the new plane with remote old points are not ruled out by Lemma 1 alone.
+
+**Lemma 2 (real last arm).** Fix an old $u$ and new $y'$ after Lemma 1. Suppose a minimizer $p\in K$ of $v\mapsto d_{\rm old}(u,v)+|v-y|$ has a real relay $r\in P$, strictly before $p$ along the actual old geodesic $[u,p]$, with $|r-p|>0$. Then
+$$
+ d(u,y')=d_{\rm old}(u,p)+|p-y|. \tag{2}
+$$
+Indeed for every $v\in K$,
+$$
+ d_{\rm old}(u,r)+|r-v|+|v-y|
+ \ \ge d_{\rm old}(u,v)+|v-y|
+ \ \ge d_{\rm old}(u,p)+|p-y|.
+$$
+Both equalities hold at $v=p$ by the genuine old geodesic. Thus (1) selects an adjacent-bank $r\to y'$ geodesic via $p$, overlapping the old geodesic along a true positive segment $[r,p]$; their ordered union is a local geodesic and hence a geodesic in the complete CAT(0) enlargement. The case $u=r\in P$ is already (1); the case $y'=p$ is already the old price. Minimizers exist even for unbounded $K$ by coercivity, for example $d_{\rm old}(u,v)\ge |v-v_0|-d_{\rm old}(u,v_0)$ with $v_0\in P$. A virtual source at a chart coordinate or an incoming path meeting the bank only at $p$ does not supply $r$.
+
+## Exact separated-chain spectral metric
+
+**Theorem.** Let $P_0,\ldots,P_k$ be full Euclidean planes registered as genuine copies of the same admissible $J$ over one fixed field. For each $j=1,\ldots,k$, glue $P_{j-1}$ and $P_j$ along a closed convex positive-diameter $K_j$ by the registered coordinates. Assume consecutive seams $K_j,K_{j+1}$ are disjoint in every intermediate $P_j$. Then the chain's complete intrinsic length metric has a compatible spectral price, with these pure $J$ restrictions. The construction retains every full old price from each completed earlier chain when appending the next piece. It needs no positive lower bound on the distance between seam sets, only disjointness of actual points.
+
+**Proof.** Attach the first plane by Lemma 1. Suppose the chain has been realized through $P_{j-1}$, and attach $P_j$ by Lemma 1 with $K_j$. For remote old $u\notin P_{j-1}$, an external minimizing gate $p\in K_j$ exists. In the old intrinsic chain, the $u\to p$ geodesic ends along a straight segment $[q,p]$ of $P_{j-1}$ with $q\in K_{j-1}$: use the old attained detour minimum through $K_{j-1}$. Since $q\ne p$, any interior point of $[q,p]$ is the required relay. Lemma 2 therefore gives the exact external detour (2). Adjacent and wholly old pairs are already certified. These formulas are the intrinsic metric: a cross-component path must hit the common seam; excursions returning to the same piece between seam points cannot improve the metric, because both sides restrict to the same Euclidean chord there. Conversely the minimizing detour is a genuine path of that length. Hence no new point outside $K_j$ is accidentally identified with a remote old point, since its distance to any old point is at least $d(y,K_j)>0$. This closes induction. The finite union is complete because any Cauchy sequence has a subsequence in one complete Euclidean plane.
+
+A singleton seam can independently use [Grenfell's point gluing theorem](https://hexagonmath.org/pdf/2612.03435v1#page=21), not a degenerate use of Chessa. In a finite tree of planes the same argument adds a leaf at a time if all distinct seams incident to any one bank are disjoint there: the preceding seam for $u\to p$ is the last edge on the unique old tree path. For intersecting seams, the row-specific Lemma 2 remains valid but its relay is no longer automatic. Adjacent pair tables alone do not force every remote distance in that case: with identical seams the first and third abstract banks could be represented by the same priced plane while both adjacent tables hold. This does not refute existence of a larger geometry, but shows why an additional proof is needed. This is not a theorem for arbitrary convex gluings, cycles of charts, independently specified pure page prices, or prescribed arbitrary cross-tensor values.
+
+## Finite tagged construction for a third or later source
+
+For each new target wire specify an **ordered physical** path $Q_0,\ldots,Q_{m+1}$ with $Q_0$ the original anchor, $Q_j\in K_j$ the actual gates, and $Q_{m+1}$ the new terminal. Positivity of intermediate arms makes sense in the actual retained and copied charts. At stage $j$ use a planar comparison showing $Q_j$ minimizes the two-norm detour between $Q_{j-1}$ and $Q_{j+1}$. This can be a supporting-line reflection with true incidence and signed ordering, an inward gradient support against all controller vertices, or a direct Euclidean chord meeting the controller. Virtual images serve only for optical calculations; they are not price labels.
+
+Before that stage include (as old physical folded labels) the new terminal, every outgoing relay $Q_{j+1}$ that participates in this stage's geometry, and enough purely copied physical labels for the next actual bank. An enclosing polygon and [Zhou v3 canonical priced convex hull](https://arxiv.org/pdf/2611.38525v3#page=55) supply a genuine convex planar chart, but only inside the resulting actual hull. Added controller vertices must satisfy all the old/deliberately retained support inequalities; an enlarged controller can otherwise shorten a calibrated wire. At stages with several outgoing relays **use the multi-label relative selector**, even if only one new terminal is designated. Pure pads used to ensure a chart do not enter the mixed product, while their full copied pure prices still matter. A strict one-moving-label theorem suffices only if every other needed new placement is in a predetermined genuine inherited hull and each required old feed has already been priced; it does not automatically price new feeds to points obtained later by pure interpolation.
+
+In stage $j$ select the entire needed family $Q_{j-1}\to Q_{j+1}$ simultaneously, preserving all earlier full prices. Include the prefix feeds for later target rows along with the current terminal's feeds. The selected exact geodesics across neighboring gates agree on their shared nonzero arm by uniqueness (and on their order by the realized arm lengths), so the entire concatenation is a local geodesic and hence the actual global one. A zero-length arm does not justify this step without a different actual guard. This finite tagged proof works also with overlapping controllers, if the row-specific guards are actually proved.
+
+**Axis.** For ascending radii $a_j$, certify $d(O,X_j)=a_j$ and $d(X_{j-1},X_j)=a_j-a_{j-1}$ while retaining the old last radius and axial row. Exact triangle equality places $X_{j-1}$ on the true new axial segment, so all older axial marks remain in order. Equivalently certify that the genuinely priced zero-target path contains the former terminal at the correct arclength. A folded-coordinate coincidence never replaces this requirement. Exact sign restoration uses the segment-copy projection hypotheses; approximate sign restoration uses the positive-quadrant quantitative reduction of R144.
+
+## Cofinal quantitative version
+
+Let a genuinely priced path be marked $Z_0,\ldots,Z_{m+1}$, its consecutive pure arms $\ell_i=d(Z_{i-1},Z_i)>0$, $S_j=\sum_{i\le j}\ell_i$, and $E_j=S_j-d(Z_0,Z_j)$. If actual selected local triple defects are
+$$
+ \nu_j=\ell_j+\ell_{j+1}-d(Z_{j-1},Z_{j+1})\ge0,
+$$
+the [R144h quantitative relay estimate](https://github.com/Euricotalavan/atg-geometric-analysis/blob/main/research/R144h-relative-bank-insertion-with-quantitative-relays.md) gives, provided the true prefix $S_j-E_j>0$,
+$$
+ E_1=0,\qquad
+ E_{j+1}\le E_j+
+     2(1+S_{j-1}/\ell_j)
+       \left(\nu_j+\sqrt{S_j E_j/2}\right). \tag{3}
+$$
+Indeed the old split defect is at most $E_j$, its actual split precursor length is at most $S_{j-1}$, and in converting from the broken old route sum to the scheduled old arm sum the old split defect and its difference from the scheduled sum together equal $E_j$. A support slack bound $\nu_j$ on the *one* actual relative controller implies that bound on the local triple, by convexity at the chosen contact. The adjacent selection must still be genuinely joint. Fixed $m$, bounded window lengths, and all $\ell_j$ bounded below give vanishing full-route deficits as local deficits vanish. With collapsing arms or growing $m$, check (3) explicitly; convergence of each local error alone cannot certify a uniform external budget. Include any discrepancy of the arm sums from the intended distance in that budget.
+
+Jointly priced positive-quadrant witnesses of arbitrary precision on every finite mesh over one fixed field would, by the R144 sign reduction and R143b price compactness, yield the full signed cross. Exact grids or continua with a fixed bounded number of X magnitudes do not supply this. If later witness geometry must be reselected, it needs to maintain the old *target distances* simultaneously on that witness; it need not extend a previously frozen full character for the cofinal criterion. Conversely a prescribed old full character can be retained only by keeping it on the growing old menus or separately proving pointwise price convergence. The separated-chain theorem and tagged criterion provide the typed construction, not the optical existence of the demanded contacts nor a new third continuum.
+
+The adjacency selection, positive-last-arm argument and the fixed-length quantitative recurrence were independently cross-checked. The theorem is conditional on the admitted planar price J and is not a general convex gluing theorem.
