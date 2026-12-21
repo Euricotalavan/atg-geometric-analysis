@@ -47,6 +47,8 @@ A research series on what actually transfers from arithmetic tensor geometry to 
 - [R76: a positive-length seam for the mixed-outer seven marks](research/R76-seven-mark-positive-length-seam.md). Two genuinely priced pieces agree on the entire length-3 segment and glue metrically to all 21 exact wires. Point-gluing book or Hilbert blocks is insufficient; spectral price gluing on the segment remains unproved.
 - [R77: a genuine normal-copy extension of the R75 point](research/R77-relative-normal-probe.md). Retains full old prices and realizes 19 of 21 target wires; two endpoint-clamping inequalities fail in the long-square construction.
 
+- [R78: exact CAT(0) range of the two endpoint distances](research/R78-endpoint-clamp-rectangle.md). Both remaining distances vary independently with the old metric and kite fixed; one cross-wire equality never certifies both in this class. The two-probe condition is quantitative, not a spectral gluing result.
+
 ## Earlier geometric and combinatorial notes
 
 - R01: [Discretization and topological certificates](papers/R01-pachner-barriers.md).
