@@ -1,8 +1,33 @@
 # Arithmetic Tensor Geometry and Geometric Analysis
 
-A research series on what actually transfers from arithmetic tensor geometry to geometric analysis. The first benchmark is classical three-dimensional Poincaré, already proved by Perelman. This project does not claim another proof. Read the [first-round research report](RESEARCH-SUMMARY.md).
+Which metric spaces admit one compatible system of tensor spectral prices? This repository studies that question for Euclidean books and hyperbolic configurations. A separate topology strand studies explicit Heegaard-slide certificates. Classical three-dimensional Poincaré is already proved by Perelman; nothing here claims a new proof.
 
-**Manuscript:** [Finding a primitive meridian by slides relative to a fixed disk system, working draft 0.1](manuscripts/fixed-meridian-systems/v0.1/README.md).
+## Start here
+
+| Result | Status and scope |
+|---|---|
+| [Six hyperbolic points in general position in a three-page book](research/R143-general-position-and-triangle-calibration-classification.md) | Analytic, independently checked metric theorem: six is sharp even when no three are collinear. [R134b](research/R134b-sharp-three-page-book-bound.md) gives the upper bound of twice the page count. |
+| [Triangle side-and-angle calibration](research/R143-general-position-and-triangle-calibration-classification.md#2-a-triangle-can-match-sides-and-angles-if-and-only-if-it-has-a-unique-longest-side) | Analytic: the exact criterion is a unique longest side; every legal scale escapes at a nondegenerate longest-side tie. This classifies only the three-center calibration problem. |
+| [Cyclic six-point families](research/R141b-all-shape-cyclic-six-corollary.md) | Analytic construction for every strict center side shape with a unique longest side, after choosing scale and sufficiently small splits. |
+| [Simultaneous pricing for finite-page books](research/R135-any-finite-page-priced-book.md) | Research proof for the stated field and pricing hypotheses. The dependency audit is separate from the metric results; see [R132](research/R132-compatible-three-page-price-tangent.md) for the homogeneous three-page price. |
+| [A 21-mark hyperbolic cross](research/R114-hinged-earlier-k2-4p21.md) | A simultaneous finite construction in the stated spectral setting, not a theorem for arbitrary grids. |
+| [Fixed-field finite approximation and completion](research/R143b-finite-approximation-to-spectral-completion.md) | Direct consequence of the primary source's spectral-limit construction. Still missing: jointly priced approximants for all required hyperbolic-cross grids. |
+
+## Manuscripts
+
+- [Six hyperbolic points in a priced Euclidean book, v0.1](manuscripts/six-hyperbolic-points-in-a-priced-euclidean-book-v0.1.md). Working draft; the later general-position and calibration results are in R143 above.
+- [Finding a primitive meridian by slides relative to a fixed disk system, v0.1](manuscripts/fixed-meridian-systems/v0.1/README.md). Working draft; fixed-system scope, not an alternative Poincaré proof.
+
+## Open problems and how to read the evidence
+
+- **Four-page capacity.** The metric bound is (6\le N(4)\le8). A noncollinear seven-point embedding must have the open-page profile (2+2+2+1). [R137b](research/R137b-exact-common-spine-recognition.md) gives a recognition criterion for that profile. [R142b](research/R142b-forward-thin-sliver-obstruction.md), [R142c](research/R142c-isosceles-bisector-obstruction.md) and [R142d](research/R142d-bounded-thin-singleton-normal-form.md) are scoped exclusions and reductions, not a global no-go.
+- **Continuous hyperbolic geometry.** The complete cross and the full hyperbolic plane remain open here. The [fixed finite-atlas obstruction](research/fixed-finite-atlas-continuum-scope.md) does not rule out growing atlases, approximations, or arbitrary spectral spaces.
+- **Evidence.** Analytic metric proofs, compatible spectral-price proofs, outward interval certificates and finite Lean checks are distinct. The [Pachner Lean audit](https://github.com/Euricotalavan/atg-geometric-analysis/actions/runs/50572978961) and [a determinant sublemma audit](https://github.com/Euricotalavan/atg-geometric-analysis/actions/runs/50806628989/job/156793940643) verify finite or local statements only, not the foregoing geometric construction theorems.
+
+Browse the [research notes](research/), [replay scripts](experiments/), or [first-round report](RESEARCH-SUMMARY.md).
+
+<details>
+<summary>Earlier results and detailed round index</summary>
 
 ## Current topology results
 
@@ -102,3 +127,5 @@ A research series on what actually transfers from arithmetic tensor geometry to 
 - `lean/PachnerToy.lean`: Four finite theorems verified with Lean 4.19.0 ([build and axiom audit](https://github.com/Euricotalavan/atg-geometric-analysis/actions/runs/50572978961)); see R01 for exact scope. This is not a formalization of Poincaré.
 
 Separate sourced results, deductions, executable tests, and conjectures. No candidate is marked formalized unless Lean actually accepts it and its assumptions are audited. Code for finite instances is not a substitute for a global theorem.
+
+</details>
