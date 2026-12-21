@@ -58,3 +58,11 @@ The [integer interval check](../experiments/check-r74-capped-book.mjs) certifies
 \(0.005673 < P(v_J)-U < 0.005683\); in particular the 32-exact-wire model is not an exact nine-mark solution. This also excludes having one outer mark on each axis **within this capped-book family** at these radii, even if the cap radii for the two axes are chosen independently: each of their outer-to-inner mixed distances separately forces its cap to equal \(v_J\).
 
 If instead the goal is to minimize maximum error inside the common-cap family at these two radii, both \(M(v)\) and \(P(v)\) are strictly decreasing. Let \(v_U\) solve \(P(v_U)=U\). It lies in \((v_J,T)\): the gap above is positive, whereas \(P(T)=2L<U\) by [R73](R73-centered-cone-minimax.md). The unique solution of \(M(v)+P(v)=J+U\) in \((v_J,v_U)\) balances the two opposite-signed residuals and minimizes the maximum error. It retains the 20 axial and four inner–inner distances exactly. Numerically \(v\approx1.3493872\), with maximum error about \(0.00145065\); the implicit balancing equation, not the decimal, specifies the optimum. This is a different restricted optimum from the centered-cone bound, not a minimax theorem for arbitrary spectra. No Lean verification is claimed.
+
+## Allowing inner cross-radii to move slightly gives error below 0.001
+
+Keep the axial distances exact, but replace the four inner mixed lengths \(L\) by \(x=L+e\) by changing the core's coefficient to \(x^2/2-1\). For \(a=1,T=2\), use the equal cap \(v=(4-U-e)/(2-x)\). The signed equal-radius errors are then \(+e\) at both radii. Impose the remaining equation
+\[
+ 2-v+\sqrt{(v-1)^2+vx^2}=J-e .
+\]
+The [integer bracket check](../experiments/check-r74-submillimeter-cap.mjs) gives opposite signs for the two sides' difference at \(e=0.0009627\) and \(0.0009629\), with \(1<v<2\) and \(0<x^2/2-1<1\) across that interval. Continuity gives a point with maximum error below \(0.001\), in the same genuinely priced geometry. This is an attained upper bound with the 20 axial distances exact, not a claimed optimum with both parameters free.
