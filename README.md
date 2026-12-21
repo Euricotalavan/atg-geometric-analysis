@@ -34,6 +34,8 @@ A research series on what actually transfers from arithmetic tensor geometry to 
 - [R63: singular tip contractions exclude the cyclic book source at every size](research/R63-cyclic-book-singular-tip-obstruction.md). A determinant argument handles the missing size n = 2 over all fields, without assuming anything about a book spectrum.
 - [R64: exact routing with fixed portals](research/R64-exact-portal-routing-obstruction.md). Three portals suffice and are necessary for the protected-core five-site model; two fixed hinge ports have a sharp positive row error.
 - [R65: compatible Euclidean charts with no global extension](research/R65-euclidean-chart-nonamalgamation.md). All five four-site charts can agree on full overlap prices and still fail to extend; three of them suffice, although any pair of those three extends when the omitted wire is free.
+- [R66: a page-resource envelope with exact wires but the wrong tripod price](research/R66-page-resource-envelope.md). A restricted fibre-label repair preserves all wires and changes the central three-tip price from 3 to 8/3 without establishing spectrality.
+- [R67: four sites and two star costs characterize the exact book](research/R67-four-sites-two-star-criterion.md). The two tests are equivalent to the five-site existence problem for a genuine four-label spectrum; neither of the known Euclidean or tree controls passes both.
 
 ## Earlier geometric and combinatorial notes
 
