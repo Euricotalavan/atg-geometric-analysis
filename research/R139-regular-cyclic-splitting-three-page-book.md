@@ -73,3 +73,23 @@ At this parameter take the actual book centers $(x_i,h_i)$ with the prescribed o
 
 No four of the constructed hyperbolic marks are collinear for sufficiently small parameters: a selection spanning all three clusters has noncollinear limiting centers; one that consists of two complete pairs contains a pair whose limiting direction is transverse to the connecting geodesic (the other endpoint of that cycle edge is the tangent one). In particular this branch is genuinely different from R134's exact four collinear tower marks. No bound is claimed here for the size of the existence neighborhood and no singleton is appended.
 
+
+
+## Strict incidence at finite split size
+
+The word *cyclic* also has a finite geometric meaning here. For every outgoing edge $i\to j$, in the actual unfolding the line of the $i$ pair intersects the **open** segment of the $j$ pair. The reverse intersection does not occur.
+
+To see this, fix an edge, write $k=\sigma_i\sigma_j$, $\rho=D/\sinh D$, and use the analytic $\Psi_{ij}$ from above. At $\boldsymbol\beta=0$, the outgoing companion lies on the center edge, and direct subtraction gives
+$$
+ \Psi_{ij}=
+ \frac{2(D-r_i)}{r_i}\bigl[M(D-r_i,r_j,\cos\alpha_j)-M(D,r_j,\cos\alpha_j)\bigr].
+$$
+Expanding the hyperbolic cosine law at $r=0$ gives $M(D,r,u)=u-\tfrac12(1-u^2)(\coth D-1/D)r+O(r^2)$. Thus at the expansion point the only nonzero radius derivative is $\partial_{r_j}\Psi_{ij}=\sin^2\alpha_j(1-\rho^2)/D$. With the diagonal tilt derivative from the proof, and $r_i=r_j=\epsilon$, it follows that $D b_i/\epsilon$ tends to $-\tfrac12\sin\alpha_j(k-\rho)$; all limits are at $t_0$. In this statement $b_i$ has the same first-order term as $\beta_i$, since $K=1+O(\epsilon)$.
+
+In the unfolded edge chart used above, solve for the fraction of the way from the $j$ center to its companion at which the line of the $i$ pair is met. The fraction is
+$$
+ \frac{\sigma_i D\tan b_i}
+ {\epsilon(\sigma_i\tan b_i\cos\delta_j-\sigma_j\sin\delta_j)}
+ \ \longrightarrow\ \frac{1-k\rho}{2}\in(0,1).
+$$
+This gives a strict intersection for sufficiently small $\epsilon$. The reverse line misses the other segment: at $\epsilon=0$ its limiting distance to the $i$ center is $D\sin\alpha_j>0$. This extra incidence property does not append a seventh mark.
