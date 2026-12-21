@@ -41,4 +41,8 @@ So \(p\) traces a graph of strictly positive second derivative \(-m'/x'\). These
 
 For a finite list of marks let \(K\) be the convex hull of their contacts \(p(t)\). The tangent to the graph at each \(p(t)\) supports \(K\); the gradient displayed above points into the supporting half-plane. By convexity of the sum of norms it is minimized on \(K\) at \(p(t)\), with value \(H(t)\). Cross-page distance is the infimum of this sum over \(K\). Any path must meet the seam, and additional crossings cannot improve the infimum since projecting both planes to the same Euclidean plane preserves the lengths of their pieces. The within-page distances likewise remain Euclidean. In particular, the construction is an exact comparison metric and does not assert any further distances involving several off-axis sources.
 
+## The whole radial profile in one metric example
+
+The same argument uses the closed convex hull of all contacts \(p(t)\), \(t\ge0\), instead of a finite hull. Each supporting half-plane is closed and therefore still contains the hull. The source \(F\) is outside the hull since \(x(0)=0\) and \(x'>0\). The point \(Y_t\) is outside it as well: its tangent at abscissa \(t\) lies strictly above the horizontal ray, since \(y-m(t-x)=R(s-a m)>0\). Thus one fixed two-page comparison metric gives every value of this one-source radial profile, even on the full ray. The seam here is not assumed semialgebraic, and this statement gives neither a full two-dimensional hyperbolic metric nor a spectral realization.
+
 Compare the [three-point exact fit and four-point obstruction for one fixed portal](fixed-portal-three-radius-fit.md). Here the individual contacts vary on one convex seam; this is why that obstruction does not apply.
