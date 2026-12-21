@@ -57,6 +57,9 @@ A research series on what actually transfers from arithmetic tensor geometry to 
 
 - [R81b: shorter planar proof over every finite field](research/R81b-planar-quadrant-proof.md). Price the positive quadrant in two Euclidean pages, then copy just one endpoint per axis. The resulting common physical normalization is \(2H(2,2)\).
 
+- [R82–R82b: variable radii and a movable seam](research/R82b-near-diagonal-free-cap.md). The exact nine-mark construction works for every inner radius when the outer radius is sufficiently close. [Fixed and moving cap checks](research/R82-variable-radii-and-mixed-wire.md).
+- [R83: all outer radii in two inner-radius ranges](research/R83-all-outer-radii.md). The proof covers inner radii 0.9–1.1 and 3 or above, with separate realizations for the radius pairs. [Exact interval replay](experiments/check-r83-concavity.mjs).
+
 ## Earlier geometric and combinatorial notes
 
 - R01: [Discretization and topological certificates](papers/R01-pachner-barriers.md).
