@@ -23,6 +23,15 @@ Which metric spaces admit one compatible system of tensor spectral prices? This 
 | [Three fixed perpendicular pairs and a complete hyperbolic line](research/R145h-three-X-radii-complete-signed-Y-line.md) | One compatible price for the entire signed Y line and X radii 1, 2 and 3 in the stated fixed finite-field setting. Earlier [two-radius result](research/R144j-two-X-radii-complete-signed-Y-line.md) also has qualitative stability near (1,2). The full cross is still open. |
 | [Fixed-field finite approximation and completion](research/R143b-finite-approximation-to-spectral-completion.md) | Direct consequence of the primary source's spectral-limit construction. Still missing: jointly priced approximants for all required hyperbolic-cross grids. [R144e](research/R144e-quantitative-positive-quadrant-to-full-cross.md) reduces this to positive-quadrant approximants with explicit error transfer. |
 
+### Recent structural results
+
+- [R157d](research/R157d-five-collinear-no-26-wires-in-any-book.md): eight noncollinear hyperbolic points with five collinear marks cannot match 26 of 28 distances in any literal Euclidean book.
+- [R158b](research/R158b-sharp-five-six-station-omission-thresholds.md) and [R158c](research/R158c-fed-axial-mantel-type-upper.md): when all distances to one off-line site match, the sharp five- and six-station axial edge counts are 7 and 9; a general upper bound is `floor(n²/4)` for `n≥6`.
+- [R158d](research/R158d-five-ideal-feeds-six-finite.md): one exact six-point hyperbolic configuration with a finite spine mark and five points in four open pages. [R158f](research/R158f-four-exterior-spine-column-gate.md) separately excludes a full-feed spine mark for four exterior sites at a common longitude.
+- [R158g](research/R158g-four-station-spine-occupancy-cut.md): if four of eight hyperbolic sites are collinear and at least 26 wires match, at most three sites lie on the physical book spine. The cap is lower for certain omission patterns.
+
+These are metric statements. They do not by themselves prove simultaneous tensor pricing or determine the unrestricted eight-point capacity.
+
 ## Manuscripts
 
 - [Hyperbolic configurations in Euclidean books](manuscripts/hyperbolic-books/) · [PDF](manuscripts/hyperbolic-books/hyperbolic-books.pdf) · [LaTeX](manuscripts/hyperbolic-books/hyperbolic-books.tex). Sharp six-point bound, uniqueness of the calibration scale and a local classification of labelled splittings in three pages.
