@@ -1,0 +1,9 @@
+# R110 — A radius \(4.06\) witness
+
+The same 21-mark problem as [R108](R108-twenty-one-hyperbolic-marks.md) has an exact joint spectral realization with \(X\)-radii \(1,\ldots,5\) and \(Y\)-radii \(1,2,3,4,4.06\). Over the same admitted finite prime fields, the common point realizes all 210 distances. The construction reselects the final upstream banks as well as the reflector; it does not extend all prices of the frozen [4.03 witness](R109-short-cap-point-tail.md).
+
+Use that witness's cap-plus-tail mechanism, now with exact cap length \(.05140212494744546\) and positive tail \(.00859787505255454\). Retune the old \(Y_4\) departure clockwise by \(.003994115850973901\) radians from its base, choose the physical heading \(.0256\) radians, and choose the reflected vector of magnitude \(.9995724281357917\) at clockwise heading \(.003447920716037877\) radians. All five old bank directions are recomputed by the affine direction rule in R108; a search using two anchor directions suggested the parameters, but the certificate does not assume that two banks remain fixed.
+
+The [standalone Q54 replay](../experiments/check-r110-tail-scaled-4p06.mjs) verifies the nondegenerate branches and actual common-reflector intersections. It gives exterior margin above \(.0005304438\), minimum physical arm above \(.02786257\), prior feeder support above \(1.96093\cdot10^{-9}\), and final axial support above \(2.75808\cdot10^{-7}\). The adjusted mixed increments \(h(i,4.06)-h(i,4)-\tau\) remain positive. By the exact reflection and ellipse identities each core mixed distance has the prescribed value minus the tail. The same ordered common price selection, [Grenfell single-point gluing](https://hexagonmath.org/pdf/2612.03435v1#page=21), and two unequal signed copies then give the claimed distances.
+
+This is one exact \(4.06\) instance, not a range of larger radii or the symmetric fifth radius \(5\).
