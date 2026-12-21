@@ -58,7 +58,38 @@ Also \(r_{i,m}\le r_i+m\). For the larger-height mark only, use
 \(H^2 e^{-L}G/[3(1+\sqrt{L^2+H^2})^2]\).
 Discard the nonnegative saving from the smaller-height mark. Summing the distances through the actual hyperbolic point \(Z\) and using \(r_P+r_Q=d(P,Q)\) yields (1). The proof still works when the smaller inner height tends to zero through arbitrary positive values; it does not label a zero-height point as inhabiting an open page.
 
-## 3. Height-order cut and a countercontrol to a ratio-only conclusion
+## 3. Localized and linear cuts with no longitude-span ceiling
+
+For the higher mark write \(d=|x_H-t|=h_{\min}|x_P-x_Q|/(H+h_{\min})\), and take
+\(0<r\le\min(t,L-t)\). Globally \(S_i-Y_i\ge0\) by the same differential comparison. On the shorter interval \([t-r,t+r]\), the higher mark's \(R_i\) lies between \(R_{\min}=\sqrt{(d-r)_+^2+k_i^2}\) and \(\sqrt{(d+r)^2+k_i^2}\); the difference \(S_i-Y_i\) has nonnegative boundary values there. Repeating the maximum-principle comparison now at this interval's midpoint gives the stronger local gate
+\[
+ \boxed{\quad
+ m\ \ge\ \frac{H^2 e^{-\min(d,r)}}{6(1+\sqrt{(d+r)^2+H^2})^2}
+                   (1-\operatorname{sech}r).\quad} \tag{2}
+\]
+Here the same tangent conversion uses \(\cosh R_{\min}/\sinh R_i(t)\ge e^{R_{\min}-R_i(t)}\ge e^{-\min(d,r)}\), and the same increasing height fraction permits replacement of \(k_i\) by \(H\). Thus if \(t\) is at least 1 from both anchors, \(d\le1\), and \(H\ge1\), then \(m>1/594\): the height fraction exceeds \(1/11\), \(e^{-d}>1/3\), and \(1-\operatorname{sech}1>1/3\). There is no upper longitude span, and \(|x_P-x_Q|\) can diverge as \(h_{\min}/H\to0\) while \(d\le1\). More generally, if \(d\le C H\), \(H\ge1\), and the crossing has depth at least 1, (2) with \(r=1\) gives the ratio-free bound \[m\ge\frac{e^{-1}(1-\operatorname{sech}1)}{6(1+\sqrt{(C+1)^2+1})^2}.\] For fixed \(r\), the lateral-distance dependence in (2) is only polynomial.
+
+There is a stronger linear gate when this free local interval is long. Write \(k=H+m\),
+\(R_{\max}=\sqrt{(d+r)^2+k^2}\), \(R_t=\sqrt{d^2+k^2}\). On the symmetric subinterval the differential equation \(Y''=Y\) gives
+\[
+ Y(t)=\frac{Y(t-r)+Y(t+r)}{2\cosh r}
+      \le\frac{\cosh R_{\max}}{\cosh r}.
+\]
+By \(\operatorname{arcosh} y\le\log(2y)\) for \(y\ge1\), the higher mark's actual leg is at most
+\(R_{\max}-\log\cosh r+\log(1+e^{-2R_{\max}})\).
+Using \(R_{\max}-R_t\le (2dr+r^2)/(2H)\), \(R_t\le r_H+m\), and the unchanged upper bound \(r_{\min}+m\) for the other leg, gives
+\[
+ \boxed{\quad
+ 2m\ \ge\ \log\cosh r - \frac{2dr+r^2}{2H}
+                    - \log(1+e^{-2H}).\quad} \tag{3}
+\]
+In particular \(m\ge (r/2)(1-(d+r/2)/H)-\log2\). If \(d\le H/4\) and the crossing is at least \(H/2\) from each anchor, taking \(r=H/2\) forces \(m\ge H/8-\log2\). If \(d+r/2\le H/2\) then \(m\ge r/4-\log2\). These are linear-in-height or linear-in-local-depth exact obstructions, not an approximation by large finite radii. Writing \(a=\min(t,L-t)\) and choosing \(r=\min(a,H-d)\) when \(d<H\) also gives
+\[
+ m+\log2\ \ge\ \frac{\min(a,H-d)(H-d)}{4H}.
+\]
+Hence along \(H\to\infty\), \(m=o(H)\), one cannot simultaneously have \(a/H\) bounded below by a positive number and \(d/H\le1-\epsilon\) for some fixed \(\epsilon>0\). In particular if \(L=O(H)\) and \(h_{\min}=o(H)\) then \(d/H\to0\), so the crossing must have depth \(a=o(H)\). This concerns the typed low-bracket geometry, not every noncompact four-double configuration.
+
+## 4. Height-order cut and a countercontrol to a ratio-only conclusion
 
 If \(1\le L\le2\) and both inner longitudes are in the middle half of the anchor interval, then \(G\ge 2\sinh(L/8)\sinh(3L/8)/\cosh(L/2)>3/64\). If \(H\ge1\), then
 \[
@@ -72,4 +103,4 @@ The longitude aperture is substantive. Fix \(a=5/4\) and take arbitrary \(M>1\).
  (M+2a+2\sqrt{1+2aM+a^2},\ M,\ a,\ a).
 \]
 These are exact four-mark hyperbolic book tables with two heights \(\log3>1\) and two heights tending to zero as \(M\to\infty\). Indeed their cosh matrix congruently normalizes, by dividing entry \(ij\) by \(\sinh h_i\sinh h_j\), to \(aa^\top+\boldsymbol1\boldsymbol1^\top-2I\), where the vector \(a\) has the four listed inverse values. The displayed first value gives \(2\sum a_i^2-(\sum a_i)^2=4\). The two nonzero eigenvalues of \(aa^\top+\boldsymbol1\boldsymbol1^\top\) are those of the \(2\times2\) Gram matrix of \(a,\boldsymbol1\), one of which equals 2 by that identity; the other exceeds 2 by the trace. Thus the cosh table has one positive and two negative eigenvalues and one zero. It factors as unit timelike hyperboloid vectors, with all pair cosh entries \(>1\), so the vectors are on one sheet and give exactly the desired distances. There is no separated low-anchor pair in this countercontrol. Consequently a height ratio alone cannot imply the bracketing no-go.
-The analytic estimates and the common-longitude control were independently checked. No compatible spectral price is assumed in this metric statement.
+The localized comparison, linear bound, and common-longitude control were independently checked. This is a purely metric result with no compatible-price assumption.
