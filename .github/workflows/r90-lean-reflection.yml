@@ -1,0 +1,36 @@
+name: R90 reflection Lean audit
+on:
+  push:
+    paths:
+      - 'lean-analysis/**'
+      - '.github/workflows/r90-lean-reflection.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          persist-credentials: false
+      - uses: leanprover/lean-action@841eaf6e2f0625d0822542fb7d8c2ebde453927c
+        with:
+          lake-package-directory: lean-analysis
+          auto-config: 'false'
+          build: 'false'
+          test: 'false'
+          lint: 'false'
+          use-mathlib-cache: 'false'
+          use-github-cache: 'false'
+      - name: Compile and audit the three reflected-detour lemmas
+        shell: bash
+        working-directory: lean-analysis
+        run: |
+          set -euo pipefail
+          lake update
+          lake exe cache get
+          lake env lean R90Reflection.lean 2>&1 | tee r90-lean-audit.log
+          test "$(grep -E -c "^'R90Reflection\\.(reflection_lower|reflection_edge|reflected_detour_minimum)' (does not depend on any axioms|depends on axioms:)" r90-lean-audit.log)" -eq 3
+          if grep -E 'sorryAx|uses .*sorry|Lean.ofReduceBool' r90-lean-audit.log; then exit 1; fi
