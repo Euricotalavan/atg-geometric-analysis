@@ -1,0 +1,1333 @@
+% Single-file manuscript. Compile twice with pdfLaTeX.
+\documentclass[11pt,a4paper,reqno]{amsart}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,amssymb,amsthm}
+\usepackage[width=154mm,height=236mm,headheight=14pt,headsep=6mm]{geometry}
+\usepackage{microtype,tikz}
+\definecolor{ink}{HTML}{183754}
+\definecolor{accent}{HTML}{006A67}
+\usepackage[colorlinks=true,linkcolor=ink,citecolor=accent,urlcolor=ink,
+   pdfauthor={},pdftitle={Hyperbolic configurations in Euclidean books}]{hyperref}
+\usepackage{bookmark}
+\newcommand{\HH}{\mathbb H^2}
+\newcommand{\Book}{\mathcal B}
+\newcommand{\R}{\mathbb R}
+\newcommand{\gp}{\mathrm{gp}}
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{corollary}[theorem]{Corollary}
+\numberwithin{equation}{section}
+\setcounter{tocdepth}{1}
+\setcounter{secnumdepth}{2}
+\allowdisplaybreaks[1]
+\raggedbottom
+\clubpenalty=10000
+\widowpenalty=10000
+\displaywidowpenalty=10000
+
+\begin{document}
+\title{Hyperbolic configurations in Euclidean books}
+\subjclass[2020]{Primary 51K05, 51M10. Secondary 51M16}
+\keywords{Isometric embedding, hyperbolic plane, Euclidean book, distance geometry, finite metric space}
+
+\begin{abstract}
+How many points of the hyperbolic plane can retain all their distances
+in a union of Euclidean half-planes glued along a line?
+For a book with $m$ pages we prove a bound of $2m$ unless the points
+lie on a geodesic. Three pages admit six points with no three collinear.
+To construct them we determine when a book can reproduce both the
+side lengths and the angles of a hyperbolic triangle. For prescribed
+side ratios this happens at exactly one positive scale if the longest
+side is unique, and at no scale otherwise. We then split each vertex
+into two points. Fixing the ratios of the center distances and independently
+prescribing three sufficiently small positive separations gives
+exactly $128$ labelled distance matrices in the three-page book
+near the calibrated triangle. Conversely, if pairs on distinct pages coalesce at distinct
+finite centers, at most three centers can occur unless all are collinear.
+\end{abstract}
+\maketitle
+\markboth{Hyperbolic configurations in Euclidean books}{Hyperbolic configurations in Euclidean books}
+
+\section{Introduction}\label{intro}
+
+Any two pages of a Euclidean book unfold into a plane. A third page
+changes the distances in a specific way. From a point on the first
+page one sees two points on the other pages as if they lay in the
+same half-plane, yet their mutual distance is measured by unfolding
+them into opposite half-planes. We ask how much of the geometry of
+the hyperbolic plane this discrepancy can reproduce.
+
+Let $\HH$ have curvature $-1$. For $m\ge2$ let $\Book_m$ be the
+length space obtained by identifying the boundary lines of $m$
+closed Euclidean half-planes pointwise. We call the common line
+the \emph{spine}. An interior point of page $i$ has coordinates
+$(p,h)_i$, where $p$ is its spine coordinate and $h>0$ its height.
+At height zero all page labels agree. In this notation
+\begin{equation}\label{book}
+ d_{\Book_m}\bigl((p,h)_i,(q,k)_j\bigr)^2
+ =(p-q)^2+
+ \begin{cases}
+   (h-k)^2 & i=j,\\
+   (h+k)^2 & i\ne j .
+ \end{cases}
+\end{equation}
+Indeed, a path between different pages must meet the spine, and
+the portion between its first and last visits can be replaced by
+a spine segment. The straight segment in the unfolding realizes
+the minimum. Equivalently $\Book_m=\R\times_2 T_m$, where $T_m$ is
+the metric tree of $m$ rays with a common origin.
+This is the two-dimensional open book of
+\cite[Definitions 1.1--1.2]{Hotz} for $m\ge3$.
+
+Write $N(m)$ for the supremum of $|S|$ over finite sets
+$S\subset\HH$ that are not contained in a geodesic and admit an
+isometric embedding in $\Book_m$. Write $N_{\gp}(m)$ for the
+corresponding supremum in \emph{general position}, meaning that
+no three points lie on a geodesic. We prescribe the distances of
+the points only. An embedding need not extend to the segments
+between them.
+
+\begin{theorem}[Sharp bound for three pages]\label{main}
+For every $m\ge2$ one has $N(m)\le 2m$. Moreover,
+\[
+ N_{\gp}(2)=N(2)=4,\qquad N_{\gp}(3)=N(3)=6.
+\]
+For $m\ge3$, attaining $2m$ requires two points in each open page
+and none on the spine. Every noncollinear configuration of five
+or more hyperbolic points realized in $\Book_3$ fails to embed
+isometrically in any real Hilbert space.
+\end{theorem}
+
+The upper bound comes from a restriction on four-point sets in a
+plane. The main difficulty is to make the three planar unfoldings
+of six points agree along a single spine. We start with three
+centers, one per page, and ask that the angles between the geodesics
+at each center agree with the hyperbolic angles. We call this
+additional condition \emph{calibration}. It is forced in the limit
+when the three pairs shrink to distinct noncollinear centers on
+separate pages.
+
+\begin{theorem}[Triangles and limits of pairs]\label{intro:triangle}
+Fix a triple $(a_0,b_0,c_0)$ of positive side lengths satisfying
+the strict triangle inequalities. Consider hyperbolic triangles with
+sides $t(a_0,b_0,c_0)$, $t>0$.
+\begin{enumerate}
+\item A book with at least three pages can match all three sides
+and angles exactly when the longest side is unique and $t$ equals
+a distinguished scale $t_0$. After labelling the longest side
+$c_0$, the scale is a simple root of~\eqref{cal:scalar}. The book
+triangle is unique up to isometry.
+\item A noncollinear triangle occurs as the limit of the centers of
+three shrinking pairs admitting simultaneous isometric embeddings
+in a three-page book if and only if it admits such a calibration. For four or more shrinking pairs embedded simultaneously, each
+in a distinct open page of a common book, the limiting centers
+must lie on a geodesic.
+\end{enumerate}
+\end{theorem}
+
+Here and below, convergence of centers is in $\HH$ after isometries,
+and all limiting centers are assumed distinct. Label the centers
+$P_A,P_B,P_C$ and the other points $P'_A,P'_B,P'_C$. In the count below, the six points in $\HH$
+have fixed center side ratios and prescribed separations
+$r_i=d(P_i,P'_i)>0$. We require a simultaneous isometric
+embedding of the six hyperbolic points into $\Book_3$. The assignment
+of the points to pages is free. We keep all six labels fixed.
+
+\begin{theorem}[Local count]\label{intro:count}
+Suppose the longest side is unique. Fix a compact interval
+$I\subset(0,\infty)$ containing $t_0$ in its interior. There exists
+$\epsilon>0$ such that every choice $0<r_A,r_B,r_C<\epsilon$ gives exactly
+\[
+ 2\cdot 2^3\cdot 2^3=128
+\]
+such distance matrices with $t\in I$. All are in general position.
+They admit realizations in both spaces whose coordinates depend
+real analytically on the three separations down to zero.
+\end{theorem}
+
+The factor $2$ records a directed cycle of incidences between
+pairs. At each vertex there are two choices for the sense of the
+displacement along a limiting tangent line and two ways to match
+a small angular deviation in a Euclidean page. The count keeps
+the center labels even when two side lengths or two separations
+coincide. It makes no assertion about sequences with $t\to0$ or
+$t\to\infty$.
+
+\subsection*{Relation to distance geometry}
+The question of which constant-curvature planes contain a given
+metric quadruple goes back to Wald. We use the strict comparison
+recorded by Kirk \cite[Lemma 2]{Kirk} and the crossing-diagonals
+argument in Berestovskii \cite[\S1, proof of Lemma 4]{Berestovskii}.
+Esther Klein's observation on five planar points
+\cite[p.~463]{ES} then gives the page count. We include proofs
+to specify the equality cases.
+
+There are two useful comparisons with Hilbert space. The Crofton
+embedding realizes the \emph{square root} of the hyperbolic distance
+as a Hilbert distance \cite[\S2]{Lyons}. Also, as products of
+trees, Euclidean books satisfy the octahedron comparison of
+Lebedeva and Petrunin \cite{LP}. Given six points labelled by the
+vertices of an octahedron, a Hilbert configuration can shorten the
+twelve edges and lengthen the three diagonals, with equality allowed.
+Our examples show that requiring equality in all fifteen distances
+can fail even though each two-page restriction is planar.
+
+Section~\ref{up:section} proves the upper bounds.
+Section~\ref{cal:section} reduces calibration to a scalar equation
+and proves uniqueness. Section~\ref{lim:section} derives the cycle
+from planar incidence. Sections~\ref{sp:section} and~\ref{br:section}
+construct the six points and count the possibilities at bounded
+positive scales. Section~\ref{last} gives a numerical example.
+
+\section{A bound from two-page unfoldings}\label{up:section}
+
+A pair of closed pages is a Euclidean plane. The key restriction on
+the use of this plane comes from the strict convexity of squared
+distance transverse to a hyperbolic geodesic. We first record the case
+of Wald's comparison lemma \cite[Lemma 2]{Kirk} that we need.
+
+\begin{lemma}[Strict chord comparison]\label{up:chord}
+Let $A,C\in\HH$ be distinct, and let $Q$ divide $[A,C]$ at
+fraction $t\in(0,1)$ from $A$. For every $P\in\HH$,
+\begin{equation}\label{up:chord-eq}
+ d(P,Q)^2\le
+ (1-t)d(P,A)^2+t d(P,C)^2-t(1-t)d(A,C)^2,
+\end{equation}
+with equality exactly when $P$ lies on the complete line $AC$.
+\end{lemma}
+
+\begin{proof}
+Parametrize the line by arclength $u$, taking the foot of the
+perpendicular from $P$ as origin. Write $r$ for the distance to
+the line and $H(u)$ for the distance to $P$. For $r=0$ the assertion
+is the identity on a line. For $r>0$, the hyperbolic right triangle
+formula gives $\cosh H(u)=\cosh r\cosh u$. Differentiating twice yields
+\[
+ 1-(H')^2=\frac{\sinh^2 r}{\sinh^2 H},
+ \qquad H''=\bigl(1-(H')^2\bigr)\coth H.
+\]
+Consequently
+\[
+ \frac{d^2}{du^2}\bigl(H(u)^2-u^2\bigr)
+ =2\bigl(1-(H')^2\bigr)(H\coth H-1)>0,
+\]
+since $\tanh H<H$ for $H>0$. Strict convexity between the
+parameters of $A$ and $C$ gives the strict form of
+\eqref{up:chord-eq}.
+\end{proof}
+
+\begin{lemma}[Planar obstruction]\label{up:plane}
+Suppose that a finite set $F\subset\HH$ embeds isometrically in
+$\mathbb R^2$. If $F$ contains a collinear triple, all of $F$ lies
+on the same geodesic. Otherwise $|F|\le 4$, and if $|F|=4$, one
+Euclidean image is strictly inside the triangle of the other three.
+\end{lemma}
+
+\begin{proof}
+Collinearity of a triple, including the identity of its middle point,
+is detected by equality in a triangle inequality. For any such triple
+$A,Q,C$ and any $P\in F$, the Euclidean images give equality in
+\eqref{up:chord-eq}. Hence $P$ lies on the line $AC$.
+
+Assume henceforth that no three are collinear. We follow the
+diagonal argument of \cite[\S1]{Berestovskii}. Suppose four images
+$\bar A,\bar B,\bar C,\bar D$ form a convex quadrilateral in this
+cyclic order. Let $X$ be the intersection of its diagonals, and let
+$Q\in[A,C]$ divide that segment in the fraction in which $X$ divides
+$[\bar A,\bar C]$. Applying Lemma~\ref{up:chord} first to $B$ and
+then to $D$, and using the Euclidean interpolation identity, gives
+\[
+ d(B,D)\le d(B,Q)+d(Q,D)
+ < |\bar B-X|+|X-\bar D|=|\bar B-\bar D|.
+\]
+This contradicts the isometry. In particular a planar image of four
+points must have triangular hull.
+
+Finally, by Klein's observation \cite[p.~463]{ES}, any five planar points with no three collinear contain four
+in convex position. If the hull has at least four vertices, choose
+four of them. Otherwise the line through the two interior points has
+two hull vertices on the same side. Retain those two vertices and
+the two interior points. The vertices remain extreme, and the
+interior points now form an exposed edge.
+\end{proof}
+
+\begin{proposition}[Page counts]\label{up:count}
+Let $S\subset\HH$ be finite and not contained in a geodesic, and
+let $S\hookrightarrow\Book_m$ be an isometric embedding, $m\ge 2$.
+Write $s$ for the number of images on the spine and $n_i$ for the
+number in the $i$th open page. Then
+\begin{equation}\label{up:pairs}
+ s+n_i+n_j\le 4\quad (i\ne j),
+ \qquad
+ |S|\le 2m-\frac{m-2}{2}s.
+\end{equation}
+If $|S|>m+2$, then $s=0$ and $n_i\le 2$ for every $i$.
+In particular, equality $|S|=2m$ for $m\ge 3$ forces exactly two
+images in each open page.
+\end{proposition}
+
+\begin{proof}
+If two closed pages contain at least five images, their preimages
+lie on a single geodesic by Lemma~\ref{up:plane}. At least three
+of the images belong to one closed page. Unfold this page with
+any other page. The same triple now forces all preimages in the
+other page onto the same geodesic. This contradicts the hypothesis
+on $S$ and proves the pair inequalities. Summing them gives
+\[
+ \binom m2 s+(m-1)\sum_i n_i\le 4\binom m2,
+\]
+which implies the stated bound.
+
+If $s\ge 3$, a triple on the spine forces collinearity in every
+page. If $s=2$, then either all $n_i\le 1$ or a single page
+contains all off-spine images and $|S|\le 4$. If $s=1$ and
+$\max_i n_i\le 2$, at most one page can contain two images, so
+$|S|\le m+2$. Finally, if $n_i\ge 3$ for some $i$, then
+$s+n_i\le 4$ and each other page has at most $4-s-n_i$ images.
+Thus
+\[
+ |S|\le s+n_i+(m-1)(4-s-n_i)\le m+2. \qedhere
+\]
+\end{proof}
+
+\begin{lemma}[Collinear triples on paired pages]\label{up:triple}
+Let $S\subset\HH$ have at least four points and embed isometrically
+in $\Book_m$. If every occupied open page contains exactly two
+images, then any collinear triple in $S$ extends to four collinear
+points of $S$ whose images lie in two closed pages.
+\end{lemma}
+
+\begin{proof}
+The images of a collinear triple meet at most two open pages.
+Indeed, for three different open pages with points
+$(x_i,h_i)$, $i=1,2,3$, the sum of the first two successive distances
+is at least
+\[
+ \sqrt{(x_3-x_1)^2+(h_1+2h_2+h_3)^2}
+ >\sqrt{(x_3-x_1)^2+(h_1+h_3)^2}
+\]
+by the Euclidean triangle inequality, so the second point cannot
+be between the others. Choose two closed pages containing the triple, using two pages
+with interior marks whenever possible. Their
+union contains at least four images, either by the two-per-page
+assumption or because it contains the whole configuration.
+Lemma~\ref{up:plane} gives the claim.
+\end{proof}
+
+\begin{proposition}[Simultaneous Hilbert realizations]\label{up:hilbert}
+Suppose $m\ge 3$ and a finite noncollinear $S\subset\HH$ embeds
+isometrically both in $\Book_m$ and in a real Hilbert space. Then
+$|S|\le m+1$. For $m=3$ equality is attained.
+\end{proposition}
+
+\begin{proof}
+A collinear triple in $S$ would give equality in
+\eqref{up:chord-eq} for every fourth point, since the middle point
+is carried to the same affine division point in Hilbert space.
+Thus no three are collinear. If the images meet at most two open
+pages, Lemma~\ref{up:plane} gives $|S|\le4$.
+
+Otherwise, the union of any two pages each carrying an interior point contains at most three images, counting the spine. Indeed, select four such points, including one in
+each open page, and write $z=(x,y)$ for their positions in a common
+unfolding with signed height $y$. One of them is strictly inside
+the triangle formed by the other three by Lemma~\ref{up:plane}.
+In Hilbert space the four images are related to the $z$ by an affine
+isometry, since the distances determine the Gram matrix based at
+one point. Consequently, for a point $C$ on a third open page,
+$d(z,C)^2-|z|^2$ must agree with an affine function of $z$ on the
+four positions. If $C$ has coordinates $(a,h)$ with $h>0$, the book
+gives instead
+\[
+ d(z,C)^2-|z|^2=a^2+h^2-2ax+2h|y|.
+\]
+Both signs occur among the vertex heights, since the extrema of
+$y$ occur at vertices. All three barycentric weights at the interior
+point are positive. The triangle inequality for $|y|$ is therefore
+strict there, contradicting affine interpolation.
+
+Ordering the open-page counts as $n_1\ge n_2\ge\cdots$, we
+therefore have $s+n_1+n_2\le3$. Thus $n_2=1$, $s+n_1\le2$ and
+$|S|\le m+1$. For sharpness when $m=3$, take the four points on
+two pages of the general-position sextuple constructed in Theorem~\ref{sp:theorem}. They unfold into a
+Euclidean plane.
+\end{proof}
+
+\section{The scale of a triangle with prescribed angles}
+\label{cal:section}
+
+Any strict triple of side lengths occurs on a single page as the
+side lengths of a Euclidean comparison triangle.  To split three
+vertices into pairs, we will also need to match the angles.
+We call a triple in $\Book_m$ a \emph{calibration} of a hyperbolic
+triangle if all three distances and the three corresponding angles
+between geodesics agree.
+
+Write the side lengths of the triangle in $\HH$ as
+\begin{equation}\label{cal:sides}
+ a=d_{BC}=Y+Z,\qquad b=d_{CA}=Z+X,\qquad c=d_{AB}=X+Y,
+\end{equation}
+where $(X,Y,Z)=t(x,y,z)$ for a fixed positive triple $(x,y,z)$
+and a variable scale $t>0$.  These parameters cover every strict
+triangle, since $X=(b+c-a)/2$ and cyclically. In the notation of
+Theorem~\ref{intro:triangle}, $a_0=y+z$, $b_0=z+x$, $c_0=x+y$.  Put
+\[
+ s=x+y+z,\qquad S=ts,\qquad H(q)=\frac{q}{\sinh q}\quad(q>0).
+\]
+We denote the hyperbolic angles by $\theta_A,\theta_B,\theta_C$.
+
+\begin{theorem}\label{cal:criterion}
+Let $m\ge 3$.  A strict side ratio admits a calibration in $\Book_m$
+at some positive scale if and only if it has a unique longest side.
+If $c$ is uniquely longest, the scale is the unique positive solution of
+\begin{equation}\label{cal:scalar}
+ H(tx)+H(ty)=H(tz)+H(ts).
+\end{equation}
+The root is simple and depends real analytically on $(x,y,z)$.
+In this labelling the calibration is unique up to isometries of the
+book. It uses three distinct open pages, with spine coordinates
+ordered $A,C,B$ up to reversal.
+\end{theorem}
+
+\subsection{The three inclinations}
+
+Any triple in two closed pages unfolds into a Euclidean plane, so
+a strict triangle there has angle sum $\pi$.  Thus a calibration
+uses three distinct open pages and no spine vertex.  Order the
+vertices temporarily so that their spine coordinates satisfy
+$p_A\le p_C\le p_B$.  For each edge, unfold its two pages and
+measure the unsigned inclination of the initial ray from the
+downward vertical in the starting page.  This inclination is the
+same at either endpoint because the vertical displacement in the
+unfolding has magnitude equal to the sum of the two heights.
+Denote the inclinations of $AB,AC,CB$ by $u,v,w$, respectively
+(see Figure~\ref{fig:angles}).
+All belong to $[0,\pi/2)$.  The two rays at $A$ point weakly to
+the right and those at $B$ weakly to the left.  At $C$ they lie on
+opposite sides of the vertical, allowing a vertical ray.  Hence
+\begin{equation}\label{cal:inclination}
+ \theta_A=|u-v|,\qquad \theta_B=|u-w|,\qquad \theta_C=v+w.
+\end{equation}
+With $\varepsilon=\operatorname{sgn}(u-v)$ and
+$\delta=\operatorname{sgn}(u-w)$, both in $\{-1,1\}$, we obtain
+\begin{equation}\label{cal:branches}
+ 2u=\theta_C+\varepsilon\theta_A+\delta\theta_B,\qquad
+ v=u-\varepsilon\theta_A,\qquad w=u-\delta\theta_B .
+\end{equation}
+Closure of the directed horizontal displacements gives
+\begin{equation}\label{cal:horizontal}
+ c\sin u-b\sin v-a\sin w=0.
+\end{equation}
+
+\begin{figure}[tbp]
+\centering
+\begin{tikzpicture}[x=1.15cm,y=1.15cm,font=\small,
+    dot/.style={circle,fill=ink,inner sep=1.5pt},
+    leg/.style={draw=ink,line width=.8pt},
+    guide/.style={draw=black!50,densely dashed,line width=.45pt}]
+\foreach \x in {0,4.34,8.68}{
+  \draw[black!60] (\x-.32,0)--(\x+3.51,0);
+}
+\begin{scope}
+  \coordinate (A) at (0,1.74815);
+  \coordinate (B) at (3.18591,-1.19958);
+  \coordinate (C) at (2.14206,-.70309);
+  \draw[guide] (A)--(0,-.32);
+  \draw[leg] (B)--(A)--(C);
+  \draw[accent,very thick] (A) ++(-48.851:1.32)
+      arc[start angle=-48.851,end angle=-42.776,radius=1.32];
+  \node[dot,label=above:$A$] at (A) {};
+  \node[dot,label=below:$B$] at (B) {};
+  \node[dot,label=below:$C$] at (C) {};
+  \node at (1.59,-2.38) {$\theta_A=u-v$};
+\end{scope}
+\begin{scope}[xshift=4.991cm]
+  \coordinate (A) at (0,-1.74815);
+  \coordinate (B) at (3.18591,1.19958);
+  \coordinate (C) at (2.14206,-.70309);
+  \draw[guide] (B)--(3.18591,-.32);
+  \draw[leg] (A)--(B)--(C);
+  \draw[accent,very thick] (B) ++(-137.224:.81)
+      arc[start angle=-137.224,end angle=-118.750,radius=.81];
+  \node[dot,label=below:$A$] at (A) {};
+  \node[dot,label=above:$B$] at (B) {};
+  \node[dot,label=below:$C$] at (C) {};
+  \node at (1.59,-2.38) {$\theta_B=u-w$};
+\end{scope}
+\begin{scope}[xshift=9.982cm]
+  \coordinate (A) at (0,-1.74815);
+  \coordinate (B) at (3.18591,-1.19958);
+  \coordinate (C) at (2.14206,.70309);
+  \draw[guide] (C)--(2.14206,-1.55);
+  \draw[leg] (A)--(C)--(B);
+  \draw[accent,very thick] (C) ++(-131.149:.46)
+      arc[start angle=-131.149,end angle=-61.25,radius=.46];
+  \node[dot,label=below:$A$] at (A) {};
+  \node[dot,label=below:$B$] at (B) {};
+  \node[dot,label=above:$C$] at (C) {};
+  \node at (1.59,-2.38) {$\theta_C=v+w$};
+\end{scope}
+\end{tikzpicture}
+\caption{The three views of the calibrated triangle with side ratios
+$2:3:4$. In each view the upper vertex stays on its page, and both
+other pages reflect below the spine. The angle at the upper vertex
+is preserved. The distance between the two lower vertices is shortened.}
+\label{fig:angles}
+\end{figure}
+
+To reduce this to one variable, set
+\[
+ r=\sqrt{\frac{\sinh X\,\sinh Y\,\sinh Z}{\sinh S}},
+ \qquad P=\prod_{i\in\{A,B,C\}}\cos(\theta_i/2).
+\]
+The cosine law gives
+\[
+ \sin^2(\theta_A/2)=\frac{\sinh Y\,\sinh Z}{\sinh b\,\sinh c},
+ \qquad
+ \cos^2(\theta_A/2)=\frac{\sinh S\,\sinh X}{\sinh b\,\sinh c},
+\]
+so $\tan(\theta_A/2)=r/\sinh X$ and cyclically.
+For signs $\eta,\xi\in\{-1,1\}$ the addition law now reads
+\[
+ \frac{\sin((\theta_C+\eta\theta_A+\xi\theta_B)/2)}{rP}
+ =\frac{\eta}{\sinh X}+\frac{\xi}{\sinh Y}
+   +\frac{1}{\sinh Z}-\frac{\eta\xi}{\sinh S}.
+\]
+Using $(\eta,\xi)=(\varepsilon,\delta),(-\varepsilon,\delta),
+(\varepsilon,-\delta)$ in succession gives
+\begin{equation}\label{cal:identity}
+ \frac{c\sin u-b\sin v-a\sin w}{2rP}
+ =\varepsilon H(X)+\delta H(Y)-H(Z)-\varepsilon\delta H(S).
+\end{equation}
+
+The function $H$ is positive and strictly decreasing.  For two
+negative signs the right side of~\eqref{cal:identity} is negative.
+For $(\varepsilon,\delta)=(1,-1)$, the inequality $v\ge 0$ gives
+$\theta_C\ge\theta_A+\theta_B$.  Thus $c$ is uniquely longest
+and $Z<\min\{X,Y\}$.  But then
+$H(X)-H(Z)+H(S)-H(Y)<0$.  Interchanging $A,B$ rules out
+$(-1,1)$ as well.  We are left with two positive signs and
+equation~\eqref{cal:scalar}.  Since $S>\max\{X,Y\}$, that equation
+requires $Z<\min\{X,Y\}$.  This proves necessity and shows that
+the two extreme vertices must be the ends of the longest side.
+
+\subsection{Reconstruction from the horizontal equation}
+
+For any triple of prospective angles $\phi_A,\phi_B,\phi_C$, define
+\begin{gather}
+ u=(\phi_A+\phi_B+\phi_C)/2,\qquad
+ v=u-\phi_A,\qquad w=u-\phi_B, \label{cal:angles}\\
+ \mathcal F(t;\phi_A,\phi_B,\phi_C)
+   =c\sin u-b\sin v-a\sin w. \label{cal:closure}
+\end{gather}
+Let $F(t)=\mathcal F(t;\theta_A,\theta_B,\theta_C)$, with the
+hyperbolic angles evaluated at scale $t$.  Suppose $c$ is uniquely
+longest and~\eqref{cal:scalar} holds.  With $\phi_i=\theta_i$,
+we have $F(t)=0$ by~\eqref{cal:identity}.  Also
+$0<v,w<u<\pi/2$, since $\theta_C$ is largest and the angle sum is
+less than $\pi$.  Set
+\begin{equation}\label{cal:position}
+ p_A=0,\qquad p_B=c\sin u,\qquad p_C=b\sin v .
+\end{equation}
+Thus $p_B-p_C=a\sin w>0$.  Solve the invertible linear system
+\begin{equation}\label{cal:heights}
+ h_A+h_B=c\cos u,\qquad h_A+h_C=b\cos v,\qquad
+ h_B+h_C=a\cos w .
+\end{equation}
+
+To verify positivity, first treat the $h_i$ as signed numbers.
+The squared distance between $(p_B,-h_B)$ and $(p_C,-h_C)$
+equals both $a^2-4h_Bh_C$ and $b^2+c^2-2bc\cos\theta_A$, by
+subtracting the vectors from $(p_A,h_A)$.  Thus
+\begin{align*}
+ 4h_Bh_C
+ &=a^2-b^2-c^2+2bc\cos\theta_A\\
+ &=4YZ\left(1-\frac{H(b)H(c)}{H(Y)H(Z)}\right)>0,
+\end{align*}
+using the half-angle formula and $b>Z,\ c>Y$.  Cyclically all three
+products are positive, so the positive sums in~\eqref{cal:heights}
+force all heights to be positive. The displayed strict inequality
+also says that $\cos\theta_A$ exceeds the corresponding Euclidean comparison
+cosine for any nondegenerate triangle.  The points on three different
+pages now have the required lengths and angles.  This also proves
+uniqueness at a given scale, up to translation and reflection of
+the spine and permutation of pages.
+
+The reconstruction~\eqref{cal:angles}--\eqref{cal:heights} applies
+unchanged to nearby $t,\phi_i$ whenever $\mathcal F=0$.
+Indeed, the strict inequalities for the inclinations and heights
+persist by continuity, and~\eqref{cal:inclination} then holds with
+$\phi_i$ in place of $\theta_i$.
+
+\subsection{Uniqueness and transversality of the scale}
+
+\begin{lemma}\label{cal:scale}
+If $y\ge x>z>0$, then
+\[
+ R(t)=\frac{H(ty)-H(ts)}{H(tz)-H(tx)}
+\]
+has strictly negative derivative on $(0,\infty)$, with
+$R(0+)=(s^2-y^2)/(x^2-z^2)>1$ and $R(+\infty)=0$.
+\end{lemma}
+
+\begin{proof}
+Put $k(q)=-H'(q)>0$.  We first show that
+$L(q)=qk'(q)/k(q)$ is strictly decreasing.  Write
+$f(q)=\log(\sinh q/q)$.  Then $f'>0$,
+$f''(q)=q^{-2}-\sinh^{-2}q>0$, and $k=Hf'$, so
+\[
+ L(q)=-qf'(q)+\frac{qf''(q)}{f'(q)} .
+\]
+The first term is strictly decreasing.  For the second,
+\[
+ \frac{qf''(q)}{f'(q)}
+ =\frac{\sinh^2q-q^2}{q\sinh q\cosh q-\sinh^2q}
+ =\frac{\sum_{n\ge2}a_n q^{2n}}
+        {\sum_{n\ge2}(n-1)a_n q^{2n}},
+ \qquad a_n=\frac{2^{2n-1}}{(2n)!}.
+\]
+This is an instance of the coefficient criterion of Biernacki
+and Krzy\.z \cite[Lemma 1]{BK}. For a direct verification,
+the reciprocal of the last ratio is the mean of $n-1$ with
+weights proportional to $a_n q^{2n}$.  Its derivative is $2/q$
+times the variance of $n$ under the same weights, strictly positive.
+Termwise differentiation is valid by local uniform convergence of
+the power series.  This proves the claim about $L$.
+
+Now $R(t)=\int_y^s k(tq)\,dq\big/\int_z^x k(tq)\,dq$.
+For an interval $I$ of positive length, let $\langle\,\cdot\,
+\rangle_I$ denote the average with weight $k(tq)\,dq$.  Then
+\[
+ \frac{tR'(t)}{R(t)}
+ =\langle L(tq)\rangle_{[y,s]}-\langle L(tq)\rangle_{[z,x]}<0 .
+\]
+Indeed, every point of $(y,s)$ exceeds every point of $(z,x)$,
+and $L$ is strictly decreasing.  The limits follow from $H(q)=1-q^2/6+O(q^4)$ at zero
+and $H(q)\sim 2q e^{-q}$ at infinity.
+\end{proof}
+
+\begin{proof}[Completion of the proof of Theorem~\ref{cal:criterion}]
+Interchange $A,B$ if necessary so that $y\ge x>z$.
+Equation~\eqref{cal:scalar} is equivalent to $R(t)=1$.
+By Lemma~\ref{cal:scale} it has exactly one positive solution $t_0$.
+In fact~\eqref{cal:identity} gives
+\[
+ F(t)=2rP\,[H(tz)-H(tx)]\,[R(t)-1],
+\]
+so $F'(t_0)<0$.  The scalar equation is likewise transverse.
+Its real analytic dependence on the positive offsets and the
+implicit function theorem give the asserted real analytic scale
+on the whole region $z<\min\{x,y\}$, including $x=y$.
+\end{proof}
+
+\begin{corollary}\label{cal:escape}
+Normalize $x+y+z=1$.  If admissible side ratios converge to a
+strict ratio with a tie for the longest side, their calibrating
+scales tend to infinity.
+\end{corollary}
+
+\begin{proof}
+Otherwise, after relabelling and passing to a subsequence we have
+$x\ge y>z$ and scales converging to a finite limit.  A positive
+limit would satisfy~\eqref{cal:scalar} at the tie.  To rule out a zero limit,
+observe that the left side minus the right side of that equation is
+\[
+ \frac{t^2}{6}(s^2+z^2-x^2-y^2)+O(t^4)
+ =\frac{t^2}{3}(x+z)(y+z)+O(t^4)
+\]
+uniformly on the normalized triples, with the leading coefficient
+bounded away from zero near the given strict ratio.
+\end{proof}
+
+\begin{proposition}[Rate of escape]\label{cal:rate}
+Suppose $x+y+z=1$, $x\ge y>z$, and $(x,y,z)\to(x_*,z_*,z_*)$
+with $x_*\ge z_*>0$. Let $t$ denote the calibration scale and put
+$\Delta=x-z$, $\delta=y-z$. If $x_*>z_*$, then
+\[
+ t\delta\,e^{t\Delta}\longrightarrow x_*/z_*,
+ \qquad t\sim\frac{\log(1/\delta)}{x_*-z_*}.
+\]
+If $x_*=z_*$, put $\kappa=\delta/\Delta$ and let $v_\kappa$ be the
+unique positive solution of $e^{-v}+e^{-\kappa v}=1$. Then
+$t\Delta-v_\kappa\to0$, even when $\kappa$ varies with the shape.
+In particular, if $\kappa\to0$ in this case, then
+$t\Delta+\log(t\Delta)=\log(1/\kappa)+o(1)$.
+\end{proposition}
+
+\begin{proof}
+By Corollary~\ref{cal:escape}, $t\to\infty$. Rearrange the scalar
+equation as
+\[
+ 1-\frac{H(ty)}{H(tz)}
+ =\frac{H(tx)}{H(tz)}
+    \left(1-\frac{H(ts)}{H(tx)}\right)
+ \sim \frac{x}{z}e^{-t\Delta},
+\]
+since $s-x$ stays bounded away from zero.
+On $[tz,ty]$ the negative logarithmic derivative $-H'/H$ tends uniformly
+to $1$. The left side is therefore $1-\exp(-t\delta(1+o(1)))$
+and is asymptotic to $1-\exp(-t\delta)$. The last equivalence holds
+also for $t\delta\to0$, by concavity of $1-e^{-u}$ on $u\ge0$.
+Thus, with $U=t\Delta$ and $\kappa=\delta/\Delta$,
+\[
+ e^U(1-e^{-\kappa U})\longrightarrow x_*/z_*.
+\]
+If $x_*>z_*$, then $U\to\infty$ and $t\delta\to0$. This gives the
+first limit, and taking logarithms gives the stated equivalent for $t$.
+If $x_*=z_*$, the function $v\mapsto v+\log(1-e^{-\kappa v})$
+has derivative greater than $1$ and vanishes at $v_\kappa$.
+Its value at $U$ tends to zero, so $U-v_\kappa\to0$.
+For $\kappa\to0$ we must have $U\to\infty$ and $\kappa U\to0$,
+whence $e^U\kappa U\to1$.
+\end{proof}
+
+\section{Rigidity when the pairs coalesce}\label{lim:section}
+
+The cyclic pattern is forced in a nondegenerate limit.  The argument
+uses only the planar obstruction and the first variation of distance.
+In particular the pairs may shrink at unrelated rates.
+
+\begin{lemma}[Incidence in an unfolding]\label{lim:incidence}
+Suppose four distinct hyperbolic points admit a planar isometric
+embedding. For any partition of the images into two pairs, the
+line of one pair meets the open segment of the other.
+Unless all four points are collinear, exactly one of the two lines
+does so, and the intersection is transverse.
+\end{lemma}
+
+\begin{proof}
+If all four images are collinear the two lines coincide.  Otherwise,
+by Lemma~\ref{up:plane}, one image $U$ is strictly inside the triangle
+formed by its partner $V$ and the opposite pair $W,Z$.  The ray
+from $V$ through $U$ exits this triangle through the open side $WZ$,
+and $U,V$ lie strictly on the same side of the line $WZ$.
+\end{proof}
+
+Write $i\to j$ when the line of pair $i$ meets the open segment of
+pair $j$ in the two-page unfolding.  In the collinear case we may
+use either arrow. Figure~\ref{fig:inc} illustrates the noncollinear case.
+
+\begin{figure}[tbp]
+\centering
+\begin{tikzpicture}[x=1cm,y=1cm,font=\small,
+    pt/.style={circle,fill=ink,inner sep=1.55pt}]
+\begin{scope}
+ \coordinate (A) at (0,.64);
+ \coordinate (B) at (2.95,1.33);
+ \coordinate (C) at (4.96,-.68);
+ \coordinate (D) at (1.23,-1.37);
+ \draw[black!45] (A)--(B)--(C)--(D)--cycle;
+ \draw[ink,thick] (A)--(C);
+ \draw[accent,thick] (B)--(D);
+ \node[pt,label=left:$\bar A$] at (A) {};
+ \node[pt,label=above:$\bar B$] at (B) {};
+ \node[pt,label=right:$\bar C$] at (C) {};
+ \node[pt,label=below:$\bar D$] at (D) {};
+ \path (intersection of A--C and B--D) node[pt,label=above left:$X$]{};
+ \node at (2.48,-2.22) {Excluded by strict comparison};
+\end{scope}
+\begin{scope}[xshift=7.49cm]
+ \coordinate (V) at (.53,1.42);
+ \coordinate (W) at (0,-1.28);
+ \coordinate (Z) at (5.1,-.82);
+ \coordinate (R) at (3.06,-1.004);
+ \coordinate (U) at (1.289,.6928);
+ \draw[black!50] (-.3,0)--(5.38,0);
+ \node[above,font=\footnotesize] at (4.5,0) {spine};
+ \draw[black!45] (V)--(W) (V)--(Z);
+ \draw[accent,very thick] (W)--(Z);
+ \draw[ink,densely dashed] (U)--(R);
+ \draw[ink,very thick] (V)--(U);
+ \node[pt,label=above:$V$] at (V) {};
+ \node[pt,label=below left:$U$] at (U) {};
+ \node[pt,label=below:$W$] at (W) {};
+ \node[pt,label=below:$Z$] at (Z) {};
+ \draw[ink,fill=white] (R) circle (2pt);
+ \node at (2.53,-2.22) {Incidence $i\to j$};
+\end{scope}
+\end{tikzpicture}
+\caption{Two planar arrangements. On the right the line of the
+upper pair $V,U$ crosses the open segment of the lower pair $W,Z$.
+The line of $W,Z$ misses the upper segment.}
+\label{fig:inc}
+\end{figure}
+
+\newpage
+\begin{theorem}[Coalescing pairs]\label{lim:rigidity}
+Fix $m\ge p\ge3$. For each $n$ let $p$ disjoint pairs
+$(P_{i,n},P'_{i,n})$ of distinct points of $\HH$ embed simultaneously
+and isometrically in $\Book_m$, each pair in its own open page.
+Suppose
+\[
+  d(P_{i,n},P'_{i,n})\longrightarrow 0,\qquad
+  P_{i,n}\longrightarrow P_i\quad(1\le i\le p),
+\]
+where the limiting centers $P_i$ are distinct.  If the $P_i$ are
+not all collinear, then $p=3$.  In that case the following hold.
+\begin{enumerate}
+\item For all sufficiently large $n$ the three incidences are
+transverse and form a directed cycle.
+\item After naming the pages and translating along the spine, every
+subsequential limit of the book centers is a calibration of the
+triangle $P_1P_2P_3$.  In particular this triangle has a unique
+longest side.
+\end{enumerate}
+\end{theorem}
+
+\begin{proof}
+Label the pages by their pairs and put the first book center at
+spine coordinate zero.  The distances between centers bound all
+abscissas and heights, since the pages are distinct.  Pass to any
+subsequence on which the book centers converge.  For each pair of
+pages choose one arrow as in Lemma~\ref{lim:incidence}.  Passing
+further, take these choices constant, and let the unit directions
+from each center to its partner converge in both geometries.  In
+$\HH$ use local orthonormal frames near the limiting centers.
+In the book use the fixed coordinates of each page, even if a
+height tends to zero.  Denote the limiting directions by $v_i$
+and $\bar v_i$, respectively.  Let $u_{ij}$ be the unit direction
+from $P_i$ to $P_j$, and $\bar u_{ij}$ the limit of the unit
+directions from book center $i$ to center $j$ unfolded into the
+chart at $i$.
+
+For every ordered pair $i\ne j$,
+\begin{equation}\label{lim:first}
+ \langle v_i,u_{ij}\rangle
+   =\langle\bar v_i,\bar u_{ij}\rangle .
+\end{equation}
+Indeed, at index $n$ put $D=d(P_{i,n},P_{j,n})$,
+$r=d(P_{i,n},P'_{i,n})$ and $L=d(P'_{i,n},P_{j,n})$.  If $\alpha$ is
+the angle at $P_{i,n}$ between the rays to $P'_{i,n}$ and
+$P_{j,n}$, then
+$\cosh L=\cosh D\cosh r-\sinh D\sinh r\cos\alpha$.
+Thus $L=D-r\cos\alpha+O(r^2)$ uniformly for $D$ in a compact
+subinterval of $(0,\infty)$.  The matching Euclidean cosine is
+$(D^2+r^2-L^2)/(2Dr)=\cos\alpha+O(r)$, proving~\eqref{lim:first}.
+
+For an arrow $i\to j$, the distance of book center $j$ from the
+line of pair $i$ is at most the length of pair $j$.  Since the
+center distance has a positive limit, $\bar v_i=\pm\bar u_{ij}$.
+By~\eqref{lim:first}, $v_i=\pm u_{ij}$ with the same sign.
+Consequently all arrows leaving $i$ point to centers on the same
+hyperbolic line through $P_i$.
+
+If $p\ge4$, select a noncollinear triple and a fourth center.
+With no three of these four collinear each center can supply at
+most one outgoing arrow among the four, whereas six are needed.
+Otherwise three are on a line.  At least two of them must send an
+arrow along that line to cover their three mutual edges.  Neither
+can point to the fourth center, so it must point to both, which
+is impossible.  Hence $p=3$.  Each center now sends exactly one
+arrow, giving a cycle.  The same argument excludes a subsequence
+of collinear four-point unfoldings, since in such an unfolding both
+ends are tangent to their common edge, leaving just one center to
+supply the other two tangencies.  This proves the first assertion.
+
+At vertex $i$, let $i\to j$ and denote the remaining index by $k$.
+The common sign in the two tangencies and~\eqref{lim:first} give
+\[
+ \langle\bar u_{ij},\bar u_{ik}\rangle
+ =\langle u_{ij},u_{ik}\rangle .
+\]
+These are initially angles in limiting charts.  To see that they
+are actual book angles, let $h_i$ be the limiting heights.
+The two rays in each chart have the unfolded opposite endpoints
+on the same side of the spine.  Taking limits in the Euclidean
+cosine law and writing $d_{ij}=d(P_i,P_j)$ therefore gives
+\[
+ 4h_jh_k=d_{jk}^2-d_{ij}^2-d_{ik}^2
+   +2d_{ij}d_{ik}\langle u_{ij},u_{ik}\rangle>0
+\]
+at all three vertices, by the half-angle computation in
+Section~\ref{cal:section}.  Thus each center is in its open
+page, and the limiting book triangle is a calibration.
+Theorem~\ref{cal:criterion} finishes the proof.
+\end{proof}
+
+If $p\ge4$, all limiting book centers in this setting lie on the
+spine. Indeed, their distances are those of distinct collinear
+points. At most two centers can be off the spine, since a triple
+in distinct open pages satisfies strict triangle inequalities.
+This leaves two distinct centers on the spine. These two centers
+and any third lie in one closed page, where collinearity forces
+the third onto the spine as well.
+
+\begin{lemma}[The pairing is forced in three pages]\label{lim:forced}
+Consider a sequence of triples of labelled pairs of distinct points
+in $\HH$ with pair lengths tending to zero and centers converging to
+distinct noncollinear points. In any sequence of isometric embeddings
+into $\Book_3$, each pair eventually lies on a single open page,
+with different pairs on different pages.
+\end{lemma}
+
+\begin{proof}
+Pass to a subsequence of exceptions. Proposition~\ref{up:count}
+forces two points in each open page. Fix the page assignments
+on a subsequence. All coordinates are bounded after a spine
+translation, since the diameters are bounded and each point sees
+another page. Take limits. Some limiting center $A$ is off the
+spine by noncollinearity, so its pair fills a page. If the
+pairing fails, each remaining pair straddles the two other pages.
+Their centers $B,C$ converge to distinct points on the spine.
+
+Unfold those two pages. Write $(p_D,y_D)$ for the coordinates of
+$D=B,B',C,C'$ and $b,c$ for the limiting abscissas of $B,C$.
+By Lemma~\ref{lim:incidence}, after a subsequence and possibly
+interchanging names, the line $BB'$ meets the segment $CC'$.
+Its limiting direction is horizontal. Since $y_B,y_{B'}$ have
+opposite signs, for $r=d(B,B')$ we obtain on a further subsequence
+\[
+ (p_{B'}-p_B)/r\to e\in\{-1,1\},\qquad
+ (|y_B|+|y_{B'}|)/r\to0.
+\]
+Write $(a,h)$ for the limiting coordinates of $A$, with $h>0$.
+For $D=A,C$ consider the comparison cosines
+\[
+ Q_D=\frac{d(B,D)^2+r^2-d(B',D)^2}{2r\,d(B,D)}.
+\]
+The unfolded plane gives $Q_C\to e\,\operatorname{sgn}(c-b)$.
+In the two squared distances to $A$ the terms
+$(h_A+|y_B|)^2$ and $(h_A+|y_{B'}|)^2$ differ by $o(r)$.
+Hence $Q_A\to e(a-b)/\sqrt{(a-b)^2+h^2}$.
+By the first variation in~\eqref{lim:first}, the hyperbolic
+direction from $B$ to $B'$ approaches that of $BC$ or its
+opposite. Thus the limiting hyperbolic angle at $B$ has cosine
+$\lim Q_A Q_C$. This equals the angle cosine at $(b,0)$ of the
+Euclidean comparison triangle with vertices $(a,h),(b,0),(c,0)$,
+contrary to the strict cosine inequality in Section~\ref{cal:section}.
+\end{proof}
+
+\section{Splitting the three vertices}\label{sp:section}
+
+We now reverse the argument. To each center we add a nearby
+companion. Once the six distances from companions to other centers
+have been matched, the three distances between companions give
+three angular equations. The cycle makes their linearization diagonal.
+
+\begin{theorem}[Cyclic splitting]\label{sp:theorem}
+Fix a strict side ratio with a unique longest side. There is an
+$\eta>0$ such that for every $0<r_A,r_B,r_C<\eta$ there exist a
+triangle $P_AP_BP_C$ of this shape in $\HH$ and companions $P_i'$
+with $d(P_i,P_i')=r_i$ satisfying the following properties.
+The six points are in general position and embed isometrically in
+$\Book_3$, with each pair $P_i,P_i'$ in its own open page.
+For each edge $i\to j$ of the cycle $A\to B\to C\to A$, in the
+unfolding of the two pages the line through the images of the $i$-pair
+meets the open segment of the $j$-pair, and the reverse incidence
+fails. In fixed frames the coordinates and scale $t(\mathbf r)$ extend
+real analytically to zero, with $t(\mathbf 0)$ the calibration scale.
+\end{theorem}
+
+\begin{proof}
+Label the longest side $AB$ by a cyclic permutation and use the
+notation of~\eqref{cal:sides}. Let $t_0$ be the unique
+calibration scale from Theorem~\ref{cal:criterion}. Choose the book
+realization with spine coordinates in the order $A,C,B$. At each vertex call the rays to the next and previous vertices the outgoing
+and incoming rays, respectively. Let $\sigma_i$ be the sign of the
+determinant of these two unit vectors, in this order, in the local
+page coordinates (abscissa, height). Thus
+$(\sigma_A,\sigma_B,\sigma_C)=(-1,-1,1)$.
+Keep the signs fixed as $t$ and the splitting parameters vary near
+their initial values.
+
+\medskip\noindent
+\textit{Distances from companions to vertices.}
+Orient the hyperbolic triangle counterclockwise in the cyclic order.
+Place $P_i'$ at distance $r_i$ from $P_i$ at signed angle $\beta_i$
+from its outgoing ray, positive towards the incoming ray.
+In formulas we allow small signed $r_i$ to obtain analytic functions
+on an open neighborhood of zero. For $D>0$ and $r$ close to zero define
+\begin{align*}
+ \ell(D,r,u)&=\operatorname{arcosh}
+       (\cosh D\cosh r-u\sinh D\sinh r),\\
+ M(D,r,u)&=\frac{D^2+r^2-\ell(D,r,u)^2}{2Dr}.
+\end{align*}
+By the two cosine laws, $M$ is the cosine needed to reproduce the
+hyperbolic length $\ell$ in a Euclidean triangle. At $r=0$ the
+numerator vanishes and $\ell_r(D,0,u)=-u$, giving an analytic extension
+$M(D,0,u)=u$. Since $\ell(D,r,1)=D-r$ near $r=0$,
+\[
+ J(D,r,u)=\frac{1-M(D,r,u)}{1-u}
+\]
+also extends analytically across $u=1$, with $J(D,0,u)=1$.
+
+For numerical evaluation one may avoid both divisions. Extending
+$H(q)=q/\sinh q$ by $H(0)=1$ and writing $L=\ell(D,r,u)$, we have
+\[
+ J(D,r,u)=\frac{H((L+D-r)/2)\,H((L-D+r)/2)}{H(D)\,H(r)}.
+\]
+Indeed, factor $\cosh L-\cosh(D-r)=(1-u)\sinh D\sinh r$
+as a product of two hyperbolic sines and cancel the linear factors.
+
+For each cyclic triple $(i,j,k)$, prescribe the signed tilt $b_i$
+of the book companion towards the incoming ray and its angle
+$\delta_i$ to that ray by
+\begin{align*}
+ b_i&=2\arcsin\!\left(
+ \sqrt{J(d_{ij},r_i,\cos\beta_i)}\,\sin(\beta_i/2)\right),\\
+ \delta_i&=\arccos M(d_{ik},r_i,\cos(\theta_i-\beta_i)).
+\end{align*}
+Here $J$ is close to $1$ and the argument of the arccosine is
+close to $\cos\theta_i\in(-1,1)$. The positive square root and both inverse trigonometric functions
+are analytic here. The signed half-angle formula gives
+$\cos b_i=M(d_{ij},r_i,\cos\beta_i)$ even as $\beta_i$ passes through
+zero. Thus if the angle between the book rays is
+$\phi_i=b_i+\delta_i$, the two distances from the companion to the
+other vertices agree exactly with their hyperbolic values. At
+$r_i=0$ we have $b_i=\beta_i$, $\delta_i=\theta_i-\beta_i$ and
+$\phi_i=\theta_i$. We postpone realizing all three $\phi_i$ in one
+book until the last step.
+
+\medskip\noindent
+\textit{Distances between companions.}
+For an edge $i\to j$ set $D=d_{ij}$ and $\gamma=\theta_j-\beta_j$.
+Until the spine equation is imposed, we work separately in the
+three formal two-page charts.
+In a Euclidean chart place the center edge from $(0,0)$ to $(D,0)$,
+preserving the orientation of page $i$. Unfolding reverses the
+orientation of page $j$. At $j$ the tilt from the incoming ray to the companion has
+oriented value $-\sigma_j\delta_j$ before reflection. After
+reflection the reference ray points left and the turn is
+$\sigma_j\delta_j$. The two displacement vectors are therefore
+\[
+ r_i(\cos b_i,\sigma_i\sin b_i),\qquad
+ r_j(-\cos\delta_j,-\sigma_j\sin\delta_j).
+\]
+Their endpoints have squared distance
+\[
+ E_{ij}=(D-r_i\cos b_i-r_j\cos\delta_j)^2
+       +(\sigma_i r_i\sin b_i+\sigma_j r_j\sin\delta_j)^2.
+\]
+For the hyperbolic counterpart put $c_l=\cosh r_l$,
+$s_l=\sinh r_l$ for $l=i,j$. Use the hyperboloid model with vertices
+$(1,0,0)$ and $(\cosh D,\sinh D,0)$. The inward unit tangents along
+the edge are $(0,1,0)$ and $(-\sinh D,-\cosh D,0)$, with common
+transverse direction $(0,0,1)$ towards the triangle. In these coordinates a displacement by $r$ from $P$ along the
+unit tangent $V$ ends at $P\cosh r+V\sinh r$. The squared
+hyperbolic distance is $F_{ij}=(\operatorname{arcosh} W)^2$, where
+the negative Lorentz product of the displaced points is
+\begin{align*}
+ W={}&\cosh D(c_i c_j+s_i s_j\cos\beta_i\cos\gamma)\\
+    &-\sinh D(s_i c_j\cos\beta_i+c_i s_j\cos\gamma)
+      -s_i s_j\sin\beta_i\sin\gamma.
+\end{align*}
+
+The preceding cosine identities imply $E_{ij}=F_{ij}$ whenever
+$r_i=0$ or $r_j=0$, for every nearby choice of the other variables.
+Thus
+\[
+ \Psi_{ij}=\frac{E_{ij}-F_{ij}}{r_i r_j}
+\]
+extends analytically, by factoring the two variables successively
+from the power series. At $\mathbf r=\mathbf 0$ its value is the
+mixed derivative of the numerator. To compute this derivative put
+$\rho=D/\sinh D$. Differentiating $\cosh\sqrt{F_{ij}}=W$ first in
+each variable separately gives
+$(\sqrt{F_{ij}})_{r_i}=-\cos\beta_i$ and
+$(\sqrt{F_{ij}})_{r_j}=-\cos\gamma$ at zero. The mixed derivative then
+gives
+\[
+ (\sqrt{F_{ij}})_{r_i r_j}=
+ -\frac{\sin\beta_i\sin\gamma}{\sinh D}.
+\]
+Consequently the term $2\cos\beta_i\cos\gamma$ in the mixed
+derivative of $F_{ij}$ cancels the same term for $E_{ij}$.
+Here $b_i$ depends only on $r_i$ among the radii, and $\delta_j$
+only on $r_j$. We obtain
+\begin{equation}\label{sp:mixed}
+ \Psi_{ij}(t,\mathbf 0,\boldsymbol\beta)=
+ 2(\sigma_i\sigma_j+\rho)\sin\beta_i\sin(\theta_j-\beta_j).
+\end{equation}
+At $\boldsymbol\beta=\mathbf 0$ all three expressions vanish.
+Indexing rows by their initial vertices, their Jacobian in the tilts
+is diagonal with entries
+\[
+ 2(\sigma_i\sigma_j+\rho)\sin\theta_j\ne 0
+\]
+because $0<\rho<1$. The analytic implicit function theorem gives a
+solution $\boldsymbol\beta(t,\mathbf r)$ near $(t_0,\mathbf 0)$.
+By local uniqueness and \eqref{sp:mixed},
+$\boldsymbol\beta(t,\mathbf 0)=\mathbf 0$ throughout this neighborhood.
+
+\medskip\noindent
+\textit{Realization on a common spine.}
+With the tilts just obtained, form
+\[
+ G(t,\mathbf r)=\mathcal F\bigl(t;\phi_A(t,\mathbf r),
+    \phi_B(t,\mathbf r),\phi_C(t,\mathbf r)\bigr).
+\]
+Since $\phi_i(t,\mathbf 0)=\theta_i(t)$ for every nearby $t$,
+we have $G(t,\mathbf 0)=F(t)$. In particular
+$G(t_0,\mathbf 0)=0$ and $G_t(t_0,\mathbf 0)=F'(t_0)\ne0$.
+A second application of the analytic implicit function theorem
+gives a scale $t(\mathbf r)$ with $t(\mathbf 0)=t_0$ and
+$G(t(\mathbf r),\mathbf r)=0$.
+
+The reconstruction in Section~\ref{cal:section} now places the
+book centers at the required distances and angles. The heights,
+the strict order of the abscissas and the determinant signs persist
+by continuity. Place the book companions at their prescribed
+signed tilts $b_i$ and positive distances $r_i$. For small radii
+they stay in the same open pages as their centers. The three
+pair charts now coincide with actual unfoldings. This verifies
+all fifteen distances, accounting for three between centers, three
+within pairs, six from companions to other centers and three
+between companions. The book formulas are analytic, and fixing
+$P_A$ and its outgoing direction determines the hyperbolic vertices
+and companions analytically by the exponential map.
+
+\medskip\noindent
+\textit{General position and incidence.}
+By Lemma~\ref{up:triple} it suffices to exclude four collinear points in two pages. For an edge $i\to j$, the distance
+from the $i$-center to the line through the $j$-pair in the unfolding
+is $D\sin\delta_j$, with positive limit
+$d_{ij}(t_0)\sin\theta_j(t_0)$. Since $r_i\to0$, both points of the $i$-pair therefore lie
+strictly on the same side of this line. This excludes the reverse incidence. Lemma~\ref{lim:incidence}
+forces $i\to j$, and Lemma~\ref{up:plane} excludes a collinear
+triple among the four points.
+\end{proof}
+
+\section{Counting the labelled splittings}\label{br:section}
+
+Keep the labels $P_A,P_B,P_C,P_A',P_B',P_C'$ fixed, including the
+distinction between each center and its companion. We count distance
+matrices in this order. In counting joint realizations we identify
+those related by an isometry of $\HH$ and, independently, by a page
+permutation, a translation along the spine or a reflection of its
+coordinate in $\Book_3$. No relabelling of the points is allowed.
+
+\begin{theorem}\label{br:theorem}
+Fix a strict side ratio and a compact interval $I\subset(0,\infty)$
+of allowed center scales. Take six distinct labelled points of
+$\HH$ with the specified center side ratios and three prescribed
+positive within-pair distances $r_i$. Require an isometric embedding
+into $\Book_3$, with no restriction on the page assignments.
+\begin{enumerate}
+\item If there is no calibration scale in $I$, there are no such
+realizations for all sufficiently small $\max_i r_i$.
+\item If the calibration scale $t_0$ lies in the interior of $I$,
+then for all sufficiently small $\max_i r_i$ there are exactly
+$128$ distinct labelled distance matrices. Each admits a unique joint
+realization up to the stated equivalence. All are in general position
+and belong to real analytic families of point coordinates extending
+to $\mathbf r=\mathbf 0$.
+\end{enumerate}
+\end{theorem}
+
+\begin{proof}
+Normalize the hyperbolic triangle by fixing $P_A$, the direction
+to $P_B$, and the side of the line $P_AP_B$ containing $P_C$.
+Along any
+sequence with $\max_i r_i\to0$, compactness of $I$ gives, after
+passing to a subsequence, a nondegenerate limiting center triangle.
+By Lemma~\ref{lim:forced}, eventually each pair fills one open
+page. Label the pages by their pairs and translate to $p_A=0$.
+Theorem~\ref{lim:rigidity} now forces a calibration at the limiting
+scale. This proves the first assertion.
+
+In the second case label the longest side $AB$ for the proof and
+choose the orientation of the spine so that $p_B>0$ near the limit.
+Theorem~\ref{cal:criterion} and the calibration formulas determine
+the normalized limiting centers uniquely at $t_0$. By the proof of
+Theorem~\ref{lim:rigidity}, after passing to a further subsequence
+the incidences form a fixed directed cycle, and at each $i$ the
+limiting direction to its companion is the outgoing center direction
+multiplied by a sign $\varepsilon_i$ common to both geometries.
+There are two cycles and $2^3$ choices of these signs.
+
+For each such choice repeat the construction of
+Theorem~\ref{sp:theorem} using \emph{signed} radii
+$q_i=\varepsilon_i r_i$ in place of $r_i$ throughout. Thus the
+hyperbolic companion is obtained by following the unit direction of
+tilt $\beta_i$ for signed time $q_i$, and similarly in the book.
+Measure the tilts towards the incoming ray for either cycle, taking
+$\sigma_i$ for the chosen cycle. Reversing the cycle reverses all
+three determinant signs. The hyperbolic edge formula still uses the
+transverse normal pointing into the triangle.
+
+Near the limiting directions, the cosine identity for the outgoing
+edge permits precisely the following alternatives for $b_i$, which
+coincide at $\beta_i=0$.
+\[
+ b_i=\kappa_i\,2\arcsin\!\left(
+   \sqrt{J(d_{ij},q_i,\cos\beta_i)}\sin(\beta_i/2)\right),
+ \qquad \kappa_i\in\{-1,1\}.
+\]
+Indeed the equation fixes $\sin^2(b_i/2)$ and $b_i$ is small.
+The angle $\delta_i$ to the incoming ray is still given by the
+unique arccosine near $\theta_i$, since $\phi_i-b_i$ lies in
+$(0,\pi)$. These equations characterize both one-companion
+distances even when $q_i<0$, by the cosine laws with signed time.
+
+Fix the three choices $\kappa_i$. At zero radii one has
+$b_i=\kappa_i\beta_i$ and $\delta_i=\theta_i-\beta_i$.
+Thus before solving for the tilts we have
+$\phi_i=\theta_i+(\kappa_i-1)\beta_i$ at zero radii.
+The same analytic division by $q_i q_j$ as before changes
+\eqref{sp:mixed} to
+\[
+ \Psi_{ij}(t,\mathbf 0,\boldsymbol\beta)
+ =2\left(\kappa_i\sigma_i\sigma_j+
+     \frac{d_{ij}}{\sinh d_{ij}}\right)
+       \sin\beta_i\sin(\theta_j-\beta_j).
+\]
+Only the outgoing transverse term changes sign. The tilt Jacobian
+at zero is again diagonal and invertible. Hence the tilts are
+locally unique analytic functions of $t$ and the radii, vanishing
+at zero radii for every nearby $t$. In particular
+$\phi_i(t,\mathbf 0)=\theta_i(t)$, so the closure equation still has
+derivative $F'(t_0)\ne0$ in $t$. A second application of the implicit function
+theorem gives a unique nearby scale and the calibration formulas
+give the unique normalized book centers for the prescribed angles.
+All other coordinates are then fixed by the tilts. The same line
+separation as in Theorem~\ref{sp:theorem} holds because
+$|q_i|=r_i$ and $\delta_j\to\theta_j(t_0)$. The chosen incidences
+and general position follow on every branch.
+
+This constructs $2\cdot2^3\cdot2^3$ branches. Since there are
+finitely many, one positive bound for all the radii works for
+every branch, with all scales in the interior of $I$. They exhaust the
+possibilities for all sufficiently small positive radii. Otherwise
+take a sequence of omitted realizations tending to zero radii.
+The subsequence above puts them near a fixed cycle and tangency
+signs. Their signed tilts tend to zero in both geometries. Each
+satisfies one of the displayed half-angle choices, which we can
+also fix on a subsequence. The actual inclinations are close to those of the calibration,
+so both differences in \eqref{cal:inclination} retain their positive
+signs. In particular $\mathcal F=0$ is necessary for these realizations.
+Both local uniqueness conclusions then
+apply, a contradiction.
+
+Finally, equal labelled matrices determine the same normalized
+hyperbolic configuration. Indeed, the center triangle itself is determined up to isometry by
+its three side lengths. Each remaining point is determined by its distances
+to three noncollinear centers, since the perpendicular bisector of
+two distinct points is a geodesic. The four possible limiting
+directions at each vertex, the two center rays and their opposites,
+are distinct. For small radii their disjoint neighborhoods recover
+the cycle and $\varepsilon_i$ from the hyperbolic configuration.
+This fixes $\beta_i$ and $\delta_i$ for all $i$. Changing just
+$\kappa_i$ in the formula for $E_{ij}$ reverses $b_i$ and changes
+the squared distance by an amount of absolute value
+\[
+ 4r_i r_j|\sin b_i\sin\delta_j|>0 .
+\]
+Indeed $\delta_j$ is close to $\theta_j(t_0)\in(0,\pi)$, and
+$b_i=0$ would imply $\beta_i=0$ and a collinear triple.
+No other $\kappa$ enters this edge formula once the hyperbolic
+configuration is fixed. Thus differing sign patterns cannot give
+the same matrix, proving the count and uniqueness.
+\end{proof}
+
+\begin{proof}[Proofs of the introductory theorems]
+Proposition~\ref{up:count} bounds the cardinality and determines
+the page counts in the equality case. Theorem~\ref{sp:theorem}
+applied, for example, to $2:3:4$ attains six in general position.
+Its restriction to any two pages attains four, and
+Proposition~\ref{up:hilbert} gives the Hilbert obstruction.
+This proves Theorem~\ref{main}. For Theorem~\ref{intro:triangle},
+combine Theorems~\ref{cal:criterion} and~\ref{lim:rigidity},
+Lemma~\ref{lim:forced} and the convergence $t(\mathbf r)\to t_0$ in
+Theorem~\ref{sp:theorem}. Finally, Theorem~\ref{br:theorem}
+implies Theorem~\ref{intro:count}.
+\end{proof}
+
+\clearpage
+\section{An example and a question}\label{last}
+\subsection*{Unequal separations}
+Take $(a_0,b_0,c_0)=(2,3,4)$, so $(x,y,z)=(5/2,3/2,1/2)$.
+Equation~\eqref{cal:scalar} gives $t_0\simeq1.08510263$.
+For $(r_A,r_B,r_C)=(0.01,0.02,0.03)$, solving the three divided
+equations together with the horizontal equation on the branch of
+Theorem~\ref{sp:theorem} gives $t\simeq1.08048917$. The change
+in scale illustrates why calibration is imposed at the limit.
+The computed book coordinates, rounded to eight places, are
+\[
+\begin{array}{c@{\qquad}rr@{\qquad}rr}
+ &\multicolumn{2}{c}{\text{Center}}&\multicolumn{2}{c}{\text{Companion}}\\
+ \text{Page}&p&h&p'&h'\\ \hline
+ A&0.00000000&1.72207291&0.00740102&1.71534797\\
+ B&3.19682796&1.18646634&3.18696462&1.16906765\\
+ C&2.14980441&0.70392227&2.12991254&0.68146534
+\end{array}
+\]
+These values are illustrative. The existence proof does not give an explicit
+threshold for the separations.
+
+One can check the distances in a single Poincar\'e disk. Put the
+centers at $0$, $\tanh(c/2)$ and $\tanh(b/2)e^{\mathrm i\theta_A}$.
+For $i\to j$ write $z_i$ for the disk center of pair $i$ and
+$T_i(z)=(z-z_i)/(1-\overline{z_i}z)$. The companion satisfies
+\[
+ T_i(z'_i)=\tanh(r_i/2)e^{\mathrm i\beta_i}
+ \frac{T_i(z_j)}{|T_i(z_j)|}.
+\]
+The computed tilts, in radians, are
+\[
+ (\beta_A,\beta_B,\beta_C)\simeq
+ (-0.0006376164,\,0.0098634635,\,0.0002077465).
+\]
+At 100 decimal digits of working precision, direct evaluation of
+$2\operatorname{artanh}|(w-z)/(1-\bar z w)|$
+for each disk pair $z,w$ and of~\eqref{book} on the unrounded
+coordinates gave discrepancies below $10^{-95}$ for all fifteen
+distances. The smallest triangle slack, the sum of two shorter
+sides minus the longest, was approximately $2.33\cdot10^{-10}$.
+Thus rounding alone could obscure general position in this example.
+
+\subsection*{Four pages}
+Can seven hyperbolic points, not all on a geodesic, be realized
+in four pages? Theorem~\ref{main} gives
+$6\le N(4)\le8$. By Proposition~\ref{up:count}, seven points
+would have to occupy the open pages in counts $2,2,2,1$.
+In a limit where the three pairs shrink to distinct noncollinear
+centers, the limiting book triangle is determined by its side ratios. If the singleton also has a finite limit,
+its book position must reproduce the three limiting distances from
+the remaining closed page. This argument does not reduce arbitrary seven-point
+configurations to this limiting case.
+
+\begin{thebibliography}{99}
+
+\bibitem{Berestovskii}
+V.~N. Berestovskii,
+Spaces with bounded curvature and distance geometry,
+\emph{Siberian Math. J.} \textbf{27} (1986), no.~1, 8--19.
+\href{https://doi.org/10.1007/BF00969337}{doi:10.1007/BF00969337}.
+
+\bibitem{BK}
+M.~Biernacki and J.~Krzy\.z,
+\href{https://bc.umcs.pl/Content/30632/PDF/czas4050_9_1955_8.pdf}{On the monotonicity of certain functionals in the theory of analytic functions},
+\emph{Ann. Univ. Mariae Curie-Sk\l odowska Sect. A} \textbf{9} (1955), 135--147.
+
+\bibitem{ES}
+P.~Erd\H{o}s and G.~Szekeres,
+\href{https://numdam.org/item/CM_1935__2__463_0/}{A combinatorial problem in geometry},
+\emph{Compos. Math.} \textbf{2} (1935), 463--470.
+
+\bibitem{Hotz}
+T.~Hotz, S.~Huckemann, H.~Le, J.~S.~Marron, J.~C.~Mattingly,
+E.~Miller, J.~Nolen, M.~Owen, V.~\mbox{Patrangenaru} and S.~Skwerer,
+Sticky central limit theorems on open books,
+\emph{Ann. Appl. Probab.} \textbf{23} (2013), no.~6, 2238--2258.
+\href{https://doi.org/10.1214/12-AAP899}{doi:10.1214/12-AAP899}.
+
+\bibitem{Kirk}
+W.~A.~Kirk,
+\href{https://msp.org/pjm/1964/14-1/pjm-v14-n1-p17-p.pdf}{On curvature of a metric space at a point},
+\emph{Pacific J. Math.} \textbf{14} (1964), no.~1, 195--198.
+
+\bibitem{LP}
+N.~Lebedeva and A.~Petrunin,
+Trees meet octahedron comparison,
+\emph{J. Topol. Anal.} \textbf{17} (2025), no.~5, 1205--1209.
+\href{https://doi.org/10.1142/S1793525323500231}{doi:10.1142/S1793525323500231}.
+
+\bibitem{Lyons}
+R.~Lyons, Hyperbolic space has strong negative type,
+\emph{Illinois J. Math.} \textbf{58} (2014), no.~4, 1009--1013.
+\href{https://doi.org/10.1215/ijm/1446819297}{doi:10.1215/ijm/1446819297}.
+
+
+\end{thebibliography}
+
+\end{document}

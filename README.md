@@ -16,6 +16,7 @@ Which metric spaces admit one compatible system of tensor spectral prices? This 
 
 ## Manuscripts
 
+- [Hyperbolic configurations in Euclidean books](manuscripts/hyperbolic-books/) · [PDF](manuscripts/hyperbolic-books/hyperbolic-books.pdf) · [LaTeX](manuscripts/hyperbolic-books/hyperbolic-books.tex). Sharp six-point bound, uniqueness of the calibration scale and a local classification of labelled splittings in three pages.
 - [Six hyperbolic points in a priced Euclidean book, v0.1](manuscripts/six-hyperbolic-points-in-a-priced-euclidean-book-v0.1.md). Working draft; the later general-position and calibration results are in R143 above.
 - [Finding a primitive meridian by slides relative to a fixed disk system, v0.1](manuscripts/fixed-meridian-systems/v0.1/README.md). Working draft; fixed-system scope, not an alternative Poincaré proof.
 
