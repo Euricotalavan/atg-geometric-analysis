@@ -1,0 +1,31 @@
+name: R149 residual gate audit
+on:
+  push:
+    branches: [r149-lean-residual-gate]
+    paths: ['formal-r149/**', '.github/workflows/r149-residual-gate.yml']
+permissions:
+  contents: read
+jobs:
+  residual-gate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          persist-credentials: false
+      - uses: leanprover/lean-action@841eaf6e2f0625d0822542fb7d8c2ebde453927c
+        with:
+          auto-config: 'false'
+          build: 'false'
+          use-mathlib-cache: 'false'
+          use-github-cache: 'false'
+      - name: Compile the scalar residual block lemmas and list axioms
+        working-directory: formal-r149
+        run: |
+          set -euo pipefail
+          lean --version
+          lake update
+          lake exe cache get
+          lake env lean ResidualGate.lean | tee axioms.txt
+          test "$(grep -Ec '^.ATG.ResidualGate\.(outerProduct|zeroOfOne)' axioms.txt)" -eq 2
+          ! grep -E 'sorryAx|Lean.ofReduceBool' axioms.txt
