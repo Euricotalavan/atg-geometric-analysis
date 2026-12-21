@@ -48,3 +48,25 @@ Subdivide the root rectangle into closed halves. Every accepted leaf is of one o
 The [directed Q54 runner](../code/atg-r154-r153c-frozen-endpoint-support-global-obstruction-q54.mjs) (`node code/atg-r154-r153c-frozen-endpoint-support-global-obstruction-q54.mjs`) visited 1,129 boxes with 565 accepted leaves: 216 inadmissible, 145 \(X_1\)-long, and 204 \(X_2\)-short. Maximum depth was 21. The exact minimum saved margins are respectively greater than \(4.26\cdot10^{-9}\) in the long leaves and \(1.736\cdot10^{-5}\) in the short leaves. Approximate calculations only propose directions, itineraries, and subdivisions: each accepted leaf uses outward integer comparisons, and each itinerary explicitly checks rational barycentric weights. Thus whenever an actual \(X_1\) optimum meets the target upper threshold, the leaf housing its handoffs gives a valid shorter \(X_2\) route.
 
 **Scope of the needed retune.** Any successful continuation in this serial model must release at least one of these named first-two-bank supporting halfplanes, move a named retained anchor on the first three banks, or change a physical chart/fold or the serial-gluing topology. Merely adding independent extra real contacts, retaining endpoint supports, or changing downstream controller widths cannot fix it. It remains open whether a genuine upstream recalibration or another priced architecture gives a joint gap realization. This statement is about the intrinsic distance selected by the optical construction; it makes no lower-bound claim about arbitrary priced spaces agreeing with the pure charts.
+
+
+## A smaller certificate: six halfplanes and seven anchors actually suffice
+
+This is a finite dependency refinement of the R154 global obstruction on the R153c full-center atlas, not a new principal geometric setting. In the same literal serial folded charts, retain only the following six endpoint halfplanes on the first two controllers:
+
+| Bank | Endpoints whose inward halfplanes are kept |
+| --- | --- |
+| 1 | \(A_1\), the centered \(X_4\) contact at \(t=.1\); \(B_1\), the earliest bridge contact (\(X_1\) at \(t=.2\)); the rightmost bridge contact (\(X_4\) at \(t=.225\)). |
+| 2 | The fixed origin-path contact; \(A_2\), the centered \(X_4\) contact at \(t=.1\); \(B_2\), the earliest bridge contact (\(X_1\) at \(t=.2\)). |
+
+Retain the following seven actual points as members of their respective controllers (separate membership hypotheses from supporting halfplanes):
+
+| Bank | Required anchor memberships |
+| --- | --- |
+| 1 | \(A_1,B_1\), and the \(X_4\) bridge contact at \(t=.2\). |
+| 2 | \(A_2,B_2\). |
+| 3 | \(A_3,B_3\), where \(B_3\) is its earliest bridge point (\(X_2\) at \(t=.2\)). |
+
+Indeed the [reduced checker](../code/atg-r154-six-guards-seven-anchors-obstruction-q54.mjs) (`node code/atg-r154-six-guards-seven-anchors-obstruction-q54.mjs`) explicitly uses only these six guards for initial enclosure and pruning. The upper-path witnesses, apart from the first two hypothetical \(X_1\) handoffs themselves, use only these seven old anchor memberships. This is checked by collecting actual nonzero-weight indices of every accepted barycenter: \([[1,2,5],[1,2],[1,2]]\) in respectively the three original endpoint arrays. The Float helper may inspect extra endpoint positions when proposing directions or itineraries, but those are not accepted witness dependencies. Each fixed-coefficient corner bound checks pure Euclidean segments connecting consecutive handoffs, which are in the same actual convex layer; the original three-controller serial path is therefore feasible. The full exact counts and margins are unchanged: 1,129 visits, 565 closed leaves, 216 support-impossible, 145 \(X_1\)-long and 204 \(X_2\)-short.
+
+Thus a continuation retaining all six guard conditions and all seven membership conditions with no change of gluing topology cannot jointly fit \(X_1,X_2\) at \(t=.15\). Changing other contact sets alone is not enough. This is a sufficient obstruction dependency set, not a proof that every individual line or anchor is necessary. It does not exclude a retuned earlier controller moving or releasing an input in that list, a different fold, or a different compatible spectral construction.
