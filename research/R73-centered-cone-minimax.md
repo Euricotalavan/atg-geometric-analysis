@@ -38,3 +38,5 @@ For \(0<a<T\) with the same exact-axis requirement, take any one mixed sign pair
  \left|\sqrt{s^2+t^2+2\kappa st}-H(s,t)\right|.
 \]
 This gives a one-variable evaluation: the maximum positive residual is strictly increasing in \(\kappa\), the maximum negative residual strictly decreasing, and the two meet at the minimizer. For general radii the two equal-radius pairs need not be the active constraints. The closed formula above for radii \(1,2\) is asserted only after checking the mixed-radius pair. No Lean verification is claimed.
+
+Equivalently, write \(f_i\) and \(h_i\) for the three model and target distances, and let \(k_i=f_i^{-1}(h_i)\). For each pair order it so \(k_i\le k_j\), then solve the monotone equation \(f_i(k)+f_j(k)=h_i+h_j\) on \([k_i,k_j]\). Its common error \(e_{ij}=f_i(k)-h_i=h_j-f_j(k)\) is the pair optimum, including the zero case of equal roots. At fixed error tolerance each individual condition defines a closed interval in \([0,1]\). Three such intervals intersect exactly when every pair intersects, so the value of the full problem is \(\max_{i<j}e_{ij}\).
