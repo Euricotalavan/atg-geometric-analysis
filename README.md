@@ -55,6 +55,8 @@ A research series on what actually transfers from arithmetic tensor geometry to 
 
 - [R81: all nine marks in one spectral realization](research/R81-nine-mark-spectral-cross.md). At radii 1 and 2 over finite prime fields, one jointly priced trapezoid and two axis copies give all 36 lengths. This does not price the whole hyperbolic plane or prove a general gluing theorem; the prose proof uses the cited preprints and is not fully Lean-verified.
 
+- [R81b: shorter planar proof over every finite field](research/R81b-planar-quadrant-proof.md). Price the positive quadrant in two Euclidean pages, then copy just one endpoint per axis. The resulting common physical normalization is \(2H(2,2)\).
+
 ## Earlier geometric and combinatorial notes
 
 - R01: [Discretization and topological certificates](papers/R01-pachner-barriers.md).
