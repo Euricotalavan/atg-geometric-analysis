@@ -75,6 +75,8 @@ A research series on what actually transfers from arithmetic tensor geometry to 
 - [R110: a two-bank retune reaches 4.06](research/R110-fifth-radius-4p06.md). Independent exact forward and inverse constructions, with local openness about the certified radius.
 - [R111–R112: moving a real relay and its supporting line](research/R112-rotated-earlier-support-4p09.md). The 21-mark cross has all 210 exact distances at outer radii 5 and 4.10; the symmetric fifth-level case remains open.
 - [R113: the shorter axis reaches 4.20](research/R113-widened-earlier-k3-4p15.md). One enlarged earlier support segment yields an exact 21-site cross at tested outer radii 5 and 4.20; no continuous interval to 5 is established.
+- [R114: an earlier hinged reflector reaches 4.21](research/R114-hinged-earlier-k2-4p21.md). The 21-mark cross still has all 210 exact distances at outer radii 5 and 4.21.
+- [R121: the six-mark diagonal](research/R121-exact-six-mark-hyperbolic-diagonal.md). All 15 distances of a unit cross plus a quarter-radius diagonal are exact in one spectrum. Attaching the negative Y arm last escapes the diagonal-last portal obstruction.
 - [Continuum scope](research/fixed-finite-atlas-continuum-scope.md). A fixed finite intrinsic Euclidean atlas cannot match infinitely many radii; this is not a general spectral obstruction.
 
 ## Earlier geometric and combinatorial notes
