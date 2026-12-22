@@ -56,3 +56,24 @@ The pure restriction does permit an actual first-stage lift here. With \(X_i=a_i
 ## 3. Why full subgroup generation is not a general strong-branch trick
 
 In a native A system for a general actual splitting, put \(U_i=\beta(x_i), V_i=\beta(y_i)\), \(P_i=\prod_{\ell<i}[U_\ell,V_\ell]\) and \(W_i=P_iU_iV_iU_i^{-1}P_i^{-1}\). If the g actual \(W_i\) generate all \(F_B\), they form a free basis by Hopficity of the rank-g free group. Each actual simple A-meridian \(y_i\) then has primitive opposite conjugacy class, because its \(V_i\) is a conjugate of \(W_i\). The classical geometric primitive-curve criterion ([Cho–Koda–Lee, Lemma 3.1, attributing Gordon](https://top.jbnu.ac.kr/CrossEditor/binary/files/000007/primitive_revision.pdf#page=4)) gives a genuine B-disk meeting it once. This is a destabilizing pair (and a weak reduction in genus at least two), so under strong irreducibility **no native basis** can force this stronger subgroup-generation condition. Joint onto ensures normal generation, not that these words generate as an ordinary subgroup. The explicit standard countercontrol above further shows that even when ordinary generation holds, requiring the three actual \(Y_i\) to stay pure may incorrectly exclude every honest lift.
+
+## 4. A finite actual nonpure repair in the same genus and mask
+
+Here is an explicit repair of this countercontrol, without adding handles or discarding any omitted color. Use the actual standard based handle moves of [Pitsch, §§1.1–1.2 and 4.2.2, pages 4–6 and 20–21](https://arxiv.org/pdf/math/0605725#page=21). Denote his loops by \(\xi_i,\zeta_i\) (his \(\alpha_i,\beta_i\)). In the unmodified standard quotients identify \(\xi_i\longmapsto b_i\) on B and \(\zeta_i\longmapsto a_i\) on A; the opposite images are \(1\). This is a factor marking, not an assertion that the two authors use the same based surface relator convention. Native standard handle loops can be oriented and stemmed compatibly: reversing a two-handle commutator order in a handle chart uses the commutator inverse or simultaneous conjugation, with no change of the induced factor basis letters after the corresponding orientation conventions. Alternatively, simply use the standard splitting with Pitsch's two factor markings and any native commutator presentation with these factor images.
+
+Pitsch's actual Luft move \(U\) on handles 1 and 2 has induced actions
+\[
+ B:\quad b_1\mapsto b_1b_2,\quad b_2\mapsto b_2^{-1},
+ \qquad
+ A:\quad a_1\mapsto a_1,\quad a_2\mapsto a_2^{-1}a_1 .
+\]
+For the less evident A formula, Pitsch's \(\zeta_2\) image is
+\(\xi_2^{-1}\zeta_2^{-1}\xi_1^{-1}\zeta_1\xi_1\xi_2\).
+The other source formulas show that generators killed in either factor have image still killed in that factor; because the induced maps are automorphisms, both disk kernels are preserved exactly. The moves are based in the actual standard surface. His knob inversion of handle 2, obtained by cyclic conjugacy from the one on handle 1, inverts the second free generator in **both** factors and fixes the others. Thus \(T_2=U\circ I_2\), applying the rightmost map first, has projected actions
+\[
+                         b_1\mapsto b_1b_2,\qquad
+                         a_2\mapsto a_1^{-1}a_2
+\]
+with all other letters fixed. Conjugate by the actual knob interchange \(2\leftrightarrow3\) to obtain \(T_3\), with the identical formula using the label 3. In Pitsch's notation this interchange is the cyclic conjugate of \(P\); the displayed surface conjugators die in both factor projections, leaving the literal transposition, without dropping any surface conjugator in the actual move.
+
+Now the actual based surface map \(G=T_2T_3T_2^{-1}T_3^{-1}\) induces the identity on A because the two projected transvections there commute. On B its \(b_1\)-image is exactly \(b_1b_2b_3b_2^{-1}b_3^{-1}\), with \(b_2,b_3\) fixed. If \(f_{\rm st}:\Gamma\to E\) is the literal unmodified map sending the native pairs to \(a_i,b_i\) (all native diagonal squares are retained), then \(f_{\rm st}\circ G_*\) is a genuine discrete lift of precisely the changed pair in the first paragraph. It is necessarily nonpure on at least one \(y_i\), by §§1–2. This is a finite native nonpure correction for the explicit standard countercontrol, not a procedure for an unknown strongly irreducible split or a proof that arbitrary class-two defects can be moved off without changing the marking.
