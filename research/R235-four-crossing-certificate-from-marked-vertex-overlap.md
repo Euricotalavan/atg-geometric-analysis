@@ -1,0 +1,28 @@
+# A finite four-crossing certificate from a marked two-edge path
+
+Use the [actual single-cuff HNN setting](R228-two-crossing-gate-by-finite-stallings-overlap.md): \(d\) is a nonseparating \(A\)-meridian in a strongly irreducible splitting, \(P\) is the genuine cut surface of type \((g-1,2)\), \(L=\pi_1P\), \(H=\beta(L)\), \(J=\beta(\ker(\alpha|_L))\), and \(\beta|_L\) is injective. The native dual tree \(T\) of the lifted \(d\)-lines in the plane has actual marked vertex and peripheral edge stabilizers. Since \(K\cap L=1\), its quotient \(\Gamma=K\backslash T\) is an honest graph cover with universal tree \(T\). A cyclically reduced path in \(\Gamma\) gives a nontrivial actual common-kernel conjugacy class with precisely its cyclic crossing count. Its deck group is the actual image \(\Phi(\pi_1\Sigma)\), and labels of stabilizers below always refer to actual placements there.
+
+Assume there is no two-crossing class (equivalently the [based Stallings overlap rank test](R228-two-crossing-gate-by-finite-stallings-overlap.md) has cyclic overlap). Given a single explicit reduced two-edge path \(W\) in \(\Gamma\) starting at the registered vertex of \(P\), choose an actual lift to \(T\), whose endpoint is \(wL\) for a marked surface word \(w\). Write \(\gamma=\beta(w)\) and
+\[
+       U=H\cap \gamma H\gamma^{-1}.
+\]
+Define two genuine homomorphisms \(U\to\alpha(L)\) by
+\[
+ f_1(u)=\alpha((\beta|_L)^{-1}(u)),\qquad
+ f_2(u)=\alpha((\beta|_L)^{-1}(\gamma^{-1}u\gamma)).
+\]
+If both are noninjective, there is an actual nontrivial class in \(K\) with exactly four crossings of \(d\). The test is finite for a supplied marked path. It is sufficient, not a classification of all possible four-cycles: the two halves of an arbitrary four-cycle need not be translates by a pure stabilizer.
+
+## 1. An exact finite test for a nontrivial pure endpoint fixer
+
+The existing based Stallings technique obtains a finite free basis of the literal subgroup \(U\). Recover its two families of marked \(L\)-preimages using \(\beta|_L\) as in the effective cut test. For each \(f_i\), fold its basis images to compute their subgroup rank. The restriction \(f_i\) is injective exactly when that rank equals the finite free rank of \(U\): it is onto its own free image, and equal-rank epimorphisms of free groups are isomorphisms.
+
+A pure element \((1,u)\) with \(u\ne1\) fixes both actual endpoint vertices exactly when \(u\in\ker f_1\cap\ker f_2\setminus1\). Indeed an element in either endpoint stabilizer is the image of the corresponding conjugate of \(L\), and the first coordinate is trivial exactly when its underlying \(L\)-preimage has trivial \(\alpha\)-coordinate. When \(U\) is cyclic, both maps noninjective means both are trivial, by torsion-freeness of their targets. The claim is vacuous for trivial \(U\). When \(U\) is nonabelian, each nonzero kernel is a normal subgroup of the free group \(U\). Their intersection is nontrivial: take nonidentity \(a,b\) from the two kernels; if they commute, conjugate \(b\) by an element not in their common maximal cyclic subgroup to get some \(b'\) not commuting with \(a\). The commutator of the resulting pair is nonzero and belongs to both normal subgroups. This also gives an effective word witness, or one may enumerate reduced basis words of \(U\) until a nontrivial simultaneous kernel element is found, now with guaranteed termination.
+
+## 2. Real opposite sides of the doubled path
+
+A nonidentity deck element fixing a vertex of \(\Gamma\) fixes at most one incident edge. Within the vertex group \(\Phi(L)\cong L\), these incidents are proper cosets of the two true peripheral cyclic groups. Each is maximal cyclic and malnormal there. The two different boundary subgroups of \(P\) are nonconjugate even up to nonzero powers: in a surface free basis including one cuff \(c\), the other is up to orientation \((\prod_{i=1}^{g-1}[x_i,y_i]\,c)^{-1}\), cyclically reduced of length \(4(g-1)+1\) versus one for \(c\). Their homologous opposite cuff coefficients would require the absolute exponents of two conjugate powers to agree, which contradicts their cyclic lengths. Thus if one nontrivial element lies in two incident peripheral conjugates, their cusp type and their actual coset both coincide, by this power test and malnormality.
+
+There are no graph loops (a one-crossing common-kernel class is impossible), and because we have excluded true two-crossing classes, there are no two distinct edges with the same unordered endpoints. The reduced \(W\) therefore has three distinct vertices. If the pure endpoint fixer \(u\) also fixed its middle vertex, each edge of \(W\) would be fixed, since each is the only edge between its two fixed endpoints. This would give two fixed incident edges at the middle vertex, contrary to the peripheral argument. Hence \(W\) and \(uW\) have different middle vertices and exactly the same two endpoints. They form an actual embedded four-edge graph cycle, whose associated class is nontrivial and has exactly four geometric crossings of \(d\). Explicitly one can take a surface product \(u_0 w v^{-1}w^{-1}\), where \(u_0,v\in L\) are the true marked preimages of \(u,\gamma^{-1}u\gamma\), with both alpha images trivial; its projected itinerary is \(uW\) followed by \(W\) backwards up to a basepoint shift. With two crossings already excluded, parity and strong irreducibility make four the true least first-coordinate count in every instance certified by this test.
+
+No claim is made that some path has the required rank drops, even in a simply connected splitting, nor is there a finite exhaustive search over all marked two-edge paths asserted here.
