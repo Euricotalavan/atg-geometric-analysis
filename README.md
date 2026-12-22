@@ -54,6 +54,8 @@ Which metric spaces admit one compatible system of tensor spectral prices? This 
 
 [Eventual exact marked ribbon under deep pinching](research/R222-eventual-marked-ribbon-stability-under-lexicographic-pinching.md): independently reviewed fixed directed primitive-crossing roster, bounded relevant period comparisons by ideal endpoint order, and eventually constant exact signed physical rotation and ties in the specified marked metric families. This stabilizes an already selected finite class collection; no uniform small ribbon is guaranteed.
 
+[Exact actual disk-cut minima via marked tree gauges](research/R225-actual-disk-cut-minimum-via-marked-tree-gauges.md): independently reviewed equivalence of complete disk-system crossing-vector and ordered-free-basis/vertex-gauge optimization. At a fixed free basis, finite min-cut descent yields componentwise optimal color counts using actual marked Cayley-tree geometry; extraction gives actual meridian system. Variable-basis global optimization and a uniform small common-kernel class remain unresolved.
+
 ### Geometric results
 
 | Result | Status and scope |
