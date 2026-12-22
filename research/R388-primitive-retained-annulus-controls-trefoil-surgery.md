@@ -69,3 +69,12 @@ There is one further topological restriction in a hypothetical least-Heegaard-ge
 
 
 Independent analytic review checked the primitive true meridian/longitude homology, signed retained minor, precise normal generation, Haken sphere and genus additivity, and the nonlocal irreducible boundary-incompressible exterior reduction. No claim of simple connectivity of the alternative filling is made.
+
+
+## If the lower-genus collar filling were simply connected
+
+In a hypothetical simply connected nonspherical manifold of **least Heegaard genus** \(g\), one cannot have \(\pi_1(E(\lambda))=1\) in the primitive retained-annulus branch. This is a conditional closure and does not prove that the lower-genus filling is simply connected.
+
+Indeed the actual retained system gives \(E(\lambda)\) a genus-\((g-1)\) splitting. Under the additional trivial-group assumption, minimality now says \(E(\lambda)\) is the ordinary \(S^3\). Use the actual core \(J\) of its \(\lambda\)-filling solid torus as a knot in that \(S^3\), with marked exterior \(E\) and meridian slope \(\lambda\). Let \(\ell\) be the primitive null-homologous longitude of this exterior. Because both fillings are integral homology spheres, both meridians map to generators of \(H_1(E)\), so the other slope is \(\gamma=\pm\lambda+m\ell\), with \(|m|=\Delta(\gamma,\lambda)=q\ge1\). Thus \(E(\gamma)\) is an actual nonmeridional surgery of coefficient \(\pm 1/q\) on \(J\) in \(S^3\), with sign depending on orientation. The published [Kronheimer–Mrowka, *Dehn surgery, the fundamental group and \(SU(2)\)*, Theorem 1, p. 741](https://intlpress.com/site/pub/files/_fulltext/journals/mrl/2004/0011/0006/MRL-2004-0011-0006-a003.pdf#page=1) gives a noncyclic fundamental group for surgery with any rational coefficient \(|r|\le2\) on a nontrivial knot in \(S^3\). It applies to both signs here, without assuming the result of the surgery is an ordinary sphere. The only possibility is that \(J\) is the unknot; then \(E\) is an actual solid torus, and the simply connected gluing \(E(\gamma)\) is \(S^3\) by the two-solid-torus argument above. All uses of the ordinary \(S^3\) on the \(\lambda\) side come from the **strictly lower** genus.
+
+Independent review verified the actual λ-core meridian and null-homologous longitude, the nonmeridional coefficient ±1/q, and the primary Kronheimer–Mrowka theorem covering this entire coefficient range. No sphere recognition at the original genus is invoked.
