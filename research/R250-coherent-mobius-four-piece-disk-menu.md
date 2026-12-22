@@ -34,3 +34,5 @@ This is impossible in \(M\). Consequently some actual \(U\)-meridian has
                      i(\partial D,d)+i(\partial D,\omega)\le3 .
 \]
 If \(n_U=6\) and \(n_B\ge12\), the corresponding sums are \(1/6+1/12+1/6<1/2\) and \(1/6+1/12+1/4=1/2\), again impossible. Thus in the \(n_U=6\) branch an actual \(B_C\)-meridian has combined core intersection at most five. These bounds pertain to the stated actual cut pieces. A disk of \(U\) with nonzero frontier intersections does not automatically return to an old \(A_C\)-disk, and nothing here cancels its contacts or supplies a weak reducing pair.
+
+**Subsequent scope refinement.** For the literal boundary-banded coherent Möbius construction considered here, the [exact common dual result](R264-coherent-mobius-common-dual-cut-bound-four.md) proves \(n_U=4\). Thus the conditional \(n_U=6\) branch is vacuous for this construction. The generalized inequality/spot transfer itself remains valid under its stated assumptions, but no further original-disk bound follows from that branch here.
