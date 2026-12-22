@@ -1,0 +1,42 @@
+# A product cuff window has a literal signed-frontier divisibility test
+
+Use the [actual winding-three decomposition](R234-hexagon-conjugacy-actual-exterior-torus-and-two-hit-disk.md), an actual [marked old-cuff window](R296-marked-turn-literal-old-annulus-and-root-free-cuff.md) on one exterior side \(H\), and the actual old \(C\subset\partial H\). In this theorem the window is a **product** \(S=F\times[0,1]\) over an orientable connected surface \(F\), with \(F\times\{0,1\}\) its two disjoint actual horizontal sheets in \(C\), and one specified vertical annulus the full original \(T_H\). Its other vertical annuli are proper injective frontiers (after compatible collars), with boundary circles in the interior of \(C\). Its inclusion in \(H\) is injective. No separation of any frontier and no connectivity of the cut complement is assumed.
+
+Let \(C_0\) be \(C\) left over from the horizontal sheets. Make a finite multigraph \(\mathcal G\) with one vertex per component of \(C_0\); for each proper vertical frontier annulus \(T_e\), include an edge from the component containing its circle on sheet \(0\) to the component containing its circle on sheet \(1\). Loops and multiple edges are included. For every oriented traversal on an edge record \(+1\) if agreeing with this direction, \(-1\) otherwise.
+
+**Conclusions.**
+- If every cycle has signed total divisible by three, the original actual \(M\) has a nontrivial quotient onto \(C_3\). Thus the named simply connected case must have a cycle with signed total nonzero modulo three.
+- More precisely, cut \(H\) along all the proper frontier annuli and discard only the known window component, retaining all true cut pieces \(U_j\). For actual complete meridian systems in the \(U_j\), let \(b_D\) be the signed period of the boundary of each such meridian in the interface graph just defined. Then the original cuff homological divisibility on the actual full side \(H\) is
+\[
+                            r_H=\gcd_D |b_D|.
+\]
+The gcd of zeros or an empty list is zero. This is an exact alternate computation of the known exterior homological quotient; it does not claim a new group obstruction independent of homology.
+
+## 1. Physical decomposition and the integral period law
+
+Because the window contains the whole original \(T_H\), the remainder \(U=\bigcup_j U_j\) has no other untouched faces beyond \(C_0\) and the proper vertical frontiers. This follows by cutting out the one actual embedded product, smoothing collars. The boundary \(D_j=\partial U_j\) is precisely its union of corresponding \(C_0\) pieces and actual frontier annuli. Each \(U_j\) is a handlebody: apply [Schultens, Additivity of tunnel number for small knots, Lemma 2, printed p.355](https://www.math.ucdavis.edu/~jcs/pubs/addtun.pdf#page=3) to the finitely many disjoint proper incompressible annuli, sequentially or together. The annulus core in each successive cut remains nontrivial because its composite into \(H\) is nontrivial. Each such full boundary \(D_j\) is connected (including the possible ball case); it need not be one original \(C_0\) component.
+
+Move the entire product window to the opposite side \(H'\), initially without \(W\), obtaining \(Y_0=H'\cup_{F\times\{0,1\}}S\) in the actual exterior. Define a continuous map there by
+\[
+       f|_{H'}=1,\qquad f(q,t)=\exp(2\pi i t)\quad ((q,t)\in S).
+\]
+The definitions agree on both whole horizontal sheets; all of \(C\), including \(C_0\), maps to \(1\). On a frontier annulus, the core direction maps constantly and a spanning path from sheet \(0\) to sheet \(1\) makes one turn. An arbitrary path in \(D_j\) may be put in transverse annular position; a returning segment has period zero, and a true crossing has the corresponding signed contribution, regardless of its winding around the annulus core. Thus \(\deg(f|\lambda)\) of any closed loop \(\lambda\subset D_j\) is exactly the signed sum of its projected edge walk. Equivalently collapse each \(C_0\) surface to its graph vertex and project each frontier circle times interval to its graph edge; the circle map factors through this graph. There is one fixed global orientation from the product coordinate; signs are not selectable independently at different annuli.
+
+## 2. Extension over the remaining handlebodies
+
+For an integer \(q\ge2\) the mod-\(q\) degree character on \(Y_0\) extends across a given \(U_j\) if and only if its restriction to \(D_j\) kills the actual complete set of meridian boundaries modulo \(q\). Indeed \(\pi_1 D_j\to\pi_1U_j\) is onto and the meridians normally generate its kernel, by cutting the genuine handlebody along its complete disks. Thus agreement of the character is equivalent to \(q\mid b_D\) for every disk of that system. Each \(U_j\) is attached along its entire connected \(D_j\) to the connected \(Y_0\). One may attach these disjoint interiors one at a time. Van Kampen then gives the extension over their union when the restrictions agree (any basepoint conjugations disappear in the abelian target). There are no omitted disconnected-boundary stable connectors in this operation.
+
+The same extension test can be made just on \(S\cup_j U_j=H\): the character is zero on \(C\), and the actual old traverse \(x\), closing a span of \(T_H\) by a path in \(C\), goes to \(1\) (or \(-1\) if the opposite orientation is fixed). Conversely, every character of \(H\) killing \(C\) restricts trivially to \(\pi_1 S\), since one horizontal sheet surjects on \(\pi_1S\). If it sends the marked \(x\) to \(1\), all its relative fibre spans across the other annuli have the corresponding degree \(1\): the product strip over a base path takes any of those spans to the old span with endpoint paths in the two horizontal sheets, and closing across \(C\) changes no character. Therefore its boundary restriction on each \(D_j\) is exactly the signed-period character above.
+
+By the [actual old cuff quotient computation](R276-actual-winding-three-triangle-quotient-and-cuff-homology.md), \(\pi_1H/\langle\!\langle\pi_1 C\rangle\!\rangle\) is cyclic of order \(r_H\) with this marked generator. Hence the two tests say, for every \(q\ge2\),
+\[
+                       q\mid r_H\quad\Longleftrightarrow\quad
+                       q\mid b_D\ \text{for every }D .
+\]
+When \(r_H=0\) this includes all \(q\). This proves the asserted gcd, including the cases \(0\) and \(1\).
+
+## 3. The actual finite quotient of the original filling
+
+The old torus is now on the \(Y_0\) boundary. Its old circumference \(d\) has degree zero and a literal transverse loop (vertical span followed by the reverse original \(H'\)-span) has degree one. The actual meridian of \(W\) is \(d^j\tau^{\pm3}\) in that torus basis, since \(d\) winds three in \(W\). Hence the mod-three character factors through the actual attachment of \(W\): the map from the old torus onto the solid-torus group has exactly this primitive meridian kernel. If all signed graph periods are multiples of three, the character also kills each \(b_D\bmod3\), so it extends over all \(U_j\). The image of the literal \(\tau\) is a generator of \(C_3\); thus the extended map on the original \(\pi_1M\) is nontrivial. This contradicts the actual simple connectivity, or already \(H_1M=0\).
+
+**Some geometric consequences.** A forest of frontier edges forces \(r_H=0\); it is excluded even though the original \(C\) can be connected: with a base of three boundaries one can topologically pair the two frontiers as \(A\to B\to C\), with the middle complementary surface meeting both horizontal sheets. The statement excludes that physical incidence if it occurs; it does not assert such a window is realized before the obstruction. With only one frontier edge, connected \(C\) itself forces both its cuffs to lie in the same \(C_0\) component, so the edge is a loop and this simple test gives no exclusion. If the underlying frontier graph is bipartite, signed sums along its closed walks are even (signs are all odd modulo two), hence \(r_H\) is even. In particular two actual product windows, one on each exterior side and both with bipartite frontier graphs, are incompatible with the [actual triangle quotient](R276-actual-winding-three-triangle-quotient-and-cuff-homology.md), which forces \(r_A=1\) or \(r_B=1\). This last is a genuine finite layout exclusion but does not assert that there is a window on both sides or that one can force bipartiteness. No weak reducing pair is inferred here.
