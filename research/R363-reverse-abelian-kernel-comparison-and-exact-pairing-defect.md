@@ -114,3 +114,78 @@ The restriction of \(s\) to the standard \(N_{A,0}\) maps into \(N_A/[K,K]\), wh
 with the named meridian-coordinate generators: the other coordinates form the A Cayley tree, and the remaining relation is the actual displayed planar relation. The standard A-cover has that same presentation, and the chosen \(s\) sends each named generator to its identical native class. Equivariance is over the identity on \(F_A\). The B-cover has the respective identical presentation with coefficients \(1-b_i\) in the chosen reversed meridian coordinates, and \(s\) is the same identity there. The diagrams also commute with the quotient maps to \(H_1(F_B)\) and \(H_1(F_A)\), so their kernel identifications are compatible with the factor module comparisons of §5. This is exact native normalization over both individual factors at once; it does not assert preservation of full equivariant compact intersection or vanishing of \(\omega\).
 
 Independent analytic review checked actual native orientations, both five-term injections, the projective summand intersection, and equivariance of the entire planar-cover H1 maps. This does not settle the mixed defect.
+
+
+## 7. Exact additive source repair; two phases are necessary and sufficient in a real supplied example
+
+There is also a source correction that does not invert the supplied reverse. Let \(L_0=K_{0,\mathrm{ab}}\), \(L=K_{\mathrm{ab}}\), and use \(S_0:L_0\to L\), \(T:L\to L_0\) and \(\omega\) from §§2–3. Choose actual finite compact source cycles \(Y_1,\ldots,Y_m\in L_0\) with \(\mathcal F_0(Y_i,Y_j)=0\) for every \(i,j\), and arbitrary finite compact target cycles \(X_1,\ldots,X_m\in L\). The source crossed cocycle
+\[
+        d(g)=-\sum_i d^0_{Y_i}(g)X_i
+\]
+uses the compact duals of the actual standard surface, with convention \(d^0_Y(k)=\mathcal F_0(Y,k)^*=-\mathcal F_0(k,Y)\) on \(K_0\). Replacing the supplied map by \(s'(g)=d(g)s(g)\) is a genuine homomorphism to the same abelian-kernel group \(G\), since the kernel action of the source factors through the unchanged projection to \(P\). Its kernel map changes by
+\[
+        D(W)=\sum_i\mathcal F_0(W,Y_i)X_i,\qquad
+        D^\dagger(C)=-\sum_i\mathcal F(C,X_i)Y_i.
+\]
+The second formula is the actual adjoint for the compact skew pairings; consequently the compact dual map changes to \(T+D^\dagger\), by nondegeneracy. Source isotropy gives \(DD^\dagger=0\). Expanding the exact identity in §3 gives
+\[
+  (S_0+D)(T+D^\dagger)-1=B_\omega+S_0 D^\dagger+DT
+      =B_{\omega+\sum_i X_i\wedge S_0(Y_i)}.
+\]
+By injectivity of the defect pairing in §3 this identifies the new defect itself:
+\[
+                  \omega'=\omega+\sum_i X_i\wedge S_0(Y_i).      \tag{11}
+\]
+In particular the update works even if \(S_0\) is singular. A phase here means one such additive correction with its own mutually isotropic *source* pool, not one compact cycle and not a target postcomposition.
+
+**Two literal mutually isotropic pools in the standard marking.** Take the actual standard genus-\(g\) surface for both source and target, with native pairs \(x_i,y_i\) mapping to \(a_i,b_i\). Every word below stands for its genuine compact lift class. Write
+\[
+ C_{ij}=[x_i,y_j]\quad(i\ne j),\quad S_j'=b_j^{-1}[x_j,y_j],
+ \qquad A_j=1-b_j,\quad B_i=a_i-1,\quad v_{ij}=(1-a_i)(1-b_j).
+\]
+The classes \(S_j'\) are translates of disjoint simple native handle separators, and have all equivariant pairings zero. In the oriented native rose use the cyclic order of blocks \((x_i^+,y_i^+,x_i^-,y_i^-)\). If “\(j<k\) after \(i\)” denotes the cyclic order of the other handles starting just after \(i\), then the compact ribbon chain formula gives
+\[
+\begin{split}
+ \mathcal F(C_{ij},S_i')&=v_{ij},&
+ \mathcal F(C_{ij},S_j')&=-v_{ij},&
+ \mathcal F(C_{ij},S_k')&=0\quad(k\notin\{i,j\}),\\
+ \mathcal F(C_{ij},C_{ij})&=v_{ij}^*-v_{ij},\\
+ \mathcal F(C_{ij},C_{ik})&=A_j v_{ik}^*
+       &&\text{if \(j<k\) after \(i\)},\\
+ \mathcal F(C_{ij},C_{kj})&=-B_i v_{kj}^*
+       &&\text{if \(i<k\) after \(j\)}.
+\end{split}                                                       \tag{12}
+\]
+Here is a direct check of these signs. The edge coefficients of \(C_{ij}\) at \(x_i,y_j\) are \(A_j,B_i\); its outward sums in blocks \(i,j\) are \(+v_{ij},-v_{ij}\). The halfedge formula is one half of the skew sum of \(X_pY_q^*\) over \(p<q\) in the oriented cyclic order. At block \(i\), insert \((A_j,0,-A_j a_i,0)\) and the unshifted separator tuple \((1-b_i,a_i-1,-(1-b_i)a_i,-(a_i-1)b_i)\). The value is \(v_{ij}b_i^{-1}\). At block \(j\), insert \((0,B_i,0,-B_i b_j)\) and the analogous separator tuple; the value is \(-v_{ij}b_j^{-1}\). Each separator block has outward sum zero, so all interblock terms involving it vanish. Right multiplication by \(b_i\) or \(b_j\) after translating the second argument yields the first line. For the row cross term the common \(x_i\) block contributes \(A_j(a_i-a_i^{-1})A_k^*/2\), and the three interblock terms sum to \(v_{ij}v_{ik}^*/2\), giving \(A_j(1-a_i^{-1})A_k^*\). For the column the analogous common \(y_j\) block contributes \(B_i(b_j-b_j^{-1})B_k^*/2\), and the interblock terms again sum to \(v_{ij}v_{kj}^*/2\), giving \(B_i(1-b_j^{-1})B_k^*\). In the self row the interblock terms vanish, while the two single-strand terms give
+\[
+ \tfrac12 A_j(a_i-a_i^{-1})A_j^*+\tfrac12B_i(b_j-b_j^{-1})B_i^*
+       =v_{ij}((a_i b_j)^{-1}-1)=v_{ij}^*-v_{ij}.
+\]
+These formulas use commuting A/B coefficients only when they lie in different factors.
+
+For fixed \(i\), order the other indices after \(i\); for fixed \(j\), order those after \(j\). Then the full-ring families
+\[
+ Y_{ij}=C_{ij}-S_j'-A_j\sum_{k>j}S_k'
+       \quad\text{(fixed \(i\))},\qquad
+ X_{ij}=C_{ij}+S_i'-B_i\sum_{k>i}S_k'
+       \quad\text{(fixed \(j\))}
+                                                                  \tag{13}
+\]
+are individually mutually isotropic. In each self-pair the indicated unit separator cancels \(v_{ij}^*-v_{ij}\). In a row pair \(j<k\) the only new cross term is \(\mathcal F(-A_j S_k',C_{ik})=-A_jv_{ik}^*\); in a column pair it is \(\mathcal F(-B_i S_k',C_{kj})=B_i v_{kj}^*\). This verifies literal integral isotropy, not just isotropy in a ring quotient.
+
+**Actual example and its sharp phase count.** Specialize the deck action to the sign character \(\chi:P\to\mathbb F_3^\times\) with \(\chi(a_1)=\chi(b_1)=-1\) and all other letters mapped to \(1\). This involution-compatible specialization of the compact pairing on \(L_\chi\) is pulled back from the true twisted surface intersection on
+\[
+                    V=H_1(\Sigma;\mathbb F_{3,\chi}).
+\]
+Indeed the low-degree cover sequence gives \(L_\chi\twoheadrightarrow V\) since \(H_1(P;\mathbb F_{3,\chi})=0\); each factor has zero twisted \(H_0\) and Künneth gives that vanishing. Equivariant intersection specializes to local-coefficient intersection on the closed surface. Thus the kernel of the projection is precisely the radical of the specialized compact pairing. Nontrivial rank-one self-dual coefficients give \(H_0=H_2=0\) and \(\dim V=2g-2\); the untouched \(g-1\) handles give a symplectic basis. In (13) take the column \(j=1\) and the row \(i=1\). Their separator modifications are on the untouched handles and are zero after specialization as actual chains. The \(X_{k1}\) and \(Y_{1k}\), \(k\ge2\), specialize to \(2x_k\) and \(-2y_k\) respectively, paired by \(-4=-1\) on the matched handle.
+
+Let \(U_\ell\) run through these two pools, and choose \(V_\ell\) successively to be \(-Y_{1k}\) on the \(X\) pool and \(X_{k1}\) on the \(Y\) pool. Then
+\(\mathcal F_\chi(U_\ell,V_m)=\delta_{\ell m}\) on \(V\). The two corresponding blocks of \(V_\ell\)'s are individually isotropic over the full ring by (13). Set \(r=(a_1-1)(b_1-1)\), so \(r\in J_{\rm mix}\) and \(\chi(r)=1\), and take \(Z_\ell=-rU_\ell\). The model map \(s_{\rm bad}:\Gamma_0\to G\) is the quotient map \(s_{\rm id}\) of this literal standard marking followed by the actual cocycle endomorphism
+\[
+       \theta(g)=\Bigl(-\sum_\ell d_{V_\ell}(g)Z_\ell\Bigr)g
+\]
+of \(G\). The compact cocycles descend to \(G\) because their restrictions to \(K_0\) factor through \(L_0\). This is the collapse construction of [the mixed twisted countercontrol](R373-reverse-defect-mixed-twisted-collapse-countercontrol.md) with specified actual compact bases. Its specialized kernel map lands in the radical and is zero on \(V\): its kernel action is \(W\mapsto W+\sum \mathcal F(W,V_\ell)Z_\ell\). In particular its image in \(L_\chi\) is proper, so postcomposition by any endomorphism over \(P\) cannot make this kernel map onto (over the finite-dimensional specialized module). A reverse of zero defect would be an isomorphism there by §4.
+
+Nevertheless, applying the negatives of the two displayed cocycle blocks as two successive **source** phases literally returns \(s_{\rm bad}\) to \(s_{\rm id}\); the two groups of duals in (13) are actual full-ring isotropic pools. Therefore this is a finite exact repair of all mixed displacement coefficients. One such phase cannot work for this supplied reverse: after reducing at \(\chi\) and projecting to \(V\), its additive change has rank at most \(g-1\). Namely its scalar functionals are pairings with the projected source pool, whose span is isotropic in the \(2g-2\) dimensional symplectic space. These functionals annihilate the radical. Since \(s_{\rm bad}\) already maps the radical into the radical and induces zero on \(V\), after one phase the projected map still has rank at most \(g-1\); this is incompatible with the isometry of §4. Thus exactly **two phases** suffice and are necessary in this example. The rank bound is on the genuine twisted surface quotient, not on the entire compact specialized module. This repair uses the actual standard handle separators in (13). No analogous pools in an arbitrary strong splitting, or general discrete lift, are asserted.
+
+Independent review checked the actual finite source-cocycle correction and ran noncommutative free-factor halfedge identities in genus four across all index choices and row/column pool pairs; no mismatches. The exact two-phase lower bound and repair were checked on the actual standard countercontrol only.
