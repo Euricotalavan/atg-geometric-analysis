@@ -1,0 +1,50 @@
+# Equivariant compatible prices from diffuse metric powers
+
+This construction selects **one** compatible full spectral price, not an average of characters. It does not impose an arbitrary preassigned price on the equivariant base.
+
+**Theorem.** Fix a field. Suppose \(B\) is a complete separable metric space for which every finite weighted squared-distance power \(B^n\) has one compatible price over this fixed field, with metric
+\[
+  d_\lambda(x,y)^2=\sum_{j=1}^n\lambda_jd_B(x_j,y_j)^2,\qquad
+  \lambda_j>0,\quad \sum_j\lambda_j=1.
+\tag{1}
+\]
+If a compact metrizable group K acts continuously by isometries on B, then one can select a full compatible price on B invariant under every common K-motion of tensor placement sites. If (1) is jointly priced also with a separate common infinite-dimensional separable real Hilbert factor \(\mathcal H\), the conclusion holds on \(B\times_2\mathcal H\) with one price simultaneously invariant under K on B and all strong orthogonal motions on \(\mathcal H\). Complete smooth Hadamard surfaces, in particular the curvature-\(-1\) plane, meet these actual finite product and spare-factor hypotheses over the fixed admitted fields of [R187's audited flat-bank product theorem](R187-product-with-flat-bank-cofinal-factor-and-spare-isotropy.md). No general arbitrary-priced-space product axiom is invoked.
+
+A variant uses any amenable metrizable group G whose continuous isometric action on B has a bounded orbit; it yields G-invariance, not just invariance for compact K. This added bounded-orbit hypothesis controls the unbounded-value action on the metric \(L^2\) space; general amenable actions with unbounded orbits are not being claimed.
+
+## 1. Actual compatible pricing on the diffuse metric power
+
+Let \((\Omega,\mu)\) be a standard atomless probability space. In \(Y=L^2(\Omega;B)\) take almost-everywhere equivalence classes of measurable functions \(f\) with \(\int d_B(f(\omega),b_*)^2d\mu<\infty\) for one and hence every basepoint \(b_*\); distance is the square root of the integrated pair square. Given finitely many such functions, approximate all of them in this metric by finitely valued measurable functions and take the common finite refinement of their partitions. This is possible by separability (simple-function density for strongly measurable square-integrable metric-valued functions). On the resulting positive-measure cells the exact step-function geometry is a finite weighted squared-distance power (1), with weights equal to their probabilities. So these simultaneous distance tables come from one actual compatible price at that stage over the same fixed field. If a spare \(\mathcal H\) is desired, keep its coordinates unchanged and use the \((1)\times_2\mathcal H\) hypothesis.
+
+Apply the standard fixed-field, common-physical-scale finite-table transport and completion principle [EGT §2.3](https://mathcommunity.github.io/oai-math-revised/papers/Euclidean-geometry-in-the-asymptotic-spectrum-of-tensors-November-24-2026/paper.pdf) to obtain one actual compatible price on all of \(Y\) (or \(Y\times\mathcal H\)). Equivalently take a pointed cofinal limit over larger finite marked menus and distance errors tending to zero, with the constant \(b_*\) map as anchor. Every finitely named metric distance converges by the approximation in the actual \(L^2\) norm. This does **not** imply the initial finite powers have a compatible price simultaneously before the limit, or preserve an arbitrary intended price on their diagonal copies of B.
+
+## 2. Compact price space and jointly continuous actions
+
+For any fixed actually priceable metric M at the fixed field, let \(\mathcal P(M)\) be the set of compatible full physical prices with the **given** metric on all wires. The compactness argument is the same as the [relative isotropic reserve lemma](R187-relative-isotropic-reserve-and-normal-probe-source.md). For clarity each coordinate is the log price of a fixed nonzero finite tensor at a specified finite tuple of sites. It is nonnegative and bounded above by the finite transport-star cost (gather to one site), or by \(W(A)\log_2\operatorname{rank}T\), where \(W(A)\) is the physical price of a two-letter common label on the tuple A. Its width is bounded by the same tuple's star length. In the product of these compact coordinate intervals, consistency, padding, grouping repeated sites, and the stipulated wire data are closed. On any given tuple with positive limiting width, divide by that width and use compactness of the corresponding fixed-field normalized spectral space. On a tuple with width tending to zero, the rank bound forces every coordinate to zero, which is exactly the zero physical price when all metric sites there coincide. A nontrivial tuple cannot have zero width, by wire restriction. Thus \(\mathcal P(M)\) is nonempty compact Hausdorff. Zero tensors, if recorded, have their fixed value and are not log coordinates.
+
+Any group of true isometries of M with continuous point orbits acts on \(\mathcal P(M)\) by pullback. This action is jointly continuous for a topological group: for placement sites \(x_j\), if \(g_i\to g\) then \(d(g_i^{-1}x_j,g^{-1}x_j)\to0\) for each j. The finite tensor transport bound controls the difference between evaluation on those two tuples by a finite weighted sum of these displacements, uniformly over every compatible price on the given metric. At the literally fixed tuple \(g^{-1}x_j\), ordinary coordinate convergence handles simultaneous changes of the price input. Preservation of any already jointly feasible invariant full restriction is allowed by taking that nonempty closed invariant subspace first; this does not manufacture feasibility for a new old restriction.
+
+## 3. Rearrangements, Haar orbit embedding, and the selected symmetry
+
+The measure-preserving automorphism group \(\mathrm{Aut}(\Omega,\mu)\) acts on Y by the actual isometries \(f\mapsto f\circ A^{-1}\). Equip it with the weak topology of convergence on measure-algebra sets, i.e. \(\mu(A_i E\triangle A E)\to0\) for each measurable E. To check point continuity first take a finite-valued simple function: regrouping its finitely many value sets changes it only on a union of finitely many symmetric differences whose measure tends to zero, with bounded pointwise displacement. General square-integrable f follow by simple approximation and the fact all rearrangements are isometries. [Giordano–Pestov, Theorem 4.2](https://arxiv.org/pdf/math/0405288#page=18) gives extreme amenability in precisely this weak topology for standard atomless measure spaces. By §2 this gives an actual fixed compatible full price on Y. In the spare case act trivially on \(\mathcal H\) during this step; its commuting strong orthogonal group is also extremely amenable, as in the audited isotropic reserve lemma. The closed nonempty set of rearrangement-fixed prices is invariant under that second group; select one common fixed price there.
+
+For the stated compact K take
+\(\Omega=K\times[0,1]\) with probability Haar times Lebesgue, standard atomless even when K is finite. Embed \(b\in B\) as the actual orbit function \(\iota(b)(k,t)=k\cdot b\). It is square-integrable by compactness of each orbit, and \(\iota\) is an exact isometry since its pointwise pair distances are \(d_B(b,b')\). For \(k_0\in K\), use the measure-preserving transformation
+\[
+            A_{k_0}(k,t)=(k k_0^{-1},t);
+       \qquad \iota(k_0 b)=\iota(b)\circ A_{k_0}^{-1}.
+\]
+Compact Haar is right as well as left invariant. The rearrangement-fixed price therefore restricts to one K-invariant full price on the literal isometric orbit copy. In the spare case use \((b,u)\mapsto(\iota(b),u)\); since the group actions on base and extra factor commute, all asserted symmetries hold on this one restriction. For example, one may now use a single chosen source price on \(\mathbb H^2\times\mathcal H\) invariant under the entire stabilizer \(O(2)\) of one specified basepoint and under all orthogonal \(\mathcal H\) motions. This does not establish invariance under the whole nonamenable \(\operatorname{Isom}(\mathbb H^2)\), or force exact curved-controller capacity.
+
+## 4. Amenable actions with a bounded orbit
+
+For the variant use \(\Omega=[0,1]\) and the strongly measurable-map group \(L^0(G)\) with convergence in measure. By [Pestov–Schneider, Theorem 1.1](https://arxiv.org/pdf/1701.00281#page=1) it is extremely amenable when G is amenable. Choose \(b_*\) with \(M_*=\sup_{g\in G}d(b_*,g b_*)<\infty\). Pointwise action \((Af)(t)=A(t)\cdot f(t)\) is well-defined and is an actual metric isometry: the bound
+\[
+ d(A(t) f(t),b_*)\le d(f(t),b_*)+M_*
+\]
+preserves square-integrability in both directions. To check continuity at the identity for a finite-valued f, choose one identity neighborhood moving each of its finitely many values less than a given tolerance. Outside the small exceptional measure the same holds pointwise; on the exceptional set displacements at any value \(b\) are at most \(2d(b,b_*)+M_*\) by the triangle inequality. Approximate a general f by simple maps and use isometry to get point continuity. This proves the assertion without incorrectly treating arbitrary convergence-in-measure actions of unbounded displacements as continuous in \(L^2\).
+
+The \(L^0(G)\)-fixed genuine price on Y (with the same optional independent spare-group step) restricts to constant functions \(f_b(t)=b\), an actual isometric copy of B on which constant \(G\)-valued transformations act as the given G-action. This yields the claimed full equivariance. Compact continuous actions have bounded orbits, so one can also use this variant for the preceding hyperbolic-plane example. In complete CAT(0) spaces such an orbit also has an actual fixed circumcenter, although the proof does not require choosing it.
+
+
+**Review status.** Two independent analytic and primary-source reviews passed, including extreme amenability hypotheses, actual common weighted geometry, compact physical price space and continuous tensor pullbacks, Haar orientation and the bounded-orbit variant. Not Lean-formalized.
