@@ -52,6 +52,8 @@ Which metric spaces admit one compatible system of tensor spectral prices? This 
 
 [Actual colored cut-graph girth and eventual marked class stability](research/R220-lexicographic-cut-graph-girth-and-eventual-systolic-class-stability.md): independently reviewed free action of the common kernel on the actual cut tree, lex-minimal simple circuits and eventual stabilization of the finite marked systolic selection along the specified metric families. Does not bound the minimal circuit uniformly, force uniquely minimizing hyperbolic metrics, or decrease projected self-crossings.
 
+[Eventual exact marked ribbon under deep pinching](research/R222-eventual-marked-ribbon-stability-under-lexicographic-pinching.md): independently reviewed fixed directed primitive-crossing roster, bounded relevant period comparisons by ideal endpoint order, and eventually constant exact signed physical rotation and ties in the specified marked metric families. This stabilizes an already selected finite class collection; no uniform small ribbon is guaranteed.
+
 ### Geometric results
 
 | Result | Status and scope |
