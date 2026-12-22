@@ -45,3 +45,51 @@ The image in \(L^*\) of actual compact duals separates points: the [exact dual s
 Therefore the supplied reverse map preserves all these **pulled-back** equivariant compact pairings if and only if it has an actual action-retaining class-two lift. This is not a conclusion that the pullback is an isomorphism, nor that a suitable reverse \(s\) always has zero defect. In particular it does not transfer a standard isotropic unit to a genuinely strong actual splitting without paying for the specific finite wedge defect.
 
 Independent analytic review: the actual commutator convention, marked augmentation splitting, LHS filtration, transgression, compact cup transport, and stable-summand wedge detection were checked separately. No formal Lean verification is claimed.
+
+
+## 4. Zero reverse defect would give true module isometry and all mask class-two lifts
+
+Suppose the **supplied** reverse \(s\) has \(\omega=0\). It induces an actual \(R\)-linear map \(S_0:L_0=(\ker\Phi_0)_{\rm ab}\to L\). Let \(T:L\to L_0\) be the compact pullback of §3. Its actual cocycle restriction gives the adjunction
+\[
+                   \mathcal F_0(TC,D_0)=\mathcal F(C,S_0D_0).
+\]
+By zero defect the left side at \(D_0=TD\) is \(\mathcal F(C,D)\). The exact compact pairing has zero radical by the marked dual sequence, so \(S_0T=1\). In fact \(T\) is onto as well. Both \(L_0,L\) are stably free of the same rank and the same explicit stabilization. Their splitting \(L_0=T L\oplus \ker S_0\) therefore gives \(\ker S_0\oplus R^n\cong R^n\) for some finite \(n\). The ring \(R=\mathbb Z[P]\) is stably directly finite in this case: if square matrices satisfy \(AB=1\), then \(BA=1\) after every finite group quotient, because the regular matrices of its finite group ring embed in ordinary integer matrices. Residual finiteness of the product of free groups separates the finitely many distinct labels of any nonzero coefficient of \(BA-1\), so \(BA=1\) in \(R\) itself. Applying this to the injection and projection of the free summand forces the complementary module to be zero. Thus \(T,S_0\) are inverse actual equivariant isometries. This uses no unstable cancellation theorem for arbitrary stably free modules.
+
+The map \(s\) also induces a marked isomorphism \(G_0=\Gamma_0/[K_0,K_0]\cong G\), by the two extensions over the identity on \(P\) with kernel map \(S_0\). Its actual class-two continuation from §2 induces \(\Gamma_0/\gamma_3K_0\cong\Gamma/\gamma_3K\): on the additional central kernel its map is \(\Lambda^2S_0\), again an isomorphism by freeness of the actual common kernels. This is not an isomorphism of the original surface groups over the markings.
+
+In particular every zero-cup mask admits an actual class-two lift of the original marking under this condition. Start with any actual first-stage \(f:\Gamma\to E_1\) for the mask. As \(f\) sends \(K\) into an abelian kernel, it factors as \(\bar f:G\to E_1\). Compare \(\bar f s\) with the native standard honest lift of \(\Gamma_0\) (all native diagonals are retained in the normalized marking). Their difference is a true crossed cocycle, modulo a module conjugation, represented by an actual compact cycle in the standard cover in each color. Since \(T\) is onto, choose the corresponding compact cycles in the actual cover and adjust \(f\) by them in the needed direction. The adjusted \(\bar f's\) is conjugate to the standard native lift at \(E_1\), so its \(E_2\) obstruction is zero.
+
+For precision on coefficients, pull back the extension class for \(E_2\to E_1\) along \(\bar f'\) on \(G\), then map its coefficient module to the \(P\)-coinvariant group (now a trivial coefficient group). On each closed oriented source surface, this last map gives exactly the surface duality identification of \(H^2\) with the coinvariant group. Equality \(s_*[\Sigma_0]=[\Sigma]\) in ordinary \(H_2(G)\) now identifies the two evaluations, so the actual \(E_2\) obstruction vanishes as well. Everything after a supplied \(\omega=0\) has actual finite witnesses via the marked modules and word enumeration. The hypothesis that one can choose such an \(s\) is not proved here, and neither higher-stage compatibility nor geometric reduction follows just from this conditional class-two transfer.
+
+
+## 5. A finite actual factorization that kills a controlled reverse defect
+
+The adjunction from §4 holds **without** assuming \(\omega=0\). For \(D\in L\) define
+\[
+      B_\omega(D)=\sum\bigl(\mathcal F(D,y)x-\mathcal F(D,x)y\bigr),
+            \qquad \omega=\sum[x\wedge y].
+\]
+It is independent of the chosen finite wedge representative: replacing \(x,y\) simultaneously by \(p x,p y\) multiplies the scalar on the right by \(p^{-1}\) and the vector on the left by \(p\), so the two cancel. It is a genuine left \(R\)-linear operator. The cup-defect identity and adjunction give
+\[
+  \mathcal F(C,(S_0T-1)D)=\mathcal F(C,B_\omega D),\qquad
+                         S_0T=1+B_\omega,                       \tag{8}
+\]
+the second by the proved nondegeneracy. In particular \(S_0,T\) are already inverse modulo \(J_{\rm mix}=I_A\otimes I_B\): the image of \(B_\omega\) lies in \(J_{\rm mix}L\), so \(S_0T=1\) after this reduction. The two resulting modules are stably free of equal rank, and \(R/J_{\rm mix}\) is stably directly finite since it embeds in the product of the two stably directly finite factor group rings. Therefore the direct split from \(S_0T=1\) has zero complement after reduction. This exact pure comparison does not eliminate the mixed defect.
+
+Here is one nonformal **sufficient finite factorization** of the actual mixed operator. Suppose a representative \(\omega=\sum[x_r\wedge y_r]\) is found with \(y_r\) mutually isotropic for the true compact-cover form. Put
+\[
+    N(D)=\sum_r\mathcal F(D,y_r)x_r,\qquad
+    N^\dagger(D)=-\sum_r\mathcal F(D,x_r)y_r .
+\]
+This is an actual adjoint pair by skew adjointness of \(\mathcal F\), and \(B_\omega=N+N^\dagger\). The condition on the \(y_r\)'s gives \(NN^\dagger=0\). If \(1+N\) is invertible as a genuine finite \(R\)-endomorphism of \(L\), then
+\[
+                        1+B_\omega=(1+N)(1+N^\dagger).
+\]
+One concrete condition is that the finite cross-pairing matrix of the \(x_r,y_r\) (with entries \(\mathcal F(x_r,y_s)\)) is strictly triangular in the given order. Iterating \(N\) then marches strictly along the finite index order on its image in the span of the \(x_r\)'s, so \(N\) is nilpotent, and the inverse is a finite integral geometric sum. The especially simple case \(\mathcal F(x_r,y_s)=0\) has \(N^2=0\); there is no requirement that the \(x_r\)'s be mutually isotropic.
+
+No perfection of the equivariant pairing is needed to invert the adjoint. Write \(N=\phi\psi\), where \(\phi(r)=\sum r_i x_i\) from the finite free row module and \(\psi(D)_i=\mathcal F(D,y_i)\). With row-coordinate matrices, \(\psi\phi\) has entries \(\mathcal F(x_i,y_j)\). The inverse of \(1+\psi\phi\) is \(1-\psi(1+\phi\psi)^{-1}\phi\). For \(N^\dagger=\phi'\psi'\), use \(\phi'(r)=\sum r_i y_i,\ \psi'(D)_i=-\mathcal F(D,x_i)\). Then the finite matrix \(\psi'\phi'\) is exactly the conjugate transpose of \(\psi\phi\), hence \(1+\psi'\phi'\) is invertible. The same inverse identity gives a finite inverse of \(1+\phi'\psi'=1+N^\dagger\). This also gives the adjoint relation for the two inverses by composing the original adjunction with these actual maps.
+The factorization lifts to an actual group operation. The genuine compact regular cocycles \(d_{y_r}\) on \(G\) give an \(L\)-valued cocycle \(d(g)=-\sum_r d_{y_r}(g)x_r\) using the actual left-linear maps \(R\to L\). Since \(d_{y_r}(k)=\mathcal F(y_r,k)^*=-\mathcal F(k,y_r)\), its restriction to the abelian kernel is \(N\). Thus \(\theta:g\mapsto d(g)g\) is an actual endomorphism of \(G\) over \(P\), with kernel action \(1+N\), hence is an actual automorphism in the invertible case. Its inverse on \(g\) is the finite expression \(-(1+N)^{-1}d(g)\cdot g\). Replace \(s\) by \(\theta^{-1}s\). On compact modules this replaces \(S_0\) by \((1+N)^{-1}S_0\) and \(T\) by \(T((1+N)^\dagger)^{-1}\) through the actual adjunction. Equation (8) now has \(S_0'T'=1\). Nondegeneracy and the full defect detection of §3 force \(\omega'=0\), so §4 gives the actual finite all-mask class-two transfer under this supplied factorization.
+
+This is a test using finitely many true compact cycles and their exact full group-ring pairings. It does not assert that an actual strong-case defect admits the indicated wedge representation or that its inverse exists without the stated condition.
+
+Independent review: the finite inverse adjoint is justified by the finite free matrix identity rather than perfection of the form. The conditional group and all-mask transfer and half-isotropic wedge factorization both passed independent analytic checks.
