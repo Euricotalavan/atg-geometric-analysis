@@ -40,6 +40,8 @@ Which metric spaces admit one compatible system of tensor spectral prices? This 
 
 [Three-level basis-roster near equality](research/R208-near-equality-three-level-basis-rows-chord-disk-reduction.md): independently reviewed reduction for filling N=2g+2 with ordinary double visits, three integer winding levels and exactly g actual inverse basis directions in both factors. Three extreme disks have one high/two low incidence model and matched chord loops. Other face levels or g+1 inverse-direction rosters not covered.
 
+[One true triple in filling near equality](research/R209-one-triple-near-filling-equality.md): independently reviewed for every g≥3 filling N=2g+2 with a multiple projected crossing. A local signed resolution adds the missing-level triangle without changing actual labels; triangle relation and unaffected inverse-letter pairs produce genuine opposite meridians. Ordinary doubles and genus two outside the stated scope remain open.
+
 ### Geometric results
 
 | Result | Status and scope |
