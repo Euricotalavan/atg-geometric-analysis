@@ -62,3 +62,35 @@ rules out errors ≤ε₀, since they would imply g ≤ g/2. This estimate is de
 ## Application and limitations
 
 The prior Hexagon construction already gives an exact all-fields exclusion and gives the needed solid cube in the actual compact CAT(0) target, together with a finite generation of the vertices. Add the box-stack labels in that actual cube; the new entire finite metric table then has the uniform effective error floor above. It does not automatically give a floor for the smaller original table without the additional labels. The dimension and label bounds from this proof are large, and no optimal bound or low-dimensional counterexample is asserted.
+
+## Explicit upgrade: original input table only
+
+The extra box-stack labels suffice as internal *derived* points in the attempted spectral CAT(0) extension; their distances need not be furnished as input. A stable rectangle fill removes them from the hypothesis. Thus there is also a positive explicit field-uniform floor for the **smaller original table**, with a weaker constant. The preceding estimate ε₀ stays valid when the augmentation is itself given as input.
+
+Use the CAT(0) four-point bracket
+
+    Φ(x,u;y,v) = d(x,v)²+d(u,y)²−d(x,y)²−d(u,v)² ≤ 2d(x,u)d(y,v).
+
+The bracket is additive under a cut in either ordered segment. The exact flat-parallelogram argument using this bracket is recorded in [Cslib Frontier's formalized CAT(0) Toolkit, immutable source, theorems dist_sq_add_dist_sq_le and flat_parts](https://raw.githubusercontent.com/cslib-community/cslib-frontier/3d94854f2eb15385c6d24ca9e00f36be3abea1c5/CslibFrontier/Foundations/Geometry/CAT0/Toolkit.lean); we use its following quantitative variant. Let parallel sides [x,u], [y,v] of the target Euclidean rectangle have length h and the other sides length b. Suppose the corresponding six **squared** distances in an actual CAT(0) space are each within η of their target squared value. Assume the actual rectangle vertices and all its interpolants are in a set of diameter at most 4 (a radius-2 ball suffices). Put a₁=d(x,u), a₂=d(y,v), P_s=[x,u]_s, Q_t=[y,v]_t.
+
+The full bracket defect Δ = 2a₁a₂−Φ(x,u;y,v) is nonnegative and ≤6η, since |a₁a₂−h²|≤η and the four cross squares differ by at most η apiece. The product bound follows by sandwiching a₁² and a₂² between max(0,h²−η) and h²+η. Cutting the two sides at P_s and Q_t partitions Δ as a sum of four nonnegative defects; in particular
+
+    |Φ(x,P_s;y,Q_t)−2st h²| ≤ 8η.                           (4)
+
+For equal fractions s=t, apply the bracket inequality a second time, now to the ordered segments [x,y] and [P_s,Q_s]. Combining it with the *one-sided* partial defect bound Φ(x,P_s;y,Q_s) ≥ 2s² a₁a₂−Δ gives
+
+    [d(P_s,Q_s)−d(x,y)]² ≤ s²(a₁−a₂)²+Δ ≤ 8η.
+
+Indeed this second bracket bounds d(x,Q_s)²+d(y,P_s)² by s²(a₁²+a₂²)+2d(x,y)d(P_s,Q_s). Therefore |d(P_s,Q_s)²−b²| ≤ 8√(8η)+η. From (4) the sum of d(x,Q_s)² and d(P_s,y)² is within 10η+8√(8η) of 2(b²+s²h²). Independently each of these two squares is at most b²+s²h²+(5/4)η by CAT(0) squared-distance interpolation. Subtracting the other upper bound gives, individually, an absolute error at most 12η+8√(8η). Apply this individual estimate at parameters t and s, respectively, to d(x,Q_t)² and d(P_s,y)². Equation (4) now yields the general rectangle estimate
+
+    |d(P_s,Q_t)²−[b²+(s−t)²h²]| ≤ 33η+16√(8η).
+
+This bound is independent of aspect ratio, with no division by the short side. When the two target parallel sides coincide as the **same labeled segment**, the protocol uses the same actual segment and the squared distance error is at most η directly.
+
+To fill an approximate cube, successively interpolate along each of its d coordinate directions. At stage k the first k coordinates run over [−L,L] and the rest take only the two values ±L. Any two newly compared points come from parallel filling segments; their previous-stage endpoint labels either coincide as a segment or have a target Euclidean rectangle. Hence the squared error after one stage is bounded by 33η+16√(8η), or by 79√η when η≤1. This construction is on actual spectral geodesics, not on a freely appended semimetric. Only finitely many of its derived points are needed in the box-stack argument. The actual cube vertices have distance at most 2 from the original approximating O if the original table error is ≤1, and their geodesic hull remains in that radius-2 ball. Thus the diameter hypothesis is preserved. We use the derived label at the cube center for the internal stack calculation; its approximate position need not coincide with the original input label O.
+
+Let ε₀ be the explicit floor for the augmented table derived above. For **the original input only**, the following smaller number is a valid uniform floor:
+
+    ε_original = (1/5)·(ε₀²/79²)^(2^d) > 0.
+
+If original table error is at most ε_original, the original cube corners have squared errors at most η₀=5ε_original. Inductively at stage k the squared error is bounded by 79^[2(1−2^(−k))] η₀^(2^(−k)). This is at most ε₀²≤1 for all k≤d, so the recurrence's use is justified. Consequently all derived cube-label distances used in the stack have error at most ε₀, since |p−q|≤√|p²−q²| for nonnegative p,q. All original generation distances have error at most ε₀ as well. The proof of (1) reads only the original input table, while the translation, stack and radial-contraction bounds read only the internally filled cube. No step reads a distance from a derived box label to an original noncube label. Both parts bound the price of the **same actual original corner labels**, in the very same spectral extension. Thus exactly the earlier contradiction applies, without requesting an augmented input table. This refinement is explicit but very far from an optimized floor.
