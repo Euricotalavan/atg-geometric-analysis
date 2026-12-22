@@ -74,4 +74,32 @@ Suppose this finite menu could be approximated arbitrarily accurately. Along a s
 at each of the \(J_0\) refinement steps. But \(0\le F_n\le M\) throughout, contradicting their total increase \(>M\). Thus the indicated single finite menu has a positive additive error floor. The proof deliberately leaves the numerical margin implicit; it uses only bounded finitely many energy comparisons and the exact positive hyperbolic second-order coefficient.
 
 
-**Review status.** Independent analytic review passed on the proof and stated scope; not Lean-formalized.
+## 4. Optional explicit conservative margin for a specified radius
+
+A numerical evaluation of the optimal floor is unnecessary. The following explicit positive lower certificate uses only the target circle functions; it applies to a possibly finer specified finite dyadic menu than §3. Keep \(T,M,\kappa_R\) as above and define
+\[
+ \begin{gathered}
+ C_0=4R+1,\qquad
+ C_K=\tfrac{11}{2}C_0+4(R+1)\sqrt{5C_0/4},\qquad
+ M_1=M+1,\quad g_1=T\kappa_R/2,\quad \delta_*=\frac{g_1^4}{256M_1^3}.
+ \end{gathered}
+\]
+Choose \(n_1\ge1\) so that all \(n\ge n_1\) have \(K(h_n)\ge\kappa_R h_n^2/2\) and \(\mathcal E_{n+1}-\mathcal E_n\le\delta_*/2\). As proved above, such a choice exists and is determined purely by the displayed analytic target functions; for a completely mechanical search, a Taylor remainder bound on a fixed small interval supplies both inequalities. Take \(J_1>8M_1^2/g_1^2\) integral and set \(N=n_1+J_1\). On the grid at N plus center, no product placement can have maximum additive error at most
+\[
+ \varepsilon_*=\min\left\{
+ 1,\ \frac{h_N^2}{T C_0},\ \frac{\delta_* h_N^2}{4T C_0},\
+ \left(\frac{\kappa_R h_N^2}{4C_K}\right)^2
+ \right\}>0.                                                  \tag{4}
+\]
+
+Here is the error ledger. For any error \(\varepsilon\le1\), original pair distances are at most \(2R\), so each squared-row error is at most \(C_0\varepsilon\). The CAT(0) squared mid-chord bound for an actual pair corresponding to target antipodes and center bounds its true product midpoint's distance to the actual center by \(b=\sqrt{5C_0\varepsilon/4}\): the exact target expression vanishes, and its two half-weights and the quarter-weight sum to \(5/4\). The two antipodal tree radius vectors then differ by at most \(2b\). They each have norm at most \(R+1\) by the true approximate center distance. In replacing one crossed radial difference square in the inequality of §2 by the corresponding same-sign one, the squared-norm change is at most \(8(R+1)b\): the two difference-vector norms are at most \(2(R+1)\) apiece and the vector change at most \(2b\). With the factor \(1/4\) and two differences this contributes \(4(R+1)b\). The Hilbert antipodal-sum product contributes at most \(2b^2\). The whole proposed even deficit differs from the target one by at most \(3C_0\varepsilon\) (the mixed-row coefficients have sum one and the center-row absolute coefficients have sum two). Hence the total loss in the §2 lower energy-gap estimate is at most
+\[
+ 3C_0\varepsilon+4(R+1)b+2b^2\le C_K\sqrt\varepsilon
+\]
+per angular cell before dividing by its h. Thus at any parent mesh in (4),
+\(G_n\ge 2T(K(h_n)-C_K\sqrt\varepsilon)/h_n^2\ge g_1\).
+
+Finally the proposed **total** squared-edge energy differs from \(\mathcal E_n\) by at most \(TC_0\varepsilon/h_n^2\), since there are \(T/h_n\) edges. Conditions (4) give \(E_n\le M_1\) and \(E_{n+1}-E_n\le \mathcal E_{n+1}-\mathcal E_n+2TC_0\varepsilon/h_N^2\le\delta_*\), using monotonicity of the Hilbert component energy. Apply (2) directly, with no scalar limit: \(F_{n+1}-F_n\ge g_1^2/(8M_1)\) at every one of the \(J_1\) steps. This contradicts \(0\le F_n\le M_1\) and proves (4). All target quantities in the formula refer to the ambient hyperbolic circle, not to its intrinsic Euclidean angular distance.
+
+
+**Review status.** Independent analytic review passed on the finite dyadic proof and its explicit conservative error threshold ledger (not numerically evaluated). Not Lean-formalized.
