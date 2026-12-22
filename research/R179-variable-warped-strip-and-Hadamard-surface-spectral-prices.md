@@ -1,0 +1,63 @@
+# Fixed-field spectral prices for variable warped strips and Hadamard surfaces
+
+**Proof submitted for independent audit.** Fix one admitted full planar price over one fixed field in the R145b planar-input regime. Let \(I=[x_-,x_+]\) and \(T=[t_-,t_+]\) be bounded closed intervals. Let \(f:I\times T\to[0,\infty)\) be continuous, with \(x\mapsto f(x,t)\) convex for every \(t\). Define the intrinsic length pseudometric using absolutely continuous curves \((x(s),t(s))\) in the rectangle with integrand
+\[
+ \sqrt{x'(s)^2+f(x(s),t(s))^2t'(s)^2}.
+ \tag{1}
+\]
+Then its metric quotient has a compatible price over this fixed field. No convexity or even differentiability in the t-direction is required. If \(f>0\), the length pseudometric already separates points. Under the same price hypotheses this realizes every complete simply connected smooth Riemannian surface of nonpositive curvature, by global Fermi coordinates. No higher-dimensional or general CAT(0) realization is asserted.
+
+## 1. The monotone-time reduction works even for variable f
+
+Given any AC curve from \((x_0,t_0)\) to \((x_1,t_1)\) with \(t_0\le t_1\), keep \(x(s)\) fixed and replace \(t(s)\) by
+\[
+ \widetilde t(s)=\min\!\left(t_1,\max_{0\le u\le s}t(u)\right).
+ \tag{2}
+\]
+This is nondecreasing, has the same endpoints and stays in \([t_0,t_1]\). The running maximum is AC: each increase over \([s,s']\) is bounded by \(\int_s^{s'}|t'|\), and clipping preserves AC. Where \(\widetilde t\ne t\), \(\widetilde t\) is locally constant: it is either already clipped or the earlier maximum strictly exceeds the local values. Where they coincide their derivatives agree almost everywhere (take differentiability and accumulation points of the zero set of their AC difference). Thus a.e. either the modified time derivative is zero or both the time coordinate and its derivative are the original ones. The integrand in (1) never increases. The same argument with reversed traversal handles \(t_0>t_1\). If \(t_0=t_1\), the distance is exactly \(|x_1-x_0|\) by the horizontal line and the unavoidable total x-variation. This is the only monotonicity reduction used; no symmetry or t-invariance of \(f\) is needed.
+
+## 2. Genuine separated controllers in one fixed-field chain
+
+Take pages \(P_j\), \(0\le j\le N\), all registered as genuine copies of the **same** full planar price J, with page times \(t_j=t_-+j\delta\), \(\delta=(t_+-t_-)/N>0\). For \(1\le i\le N\), put \(\tau_i=(t_{i-1}+t_i)/2\) and choose a positive floor \(0<\varepsilon\le1\). In the two adjacent registered copies use the same physical controller
+\[
+ K_i=\left\{(x,y):x\in I,\quad (-1)^i y\ge \frac\delta2(\varepsilon+f(x,\tau_i)),\quad |y|\le H\right\},
+ \tag{3}
+\]
+where \(H>\delta(\varepsilon+\sup f)/2\). These are compact convex sets of positive diameter since each \(f(\cdot,\tau_i)\) is convex. Consecutive seams are disjoint, with vertical gap at least \(\delta\varepsilon\). This permits the **full** [R145b separated-chain theorem](https://raw.githubusercontent.com/Euricotalavan/atg-geometric-analysis/main/research/R145b-recursive-priced-planar-banks-and-separated-seams.md) in one fixed field with admissible \(J_{\rm pl}\), under its established planar hypotheses (including [Chessa v4 Thm. 23 and Cor. 28](https://hexagonmath.org/pdf/2612.02196v4#page=26) with the conditional reflection/spectral inputs). It produces one compatible price for the chain's actual intrinsic metric and pure J restrictions. Consecutive separation gives the positive pure intermediate relays, and retains earlier full prices under each adjacent step. This is not an operation gluing independently chosen pricing systems.
+
+Place every mark \((x,t_j)\) at registered \((x,0)\) in the actual page \(P_j\). For two marked times \(t_p<t_q\), the exact remote metric is the minimum of the ordinary sum of Euclidean legs through \(K_{p+1},\ldots,K_q\) in this one host. Fix their gate abscissae \(x_i\). Since consecutive ordinates have opposite signs, each leg's vertical absolute difference is the sum of their moduli, and this is minimized simultaneously by the minimal ordinates in (3). Thus the reduced discrete metric \(d_{\delta,\varepsilon}\) is the minimum, over \(x_i\in I\), of
+\[
+ \sum_\ell\sqrt{(\Delta x_\ell)^2+\Delta_\ell^2(\varepsilon+\bar f_\ell)^2}.
+ \tag{4}
+\]
+The time nodes used in these terms are the two endpoint page times and the intermediate midpoint gate times. Thus interior \(\Delta_\ell=\delta\), endpoint \(\Delta_\ell=\delta/2\). The value \(\bar f_\ell\) is the arithmetic mean of the two neighboring gate values \(f(x_i,\tau_i)\) for interior legs, and the one gate value for an endpoint leg. This formula includes a one-seam path with two endpoint legs. All same-page wires equal \(|x-x'|\) exactly. No angular-origin coincidence is needed; in this construction different pages' equal-coordinate points can remain different in each finite approximant.
+
+## 3. Uniform metric comparison by bounded radial variation
+
+Let \(F=\sup f\), \(T_0=t_+-t_-\), \(D=|I|+T_0(F+1)+1\), and choose a uniform modulus of continuity \(\omega\) for \(f\) on the rectangle, using the sum of the coordinate changes as the modulus argument. For \(0<\eta\) the comparison below yields uniformly on all grid page pairs
+\[
+ |d_{\delta,\varepsilon}-d|\le
+ T_0\omega(\eta+\delta)+F\delta D/\eta+\varepsilon T_0 .
+ \tag{5}
+\]
+In particular take \(\eta=\sqrt\delta,\ \varepsilon=\delta\) to get convergence. If \(f\) is Lipschitz in both variables, the same proof directly gives \(O(\delta+\varepsilon)\).
+
+**Upper bound (4) using the actual warped metric.** Choose a path of length as close to \(d\) as desired, with monotone time by (2), and length \(\le D\). Sample it at the gate midpoint times and at the endpoints, choosing ordered parameter times; plateaus in the time coordinate do not cause a problem. In one cell let \(V_\ell\) be the actual variation of \(x\) and \(A_\ell=\int_{\rm cell} f(x(s),t(s))t'(s)\,ds\). The actual cell length is at least \(\sqrt{(\Delta x_\ell)^2+A_\ell^2}\) by the Euclidean norm triangle inequality for the vector integrand of (1). For a cell with \(V_\ell\le\eta\), every value of \(f\) along it differs from each gate value there by at most \(\omega(\eta+\delta)\), so \(|A_\ell-\Delta_\ell\bar f_\ell|\le\Delta_\ell\omega(\eta+\delta)\). On other cells the crude bound is \(F\Delta_\ell\). There are at most \(D/\eta\) such large-variation cells because total variation of \(x\) is at most path length. The Euclidean norm is 1-Lipschitz under changing its vertical component. The floor adds at most \(\varepsilon\Delta_\ell\) to the corresponding term. Summing these estimates gives the upper bound and taking length infimum removes the near-minimization slack.
+
+**Lower bound for (4).** Its minimizer exists by compactness; it has cost \(\le D\) by choosing every gate abscissa equal to the initial x and using the last horizontal displacement if needed. Thus its total variation \(\sum_\ell|\Delta x_\ell|\le D\). Interpolate its abscissae linearly in time across every cell. For this actual warped path, compare the norm integrand to the constant one with vertical coefficient \(\varepsilon+\bar f_\ell\). On a cell with \(|\Delta x_\ell|\le\eta\), the cost increase is at most \(\Delta_\ell\omega(\eta+\delta)\): if the actual coefficient is below the floored constant, there is no increase; otherwise its excess is bounded by the un-floored discrepancy. The remaining cells again cost at most \(F\delta D/\eta\) in total. Thus \(d\) is at most (4) plus these errors, establishing (5).
+
+For a Lipschitz coefficient one can instead bound each cell discrepancy by \(\operatorname{Lip}(f)\Delta_\ell(V_\ell+\delta)\), and sum using \(\sum_\ell V_\ell\le D\), giving the stated linear-mesh rate. For an arbitrary finite list of strip marks, round its times to page times: the true target distance moves by at most \(2F\delta\) for each pair, since the radii are unchanged and fixed-x vertical paths cost at most \(F\) times their time change. Thus the same finite joint price approximates every mixed pair simultaneously. An interval with zero time span is simply an ordinary Euclidean line segment and needs no seams.
+
+## 4. Exact metric quotient by fixed-field compactness
+
+The target pseudometric satisfies \(d((x,t),(x',t'))\le |x-x'|+F|t-t'|\) by two coordinate segments, so its metric quotient is compact (continuous image of the ordinary compact rectangle). If \(f\) is strictly positive there, it is also bounded below by a positive constant times the standard product distance. For arbitrary nonnegative \(f\) use fixed representatives of distinct quotient points on each finite menu; only coincident limit sites are grouped. The fixed-field positive normalizers and physical-price compactness of [R143b](https://github.com/Euricotalavan/atg-geometric-analysis/blob/4a385f873980da741f99655714b8a33358f7fb71/research/R143b-finite-approximation-to-spectral-completion.md) now give one compatible price on the quotient. For the trivial one-point quotient no nonzero support diameter is needed. No construction via independently averaging tensor prices is used.
+
+The same finite-menu reasoning applies on an unbounded product region if \(f\) is continuous and convex on each x-section and one wants its intrinsic metric: for each finite menu take finitely many almost-minimizing paths and a bounded rectangle containing their images and the targets. The induced bounded-rectangle distances are no smaller than the full intrinsic ones and no larger than those near-minimizing lengths. Apply the bounded construction at an error tending to zero, keeping the underlying field and physical unit fixed even if the bounding rectangles vary. Complete the resulting metric as in R143b (again group metric-zero sites).
+
+## 5. Fermi geometry and the smooth class boundary
+
+For the hyperbolic plane, standard Fermi coordinates about a fixed complete geodesic give \(f(x,t)=\cosh x\). A finite menu can use this **single fixed coordinate system**, no moving polar center. It even lies in some bounded intrinsic coordinate rectangle with the true full H² distances: clip \(x\) to a symmetric interval about zero containing the menu (both \(|x'|\) and \(\cosh x\) do not increase), and make time monotone by (2) in the endpoint time interval. Therefore global \(\mathbb H^2\) follows again without cyclic chart gluing or separate sign copying.
+
+More generally let \(M\) be a complete simply connected **smooth surface** of Gaussian curvature \(K\le0\). Fix a complete unit-speed geodesic \(\gamma\) with parallel unit normal \(\nu\). Cartan–Hadamard and unique nearest projection to the closed convex line give global bijective signed normal coordinates \(F(x,t)=\exp_{\gamma(t)}(x\nu(t))\): the unique projection geodesic is perpendicular by first variation; conversely a geodesic normal at a point of \(\gamma\) has that point as its projection, by the CAT(0) right-angle projection characterization. In two dimensions there are exactly two normal directions and signed \(x\) chooses one. The normal-coordinate variation is a perpendicular Jacobi field of scalar \(f\) in parallel transport of \(\dot\gamma\), with \(f(0,t)=1,\ f_x(0,t)=0,\ f_{xx}=-K(F(x,t))f\). There is no zero: as long as \(f>0\), the equation makes it convex away from its initial minimum in both x-directions. Thus the coordinate map is smooth nonsingular and the metric is \(dx^2+f(x,t)^2dt^2\) with positive \(f\) convex in x. The preceding theorem applies to the true complete intrinsic metric, and gives a compatible spectral price for **every such Hadamard surface** over the same admitted field.
+
+For the reverse statement within a smooth positive warped rectangle, using the orthonormal coframe \((dx,f\,dt)\) gives Gaussian curvature \(K=-f_{xx}/f\), even when f depends on t. If \(f_{xx}<0\) at an interior point, small geodesic triangles violate local CAT(0) comparison by the original [Bridson–Haefliger Thm. II.1A.6](https://webhomes.maths.ed.ac.uk/~v1ranick/papers/bridsonhaefligerx.pdf#page=196). Those triangles are the same for the intrinsic rectangle sufficiently near that interior point (positive continuous f bounds the cost of leaving a small interior coordinate neighborhood). An isometric embedding into a CAT(0) space would map their intrinsic geodesics to its true geodesics and force the comparisons, impossible by the CAT(0) spectral extension theorem [Zhou v3 Thm. 3.15(1)](https://arxiv.org/pdf/2611.38525v3#page=55). Thus in this smooth positive warped class the spatial convexity condition is also necessary. This last observation says nothing about larger nonsmooth geometric classes or dimension higher than two.
