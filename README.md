@@ -44,6 +44,8 @@ Which metric spaces admit one compatible system of tensor spectral prices? This 
 
 [Marked pinching selects exact weighted or lexicographic intersection minima](research/R213-lexicographic-pinch-selection-and-two-crossing-subgroup-gate.md) and [pared-distance intersection floor and actual meridian wave descent](research/R213-pared-distance-four-crossings-and-actual-meridian-wave-descent.md): independently reviewed uniform metric reselection, exact two-crossing kernel criterion, high-distance lower bound of four intersections with any actual nonseparating opposite-distance≥3 meridian, and conditional integer descent for a cheap embedded returning arc. No generic existence of a cheap returning arc or unconditional length or self-intersection descent is obtained.
 
+[No-pure 4×6 support with coordinate-separated rosters](research/R215-no-identity-four-by-six-planar-registered-obstruction.md): independently reviewed analytic obstruction using two planar covers and exact left/right registrations; not a numerical search. Exceptional relative-label ratios and the inverse-hexagon twelve-edge type are not decided by this gate.
+
 ### Geometric results
 
 | Result | Status and scope |
