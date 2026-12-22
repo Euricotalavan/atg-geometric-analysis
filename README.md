@@ -18,6 +18,10 @@ Which metric spaces admit one compatible system of tensor spectral prices? This 
 
 [Twice-holed-torus residual with annular complement](research/R197-eight-w1-annular-complement-closure.md): independently reviewed global closure of W1 in genus two. A nonpower boundary product gives actual disjoint-side disk-boundary commutator via a once-crossing arc; two proper powers force a nontrivial triangle-group equalizer contradicting onto splitting. Four-holed sphere W0 remains open. The [HNN arithmetic screen](research/R197-eight-w1-genus-two-annulus-hnn-screen.md) is an auxiliary necessity.
 
+[Genus two, four projected crossing pairs with a positive-genus minimal carrier](research/R198-genus-two-four-double-crossings-positive-genus-carrier.md): independent alternative using Hempel's OBL and actual elementary spotted-solid-torus meridian. No assumption of disjoint ratio-free labels; the four-holed sphere carrier remains.
+
+[Genus two filling equality at five crossing pairs is eliminated](research/R198-genus-two-five-crossing-filling-systole-forces-reduction.md): independently reviewed exact [extreme pentagon incidence](research/R198-filling-equality-extreme-polygon-incidence.md), two ordered free-group relations and actual intersect-at-most-once opposite meridians. Strongly irreducible genus-two splittings with onto product and distance ≥3 therefore require at least six projection crossing pairs. Not a proof for nonfilling distance-two curves or larger supports.
+
 ### Geometric results
 
 | Result | Status and scope |
