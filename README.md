@@ -50,6 +50,8 @@ Which metric spaces admit one compatible system of tensor spectral prices? This 
 
 [Finite marked systolic classes under deep pinching](research/R218-lexicographic-pinching-finite-marked-systoles-and-distinct-cuff-lifts.md): independently reviewed finite relative templates and Dickson minimality of signed twist tuples, with collar-contained powers separated. Under the stated meridian/free-detectability assumptions, actual systoles eventually meet each lifted cuff at most once. Does not guarantee small projected intersection or a global length upper bound.
 
+[Actual colored cut-graph girth and eventual marked class stability](research/R220-lexicographic-cut-graph-girth-and-eventual-systolic-class-stability.md): independently reviewed free action of the common kernel on the actual cut tree, lex-minimal simple circuits and eventual stabilization of the finite marked systolic selection along the specified metric families. Does not bound the minimal circuit uniformly, force uniquely minimizing hyperbolic metrics, or decrease projected self-crossings.
+
 ### Geometric results
 
 | Result | Status and scope |
