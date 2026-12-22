@@ -36,6 +36,8 @@ Which metric spaces admit one compatible system of tensor spectral prices? This 
 
 [All-genus filling equality yields actual opposite disk boundaries](research/R206-all-genus-filling-equality-matched-polygon-chords.md): independently reviewed analytic proof. Inverse letter matching forces equality of actual polygon incidence tags in the corresponding factor; an internal matched-path site gives two genuine essential chord loops intersecting at most once. Thus every hypothetical strongly irreducible filling common-kernel systole for an onto splitting has at least **2g+2** unordered crossing pairs. This supersedes the finite genus equality enumeration but provides no upper crossing bound or unconditional Poincaré proof.
 
+[One-pure-side 5×6 packet criteria](research/R207-one-pure-side-five-by-six-packet-footprint-criteria.md) and [5×4 packet criteria](research/R207-one-pure-side-five-by-four-internal-c-packet.md): independently reviewed partial weak-reduction results for the exact twelve-edge rosters, using actual one-sided cover smoothing, signed packet incidence and relative Loop Theorem. Spanning-packet distributions remain open.
+
 ### Geometric results
 
 | Result | Status and scope |
