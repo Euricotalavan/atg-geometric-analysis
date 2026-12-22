@@ -30,6 +30,8 @@ Which metric spaces admit one compatible system of tensor spectral prices? This 
 
 [All-genus alternating-path structure; filling equality excluded in genera three and four](research/R203-filling-equality-alternating-path-genus-three-four.md): independently replayed exact finite enumeration plus actual disjoint/once-crossing meridian constructions. Hence for g=3,4 a strongly irreducible splitting of distance ≥3 and onto product needs at least 2g+2 projected crossing pairs. Nonfilling classes and other genera remain open.
 
+[Exact intrinsic carrier Betti rank via Goursat](research/R204-exact-carrier-rank-via-goursat-homology.md): independently reviewed identity b₁(H;k)=r_A+r_B−b₁(D;k)+b₂(D;k) over any trivial coefficient field. Gives stronger conditional filling obstructions when the actual common quotient is known; abstract 24-edge fixture strictly improves the component lower bound, without claiming a geometric realization.
+
 ### Geometric results
 
 | Result | Status and scope |
