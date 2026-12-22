@@ -38,3 +38,58 @@ The fraction strictly decreases with R because its derivative has the sign of \(
 A moved mark from one page pair has equal native distances to any representative and its mate in the other page pair, since those two have the same physical longitude and height. An induced target reflection therefore puts the first mark on its fixed perpendicular bisector (the target reflection axis), a contradiction to its being moved.
 
 For an induced target half-turn the same equality puts the radial direction of every representative in the first group perpendicular to every radial direction of representatives in the other group. Thus the two representatives of each group lie on one true diameter. Their radii are their book heights, since each mate distance is twice the height. Two representatives on opposite sides would have distance \(|h_1-h_2|\) to each other's mate, less than the required cross-page distance at least \(h_1+h_2\). Thus they are on the same ray. Their same-page pure distance \(|h_1-h_2|\) forces equal native longitudes within the chosen page, and the involution keeps those longitudes in its partner page. The roster uses at most two literal longitudes, impossible by the [exact station theorem](R191-two-longitude-four-double-exact-no-eight.md). This proves the stated symmetry exclusion.
+
+
+## 3. Upgrade: no nontrivial ambient marked book symmetry at all
+
+The two-swap result extends to any nontrivial ambient book isometry of an exact four-double H² roster, where the isometry must act nontrivially on its actual marked labels. It is enough to complete the involutions, then check order three. Throughout, real ambient isometries preserve the branching spine and the native page heights and have a common real-line isometry on the spine.
+
+### A signed four-station contradiction
+
+Suppose four fixed labels lie on a genuine target geodesic, with signed coordinates \(t\) giving exactly two \(t>0\) and two \(t<0\). A moved double has two distinct positive radii \(r_1<r_2\) on the same target perpendicular to this geodesic, both on the same side, whose foot has coordinate \(\gamma\). Suppose its prescribed squared book rows to these four fixed stations have form
+\[
+         r^2+t^2+A+Bt+2m r|t|,\qquad m>0 .
+ \tag{2}
+\]
+This is impossible. Put \(s=|t-\gamma|\), \(D(r,s)=\operatorname{arcosh}(\cosh r\cosh s)\), \(f_r(s)=D(r,s)^2-r^2-s^2\), and
+\[
+       K(s)=\frac{f_{r_2}(s)-f_{r_1}(s)}{r_2-r_1},\qquad
+       V(s)=f_{r_1}(s)-r_1K(s).
+\]
+Comparing the two exact rows (2) shows
+\[
+             K(|t-\gamma|)=2m|t|,\qquad
+             V(|t-\gamma|)=A-\gamma^2+(B+2\gamma)t .
+ \tag{3}
+\]
+The first function is strictly increasing on \(s>0\), whereas the second is strictly decreasing. Indeed, let \(C(y)=y\coth y\). The exact derivative is \(f_r'(s)=2(\tanh s\,C(D(r,s))-s)\); since \(C\) and \(D(\cdot,s)\) strictly increase in positive r, this makes \(K'(s)>0\). Also \(C\) is strictly increasing and strictly convex on positive y, as \(C''(y)=2\operatorname{csch}^2y\,(y\coth y-1)>0\), and \(D(\cdot,s)\) is strictly convex for \(s>0\) by the hyperbolic right-triangle derivative. Therefore the affine secant of \(r\mapsto C(D(r,s))\) between the two positive radii extrapolates strictly below \(C(s)\) at zero. It follows that
+\[
+ \tfrac12 V'(s)=\tanh s\,
+ \frac{r_2 C(D(r_1,s))-r_1 C(D(r_2,s))}{r_2-r_1}-s<0 .
+\]
+In (3) any station has \(s>0\) because \(K(0)=0\) but \(t\ne0\). Comparing the two positive t's forces the affine slope in the second line of (3) to be negative; comparing the two negative t's forces it positive. Contradiction.
+
+### A single swapped pair of pages
+
+First suppose the book involution **keeps longitude**. All four marks in the other two pages are fixed pointwise. Thus the target involution is reflection in their true common axis. In the swapped double, each representative of height \(r_i=h_i>0\) is paired across the axis with the same book longitude and height. For its two representatives the native opposite-minus-same squared distance is \(4r_1r_2>0\). This forces them onto the same side of the target reflection axis and their feet to coincide: for foot separation \(\Delta\), the positive branch of the target difference is
+\[
+  (\operatorname{arcosh}(C+S))^2-(\operatorname{arcosh}(C-S))^2,\qquad
+       C=\cosh r_1\cosh r_2\cosh\Delta,\quad S=\sinh r_1\sinh r_2.
+\]
+It equals \(4r_1r_2\) at \(\Delta=0\) and strictly decreases as \(C\) increases, because the derivative of \((\operatorname{arcosh} z)^2\) strictly decreases for \(z\ge1\). Opposite representative signs would instead give negative signed difference. Their common target foot now gives same-page distance \(|r_1-r_2|\), so their native longitudes agree and the radii are distinct. Translate that longitude to zero.
+
+The other two pages unfold to four collinear real points (their exact target table is collinear), with their common line crossing the spine. Measure true arclength t from that crossing; their native coordinates are \(x=x_c+kt\), \(h=m|t|\), \(k^2+m^2=1\), \(m>0\), with two of each sign. Their true H² axis can be parametrized with these same signed coordinates. The book rows to a moved representative at x zero and height r are exactly (2), with \(A=x_c^2\) and \(B=2k x_c\). The signed four-station contradiction applies.
+
+Next suppose the book involution **reverses longitude**. Both fixed pages cannot be spanning: their two symmetric horizontal pairs on opposite sides of the spine give a strict convex unfolded quartet. A fixed page that is not spanning has both distinct sites at x zero, fixed pointwise; hence the target involution must be reflection. If both fixed pages are vertical, their four H² labels are on the target axis with signed coordinates \(t=\pm h\) (two of each sign from the exact collinear book distances). In the swapped group, the squared-sum argument of §1 gives representatives \(r(k,m)\) on the same perpendicular with distinct radii and \(m>0\). The four book rows have form (2) with \(A=B=0\), again impossible.
+
+Finally, if exactly one fixed page spans, its pair is at \((\pm s,h)\) with \(s,h>0\), giving a true target reflection pair of absolute normal height s (this is fixed by its separation \(2s\)). Fix this pair and vary the two distinct radii r of the swapped group at their common target foot. The two book squared cross rows, up to exchanging signs, are
+\[
+                 r^2+s^2+h^2+2r(mh\mp ks).
+\]
+If their two perpendicular feet differ, the strict Fermi difference quotient in §1 contradicts their constant difference divided by r. If the feet agree, the target squared sum is \(2(r^2+s^2)\), strictly smaller than the book sum. This completes the one-swap case.
+
+### Completion of the symmetry exclusion
+
+A book involution with **no** swapped pages and nontrivial longitude reversal has at most one spanning page, by the strictly convex unfolded-quartet argument for two such symmetric spans. It has at most two vertical pages at the common fixed station, by the elementary signed vertical-axis obstruction. It therefore cannot carry four occupied doubled pages. An involution fixing both the longitude and all pages fixes all points, so is irrelevant.
+
+Restrict any ambient symmetry to the four occupied pages. Its action on unused pages is irrelevant: an isometry fixing the entire marked roster while permuting only unused pages is not excluded. On this occupied subbook the longitudinal component has order at most two, and the page permutation is in \(S_4\). This finite group acts faithfully on an exact marked roster: if a motion fixes every mark, it fixes every occupied page and all used longitude stations; there are at least two distinct stations by the station theorem, so it fixes the whole spine and then the whole occupied subbook. Thus a nontrivial induced element of even order has a nontrivial involutive power, just excluded. An element of odd order must have order three, cycle three of the pages, and preserve the marked longitudes. It fixes both labels in the fourth page. A nontrivial order-three H² isometry cannot fix two distinct points (an isometry fixing two distinct points is either the identity or their line reflection). This proves that an exact four-double marked H² table has no nontrivial **induced** ambient book isometry preserving its roster. It does not rule out an abstract permutation of a distance table not induced by an ambient book isometry, or a motion acting only on unused pages.
