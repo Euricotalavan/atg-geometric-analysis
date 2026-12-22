@@ -38,6 +38,8 @@ Which metric spaces admit one compatible system of tensor spectral prices? This 
 
 [One-pure-side 5×6 packet criteria](research/R207-one-pure-side-five-by-six-packet-footprint-criteria.md) and [5×4 packet criteria](research/R207-one-pure-side-five-by-four-internal-c-packet.md): independently reviewed partial weak-reduction results for the exact twelve-edge rosters, using actual one-sided cover smoothing, signed packet incidence and relative Loop Theorem. Spanning-packet distributions remain open.
 
+[Three-level basis-roster near equality](research/R208-near-equality-three-level-basis-rows-chord-disk-reduction.md): independently reviewed reduction for filling N=2g+2 with ordinary double visits, three integer winding levels and exactly g actual inverse basis directions in both factors. Three extreme disks have one high/two low incidence model and matched chord loops. Other face levels or g+1 inverse-direction rosters not covered.
+
 ### Geometric results
 
 | Result | Status and scope |
