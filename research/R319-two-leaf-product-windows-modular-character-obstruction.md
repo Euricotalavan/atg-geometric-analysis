@@ -40,3 +40,15 @@ If \(c\ne0\), setting this trace to \(1\) gives a quadratic in \(t^2\) whose con
 ## 3. Integral consequence
 
 Because both characters are primitive, their reductions modulo every prime are nonzero. They are linearly dependent modulo a prime \(p\) exactly when they are congruent up to a unit modulo \(p\). If they are rationally dependent they are already equal up to sign. Otherwise, in any integral basis, a prime divides the gcd of the \(2\times2\) minors of their two-column character matrix exactly when they become dependent modulo that prime. This gcd is the index of their rank-two span in its saturation, by the elementary Smith normal form. Therefore every nontrivial index gives the nontrivial projective representation, and simple connectivity requires index one. This is a genuine arithmetic restriction on the two **actual** horizontal-pocket markings; it does not follow from separate primitiveness of the individual characters.
+
+
+## 4. Exact limitation of the quotient killing both product windows
+
+Let \(\mathcal Q\) be the quotient of the original actual \(\pi_1M\) killing the normal images of both actual product-window groups \(\pi_1 S_A,\pi_1 S_B\). This is the quotient used throughout this representation argument. If the pair \((\chi_A,\chi_B)\) does **not** surject onto \(\mathbb Z^2\), §3 and the modular argument make \(\mathcal Q\) nontrivial: the representation already kills both window groups, and therefore factors through \(\mathcal Q\).
+
+If the pair **does** surject, take actual \(k_1,k_2\in\pi_1C\) of character coordinates \((1,0)\), \((0,1)\); these exist because \(\pi_1C\to H_1C\) is onto. The true common \(C\)-relations then kill \(D_A,D_B\) separately in \(\mathcal Q\). Each side \(C_{m_1}*C_{m_2}\) with \(D_H=X_1^{-1}X_2\) killed becomes exactly \(C_{\gcd(m_1,m_2)}=C_{r_H}\), since the two generating cyclic letters are identified. Conversely no further common \(C\)-relations remain after these two, as every \(C\)-image was a corresponding power of \(D_H\). The old \(\tau\) becomes \(X_{A,1}X_{B,1}^{-1}\), and the old \(d\) was already killed. Thus in this case \(\mathcal Q\) is **exactly** the [old triangle quotient](R276-actual-winding-three-triangle-quotient-and-cuff-homology.md):
+\[
+       (C_{r_A}*C_{r_B})/
+            \langle\!\langle (X_{A,1}X_{B,1}^{-1})^3\rangle\!\rangle .
+\]
+In the named residual the separate triangle obstruction already forces one \(r\) to be \(1\) and the other coprime to three. Under those necessary conditions, this quotient killing both windows is trivial **if and only if** the two characters jointly surject onto \(\mathbb Z^2\). Thus genuinely saturated unaligned data cannot be treated by any representation that kills both whole window groups. This is a limitation of that fixed quotient, not of all possible representations of the original manifold group.
