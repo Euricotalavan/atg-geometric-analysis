@@ -16,6 +16,8 @@ Which metric spaces admit one compatible system of tensor spectral prices? This 
 
 [Exact generic eight-edge filter](research/R196-disjoint-inverse-rectangles-generic-eight-reduction.md): independently replayed 5040 distinct signed visit orders; ratio-free disjoint rectangles leave 80 planar-gate orders, 48 native-length survivors, and 8 unresolved after actual weak reduction and genus-two common compression. Two explicit regional types survive up to stated symmetries. [Actual cuffs in the alternating-square subgroup cover](research/R196-alternating-square-actual-cuffs-in-subgroup-cover.md) form marked hyperbolic pants with all three geodesic lengths < L/2; downstairs injectivity is not obtained.
 
+[Twice-holed-torus residual with annular complement](research/R197-eight-w1-annular-complement-closure.md): independently reviewed global closure of W1 in genus two. A nonpower boundary product gives actual disjoint-side disk-boundary commutator via a once-crossing arc; two proper powers force a nontrivial triangle-group equalizer contradicting onto splitting. Four-holed sphere W0 remains open. The [HNN arithmetic screen](research/R197-eight-w1-genus-two-annulus-hnn-screen.md) is an auxiliary necessity.
+
 ### Geometric results
 
 | Result | Status and scope |
