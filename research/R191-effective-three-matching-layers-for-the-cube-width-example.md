@@ -1,0 +1,33 @@
+# An explicit smaller seed for the Goodwin–Lytchak cube-width counterexample
+
+The all-field non-Strassen compact example is prior work: [Hexagon 2612.01475v1](https://hexagonmath.org/pdf/2612.01475v1), contributed by Oliver Korten, with mathematics and text attributed to GPT 6.3 Astra. This note gives a different finite initial graph with a better conservative effective dimension. It still gives an enormous ambient dimension, not a low-dimensional example or a smallest bound.
+
+## 1. Three matchings with only one near-π length
+
+Fix an integer N≥1. Start on a circle of circumference L=5π/2. Around each of its four quarter stations put 2N equally spaced distinct sites, in a centered group with spacing s=π/(64N). Every group radius is <π/64. Thus different groups separated by at least one quarter station have pairwise old distance >19π/32, and opposite groups have pairwise old distance >39π/32. The full roster has min distance s.
+
+**First layer.** Match the first group with the opposite third, and independently the second with the opposite fourth; all 8N sites are used once, giving two families of 2N new intervals. Take length ℓ₁=π−s/2. The hypotheses of [Lytchak, Non-compact convex hulls in CAT(0) spaces revisited, Lemma 3.1](https://arxiv.org/pdf/2609.12189#page=4) apply: each matched old distance is >2π−ℓ₁, and s+ℓ₁=π+s/2>π. In particular girth remains ≥2π and all 4N first midpoints are separated by at least s+ℓ₁.
+
+Moreover a first midpoint of one family and one of the other are separated in this graph by more than 3π/2. A shortest path traverses the two incident half-intervals at its ends, costing ℓ₁ altogether. Its intervening endpoints come from different families of original sites. A path between them using an added interval must traverse a full first interval, costing at least ℓ₁; otherwise the pure circle route costs >19π/32. Thus the full path costs >ℓ₁+19π/32>3π/2, as s/2≤π/128.
+
+**Second layer.** Match the two midpoint families against each other, with every new interval of length π/2. Each paired distance exceeds 3π/2=2π−π/2, and the previous common separation is >π. Lemma 3.1 gives girth ≥2π and a set of 2N degree-two new midpoints of pairwise distance >3π/2.
+
+**Third layer.** Match those 2N midpoints in any pairing, at the same length π/2. Again the lemma applies and the N newest degree-two midpoints have pairwise distances >2π. The seed G₀ has maximum degree three. Each requested arc or newly attached interval has length <π, hence remains the unique geodesic with its endpoints in any larger girth-2π graph containing it: any distinct competing route of no greater length would give a simple loop shorter than 2π.
+
+Mark the cone tip O and the three unit-radius directions at equal thirds of the original circle. The three original arcs of length 5π/6 are filled to radius cos(5π/12) by their chords and radial contraction from O. Then each matching layer preserves the achievable radial cap up to its factor cos(ℓ/2), again by exact Euclidean-sector chords and contraction. Thus all seed directions are finitely generated at radius at least
+
+    cos(5π/12)·sin(s/4)·cos²(π/4) > 1/(1024 N).
+
+Use cos(5π/12)=(√6−√2)/4>1/4, sin(s/4)≥s/(2π), and cos²(π/4)=1/2. In contrast the two approximately π-length matchings of Lytchak Proposition 3.2, taken at explicit spacing of order 1/N, give only an order N⁻² radial lower bound at this step.
+
+## 2. Effective continuation and final dimension
+
+Use seat6's choice N=4·6^8 and α_k=min(1,28/(k+1)). Apply Lytchak's Sections 3.3–3.4 rule from the new seed, at depth k adding length-2α_k intervals one at a time between two eligible current-generation vertices with old distance ≥2π−2α_k and degree <6. The rule stops finitely at each step since each endpoint may gain at most four incidences. Each new midpoint has degree two; girth is preserved. To check the quantitative nontermination, repeat the proof of Lytchak Lemma 3.4: the unsaturated vertices lie within 2π of one of them and are connected without using any edges of the seed (a nontrivial seed subpath between two distinct original newest vertices costs >2π). Every remaining elementary edge has length ≥α_k and degree ≤6. Hence the unsaturated count is ≤6^(1+2π/α_k) ≤ 6^8·(3/2)^k. The last inequality follows from π<22/7 and 6^(11/49)<3/2, equivalently 2^60<3^38; for α_k=1 use 1+2π<8. Thus if the generation has size at least N·(3/2)^k, at most one quarter remains unsaturated, so its successor size is at least twice the saturated count and at least N·(3/2)^(k+1). It follows by induction.
+
+The radial loss over these added layers is at most the reciprocal of 2^56. In fact Σ α_k²≤28+28²/28=56, and for 0≤x≤1 one has cos x≥1−x²/2 and −log(1−x²/2)≤x² log 2 by the chord inequality for the convex function of x². Thus ∏ cos α_k≥2^−56. Uniformly even at arbitrarily late finite stages, all attained directions have cone radius at least
+
+    r₀ = 1/(1024 N · 2^56).
+
+A finite set of M distinct mutually >2π separated directions is obtained by taking one vertex at each of generations k₀=0 and k_{j+1}=2k_j+29 through j=M−1. Lytchak's layer-separation argument (Proposition 3.3) bounds the distance from the earlier graph to the newer chosen vertex below by Σ_{k=k_j}^{2k_j+27} α_k. The bound is uniform in any later finite graph, and is at least 28 Σ_{i=k_j+28}^{2k_j+55}1/i ≥ 28 log 2 > 2π. Hence only the finite graph through the last selected generation is needed. Every comparison in the finite growth rule is a rational linear combination of π and 1 compared with zero, decidable by exact rational interval evaluation of π (test the zero combination separately).
+
+Choose integer d=(2/r₀)²=(2^67 N)²=2^154·3^16. Use M=2^d and attach a literal sphere S^{d−1} at those separated points in the cube directions as in the published prior proof. Short native graph geodesics persist after spherical attachment, and the sphere remains isometric. Use the closed unit ball in the resulting cone for an actual compact CAT(0) target. Its topological dimension is at most d (it is the union of a Euclidean d-ball and finitely many compact two-dimensional sectors). The physically generated Euclidean cube has circumradius r₀, hence forced width 2r₀√d=4, against the generating four-site star upper 3 as in [Hexagon Lemma 2](https://hexagonmath.org/pdf/2612.01475v1#page=1). This is a constructive upper on a sufficient dimension. Neither the bound nor the resulting label count is proposed as close to optimal.
