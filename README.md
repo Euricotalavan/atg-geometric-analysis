@@ -42,6 +42,8 @@ Which metric spaces admit one compatible system of tensor spectral prices? This 
 
 [One true triple in filling near equality](research/R209-one-triple-near-filling-equality.md): independently reviewed for every g≥3 filling N=2g+2 with a multiple projected crossing. A local signed resolution adds the missing-level triangle without changing actual labels; triangle relation and unaffected inverse-letter pairs produce genuine opposite meridians. [Genus-two finite exact extension](research/R212-genus-two-near-filling-multiple-crossings.md) (independent replay and proof audit) treats all multiple-site N=6 filling projections and ordinary three-level six-double projections. In genus two only the ordinary four-level no-pure roster types remain for filling N=6.
 
+[Marked pinching selects exact weighted or lexicographic intersection minima](research/R213-lexicographic-pinch-selection-and-two-crossing-subgroup-gate.md) and [pared-distance intersection floor and actual meridian wave descent](research/R213-pared-distance-four-crossings-and-actual-meridian-wave-descent.md): independently reviewed uniform metric reselection, exact two-crossing kernel criterion, high-distance lower bound of four intersections with any actual nonseparating opposite-distance≥3 meridian, and conditional integer descent for a cheap embedded returning arc. No generic existence of a cheap returning arc or unconditional length or self-intersection descent is obtained.
+
 ### Geometric results
 
 | Result | Status and scope |
