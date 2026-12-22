@@ -46,6 +46,8 @@ Which metric spaces admit one compatible system of tensor spectral prices? This 
 
 [No-pure 4×6 support with coordinate-separated rosters](research/R215-no-identity-four-by-six-planar-registered-obstruction.md): independently reviewed analytic obstruction using two planar covers and exact left/right registrations; not a numerical search. Exceptional relative-label ratios and the inverse-hexagon twelve-edge type are not decided by this gate.
 
+[General signed-support ribbon genus bound](research/R217-general-ribbon-genus-from-signed-positive-sum.md): independently reviewed ambient homology inequality 2h≤n−1 for a perturbed regular-neighborhood genus h and n positive supports under onto splitting. [Actual marked rose preimages](research/R217-marked-rose-preimages-and-actual-disk-systems.md): independently reviewed realization of cancellation matchings as genuine meridian systems and intersection-count tests. These are reusable structure and diagram tools, not existence of uniformly small diagrams.
+
 ### Geometric results
 
 | Result | Status and scope |
