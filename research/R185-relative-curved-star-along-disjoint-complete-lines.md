@@ -1,0 +1,34 @@
+# Relative curved star gluing along disjoint complete lines
+
+**Theorem (conditional only on the audited old-port matching lemma).** Over a fixed finite field, let \(P\) be an already genuinely compatibly priced smooth Hadamard manifold. In P take finitely many pairwise disjoint actual complete geodesic lines \(L_1,\ldots,L_k\). For each j let \(X_j\) be an already embedded convex smooth Hadamard page in P containing its line \(L_j\), with the full inherited pure price. An embedded curved half-page with geodesic boundary \(L_j\) and smooth half-plane germ also suffices. Fold a fresh registered copy of \(X_j\) into P and identify it with P along \(L_j\), not along extra folded coordinate coincidences. Then the intrinsic metric of this star of curved pages admits a compatible price retaining **every** old P price and each new copy's full inherited pure price. The lines may be asymptotic: no uniform positive distance between different seams is required. Distinct actual lines, not disjoint finite subsets of one seam, are the hypothesis. No arbitrary separately chosen old full price on a would-be fresh page is amalgamated.
+
+The input is the relative old-port selector in [the companion proof](R185-distinct-controller-matching-actual-old-ports.md). It simultaneously enforces actual old/fresh binary wire tests at their common nearest foot on \(L_j\), with a separate controller \(S_j\) spanning a marked subsegment of each \(L_j\).
+
+## 1. Exact adjacent old–fresh geometry in the same price
+
+For \(x\in P\), \(y\in X_j\), minimize \(d_P(x,p)+d_{X_j}(p,y)\) over the complete line \(L_j\). The minimum is attained: once a reference \(p_0\in L_j\) is fixed, either leg already dominates \(|t|-d(x,p_0)\) for arclength parameter t; bounded sublevels on the line are compact. An endpoint on the line gives its pure adjacent distance by the triangle inequality; assume both endpoints off it.
+
+Choose two marked controller endpoints on \(L_j\) beyond all required minimizing contact points and designated shared labels of the finite menu, and include those points too. Width and all two-site capacities are unchanged by the extra points because they lie on the true segment. At a minimizing p, first variation along the *entire* line says that the tangential components of the two outgoing unit leg directions cancel. If one component perpendicular to the line is zero then both are zero, giving the two opposite tangent directions of the shared line. Otherwise choose the two **actual** short perpendicular probes in their own pages at p in the respective leg's normalized perpendicular directions. Their nearest point to the controller segment is p, and their capacities are their short lengths, chosen equal. The old-port matching fixes all the corresponding old–fresh mixed wires at sum of the two lengths, in one price retaining every pure restriction. Hence their inward germs are opposite in the real ambient CAT(0) completion.
+
+In the tangent space the two half-planes spanned by those respective normals and the common line unfold into one Euclidean plane: the opposite normal rays furnish opposite Busemann functions, and parallel normal lines through every shared tangent-line point are obtained by combining the two rays and using the Busemann lower bound (then apply the flat strip theorem). This tangent argument uses the actual smooth tangent germ on each tested page side, not an asserted globally flat page. First variation cancels the tangential parts of the two unit directions and their normal component magnitudes agree. They give angle π after unfolding. The two physical legs through p are therefore a local and then global CAT(0) geodesic in that same realization.
+
+Run a fixed-field cofinal limit starting with one finite menu for all seams together and including the above tests whenever an adjacent pair is required. Preserve all old and fresh pure values on the enlarging finite supports. Every designated line mark is literally one shared controller slot once it enters a menu. For any fixed pair one normal test at its p is enough to record opposite germs; retain that actual test as the controller intervals grow. All old and fresh labeled points are bounded at each fixed location by distances to their own shared old line reference and to a common old origin, so compatible closure is valid. This supplies every adjacent old–fresh distance exactly, with old and pure prices intact, inside one completion.
+
+## 2. Fresh–fresh mixed distance by a *positive* old relay
+
+Take x on fresh \(X_i\) and y on fresh \(X_j\), \(i\ne j\). The intrinsic star-gluing distance is
+\[
+ D=\min_{p\in L_i,\ q\in L_j}
+ \{d_{X_i}(x,p)+d_P(p,q)+d_{X_j}(q,y)\}. \tag{*}
+\]
+Indeed an excursion into any other page returns to the same old seam, and its segment between two seam sites can be replaced by the no-longer old line segment. Equivalently iterate metric gluing along the old convex lines. The objective has compact sublevels in the two line parameters, since the first and last terms separately bound those parameters by the reverse triangle inequality, while the middle cost is nonnegative. Thus choose finite minimizing gates p,q. If the lines are asymptotic, the same coercivity rules out escaping gates; their infimal external separation may be zero, but their actual chosen distance is positive since the seams are disjoint.
+
+By the already exact adjacent distance to old q and minimization in (*), x→p→q is the actual geodesic. Pick a point \(r\) strictly inside its positive old subsegment [p,q]. The same q minimizes
+\[
+ v\in L_j\ \longmapsto\ d_P(r,v)+d_{X_j}(v,y).
+\]
+Indeed \(d(x,r)+d_P(r,v)\ge d(x,v)\) for every v, and the global minimum in (*) also equals \(\min_{v\in L_j}(d(x,v)+d_{X_j}(v,y))\) by the exact adjacent x→old metrics. Both comparisons are equalities at v=q along the actual prefix. Therefore the adjacent r→y geodesic goes through q. It overlaps the actual x→q geodesic along the true positive segment [r,q], so their ordered union x→p→q→y is a local geodesic and hence the actual global geodesic. It has length D. This is a use of actual intermediate old points, not of folded coordinate proximity; hence all pure and mixed distances of the intrinsic star coexist under the selected full prices.
+
+## 3. Scope for intersecting lines
+
+The same argument applies to an individual mixed pair whenever it has a minimizing pair of distinct gates, even if the lines intersect elsewhere. If both gates equal p and both tested true legs are perpendicular to their respective lines, the direct fresh–fresh common-foot test instead gives equality. A nonperpendicular zero-old-arm pair is not forced: a separate CAT(0) cone control keeps all adjacent old–fresh distances and all such perpendicular cross tests but shortens a different fresh–fresh wire. No cyclic chart or arbitrary higher-dimensional/nonflat seam gluing, and no H³ realization, is claimed.

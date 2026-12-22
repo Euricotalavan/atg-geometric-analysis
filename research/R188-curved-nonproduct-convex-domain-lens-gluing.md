@@ -1,0 +1,43 @@
+# Relative curved-lens gluing between nonproduct convex banks
+
+All prices below are over one fixed admitted field and in one physical normalization. Let the actual old complete priced host Z contain a registered convex X×₂H with the R187 isotropic wide Hilbert factor covered by its factor-support theorem. In particular X may be a previously priced Hadamard surface installed with a spare normal reserve. The preassigned entire old Z-price remains fixed. The construction does not assert that an arbitrary independently chosen whole X×ℝ price can acquire a reserve or be amalgamated.
+
+## 1. Exact convex-domain clipping with different supports on different sides
+
+Fix an index set of finitely or countably many branches. Let K={x∈X: F_s(x)≤b_s for every s} be nonempty, where each F_s is continuous geodesically convex on X. Let a_{sj} be real numbers with
+ a_{si}+a_{sj}≤0 for every s and every pair of different branches i,j.
+Choose H_j>0. In the j-th actual X×ℝ_+ bank form the convex domain
+ D_j={ (x,h): 0≤h≤H_j and F_s(x)≤b_s+a_{sj}h for every s } .
+One can also intersect each D_j with any further genuine closed convex cut containing K×{0}. This leaves the following exact statement valid. The common h=0 subset is exactly K, although some positive-height projections can lie strictly outside K. Convexity is genuine product-geodesic convexity because h is affine and F_s is convex along the X-coordinate geodesic.
+
+Use the reviewed [R187 relative product selector](R187-relative-product-gluing-over-nonflat-B-times-convex-factor.md) with E a real line and C={0}. Use a fixed positive half-ray in every actual full factor-page copy, with one of those copies counted as the literal old page if desired. This gives one actual full X×₂T product star, retaining the full old Z and the entire inherited pure price of every factor-bank copy. Every h=0 X label is then literally shared in the full product, irrespective of the subsequent cuts. There is no new pricing step and no independent reassignment of the banks' prices.
+
+For a=(x,h)∈D_i and b=(y,k)∈D_j with h,k>0 and i≠j, the full product geodesic crosses the X-seam at c=(z,0), where z is at fraction h/(h+k) on the actual geodesic [x,y] of X. Thus
+ F_s(z) ≤ (kF_s(x)+hF_s(y))/(h+k)
+          ≤ b_s+(hk/(h+k))(a_{si}+a_{sj})≤b_s .
+So c∈K. By actual convexity of the domains, their two product geodesic subarms a→c and c→b lie wholly in their own D_i,D_j, including after the optional convex cuts. Hence the whole selected ambient geodesic lies in the chosen union. Its length is the intrinsic gluing distance through K: the actual K-route gives the upper bound, and any intrinsic chain of pure arms has length at least the actual full product distance by the ambient triangle inequality. If one height is zero then its mark is already shared K, and the relevant pure convex-page geodesic gives the same conclusion. Same-branch rows are pure. In particular no use of the larger common X outside K can shorten an old/fresh mixed row. Off-seam points remain distinct on their separate positive rays. The union is an actual convex subspace of the full selected star (and is complete if all D_j are closed: a Cauchy sequence changing branches has height tending to zero and its base limit in K, since for each s the pairwise slope bound gives at most one positive slope and hence a finite uniform upper slope).
+
+The table obtained this way can have genuinely different and nonproduct bank domains. Price matching concerns the registered whole factor pages from the source and each restricted inherited domain, not arbitrary external prices for independently prepared side banks.
+
+## 2. An explicit asymmetric three-dimensional lens
+
+Take X=H². Choose centers p,q at distance ℓ with 0<ℓ<R, and F_1=d_X(p,·)−R, F_2=d_X(q,·)−R. Then K is the actual compact intersection of the two radius-R disks. In the + bank set a_{1+}=a>0, a_{2+}=−a, and in the − bank use a_{1−}=−a, a_{2−}=a. On +, the p-ball expands with h and the q-ball contracts; on − these roles reverse. For sufficiently small H>0 both domains have nonzero three-dimensional interior, since any fixed interior point of K keeps strict inequalities through small positive heights.
+
+At small h>0, take x on the line from p through q at distance R+ah/2 from p, beyond q. Then F_1(x)=ah/2>0 and F_2(x)=ah/2−ℓ. For 0<h<2ℓ/(3a), this gives two strict + constraints (and choose h<H), while x∉K. Thus the + domain projects strictly outside K along its expanding arc and contains an open neighborhood beyond that projection boundary. Interchanging p,q proves the same strict feature on the other bank, at a different arc. Neither side is a prism over K even in the registered geometry; nevertheless all mixed minimizing arms hit the actual compact K. The seam has genuine smooth hyperbolic interior, and the pure side domains are three-dimensional domains in the old product metric. Shapes and full prices of the entire old Z are untouched.
+
+## 3. Any compact smooth strictly convex K in a registered Hadamard base
+
+Suppose X is a finite-dimensional smooth Hadamard manifold in the same typed source, and K is a compact geodesically convex domain with nonempty interior, C² embedded boundary, and strictly positive outward principal curvatures. Then two compact convex banks as in §1 can be arranged with positive-dimensional interiors and with **both** side projections strictly outside K, near two disjoint boundary patches. No constant curvature, cyclicity, or ball-hull premise is necessary.
+
+Let s be signed distance to ∂K, positive outside. A compact two-sided thin tubular neighborhood exists on which s is C² and |∇s|=1. Its Hessian vanishes in the normal direction (differentiate the eikonal identity), and its tangential Hessian is positive on a sufficiently thin uniform collar: on the boundary it is the positive second fundamental form with the outward normal, and continuity plus compactness gives the uniform continuation. Take ε>0 so {−2ε<s<2ε} is inside that collar. The globally continuous function g=max{s,−ε} is convex along every true geodesic. Near the boundary and the inner cut this follows from the collar Hessian and the max with a constant; outside K the function is the ordinary convex distance d_K; deeper inside it is locally constant. A continuous locally convex restriction to a real segment is convex, so this is a global convex function on X. Set F=exp(g)−1. It is convex, has K={F≤0}, and has uniformly positive Hessian on a thinner compact two-sided collar, by Hess(exp s)=exp(s)(Hess s+ds⊗ds).
+
+Choose two smooth nonnegative bumps β_1,β_2 with disjoint compact supports in that thin collar, each positive at a different actual boundary point. For sufficiently small λ>0, F_1=F−λβ_1 and F_2=F−λβ_2 are still globally geodesically convex: where a bump acts, uniform positive Hessian of F dominates λ times its bounded C² norm; outside the supports retain the original convex F. Their pointwise maximum is F because at least one bump is zero at every x. Hence their common nonpositive set equals exactly K. Use opposite slopes as in §2, with b_s=0.
+
+Near a point where β_2>0 and β_1=0, let x move outward on the true normal so F(x)=ah/2 at a small positive h. Then F_1(x)=ah/2<ah and F_2(x)=ah/2−λβ_2(x)<−ah for sufficiently small h, because β_2 stays bounded below by a positive number there. So the + bank projects strictly outside K in this patch with strict room. The − bank does so where β_1 is positive. Both have genuine interior just above a fixed interior K point. Taking 0≤h≤H gives compact domains: F_1,F_2 agree with F outside a compact collar, and F grows to infinity with d_K on the exterior, so all base positions stay bounded in the proper X. All conclusions of §1, including exact old/new distances and the untouched full old prices, apply.
+
+## 4. Scope and what does not follow
+
+This is an exact higher-dimensional curved-seam family involving two genuinely nonproduct convex domains, not only restrictions to K×[0,H], and it permits arbitrary smooth strictly convex K in a registered base. It uses the actually available normal product alignment upstream; it is not a proof of saturation over an independently prescribed tilted optical epigraph. The retained page interiors still have the source product local metric, so their mixed normal section is flat and these examples do not establish an H³ model or a cofinal approximation of one. Nothing requires literal angle probes to be available in arbitrary isolated side domains; the complete true line-star and its source were constructed before clipping.
+
+
+In the smooth-boundary example K is assumed geodesically convex; positivity of curvatures is in addition to convexity, not a substitute for that global hypothesis.

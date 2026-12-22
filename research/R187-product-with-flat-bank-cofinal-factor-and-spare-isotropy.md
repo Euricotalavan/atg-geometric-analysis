@@ -1,0 +1,59 @@
+# Carrying a wide priced base through a cofinal flat-bank construction
+
+**Conditional product theorem.** Fix one admitted finite field and one actual old compatible full price on \(B\times_2 H\), where B is complete and \(H\) is an infinite-dimensional real Hilbert factor, invariant under all orthogonal transformations of \(H\). Let \(Y\) be a metric space with a chosen point \(y_0\), all of whose finite distance tables admit arbitrarily accurate **metric** approximation by finite trees of closed convex finite-dimensional Euclidean pieces with closed convex edge seams. No previous spectral price on \(Y\) is assumed. Then \(B\times_2Y\) has a compatible price retaining the chosen full restriction on \(B\times\{y_0\}\). One can retain an infinite spare Hilbert factor and regain its full orthogonal invariance, while preserving the prior \(B\times H\) full price in a larger actual common space. This supports iteration over other factors with the same flat-bank approximation hypothesis. It is **not** an arbitrary product theorem for any two independently priced spaces, nor an H³ claim.
+
+Use the audited R187 exact relative \(D\times C\) selector over a Euclidean factor, where \(D\) is allowed nonflat and the source has the stated wide isotropic factor-support rates. Split
+\[
+ H=H_{\mathrm{res}}\oplus H_{\mathrm{reg}},\qquad
+ D=B\times_2 H_{\mathrm{res}},
+\]
+with both summands infinite-dimensional. The original actual page is \(D\times H_{\rm reg}\), and its pure price is fixed throughout the following construction. Every subsequent finite-dimensional factor page is registered inside \(H_{\rm reg}\), so its full prices, including all \(D\)-labelled tensors, are inherited from this one actual source.
+
+## 1. Finite registered factor trees with positive old relay
+
+Take a finite Euclidean-tree metric approximant for a finite \(Y\)-menu including \(y_0\). By the R183d height-lift construction, using sampled compact seam hulls and then arbitrarily small positive height bands, replace it by a metric finite tree of **full** Euclidean pages with compact closed convex controllers \(C_e\) pairwise disjoint within each incident page. This is a pure metric preprocessing. Place all pure factor pages in a common finite-dimensional Euclidean \(E\subset H_{\rm reg}\), align edge coordinates by following the tree, and put the marked root \(y_0\) at a zero-height origin in its page. The elevated controllers are all disjoint from that root point in the first page as well. Denote this actual metric factor tree by \(Y_\delta\). Add its entire registered first page \(D\times E\) freshly along \(D\times\{0\}\) to the old \(D\times H_{\rm reg}\); the established factor-product selector realizes this first join with the whole original old price retained. The target factor geometry now begins with \(H_{\rm reg}\) point-wedged at \(y_0\) to the root E, so the former is never replaced or unregistered.
+
+Suppose the finite current attached factor tree \(Q\) is realized with all \(D\times Q\) distances and all current full old prices fixed. Attach the next registered \(D\times E\) along \(D\times C_e\) in its actual incident parent page. Use R187's \(D\times C_e\) selector on **that parent chart** and its folded fresh page, treating all remote points as old full-price spectators. The actual parent chart need not itself be a full ambient wide product: all its finite controller and normal-port prices are inherited from corresponding placements in the original genuine \(D\times H_{\rm reg}\), so the exact factor capacities, which depend only on those full finite tensor prices, transfer verbatim to that chart. The relative selector thus gives the exact actual parent-to-fresh join, with no re-selection of old remote prices.
+
+For an equal-\(D\)-coordinate mixed pair \((d,x)\) from remote old \(Q\) and \((d,y)'\) in the fresh page, choose a true minimizing contact \(c\in C_e\) for
+\[
+ d_Q(x,c)+\|c-y\| .
+\]
+This minimum is attained by compactness. The old prefix to \(c\) enters the parent on a positive final factor segment: if it comes from a different page, it crosses the previous incident seam (or the root point from \(H_{\rm reg}\)), and this seam is disjoint from \(C_e\). Concerns about alternative old branches do not arise in the actual factor tree, where the unique index route gives the intrinsic distances. The entire old prefix at fixed \(d\) is an actual geodesic by the induction hypothesis. Take a point \(r\) on the interior of its last factor segment in the parent. By the triangle inequality of the already exact old metric and the global minimizing property of \(c\), the point \(c\) also minimizes \(\|r-w\|+\|w-y\|\) for \(w\in C_e\) in the adjacent parent-to-fresh join. The selected geodesic from \((d,r)\) to the fresh mark through \((d,c)\) shares the **positive** actual segment \((d,[r,c])\) with the prefix. CAT(0) local-to-global gives the whole mixed geodesic in this same price. If x already lies in the parent chart its row is already a direct exact adjacent row. If a mark is shared, its pure old row is unchanged.
+
+Every different-\(D\)-coordinate mixed row follows from the same-b squared CN argument of the product selector. Let \(r=d_Q(x,c)\), \(s=\|c-y\|\), \(L=d_D(d_1,d_2)\). At fixed \(d_2\) the true just-established old–fresh geodesic runs through \((d_2,c)\) at fraction \(r/(r+s)\). Its pure old distances to \((d_1,x)\) at the old endpoint and at the seam are \(L\) and \(\sqrt{L^2+r^2}\); squared convexity gives the desired lower \(\sqrt{L^2+(r+s)^2}\). The upper uses the genuine shared point at the same fraction on a base segment from \(d_1\) to \(d_2\), and pure leg distances. Zero arms are pure. Thus the entire geometric product with the next factor piece is exact and all old full prices remain. Only true metric factor relays and registered pure charts were used, not a generic arbitrary nonflat-amalgamation axiom.
+
+Induct over this finite tree. The resulting priced metric contains exactly the modeled \(D\times(H_{\rm reg}\vee_{y_0}Y_\delta)\), retaining all of the original \(B\times H\). Remote spectator labels, if any beyond the prescribed modeled geometry, have no additional cross rows asserted.
+
+## 2. Cofinal Y and preservation of spare-factor symmetry
+
+Apply this to errors tending to zero over finite \(Y\)-menus. Every pointed distance to an old anchor remains bounded by the fixed menu distances and the unchanged \(D\) distances. The old full actual \(B\times H\) price is exactly the same in every model; the modeled cross distance from an original \(H_{\rm reg}\) normal coordinate \(r\) to a new \(y\) tends to \(\|r\|+d_Y(y_0,y)\), since their factor wedge shares one root. The fixed-field compatible limit yields one exact
+\[
+ D\times_2\big(H_{\rm reg}\vee_{y_0}Y\big)
+\]
+with that whole original product price retained, using completion if desired. The slice \(D\times Y\) gives the asserted product, and the chosen B-price at \(y_0\) is the original B restriction.
+
+A chosen spectral extension need not itself be isotropic on \(H_{\rm res}\) away from the original product. Apply the audited [relative isotropic-reserve lemma](R187-relative-isotropic-reserve-and-normal-probe-source.md), §§1 and 3, on the actual displayed spare factor, viewing the priced metric as \(\big(B\times(H_{\rm reg}\vee_{y_0}Y)\big)\times H_{\rm res}\). The compact full-price class with the original \(B\times(H_{\rm reg}\times H_{\rm res})\) restriction is invariant under every spare orthogonal motion: it fixes \(B,H_{\rm reg}\) and acts orthogonally on the old H, whose exact full old price was assumed invariant. The strong orthogonal group fixed-point theorem therefore reselects a genuine isotropic price on the whole new product while retaining every tensor price of this actual old restriction. This invokes the relative compact fixed-point lemma, not an average of spectral characters.
+\[
+ \big(B\times (H_{\rm reg}\vee_{y_0}Y)\big)\times H_{\rm res}.
+\]
+Its relative form is immediate from the same construction: in each finite-menu concentration constraint compare placed tensor prices of finitely many rotated configurations by random common high-dimensional frame embeddings of the finite factor span. They are uniformly Lipschitz in the moving factor coordinates by wire transport, their distributions for orthogonally related configurations coincide, and the usual concentration gives simultaneous small differences. Extend every chosen finite frame map to an orthogonal transformation of the spare H, and take the cofinal compatible-price limit. **Every** pulled-back placed price in this procedure restricts to exactly the unchanged original price on \(B\times(H_{\rm reg}\times H_{\rm res})\): the transformation fixes its \(B,H_{\rm reg}\) labels and acts orthogonally on the original H, under which that original price was assumed invariant. The limit therefore restores whole spare-factor invariance without disturbing that old full restriction. No averaging of arbitrary selected spectral characters is used.
+
+This also allows further stages: split the still infinite spare H into a new reserve plus register, retain the entire current modeled product as old, and apply the same result to another factor of the specified cofinal class. No unconditional stability for a base that had no such initial wide isotropic price is inferred here.
+
+## 3. Scope and examples
+
+R179's Hadamard surface Fermi banks and the R181 planar CAT(0) finite-table results give examples **where the metric flat-tree approximants have actually been established**: complete CAT(0) boundaryless metric surfaces via the uniform smooth transfer, and topologically planar CAT(0) spaces in the independently audited finite planar-reduction scope via their finite diagram approximation by such surfaces or pieces. No implication from mere compatible pricing to membership in this factor class is asserted. Thus an already wide-priced hyperbolic-plane base (available from the audited initial Hilbert-wide construction) can be multiplied by another hyperbolic plane, or by these admitted planar CAT(0) factors, with the relative preservation above. The proof may be repeated for finitely many such factors, leaving a wide reserve. It does not directly address the genuinely coupled tagged epigraph with non-product controllers, and no H³ consequence is claimed.
+
+
+## 4. Countable rooted products in the same class
+
+Let \((Y_j,o_j)\) be complete rooted metric factors each satisfying the finite metric flat-tree approximation hypothesis (the approximating trees and dimensions may vary by factor and by menu). Beginning with one invariant wide price on \(B\times H_0\), take two infinite-dimensional closed summands of the current reserve at each step. Apply the theorem to \(Y_j\), and reselect the unused reserve isotropically while retaining the entire earlier registered invariant product. In particular the price on the earlier finite-factor geometry at \(o_j\) is retained exactly, not just its metric. Discarding auxiliary wedged register subspaces only after each stage leaves the whole constructed finite prefix and the next usable isotropic reserve.
+
+It follows that points of \(B\times\prod_jY_j\) differing from their roots in finitely many \(Y_j\) labels carry one consistent full price in one field and physical scale. Their intrinsic metric completion is the rooted squared-summable product
+\[
+ \left\{(b,y_1,y_2,\ldots):
+ \sum_j d_{Y_j}(y_j,o_j)^2<\infty\right\},\qquad
+ d^2=d_B^2+\sum_j d_{Y_j}^2.
+\]
+Finite truncations give density, and coordinatewise completeness plus the usual uniform squared Cauchy-tail bound gives completeness. Relocation of each finite placed tensor extends its price to this metric completion. This is not uncountable product closure or retention of arbitrary initially unrelated prices on the \(Y_j\)'s; all complete \(Y_j\) rows are obtained by their registered finite geometries.
