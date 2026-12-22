@@ -36,3 +36,10 @@ where \(e\) is any unit vector. Positive finite quadrature converges uniformly o
                                 (1+\|s\|^2)dt^2\right)
 \]
 has one compatible full price in every finite \(d\). Its inner fibre is genuinely curved: at \(s=0\) each \(s_i,t\) plane of the inner metric has curvature \(-1\) by \(-\operatorname{Hess}g/g\), while the outer \(x\)-fibre planes have curvature \(-1\) and the corresponding inner planes of the full outer metric have curvature \(-1-e^{-2x}\). No arbitrary curved fibre or global hyperbolic radial criterion is inferred.
+
+
+## 4. Actual full affine-hyperplane Hilbert compilers
+
+The cofinal \(Y\)-hypothesis also admits finite trees whose pure pages are full separable real Hilbert spaces, with entire closed affine **codimension-one** hyperplanes as seams and actual onto affine isometric registrations. Each such registration extends to a full affine Hilbert isometry: its linear part on the hyperplane's direction extends by sending a selected unit normal to either unit normal of the other direction, and translate an anchor accordingly. Reparametrize successively along the finite tree. The result is one common Hilbert \(E\) chart with identity seam registrations, and each seam has a real equation \(\langle n_i,y\rangle=a_i\).
+
+For a finite metric menu take the finite linear span \(E_0\) of all of its chart coordinates and the finitely many normals \(n_i\). If an empty seam list and a zero span occur, add any single available direction (a singleton page is trivial). Orthogonal projection onto \(E_0\) fixes the marks, maps each full seam into its corresponding finite section with the **same offset**, and contracts every leg of every ordered true gate route. Conversely the finite sections embed by inclusion and give admissible gate routes upstairs. Thus the original Hilbert fibre tree and the finite-dimensional affine-hyperplane tree have precisely the same distances on the prescribed finite menu. This exact finite reduction, not any arbitrary infinite-dimensional ambient equivariance or price preservation, is sufficient for §§1–2's same-field warped cofinal construction.
