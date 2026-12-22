@@ -14,6 +14,8 @@ Which metric spaces admit one compatible system of tensor spectral prices? This 
 
 [Eight-edge regional topology](research/R195-eight-surviving-ribbons-regional-topology.md): two explicitly registered ribbon types have exact capping and whole-region obstruction results, with a common compression in the cyclic-factor genus-one case. [Nested ribbon](research/R195-eight-nested-ribbon-actual-curves.md) separates full-region obstructions from the genuine shared-identity construction. Neither result rules out geometric realizations or curves outside its region.
 
+[Exact generic eight-edge filter](research/R196-disjoint-inverse-rectangles-generic-eight-reduction.md): independently replayed 5040 distinct signed visit orders; ratio-free disjoint rectangles leave 80 planar-gate orders, 48 native-length survivors, and 8 unresolved after actual weak reduction and genus-two common compression. Two explicit regional types survive up to stated symmetries. [Actual cuffs in the alternating-square subgroup cover](research/R196-alternating-square-actual-cuffs-in-subgroup-cover.md) form marked hyperbolic pants with all three geodesic lengths < L/2; downstairs injectivity is not obtained.
+
 ### Geometric results
 
 | Result | Status and scope |
