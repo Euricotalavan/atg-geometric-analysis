@@ -198,3 +198,53 @@ The second term comes from reversing the color order, inverting the displacement
  =1-(1-R_0)^n\equiv1\bmod I^n.
 \]
 This uses left combinations of the actual rows, and is valid without commutativity. The kernel image therefore surjects on \(M/I^n M\) for every \(n\), so the lift surjects onto the corresponding quotient of \(E_Y/[J,J]\) over exact \(P\), not necessarily onto the discrete first-stage group. All the statements in this section apply in particular to the \((2g-2)\)-cell singleton mask of §8; none constructs an honest lift to \(E_Y\).
+
+
+## 10. All distinct-color constant obstruction components can be killed exactly
+
+Assume actual joint onto and all omitted entries have signed count zero. For every first-stage lift \(f:\Pi\to E_Y/[J,J]\), one can choose an actual crossed cocycle adjustment \(d\) such that all distinct-color **displacement sums** of its class-two obstruction vanish simultaneously. This does NOT solve the displacement-wise obstruction in \(\mathbb Z[P]\), the same-color signed displacement blocks, or any honest lift.
+
+Write \(A_i,B_j:P\to\mathbb Z\) for the two basis exponent characters and use bars for pullback to \(\Sigma\). For a regular-module crossed cocycle \(x:\Pi\to\mathbb Z[P]\) (one color), define its moment
+\[
+     \mu_i(x)(g)=\sum_{p\in P} A_i(p)\,x(g)_p .
+\]
+Since the augmentation of \(x(g)\) is identically zero, the translation adds \(A_i(\Phi g)\epsilon(x(h))=0\) and \(\mu_i(x)\) is an ordinary integral homomorphism. If \(C\) is its compact dual 1-cycle in the common cover, oriented so \(C\cdot\gamma\) is the cochain evaluation on \(\gamma\), then for an omitted color \(c=(i,j)\)
+\[
+ \boxed{\quad
+        \langle\overline B_j\smile\mu_i(x),[\Sigma]\rangle
+        = q([C])_{c}\quad} \tag{10.1}
+\]
+where \(q\) is the marked common-kernel coinvariant from the [cutoff tensor note](R288-common-kernel-coinvariant-tensor-and-actual-cutoff-lattices.md). Here \([C]\) maps \(H_1(\Sigma_K)=K_{\rm ab}\) to coinvariants; the coordinate \(c\) of a representative is independent of its orientation shift because \(T_c=0\).
+
+**Actual chain proof of (10.1).** Use a one-vertex oriented surface cellulation and its dual edges \(e^*\), chosen so a positive dual edge has intersection \(+1\) with its selected positive primal edge \(e\). Choose the reference lift of each dual edge crossing the reference lift of \(e\). Let the chosen compact dual cycle have coefficient \(n_{\rho,e}\) on the translated dual edge \(\rho e^*\). The one-vertex cellular cocycle represents the specified \(x\) by its values on the edge generators: by the left regular convention \(x(e)_{\rho^{-1}}=n_{\rho,e}\). Thus \(\sum_\rho n_{\rho,e}=0\) for each \(e\). In particular the projection of \(C\) is zero as a cellular and as a parametrized-edge singular chain, not just null homologous; furthermore the coefficient on \(e^*\) of the dual to \(\mu_i(x)\) is \(-\sum_\rho A_i(\rho)n_{\rho,e}\).
+
+Let \(F:\Sigma\to X=R_A\times R_B\) represent the actual marked \(\Phi\), and lift equivariantly to \(\widetilde F:\Sigma_K\to\widetilde X=T_A\times T_B\). Choose a finite singular 2-chain \(D\) in the contractible target cover with boundary \(\widetilde F_*C\). Its projection \(\bar D\) is a cycle since \(C\) projects to zero as a chain. Its class in \(H_2(X)/F_*H_2(\Sigma)\) is the relative cap image of \([C]\). For precision use the mapping cylinder pair \((X,\Sigma)\) and its connected-cover pair \((\widetilde X,\Sigma_K)\), notation suppressing the cylinder tracks. In the lifted pair the boundary map takes the cap, with its added cylinder track, to \(C\), inducing \(H_2(\widetilde X,\Sigma_K)\cong H_1(\Sigma_K)\) because the total target cover is contractible. Projection kills the tracks in the chain sum since \(\pi_*C=0\), giving exactly \(\bar D\). The projection identifies the coinvariants of this lifted relative \(H_2\) with the base relative \(H_2\): in the free relative cover chain complex the vanishing of relative \(H_0,H_1\) (connected lifted pair with contractible total space) splits the surjection \(\partial_1\) onto the free \(C_0\), then splits \(\partial_2\) onto the resulting projective \(\ker\partial_1\). Taking coinvariants preserves these direct-summand decompositions, so degree-two homology becomes the coinvariants of the original degree-two homology. On the base \(F_*\) is iso on \(H_1\); hence relative \(H_2\) is the indicated quotient of \(H_2(X)\).
+
+The sign of this cap map against \(A_i\smile B_j\) is \(-q(-)_c\). Check on the generating true commutators \([u,v]\), \(u\in N_A,v\in N_B\): the boundary tracks are \(u,v,u^{-1},v^{-1}\), with B-first pure projection. One may homotope each pure projected path rel its endpoints to the corresponding coordinate path in the product, using translated copies of the same homotopies on the two oppositely oriented occurrences (which cancel after projection). The cap then is the product of the two lifted coordinate paths with boundary ordered B then A; it evaluates to \(-B_j(\Phi u)A_i(\Phi v)\) on \(A_i\smile B_j\). This is the negative of the exact marked cross-commutator formula for \(q\). Omitted coordinates annihilate \(F_*H_2(\Sigma)\), so the calculation descends to the relative cap image and applies to all compact cycles by the generation of \(K\) and linearity.
+
+To evaluate the same cap by moment, take singular integral cocycles \(a_i,b_j\) on \(X\) representing \(A_i,B_j\). In the universal cover write \(\widetilde a_i=\delta G_i\) for an integral 0-cochain, with \(G_i(\rho z)=G_i(z)+A_i(\rho)\), by integration from a vertex. Stokes via \(\delta(G_i\smile\widetilde b_j)=\widetilde a_i\smile\widetilde b_j\) gives
+\[
+ \langle a_i\smile b_j,\bar D\rangle
+  =\langle G_i\smile\widetilde b_j,\widetilde F_* C\rangle
+  =\sum_e\left(\sum_\rho A_i(\rho)n_{\rho,e}\right)(F^*b_j)(e^*).
+\]
+The terms using the reference value of \(G_i\) at the starting vertex of each dual edge cancel by \(\sum_\rho n_{\rho,e}=0\); no choice of regularized differential forms is needed. The last expression is evaluation on the negative dual cycle of \(\mu_i(x)\). With the indicated orientation convention (curve intersects test loop), evaluation of \(b\) on the dual to \(\mu\) is \(\langle b\smile\mu,[\Sigma]\rangle\). The resulting value is \(-\langle\overline B_j\smile\mu_i(x),[\Sigma]\rangle\). Comparing the preceding negative cap evaluation proves (10.1), with its stated sign.
+
+**Linear variation and simultaneous cancellation.** For distinct colors \(c<d\) let \(\operatorname{aug}_{cd}\) be the sum of all displacement coefficients in that ordered color block of \(L_P\); on \(m\wedge n\) it is
+\(\epsilon_c(m)\epsilon_d(n)-\epsilon_d(m)\epsilon_c(n)\).
+Let \(d_c\) be the cocycle adjustment in color \(c\), with corresponding actual compact cycle \(C_c\). Use free class-two logarithmic coordinates over \(\mathbb Q\), in which \(r_{p,c}\) has log \((e_{p,c},0)\); the product has central term \(\frac12 m\wedge n\). This is just a convenient embedding of the integral normal form. Replacing an actual lift of a module value \(d(g)\) by the rational zero-central choice changes only a central cochain, and hence does not affect the evaluated obstruction; the final constant evaluation is integral. The defect formula of §3 has central variation, after this choice,
+\(\tau_{F(g)}(d(h))+\frac12 d(g)\wedge\Phi(g)d(h)\).
+The wedge contracts to zero since every component augmentation is zero. In the shear formula of §9 the part \(\overline{F(g)s(\Phi(g))^{-1}}\) also gives zero after this contraction and summing the coefficients of \(d(h)\) in each color. For \(q_0=(a,b)=\Phi(g)\) and \(p=(a',b')\), the omitted \(c=(i(c),j(c))\) augmentation of the remaining section defect \(a[b,a']a^{-1}\) is exactly \(-B_{j(c)}(q_0) A_{i(c)}(p)\) by the signed rectangle chain (or bilinear central quotient). Thus the projected linear variation is
+\[
+ -\overline B_{j(c)}(g)\,\mu_{i(c)}(d_d)(h)
+ +\overline B_{j(d)}(g)\,\mu_{i(d)}(d_c)(h).
+\]
+Evaluating on \([\Sigma]\) and using (10.1) gives
+\[
+ \operatorname{aug}_{cd}(o_f(d))-
+ \operatorname{aug}_{cd}(o_f(0))
+                   =-q([C_d])_c+q([C_c])_d . \tag{10.2}
+\]
+The rational-coordinate calculation is an integral equality because both sides are integral evaluations of actual classes and \(\mathbb Z\hookrightarrow\mathbb Q\).
+
+The simultaneous omitted-coordinate projection of the marked \(q\) is onto \(\mathbb Z^{\cal O}\): each omitted coordinate on the full tensor lattice is independent, every \(T_c=0\), and \(q\) itself is onto. Each choice is realized by an actual compact cycle in \(\Sigma_K\). For each \(d\), choose \(C_d\) so \(q([C_d])_c=\operatorname{aug}_{cd}(o_f(0))\) for \(c<d\) and all coordinates at/above \(d\) are zero. Compact duality gives actual crossed cocycles \(d_c\), independently in finitely many colors; by (10.2) all distinct-color displacement sums then vanish in this one adjusted first-stage lift. The remaining obstruction includes the full augmentation ideals in the distinct-color displacement blocks and the same-color signed inverse-displacement blocks. Nothing here controls all their coefficients or implies the singleton discrete-lift gate of §8.
