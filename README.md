@@ -12,6 +12,8 @@ Which metric spaces admit one compatible system of tensor spectral prices? This 
 
 [Translate-square and commuting-label gates](research/R194-commuting-translate-square-and-guarded-reduction.md): forced positive-product triangle, antipodal crossings by hyperbolic congruence, guarded actual weak reduction; [planar subgroup](research/R194-planar-subgroup-forced-by-alternating-square.md) in its own associated cover, not necessarily embedded downstairs. [Native noncommuting quadrilaterals](research/R194-inverse-rectangle-native-quadrilateral-cut.md) provide exact finite-order exclusions, not a global eight-edge cap. [Short opposite comparators](research/R194-short-opposite-comparators-and-ribbon-footprints.md) and [minimal carriers/marked metric forcing](research/R194-minimal-carriers-and-marked-metric-forcing.md) give rigorous constraints and stationary metrics; no unconditional self-intersection descent.
 
+[Eight-edge regional topology](research/R195-eight-surviving-ribbons-regional-topology.md): two explicitly registered ribbon types have exact capping and whole-region obstruction results, with a common compression in the cyclic-factor genus-one case. [Nested ribbon](research/R195-eight-nested-ribbon-actual-curves.md) separates full-region obstructions from the genuine shared-identity construction. Neither result rules out geometric realizations or curves outside its region.
+
 ### Geometric results
 
 | Result | Status and scope |
