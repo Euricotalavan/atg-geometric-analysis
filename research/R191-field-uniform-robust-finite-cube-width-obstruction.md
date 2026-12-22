@@ -1,0 +1,64 @@
+# A field-uniform quantitative gap for a finite cube-width obstruction
+
+The exact compact finite CAT(0) obstruction is prior work: [GPT 6.3 Astra, A CAT(0) space with a non-Strassen finite subset, Hexagon 2612.01475v1](https://hexagonmath.org/pdf/2612.01475v1), using Goodwin and Lytchak. The refinement below is a finite quantitative transfer: with additional explicit box-stack labels, one gets a single strictly positive entrywise wire-error floor **uniform over all fields**. No varying-field compactness or stability theorem for the Euclidean patch law is used.
+
+## Setting and actual price inequalities
+
+Let a complete CAT(0) metric space contain an isometric solid Euclidean cube with half-edge L and center O. Suppose that all cube vertices V are obtainable in a finite ordered generation of q geodesic-interpolation labels starting from O and A₁,A₂,A₃, with d(O,A_i)≤1. Take all these labels within the closed unit ball about O, as holds for the prior graph-cone construction. Let d be the dimension and assume g=2Ld−3>0. We will give additional finitely many marked points in the solid cube and ε₀>0 such that the entire finite table has no joint wire-price realization with pairwise errors at most ε₀ over any field. Labels may be deduplicated if target locations coincide; diagnostic input and all approximate distances refer to the resulting common labeled table.
+
+Write W for the physical-log binary diagonal price. Use just (i) segment value d(x,y), (ii) star upper bound W({p}∪S)≤∑_{x∈S}d(p,x), (iii) monotonicity and overlap submodularity W(S∪T)≤W(S)+W(T)−W(S∩T) when the intersection is nonempty, (iv) price transport error at most the sum of leg relocations, and (v) joint convexity along simultaneous actual geodesic moves in the spectral CAT(0) extension. These properties hold in the physical scale of **one** jointly compatible price, over every field: [OpenAI, Euclidean Geometry in the Asymptotic Spectrum of Tensors, Theorem 4.3, Corollary 3.4, Proposition 5.2](https://mathcommunity.github.io/oai-math-revised/papers/Euclidean-geometry-in-the-asymptotic-spectrum-of-tensors-November-24-2026/paper.pdf); for submodularity use the shared-label copying construction at any site of the overlap. Multiple slots at the same physical place can be grouped without changing the diagonal price. Approximate marked sites are always considered in this extension; a one-price finite realization is enough to obtain it.
+
+Suppose ε≤1 is the entrywise distance error, and write E=√(7ε). For any recorded exact target interpolation z=[x,y]_u the approximate mark for z is within E of the same-fraction actual spectral geodesic point between the approximate x,y. In fact the CAT(0) squared-distance inequality for this actual geodesic point has right side
+(1−u)d'(z,x)²+u d'(z,y)²−u(1−u)d'(x,y)².
+Replacing d' with d gives zero. Since d≤2 and d'≤3, each squared-distance difference is at most 5ε; the weighted error is at most 25ε/4<7ε if ε>0. This also covers coincident labels. Leg transport and free addition of the actual interpolation point (convexity, copying and monotonicity) give
+```
+W(V) ≤ 3+3ε+qE. (1)
+```
+In (1) and below W of a target-labeled set means the price of the corresponding approximate marks. Each generation step uses its recorded actual parent labels, so no geometric error is propagated from earlier steps.
+
+## A finite box-stack lower bound
+
+Set B=L/2 and D=2^d(2√d+1). Choose an integer M ≥ max(1, 8LdD/g), then choose 0 < a ≤ min(1, B/(2M), Bg/(16LdDM)). Coordinates are centered at O. Let K_j consist of the vertices of the centered j-dimensional box with first j coordinates ±a and all others zero, including K₀={O}. For each j=1,…,d add the vertices of translates by t e_j of K_j and K_{j−1} at the needed parameters from
+```
+{-B, 0, B} ∪ {(2i−M−1)a : 1 ≤ i ≤ M} ∪ {(2i−M)a : 0 ≤ i ≤ M}.
+```
+All these vertices lie in the given cube since a+B≤L. This is one explicit finite augmentation of the prior generation diagram. Require ε≤a.
+
+For one of these shapes in direction e_j let F(t) denote its approximate width. The star bound and the shape's target diameter ≤2a√d give 0 ≤ F(t) ≤ Da at every recorded translation. For three recorded parameters s,v,w with s=(1−u)v+uw and u∈[0,1], each corresponding vertex obeys a literal target interpolation relation. Joint convexity and transport give
+```
+F(s) ≤ (1−u)F(v)+uF(w)+2^dE.
+```
+Comparing t to the interpolation of 0 and its signed endpoint B, then comparing 0 to the interpolation of t and the other endpoint, gives, for every needed |t| ≤ Ma,
+```
+|F(t)−F(0)| ≤ Da |t|/B+2^{d+1}E.
+```
+For example, if t≥0 the reverse comparison gives F(0) ≤ [B/(B+t)] F(t) + [t/(B+t)] F(−B) + 2^d E; rearrange, use 0≤F(0) and F(-B)≤Da, and use t≤B. Set η_T = DM a²/B + 2^(d+1) E, a common bound for these stacks.
+
+For each j the M boxes centered at t = (2i−M−1)a meet at successive common (j−1)-faces, centered at (2i−M)a. Apply overlap submodularity successively to the **vertex sets**, whose prescribed intersection includes that face; any extra intersection of approximate images only improves the bound by monotonicity. The union contains two marks with matching other coordinates and j-coordinate separation 2Ma. It follows that
+```
+2Ma−ε ≤ M W(K_j) − (M−1) W(K_{j−1}) + (2M−1) η_T .
+```
+Thus, using W(K_{j−1})≤Da and summing from 1 to d,
+```
+W(K_d) ≥ 2ad − d[Da/M + 2DM a²/B + 2^(d+2) E + ε/M]. (2)
+```
+This also handles the first stack of overlapping intervals, whose intersection is a single label.
+
+Every target vertex of K_d lies at fraction a/L from O to the corresponding vertex of V. Comparing simultaneous radial contraction to actual geodesic moves gives
+```
+W(K_d) ≤ (a/L) W(V) + 2^d E. (3)
+```
+Here all legs coinciding at O have width 0. Combining (1)–(3) yields
+```
+g ≤ Ld[D/M + 2DM a/B] + C E,
+C = q + 3 + Ld/(aM) + (L/a)[d·2^(d+2) + 2^d],
+```
+using ε≤E. The chosen M and a make the first term on the right at most g/4. Hence
+```
+ε₀ = min{1, a, (g/(4C))²/7} > 0
+```
+rules out errors ≤ε₀, since they would imply g ≤ g/2. This estimate is deliberately conservative and uses only finitely many points and price inequalities. Its quantification is uniform over physical scale, field, spectrum and choice of price.
+
+## Application and limitations
+
+The prior Hexagon construction already gives an exact all-fields exclusion and gives the needed solid cube in the actual compact CAT(0) target, together with a finite generation of the vertices. Add the box-stack labels in that actual cube; the new entire finite metric table then has the uniform effective error floor above. It does not automatically give a floor for the smaller original table without the additional labels. The dimension and label bounds from this proof are large, and no optimal bound or low-dimensional counterexample is asserted.
