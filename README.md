@@ -32,6 +32,8 @@ Which metric spaces admit one compatible system of tensor spectral prices? This 
 
 [Exact intrinsic carrier Betti rank via Goursat](research/R204-exact-carrier-rank-via-goursat-homology.md): independently reviewed identity b₁(H;k)=r_A+r_B−b₁(D;k)+b₂(D;k) over any trivial coefficient field. Gives stronger conditional filling obstructions when the actual common quotient is known; abstract 24-edge fixture strictly improves the component lower bound, without claiming a geometric realization.
 
+[Exterior complement restrictions for W0/W1 in every genus](research/R204-residual-complement-partitions-all-genera.md): independently reviewed actual homology partitions, W1 connected exterior, W0 certain complement restrictions and injectivity of exterior components under strong irreducibility. Only the two realized capped ribbon types are addressed.
+
 ### Geometric results
 
 | Result | Status and scope |
