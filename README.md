@@ -60,6 +60,8 @@ Which metric spaces admit one compatible system of tensor spectral prices? This 
 
 [Finite Stallings overlap criterion for two meridian crossings](research/R228-two-crossing-gate-by-finite-stallings-overlap.md): independently checked exact reduction of the genuine two-crossing kernel condition to noncyclicity of the finitely generated vertex overlap H∩zHz⁻¹. Supplies a decidable literal witness for a fixed nonseparating meridian; no assertion some meridian necessarily has such overlap.
 
+[Fricke angle target and relative filling-area barrier](research/R230-fricke-angle-target-and-relative-filling-area-barrier.md): independently reviewed exact commutator length and genuine hyperbolic disk/annular isoperimetric estimates. A sufficiently small angle-length product for actual opposite meridians forces a lower filling carrier or reduction; no method to ensure a favorable metric is proved.
+
 ### Geometric results
 
 | Result | Status and scope |
