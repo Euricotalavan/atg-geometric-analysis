@@ -8,6 +8,8 @@ Which metric spaces admit one compatible system of tensor spectral prices? This 
 
 [Conditional weak reduction when the projected systole has at most three crossing pairs](research/R192-common-kernel-six-edge-conditional.md): independently reviewed geometry, planar covers, signs and exhaustive 120 rotation orders (plus reflections); no general bound on crossing pairs and no new Poincaré proof. Eight-edge supports classified, not eliminated. [Hand-checkable ribbon proof](research/R192-six-edge-analytic-ribbon-proof.md) removes the need to trust the finite computation. [Classical reduction and capped-genus induction audit](research/R192-common-kernel-classical-reduction-audit.md): the remaining obstacle is to force weak reduction for larger support.
 
+[Filling threshold and distance-two criterion](research/R193-filling-common-kernel-distance-two.md): every common-kernel projection is integrally null-homologous, and any filling generic representative needs at least 2g+1 double points. In a strongly irreducible splitting, nonfilling common-kernel classes exist exactly at distance two. Thus every systole at distance ≥3 has ≥4g+2 signed support edges. Neither the distance-two case nor the high-distance case is resolved.
+
 ### Geometric results
 
 | Result | Status and scope |
