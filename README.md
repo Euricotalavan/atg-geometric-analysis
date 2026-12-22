@@ -48,6 +48,8 @@ Which metric spaces admit one compatible system of tensor spectral prices? This 
 
 [General signed-support ribbon genus bound](research/R217-general-ribbon-genus-from-signed-positive-sum.md): independently reviewed ambient homology inequality 2h≤n−1 for a perturbed regular-neighborhood genus h and n positive supports under onto splitting. [Actual marked rose preimages](research/R217-marked-rose-preimages-and-actual-disk-systems.md): independently reviewed realization of cancellation matchings as genuine meridian systems and intersection-count tests. These are reusable structure and diagram tools, not existence of uniformly small diagrams.
 
+[Finite marked systolic classes under deep pinching](research/R218-lexicographic-pinching-finite-marked-systoles-and-distinct-cuff-lifts.md): independently reviewed finite relative templates and Dickson minimality of signed twist tuples, with collar-contained powers separated. Under the stated meridian/free-detectability assumptions, actual systoles eventually meet each lifted cuff at most once. Does not guarantee small projected intersection or a global length upper bound.
+
 ### Geometric results
 
 | Result | Status and scope |
