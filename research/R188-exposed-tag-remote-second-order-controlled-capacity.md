@@ -79,3 +79,58 @@ If a free point \((c,u_i)\) is present in any actual **aligned** price-preservin
 More generally an aligned finite \(E_n\)-optimizer at scalar gap \(\Delta=r-\langle \zeta,e\rangle\) has pure squared distance from the remote reference equal to \(T^2+2T\Delta+\Delta^2\) plus the squared distance in the remaining product directions from the old transverse base. Equation (5) gives a quantitative near-vertex bound on any such free profile by choosing \(T\) large while \(T\Delta\) stays small. At \(\Delta=0\) it is exact as above. This is not a finite equality for arbitrary mixed probes: the nonnegative term \(2T\Delta\) permits a point with smaller base distance and inward tag offset at a finite T. Even as scalar information, a convex 1-Lipschitz function can have the same second-order asymptotic and lie strictly below \(\sqrt{T^2+L^2}\) at finite T, e.g. \(\sqrt{(T+c)^2+L^2}-c\) for \(c>0,L>0\).
 
 Thus the exposed-tag relaxation to \(B\times\operatorname{conv}\pi_H S\) can strictly enlarge the available **native free sites**, but an entire coupled epigraph selector requires additional finite probes and joint optical control. No arbitrary free projection, nonflat product closure, or H³ realization follows here.
+
+
+## 4. A finite exact mixed-normal cone by exponential width comparison
+
+The preceding coarse expectation bound is not the strongest consequence. In the notation of §§1–2 set
+\[
+ a=\min_{j\ne i,\ \ell_j>0}\frac{r-t_j}{\ell_j}>0,
+\]
+with \(a=+\infty\) if the index set is empty. The transverse target \(p_*\) may now be **any** actual old point in \(B\times e^\perp\): choose \(E_n\) additionally perpendicular to its \(e^\perp\)-factor coordinate in H, and put \(L=d(p_*,p_i)\) accordingly. In addition to (1), for each finite \(T>0\) one has
+\[
+ M_S((p_*,r+T))^2
+  \ \ge\ \inf_{\Delta\ge0}\big[(T+\Delta)^2+(L-\Delta/a)_+^2\big],
+ \tag{6}
+\]
+where the factor coordinate \(r+T\) is on e and the target uses the translated coordinates of §1. In particular,
+\[
+ L\le aT\quad\Longrightarrow\quad M_S((p_*,r+T))=\sqrt{T^2+L^2}.
+ \tag{7}
+\]
+Here equality is the actual pure upper through the uniquely exposed physical contact. This is a real mixed-direction equality, including transverse B displacement, not an asymptotic claim. For \(L>aT\) the lower bound in (6) is \((T+aL)^2/(1+a^2)\). When \(a=+\infty\) one can apply the proof with any finite a and then increase it.
+
+**Proof.** Use the same width squeeze, but choose the finite sphere net so its support is at least \(c\|G\|\), where c may be arbitrarily close to 1 from below. Conditional Gaussian expectation in (3) gives the exact exponential upper
+\[
+ I_{j,n}
+ \le \sqrt{2\pi}\ell_j\mathbf E\!\left[g\,{\bf1}_{g\ge c(r-t_j)\|G\|/\ell_j}\right]
+ =\ell_j\left(1+\frac{c^2(r-t_j)^2}{\ell_j^2}\right)^{-n/2}
+ \qquad(\ell_j>0).
+ \tag{8}
+\]
+Here \(\mathbf E[g\,{\bf1}_{g\ge s}]=e^{-s^2/2}/\sqrt{2\pi}\) for \(s\ge0\). As before the zero-\(\ell_j\) increments vanish.
+
+Suppose (6) fails, with fixed \(T,L,M\). For every feasible optimizer radial loss \(0\le\Delta\le\min(r,M-T)\), the base distance is \(\sqrt{M^2-(T+\Delta)^2}\), by exact aligned product geometry. Failure of (6) gives
+\[
+ L-\sqrt{M^2-(T+\Delta)^2}>\Delta/a .
+\]
+Indeed \(L-\Delta/a\) must be positive, since otherwise the strictly larger objective from (6) would be just \((T+\Delta)^2\le M^2\). This strict margin is uniform on the compact allowed \(\Delta\)-interval. Therefore choose \(\beta<a\) sufficiently close to a and \(d_0>0\) such that the axial gain \(L-\sqrt{M^2-(T+\Delta)^2}\) is at least \(\Delta/\beta+d_0\) for **every** allowed loss. Fix the net coverage constant \(c<1\) close enough to 1 that \(ca>\beta\), then choose such a finite net in each n.
+
+Use the same synchronized fresh-ray flow. For \(g\ge\beta\|G\|\), choose a \(v\) maximizing the old tag support, with its actual optimizer loss \(\Delta_v\). Its support increment over \(Q_i\) is at least
+\[
+ g(\Delta_v/\beta+d_0)-\Delta_v h_n(G)\ \ge\ d_0g .
+\]
+For other Gaussians keep the original support. Thus the lower bound for the width increment in (2) is at least
+\[
+ d_0(1+\beta^2)^{-n/2}.
+\]
+This contradicts (8) as \(n\to\infty\), since every nonzero term on the old upper decays with strictly larger exponential base. The fixed T is not taken to infinity and the optimizing extensions for different n need not be coherent. Minimizing the elementary one-variable objective in (6) yields (7) and its remaining formula.
+
+**Native free cone.** Assume additionally B is geodesically extendible (in particular a smooth complete Hadamard base), so \(B\times e^\perp\) is geodesically extendible. If an actual old site is free with transverse coordinate p and scalar \(r-\Delta\), factor confinement gives \(\Delta\ge0\), and necessarily
+\[
+ d(p,p_i)\le\Delta/a.
+ \tag{9}
+\]
+Indeed extend the actual transverse geodesic from \(p_i\) through \(p\) to an old point \(p_*\) at distance \(L\) arbitrarily large. Use its native candidate free point to bound the squared rate above by \((T+\Delta)^2+(L-d(p,p_i))^2\). Choose \(T=L/a-(1+a^2)\Delta/a^2>0\), possible for large L. This T lies in the nontrivial branch of (6) for \(\Delta>0\); elementary substitution gives \((L-d(p,p_i))^2\ge(L-\Delta/a)^2\), which proves (9). For \(\Delta=0\) use (7) or §3. For \(a=+\infty\) take finite a arbitrarily large. The same construction with any external aligned free point gives \(d(p_*,p_{\mathrm{ext}})\ge L-\Delta/a\) for all old transverse test points \(p_*\) with sufficiently large L, but cannot in general choose an old extension ray going through that external point.
+
+Equation (7) gives actual short normal tests inside an explicit cone of directions near an exposing factor direction. It does not supply every optical normal of a smooth coupled graph: the cone aperture involves the minimum exposed-gap-to-transverse-distance ratio over the entire finite controller. For a dense smooth tag graph with a supporting tangent plane, these strict gaps can be quadratic in the contact separations while transverse distances are linear, so a uniform aperture need not survive finer contact sampling. Nor does this test alone create the shared tangential line needed for the reflection of oblique legs. These are genuine remaining joint-geometry conditions.
