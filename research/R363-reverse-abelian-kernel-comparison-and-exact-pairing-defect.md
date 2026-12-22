@@ -93,3 +93,24 @@ The factorization lifts to an actual group operation. The genuine compact regula
 This is a test using finitely many true compact cycles and their exact full group-ring pairings. It does not assert that an actual strong-case defect admits the indicated wedge representation or that its inverse exists without the stated condition.
 
 Independent review: the finite inverse adjoint is justified by the finite free matrix identity rather than perfection of the form. The conditional group and all-mask transfer and half-isotropic wedge factorization both passed independent analytic checks.
+
+
+## 6. A chosen finite reverse inducing the native identities on both larger planar covers
+
+One can choose an actual reverse \(s\) whose comparison on each entire planar-cover \(H_1\) is the native identity, not just whose restriction to the two kernel-image modules is an isomorphism. Write \(N_A=\ker\alpha,\ N_B=\ker\beta\), and choose independently native symplectic systems for each handlebody with the respective fixed free basis. On the A side let \(y_i^A\) be the A-native meridian with \(\beta(y_i^A)_{\rm ab}=[b_i]\), by the normalized cross cup. On the B side use the negative of the B-native meridian orientation: write its actual reversed loop \(x_i^B\), so \(\alpha(x_i^B)_{\rm ab}=[a_i]\). Indeed the B-native symplectic pair has B on the first generator, so evaluating the A-then-B cup makes the A image of the second generator \(-[a_i]\). The respective actual native relations give
+\[
+   \sum_i(a_i-1)[y_i^A]=0 \;\text{ in }H_1(N_A),\qquad
+   \sum_i(1-b_i)[x_i^B]=0 \;\text{ in }H_1(N_B).
+\]
+
+Now \(\beta:N_A\to F_B\) and \(\alpha:N_B\to F_A\) are actually onto. Each derived subgroup therefore maps onto the corresponding free derived subgroup. Change \(y_i^A\) on the right by a finite word of \([N_A,N_A]\) with B image \(\beta(y_i^A)^{-1}b_i\); this gives \(V_i\) with pure deck image \(b_i\) and unchanged class \([y_i^A]\) in \(H_1(N_A)\). Likewise make \(U_i\) from \(x_i^B\) using a finite word of \([N_B,N_B]\), preserving its planar class and giving pure image \(a_i\). For the sum \(S=\sum [U_i,V_i]\in L\), its two images in the full planar abelianizations are respectively the two displayed zero sums (conjugation by \(U_i\) or \(V_i\) acts there by the indicated deck letter).
+
+The five-term sequences of \(1\to K\to N_A\to F_B\to1\) and its B analogue inject \(L/I_B L\) into \(H_1(N_A)\) and \(L/I_A L\) into \(H_1(N_B)\), since the quotient free groups have zero second homology. Thus \(S\in I_B L\cap I_A L=J_{\rm mix}L\), where the equality follows by projecting a literal finite free module onto its projective summand \(L\) and using the direct A/B/mixed splitting of the ring in the free module. Express \(S=\sum_i(a_i-1)E_i\) with \(E_i\in I_B L\); the A augmentation ideal has the right basis \(a_i-1\), and the B ideal is preserved by these coefficients. Replace only \(V_i\) by \((-E_i)V_i\) in the actual abelian-kernel extension. Its native commutator sum now vanishes, while the A-cover classes \([V_i]=[y_i^A]\) do not change (the image of \(I_B L\) there is zero). The \(U_i\) and their B-cover classes are unchanged. This constructs the actual finite reverse \(s\).
+
+The restriction of \(s\) to the standard \(N_{A,0}\) maps into \(N_A/[K,K]\), whose abelianization is exactly \(H_1(N_A)\). It therefore induces an actual module map of the entire planar-cover abelianizations, not only a map of the kernel terms of their five-term sequences. In native A coordinates
+\[
+             H_1(N_A)= R_A^g / R_A(a_i-1)_i
+\]
+with the named meridian-coordinate generators: the other coordinates form the A Cayley tree, and the remaining relation is the actual displayed planar relation. The standard A-cover has that same presentation, and the chosen \(s\) sends each named generator to its identical native class. Equivariance is over the identity on \(F_A\). The B-cover has the respective identical presentation with coefficients \(1-b_i\) in the chosen reversed meridian coordinates, and \(s\) is the same identity there. The diagrams also commute with the quotient maps to \(H_1(F_B)\) and \(H_1(F_A)\), so their kernel identifications are compatible with the factor module comparisons of §5. This is exact native normalization over both individual factors at once; it does not assert preservation of full equivariant compact intersection or vanishing of \(\omega\).
+
+Independent analytic review checked actual native orientations, both five-term injections, the projective summand intersection, and equivariance of the entire planar-cover H1 maps. This does not settle the mixed defect.
