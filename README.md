@@ -10,6 +10,8 @@ Which metric spaces admit one compatible system of tensor spectral prices? This 
 
 [Filling threshold and distance-two criterion](research/R193-filling-common-kernel-distance-two.md): every common-kernel projection is integrally null-homologous, and any filling generic representative needs at least 2g+1 double points. In a strongly irreducible splitting, nonfilling common-kernel classes exist exactly at distance two. Thus every systole at distance ≥3 has ≥4g+2 signed support edges. Neither the distance-two case nor the high-distance case is resolved.
 
+[Translate-square and commuting-label gates](research/R194-commuting-translate-square-and-guarded-reduction.md): forced positive-product triangle, antipodal crossings by hyperbolic congruence, guarded actual weak reduction; [planar subgroup](research/R194-planar-subgroup-forced-by-alternating-square.md) in its own associated cover, not necessarily embedded downstairs. [Native noncommuting quadrilaterals](research/R194-inverse-rectangle-native-quadrilateral-cut.md) provide exact finite-order exclusions, not a global eight-edge cap. [Short opposite comparators](research/R194-short-opposite-comparators-and-ribbon-footprints.md) and [minimal carriers/marked metric forcing](research/R194-minimal-carriers-and-marked-metric-forcing.md) give rigorous constraints and stationary metrics; no unconditional self-intersection descent.
+
 ### Geometric results
 
 | Result | Status and scope |
