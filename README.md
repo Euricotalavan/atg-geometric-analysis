@@ -58,6 +58,8 @@ Which metric spaces admit one compatible system of tensor spectral prices? This 
 
 [Effective colored common-kernel circuit test and fixed-rank countercontrol](research/R226-effective-cut-circuit-test-and-relative-rank-countercontrol.md): independently reviewed regular-language and cyclic HNN test with actual witnesses for every prescribed finite signed cuff sequence in a fixed complete disk system. An explicit abstract onto free-group model has unbounded relative pure-element witness cost at fixed ranks, so rank and onto alone do not supply a uniform bound; no claim of an actual Heegaard counterexample.
 
+[Finite Stallings overlap criterion for two meridian crossings](research/R228-two-crossing-gate-by-finite-stallings-overlap.md): independently checked exact reduction of the genuine two-crossing kernel condition to noncyclicity of the finitely generated vertex overlap H∩zHz⁻¹. Supplies a decidable literal witness for a fixed nonseparating meridian; no assertion some meridian necessarily has such overlap.
+
 ### Geometric results
 
 | Result | Status and scope |
