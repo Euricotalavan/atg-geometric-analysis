@@ -50,3 +50,9 @@ This holds for every signed \(t,u\), in particular through either perpendicular 
 whenever the two signed parameters are in their respective marked spans. Both comparison rows (1) and (2) have that property because \(t_*,u_*\) are actual interior points of the minus marked segments. Thus this final case also fails.
 
 All relative orientations are permitted: only the A direction was fixed by the native slopes, and in each true-geometric case the B direction was selected freely before using the two mirrored unfoldings. The proof does not rely on the previously derived closed-ray, monotonicity, or defect-band conditions.
+
+## 3. Roster consequence in at most four pages
+
+For a noncollinear exact eight-point H² table in at most four pages, the [exact specialization of the R167 occupancy argument](R167-27-wire-routing-and-metric-recognition.md) is \(2+2+2+2\) with no spine mark. Indeed, R167 permits another occupancy only when a genuine within-triple wire can be omitted; in the exact case the full two-page unions meet the planar noncollinear four-point bound (and no five true collinear marks are possible), forcing equal doubles. Alternatively, designate any pair in an exact table as omitted; in the \(3+2+2+1\) occupancy a pair not contained in its triple violates the R167 test.
+
+Each true geodesic containing at least three marked labels then occupies two exclusive open pages, and both full doubles belong to its line. Thus it contains exactly four labels. Two distinct such lines cannot share an open page, because its two marks would lie on both. They would give precisely two disjoint collinear four-blocks, now impossible. Therefore any noncollinear exact eight-point table must be in general position (no three collinear) or have just one true geodesic containing three or more marks, in which case that line contains four. Neither residual branch is excluded here.
