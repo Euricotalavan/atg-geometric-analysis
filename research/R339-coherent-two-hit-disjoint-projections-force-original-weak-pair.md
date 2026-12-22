@@ -1,0 +1,51 @@
+# Disjoint projected coherent returns suffice for an original weak pair
+
+Use the actual marked six-pair decomposition \(M=A\cup_\Sigma B\) with carrier \(P\), exterior surface \(C\), and actual exterior handlebodies \(A_C,B_C\), as in [the torus decomposition](R234-hexagon-conjugacy-actual-exterior-torus-and-two-hit-disk.md). Write \(T_A,T_B\) for their complementary annuli. Suppose \(A_C\) is the whole orientable twisted interval bundle over \(F=N_{\nu,1}\), with \(C\) its actual connected horizontal orientation double cover and \(T_A\) the whole vertical annulus; take \(\nu\ge3\). Suppose there is a genuine \(B_C\) meridian with exactly two coherent spanning arcs of \(T_B\), and the two remaining arcs in \(C\) project to embedded, mutually disjoint proper arcs in \(F\) with four distinct endpoints. Then the **original** splitting has a weak reducing pair. No nonalternation or arithmetic phase assumption is needed. The projection disjointness and the existence of this coherent \(B_C\) meridian are not deduced.
+
+## 1. Same-rectangle intervals and the cut surface
+
+Label the two coherently directed annular spans \(\rho_0:a\to a'\) and \(\rho_1:b\to b'\), from cuff 0 to cuff 1, and the actual horizontal parts \(x:a'\to b\), \(y:b'\to a\). The same letters denote the projected endpoints/arcs in \(F\) when discussing that surface. The base boundary \(d=\partial F\) parametrizes both cuffs. The oriented boundary order transported across \(T_B\) agrees with this common order: the transport across \(T_A\) is the identity in base coordinate, and the actual \(T_A\cup T_B\) is an orientable torus, not a Klein bottle. The two complementary rectangles of \(\rho_0,\rho_1\) consequently have interval pairs
+\[
+ I=(a,b),\quad I'=(a',b'),\qquad
+ I^c=(b,a),\quad (I')^c=(b',a'),
+\]
+where all intervals are oriented open intervals of \(d\). Call an interval of \(d\) *allowed* when both of its cuff lifts lie in the same complementary rectangle: the allowed open set is
+\((I\cap I')\cup(I^c\cap(I')^c)\). It is nonempty, since otherwise \(I' = I^c\) away from endpoints (both inequalities must be equalities), impossible with four distinct endpoints.
+
+Each projected arc is orientation-reversing, since its actual lift changes sheets at \(d\). Cut \(F\) along the two arcs. Its Euler characteristic becomes \(3-\nu\). For nonalternating endpoints, the first reversing cut has one boundary circle and stays connected; the second is still reversing, because it can be closed by an original boundary interval missing the ends of the first cut. Thus the final cut is connected with one boundary. The elementary one-cut description is that a reversing arc matches the portion just before either endpoint to that just before the other, and after to after. For example this is the two sides of the co-core in the usual orientation-reversing strip model. This also gives a direct count of the twice-cut boundary in the alternating case.
+
+For clarity, the only alternating orders starting at \(a\), with pairs \((a,b')\) and \((b,a')\), are displayed below. Number the four *successive open intervals* from \(0\) to \(3\).
+\[
+\begin{array}{c|c|c}
+\text{order}&\text{two cut boundary circles (their original intervals)}&
+  \text{allowed intervals}\\ \hline
+a,b,b',a' & \{0,2\},\{1,3\} & \{0,2\}\\
+a,a',b',b & \{0,2\},\{1,3\} & \{1,3\}.
+\end{array}
+\]
+The middle column follows by connecting the before and after ends separately along each reversing arc, and the final column by membership in \(I,I'\). In this case the allowed intervals lie on one cut boundary circle; one is the whole old interval between \(a,b\) in one of the complementary rectangles, and the other is the whole interval between \(a',b'\) in the **other** complementary rectangle. Every cut component has boundary, since each component either meets a band side which is part of its boundary or would have been an original component of \(F\).
+
+The component \(G\) of an allowed interval is not a disk. In the nonalternating case this follows by connectedness and \(3-\nu\le0\). In the alternating case, a disk \(G\) would have the actual four sides \(i:a\to b,\ x^{-1}:b\to a',\ j:a'\to b',\ y:b'\to a\), with \(i,j\) the mismatched old intervals just described (traversed in the indicated directions). The disk lifts to \(C\) with \(i\) on cuff 0, \(j\) on cuff 1 and **both specified actual** \(x,y\): this follows by lifting successively from \(a\) on cuff 0, starting along \(i\). Thus, in the actual closed boundary of \(B_C\),
+\[
+                 i x^{-1}j y=1,\qquad y=j^{-1}x i^{-1}.
+\]
+With all loops based at \(a\), set \(z=\rho_0 x i^{-1}\) and \(h=i\rho_1j^{-1}\rho_0^{-1}\). The latter is the actual old core to exponent \(+1\) or \(-1\): changing one mismatched interval to its matched alternative makes this the boundary of one annular rectangle, and the change is exactly one cuff turn. The meridian boundary becomes
+\[
+                 1=\rho_0x\rho_1y=z h z
+                        \qquad\text{in }\pi_1(B_C,a).
+\]
+This would make the old core a square, contrary to its actual nontrivial root-free property by [the capped exterior criterion](R301-both-actual-old-cuffs-root-free-by-capped-torsion.md). Alternatively, in this full twisted case the [actual winding-three triangle quotient](R276-actual-winding-three-triangle-quotient-and-cuff-homology.md) forces \(d\) to be homologically primitive on the \(B_C\) side, itself enough to prohibit this square.
+
+## 2. Actual opposite disk and transfer
+
+Choose a small closed allowed interval \(J\subset d\) on \(G\) and a proper return arc \(\alpha\) in \(G\) with endpoints in \(J\) whose closure along \(J\) is nontrivial in \(G\). On a surface other than a disk one can take a tongue to a different boundary if there is one, a nonseparating handle loop in the orientable one-boundary case, and a standard crosscap co-core in the one-boundary nonorientable case (move its two ends into \(J\) by a boundary collar isotopy). This includes the annulus and Möbius band. Either orientation sign is allowed.
+
+Restoring the two cut strips is attachment along intervals, so the component group injects in \(F\). Further, the closure of \(\alpha\) cannot be a nonzero based power of \(d\). Restore \(y\)'s strip first: the intermediate surface is the connected surface cut along \(x\) alone; restoring \(x\)'s strip now is attachment of a single 1-handle to this connected surface. The integral exponent of its stable letter is zero on \(G\) and is \(\pm2\) on \(d\), because \(x\) is reversing. This also works when the twice-cut surface was disconnected. Thus the genuine vertical rectangle over \(\alpha\) is an essential \(A_C\) meridian with two spans: for a preserving arc, the intervening horizontal lifts are nonperipheral, as in [the sign-safe disk criterion](R295-old-cuff-window-sign-safe-opposite-meridian.md); for a reversing arc, both horizontal lifts span the different cuffs and the two annular letters cohere, so have no Britton pinch. Its \(C\)-arcs miss the \(B_C\) returns since their projections do.
+
+The [actual primitive cap transfer](R239-hexagon-exterior-two-hit-disk-transfer-and-one-band-obstruction.md) matches the two \(T_A\)-spans, with their chosen short strip above \(J\), to the two genuine parallel caps in \(A_P\). The annular isotopy extends by the same cuff motion into the \(C\) collars on both sides and across the adjacent \(T_B\) collars. Thus both actual disks are retained, their \(C\)-arcs stay disjoint, and the two short cuff intervals remain in the same \(T_B\) complementary rectangle. After attaching the caps the \(A\)-disk is an essential original meridian: its \(P\)-arcs span the cuffs, and its \(C\)-arcs either span or are essential returns. This essentiality and the following transfer do not depend on the orientation sign of \(\alpha\).
+
+If the cap misses the genuine opposite inner meridian \(v\), there is already a weak pair. In the one-hit case, choose a thin \(T_B\)-strip connecting the two short cuff intervals **inside their common complementary rectangle**. Its full complementary annular rectangle contains the two spans of the original \(B_C\) disk. The verified [relative product mirror in the actual \(B_P\)](R258-compatible-primitive-caps-and-quantitative-spot-transfer.md) carries that full complementary rectangle into the real once-holed \(T'\subset P\) away from the \(A\)-caps, fixing the attaching cuff intervals and preserving the relative homotopies in \(B_P\). Consequently the image of the \(B_C\) boundary is embedded and null in the original \(B\). It remains essential in \(\Sigma\): the map embeds all of \(C\) together with that rectangle as a subsurface with once-holed torus complement, hence \(\pi_1\)-injective in \(\Sigma\), and the original boundary was already essential on the closed \(\partial B_C\). Dehn's lemma gives an actual \(B\) meridian with this boundary, disjoint from the capped \(A\) meridian. This is the same registered full-rectangle transfer as in [the explicit control](R334-global-systolic-injective-control-with-explicit-original-weak-pair.md), §4, with no separating-pocket premise.
+
+## 3. Harmless endpoint-only coincidences
+
+The four distinct projected endpoints can be attained by an actual boundary-collar isotopy if the open projected arcs are already embedded and disjoint, meet the base boundary only at their ends, and have ordinary collared proper endpoint germs. At a projected coincidence there are only two distinct actual endpoints, on the two different sheets over a small base half-disk; each arc germ exits the half-disk once, after choosing it sufficiently small in collared transverse coordinates. Replace the two terminal subarcs in this half-disk by disjoint proper routes from their unchanged exit points to distinct nearby points of the straight boundary segment, using their induced order. This is the ordinary isotopy of a disk arc with movable boundary endpoint, performed separately on the two actual sheets while the chosen projected routes are disjoint. Extend it across the adjacent \(T_B\) collars and into a boundary collar of \(B_C\); it keeps the same actual meridian and the same two coherent spans. Use disjoint neighborhoods for different coincidences. This does **not** purport to remove interior crossings or coincident projected interior subarcs.
