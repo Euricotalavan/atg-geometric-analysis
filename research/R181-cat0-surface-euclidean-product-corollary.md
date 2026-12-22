@@ -1,0 +1,19 @@
+# Euclidean factors of the separated-epigraph construction
+
+**Corollary.** Assume the dimension-d registered convex attachment for the chosen fixed field, with one admissible entire Euclidean source price (as in the dimension-free controlled-vector and Chessa proof of R181). Let X be a complete CAT(0) topological surface without boundary. If d=2+k for k≥0, then the ordinary ℓ₂ product X×R^k has a compatible spectral price inducing its full product distance. This is not closure under arbitrary products, nor a realization of H³.
+
+## Product identity for a finite chain
+
+Take an actual planar separated epigraph chain used for a smooth Fermi target, with planes P_i and compact convex seams K_i. At this step only its actual convex coordinate geometry is needed, not a preset planar tensor character. Fix any compact convex C⊂R^k containing all Euclidean coordinates of a finite menu. In registered Euclidean d-flats P_i×R^k, use the seams K_i×C. They are compact convex, positive diameter, and consecutive seams are disjoint because their planar K_i are. All pages use genuine copies of the same entire d-flat price; no claim that its planar restriction is a given unrelated earlier price is needed. The dimension-d relative separated-chain theorem supplies one actual compatible geometry with exact all-pairs intrinsic distances.
+
+Let u,v lie on the selected rails of banks j≤l, and let z,z′∈C. Write D for the actual intrinsic planar-chain distance between u,v. For j=l the new price is the pure Euclidean product distance. For j<l, once planar contact coordinates are chosen, let ℓ_i be the nonnegative Euclidean lengths of the successive planar legs. Any product route has pure leg lengths √(ℓ_i²+‖Δz_i‖²), with Σ Δz_i=z′−z. The norm triangle inequality in R×R^k gives
+```
+Σ √(ℓ_i²+‖Δz_i‖²) ≥ √((Σℓ_i)²+‖z′−z‖²) ≥ √(D²+‖z′−z‖²).
+```
+Take a minimizing planar contact sequence, which exists by compactness. When D>0 assign the consecutive Euclidean increments Δz_i=(ℓ_i/D)(z′−z). Every intermediate Euclidean contact is on [z,z′]⊂C, so the route is admissible and both bounds are attained. If D=0, every planar leg of a minimizing sequence is zero; any nondecreasing segment interpolation from z to z′ attains the same displayed bound. Thus every finite chosen pair has exactly the corresponding product distance with the planar approximant D, simultaneously in the one price.
+
+## Limit to the target product
+
+For a smooth complete simply connected surface of nonpositive curvature, select the Fermi finite-menu epigraph approximants of R179. The product error on every pair is bounded by the original base error, since changing one coordinate of the Euclidean norm by ε changes that norm by at most ε. Mesh refinement therefore gives simultaneous finite-menu approximation to the smooth product over the fixed chosen field. For a complete CAT(0) topological surface without boundary, use the globally additively approximating smooth surfaces of [Chowdhury–Hu–Romney–Tsou, Theorem 1.4](https://arxiv.org/pdf/2309.13533v3#page=2) and the independently verified completeness/topology transfer. The same norm inequality bounds the metric error in their products by the underlying additive error, with the Euclidean coordinates untouched. Apply [fixed-field finite-menu price completion, §2.3](https://mathcommunity.github.io/oai-math-revised/papers/Euclidean-geometry-in-the-asymptotic-spectrum-of-tensors-November-24-2026/paper.pdf#page=10) to obtain one compatible price on the entire complete target product. If dimension-d input has been established over every finite prime field, the separate finite-menu field-transfer argument yields the corresponding all-field statement.
+
+The proof uses each lifted *single chain* of flat pages. Combining two independent curved factors by taking a product of chains would introduce intersecting seam families and cycles, not covered by this argument.
