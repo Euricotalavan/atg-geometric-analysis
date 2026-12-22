@@ -1,0 +1,32 @@
+# The shared primitive root in the genus-two \(W_0\) residual gives an original weak-reducing pair
+
+**Status:** independently reviewed within the stated hypotheses. No Lean formalization or new universal Poincaré proof is claimed.
+
+We use the [actual \(W_0\) annular pairing](R199-eight-w0-annular-pairings-and-triangle-gates.md): the embedded capped four-holed sphere \(Q\) is completed in \(\Sigma\) by the two real annuli pairing cuffs \(\{1,4\}\) and \(\{2,3\}\), with markings \(g_i=(a,b),(c,d),(a^{-1},d^{-1}),(c^{-1},b^{-1})\). We prove weak reduction **of the original splitting** in the case \(a=r_A\) is the primitive common root, i.e. its positive multiplicity \(m=1\). The other pure-factor pairing is the mirror argument. This note does not handle the cases when only \(b\) or \(d\) is primitive.
+
+## 1. Two actual punctured tori, one \(\beta\)-disk, and two \(\alpha\)-isomorphisms
+
+Take a circle \(D_0\) separating the cuff pair \(\{1,4\}\) from \(\{2,3\}\) in Q. On attaching each complementary annulus on its own pair, \(\Sigma\) is cut by \(D_0\) into two actual once-holed tori \(T_b,T_d\). The partition can be seen literally in \(W_0=(1,-1,3,-3,2,-2,4,-4)\): take thin connected neighborhoods of the two adjacent cuff pairs, with interior seams along the connector \(E_8\) for pair \(4\to1\) and \(E_4\) for pair \(3\to2\). These seams are disjoint and have relative vertex transports \(g_1=(a,b)\) and \(g_2=(c,d)\), respectively. The two pair-of-pants sides meet on the separating circle \(D_0\), up to pushing either boundary through the intervening annular collar.
+
+In actual vertex references the annulus transports \(\tau_b:4\to1\), \(\tau_d:2\to3\) have the forms
+\[
+  \alpha(\tau_b)=s,\quad \alpha(\tau_d)=s a^j,\quad c=sas^{-1},
+  \qquad
+  \beta(\tau_b)\in\langle r_b\rangle,\quad
+  \beta(\tau_d)\in\langle r_d\rangle ,
+\]
+by the paired annular conjugacy and \(m=1\). These are relative path coordinates, converted to based loop labels by the specified interior closing arcs. The two generators of \(T_b\) may be taken to be cuff 1 and the first annular excursion closed back by \(-E_8\); their first coordinates are, up to a common conjugacy, \(a^{-1},sa^{-1}\), hence generate \(\langle a,s\rangle=F_2\). Their second coordinates both lie in \(\langle r_b\rangle\), since the return has second label \(b^{-1}\). Thus the boundary \(D_0\), a commutator in this torus, is killed by \(\beta\). In \(T_d\) take cuff 2 and the other annular excursion closed by \(E_4\); their first coordinates are \(c^{-1},s a^j c\). They generate \(\langle c,s a^j\rangle=F_2\), because \(s a^j=c^j s\), and \(a=s^{-1}cs\). The subgroup \(\langle a,s\rangle=F_2\) is the conclusion of actual factor surjectivity in the preceding global annulus proof, not an arbitrary basis assumption. Both \(\alpha\)-restrictions are therefore isomorphisms from free groups of rank two to \(F_2\) (e.g. the standard Hopfian property of a finite-rank free group).
+
+Since \(D_0\) is an essential separating curve on \(\Sigma\), Dehn's lemma gives a separating β-compressing disk in \(B\). An essential separating disk in a genus-two handlebody cuts it into two solid tori. On the capped side corresponding to \(T_b\), select a meridian of that solid torus represented by a simple nonseparating closed curve \(u\subset\operatorname{int}T_b\): one can isotope a meridian of the capped torus away from the capping disk. It is an essential β-compression curve on the original \(\Sigma\).
+
+## 2. Realizing a based boundary-identification and doubling an arc
+
+Put a common basepoint on \(D_0\). Both genuine \(\alpha\)-isomorphisms send the **same parametrized circle \(D_0\)** to the same element of \(F_2\). Thus
+\[
+       \psi=\alpha|_{\pi_1(T_d)}^{-1}\,\alpha|_{\pi_1(T_b)}
+\]
+takes that based boundary element to the identical based boundary element on the other side. This is not a merely outer or conjugacy statement. There is a homeomorphism \(f:T_b\to T_d\) realizing \(\psi\) and fixing the shared boundary pointwise. For an explicit justification, choose an initial homeomorphism \(f_0\) fixing the shared boundary as a set of points; the two induced boundary orientations are opposite, so it reverses the two surface orientations. The residual based automorphism of a single one-holed torus fixes its boundary word \(K=[x,y]\) exactly. Its abelianized matrix has determinant 1 (the class of \(K\) in the second lower-central quotient changes by the determinant). Twists in the two ordinary generators' curves generate all these \(\operatorname{SL}_2(\mathbb Z)\) matrices and fix the boundary pointwise. Realize the residual matrix by these twists. The remaining based automorphism is inner by Nielsen's \(\operatorname{Out}(F_2)\cong\operatorname{GL}_2(\mathbb Z)\) via abelianization (the needed exact form is recorded in [Goldman, §1.2 and (1.2.1)](https://math.umd.edu/~wmg/gt-modular.pdf#page=7)). Fixing \(K\) makes the inner conjugator a power of \(K\): its centralizer is cyclic and the cyclically reduced length-four commutator of a basis is not a proper power. A boundary twist realizing conjugation by \(K\) or \(K^{-1}\) at the boundary basepoint supplies that last correction. Composing with \(f_0\) gives actual based equality.
+
+Choose a simple proper arc \(\gamma\) in \(T_b\) with distinct endpoints on \(D_0\), disjoint from \(u\), and nonseparating. Such an arc comes by cutting \(T_b\) along \(u\) to a pair of pants and taking an arc with endpoints on \(D_0\) separating the two copies of \(u\); rejoining those two copies reconnects the two sides of the cut arc. Since \(f\) fixes both endpoints, \(C=\gamma\cup f(\gamma)\) is an actual simple closed curve after corner smoothing, disjoint from \(u\): \(f(\gamma)\) is on the other side of \(D_0\). Its \(\alpha\)-label is identity, by closing \(\gamma\) and \(f(\gamma)\) with the same based boundary paths and applying the based equality realized by \(f\). The curve is essential in the original \(\Sigma\): the nonseparating proper arc has a simple interior dual loop crossing it once, giving intersection of absolute value one with \(C\). A dual can be obtained by cutting the torus along the arc and joining the two banks by an embedded interior path.
+
+Dehn's lemma gives an α-compressing disk bounded by \(C\). It is disjoint on the splitting surface from the genuine β-meridian \(u\), as required. No recognition of \(M\) as a sphere or a different Heegaard splitting is used.
