@@ -1,0 +1,44 @@
+# A complete Heegaard diagram gives a full-rank coded curve with linearly bounded crossings
+
+Assume the actual genus-\(g\ge2\) Heegaard splitting is strongly irreducible and jointly onto, so the [marked tensor code](R288-common-kernel-coinvariant-tensor-and-actual-cutoff-lattices.md) is
+\(q:K\to (H_B\otimes H_A)/\mathbb Z T\), with \(T\) integral unimodular. A full-rank code means that every integral matrix representative \(M+nT\) has rank \(g\). For any actual complete opposite pair with total geometric crossings \(C\), there exists an actual primitive full-rank-coded common-kernel geodesic whose true unordered self-visit-pair count satisfies
+\[
+                          N\ \le\ C\,\binom{4g+4}{2}.
+\]
+This statement holds in any marked hyperbolic metric for the supplied pair (the selected topological class has the indicated bound in its geodesic representative). Combining with the [immersed-probe whole-diagram bound](R300-immersed-probe-and-full-rank-coded-common-class-whole-diagram-cap.md), if \(C_{\min}\) is the minimum total crossings among actual complete opposite diagrams in this marked splitting and \(N_{\rm code}\) is the minimum projected crossing count among primitive full-rank-coded common classes, then
+\[
+            C_{\min}\le 4g^2N_{\rm code}^2,\qquad
+            N_{\rm code}\le \binom{4g+4}{2}\,C_{\min}.
+\]
+These minima exist as finite nonnegative integer minima. Neither is bounded here uniformly in genus or splitting.
+
+## 1. An actual binary full-rank code in the given meridian bases
+
+Display the two given actual complete systems \(a_1,\ldots,a_g\) and \(b_1,\ldots,b_g\) as pairwise disjoint on their own sides, transverse across sides, with total \(C\); geodesic display attains simultaneous pairwise minimum. All \(a_i\cap b_j\) are nonempty by strong irreducibility, and their vertices are actual ordinary doubles (one branch from each side). Use the true integral tensor basis \([\beta(a_i)]\otimes[\alpha(b_j)]\), which is a basis by full joint onto and the two actual meridian homology bases. Thus \(T\) is unimodular **in these given bases**, not necessarily the identity.
+
+Over \(\mathbb F_2\), choose a block diagonal matrix \(S\) using companion blocks of \(t^2+t+1\) and \(t^3+t+1\). Every \(g\ge2\) is a sum of twos and threes, and in each case neither \(0\) nor \(1\) is a root of the block polynomial. Both \(S\) and \(S+I\) are invertible. Take the binary \(0,1\) integer matrix \(M\) whose reduction is \(TS\) modulo \(2\). For every \(n\in\mathbb Z\), \(M+nT\) reduces to \(T(S+(n\bmod2)I)\), which is invertible. Hence the code of \(M\) has full rank at every shift, without any uncontrolled change of the two given disk bases or large coefficients.
+
+## 2. Actual registered tours and one vertex chord system
+
+For every cell \(M_{ij}=1\) use any actual crossing \(x_{ij}\in a_i\cap b_j\). The actual pair loop based there is \(C_{ij}=[a_i,b_j]\), using the oriented full meridian loops. It lies in \(K\) and has precisely the marked matrix-unit code, independent of any common stem. Choose \(p\in a_1\cap b_1\) as the global starting vertex. For each row \(i\) choose one actual \(y_i\in a_i\cap b_1\). Make one entire oriented tour of \(b_1\) from \(p\), and when that tour reaches \(y_i\), insert the following row loop: make one full oriented tour of \(a_i\) based at \(y_i\), inserting \(C_{ij}\) at every selected \(x_{ij}\) in the order actually encountered along this tour, and then traverse \(a_i\) once in reverse with no insertions. Finally, after finishing the forward \(b_1\) tour with all these row insertions, traverse \(b_1\) once in reverse with no insertions. If the first vertex is itself a selected crossing, put its insertion at the start of that forward tour.
+
+The resulting true based loop is a product of conjugates of the selected \(C_{ij}\): each forward baseline tour followed by its inverse cancels the residual baseline and conjugates each insertion by the original prefix leading to its genuine station. This elementary word identity is applied at the row level and again at \(b_1\). Therefore the loop belongs to \(K\) and its exact code is \(M+\mathbb ZT\).
+
+Each actual circle \(a_i\) is traversed at most \(2g+2\) times (two per selected row cell, plus its forward and reverse baseline tours). Every \(b_j\) is traversed at most \(2g+2\) times (two per selected column cell, plus at most the two \(b_1\) baseline tours). At each ordinary graph vertex \(a_i\cap b_j\) the number of visits in the assembled parametrized loop is therefore at most \(4g+4\): count incoming half-edge occurrences, one per visit, and each whole primitive circle traversal contributes exactly one at each of its vertices. Counting passes this way also covers switches between the two curves at an insertion, immediate returns, and the based closing passage. The basepoint was chosen on an existing vertex, so no extra vertex is needed.
+
+Take disjoint thin rectangular edge strips and tiny disk neighborhoods of the original \(C\) graph vertices in the actual \(\Sigma\). Give repeated traversals of each edge their own disjoint parallel tracks inside the corresponding strip, and at each vertex use distinct actual boundary endpoints to match each incoming track with its specified outgoing track. In one round chart of that disk draw the straight chords of these pairs. Any pair of chords crosses at most once. Choose the endpoint positions generically in their assigned intervals so no triple chord crossing occurs, and smooth all strip joins without creating crossings. All matches and edge tracks are fixed before this reroute; this is one genuine immersed loop in the surface, homotopic to the recorded based loop by retracting the displayed strip-and-disk neighborhood to its graph. It has at most \(\binom{4g+4}{2}\) ordinary self-crossings per original vertex and none elsewhere. No pairwise-selective redraw is used.
+
+If the original meridians are geodesic and \(m\le g^2\) binary cells are used, the broken tour before the tiny parallel pushes has length exactly
+\[
+ 2\ell(b_1)+2\sum_i\ell(a_i)
+       +2\sum_{M_{ij}=1}\bigl(\ell(a_i)+\ell(b_j)\bigr).
+\]
+Taking the primitive root and tightening is no longer than this original broken tour. In particular using complete systems achieving the greedy bottleneck lengths \(\mathcal L_A,\mathcal L_B\) gives a marked full-rank primitive class of length at most \((2g^2+2g)(\mathcal L_A+\mathcal L_B)\). This is an upper bound in terms of two genuine system lengths, not in genus alone.
+
+## 3. Primitive-root crossing comparison on the actual surface
+
+Write the constructed group element \(k=r^s\) with primitive root \(r\) (reverse orientation if needed). Then \(r\in K\) since \(P\) is torsion-free. Full rank for all integral shifts passes to the root: if an integral representative \(M_r+nT\) were singular, then \(sM_r+snT\), a representative of \(q(k)\), would be singular. Hence the root retains the full-rank property.
+
+The true unordered self-visit count of the primitive geodesic of \(r\) is at most the generic self-crossing count of **any** representative of \(k=r^s\). One can check this directly without a genericity assumption on the geodesic and without assuming the supplied representative was primitive. In the universal plane choose the actual axis \(L\) of \(r\). A primitive projected geodesic unordered visit pair is registered by a distinct double coset \(\langle r\rangle\,\rho\,\langle r\rangle\), up to inversion, with \(L,\rho L\) meeting transversely; unique intersections of geodesic lines give the correspondence, also for multiple sites by distinguishing visits. Their ideal endpoints alternate. A periodic lift of any representative of \(k\) has the same two ideal ends as \(L\), since it is made from translates of one compact segment by powers of \(r^s\). Its translate by \(\rho\) has the alternating pair. The two true proper lifted paths must meet (intersection modulo two of paths between alternating ideal endpoints in the closed disk, or cut off near the four ends and use the elementary planar crossing property). For the constructed generic immersed representative every such meeting gives a true transverse projected visit pair. One such visit pair can support only one double coset modulo the actual stabilizer \(\langle r^s\rangle\) and inversion, by the unique deck registration of its two lifted times. Its registrations thus cannot realize two different coarser \(\langle r\rangle\)-double cosets. Each primitive visit pair therefore contributes a different generic crossing of the supplied representative. This proves the claimed root-geodesic upper bound and completes the two-way diagram comparison.
+
+There is no bound here on the best diagram complexity over arbitrary full-onto splittings, and no claim that a given diagram can be changed to the produced cap along a monotone sequence of moves.
