@@ -26,6 +26,8 @@ Which metric spaces admit one compatible system of tensor spectral prices? This 
 
 [Ten-edge support classification](research/R200-ten-edge-support-classification-and-pure-nonalternation.md) and [repeated-side ten-edge weak reduction](research/R200-repeated-row-ten-support-forces-weak-reduction.md): independently reviewed dichotomy into the all-distinct cycle and repeated inverse pair; the repeated-side type admits actual opposite meridians in disjoint footprints in every genus, including multiple-point ties via a signed local perturbation. The all-distinct ten-cycle is resolved by [actual planar pure-lobe cancellation](research/R201-distinct-ten-cycle-forces-weak-reduction.md) without a filling hypothesis or genus bound; a second independent [relative Loop/HNN proof](research/R201-distinct-ten-cycle-independent-hnn-reduction.md) also passes. Together both cases eliminate **all exactly five-crossing common-kernel systoles** in a strongly irreducible splitting of any genus. Combined with R192 and R199, every such genus-two splitting requires at least six projected crossing pairs even at distance two.
 
+[Twelve-edge both-identity branch](research/R202-twelve-support-two-identity-sides-weak-reduction.md): independently reviewed weak reduction when each factor identity appears twice among the six positive signed labels, including shared-site and alternating cases. The other identity patterns are open. [Intrinsic support rank and filling](research/R202-nonfilling-carrier-intrinsic-support-rank.md) gives a general obstruction r_A+r_B−e≤2g−1 for nonfilling carriers, with exact interpretation of inversion-exchanged support components.
+
 ### Geometric results
 
 | Result | Status and scope |
