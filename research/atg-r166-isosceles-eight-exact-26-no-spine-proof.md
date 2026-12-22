@@ -20,7 +20,7 @@ In a common hyperboloid, with Lorentz product \(u_0v_0-u_1v_1-u_2v_2\), take \(A
  C^H=(\cosh f_a(b),0,\sinh f_a(b)),\quad
  E^H=(\cosh f_a(b\kappa),0,-\sinh f_a(b\kappa)).
 \]
-Calibrate \(\kappa>1\) by \(\kappa-1=[f_a(b\kappa)+f_a(b)]/b\). At \(b=0\) its analytic equation in \(\varepsilon=b^2\) has the simple root \(\kappa_0=(1+\beta)/(1-\beta)\), \(\beta=\sqrt{\tanh(a)/a}<1\); this exact law matches \(CE\). The other \(E\)-anchor wires and the three own anchor wires match exactly. Analyticity follows by using the real odd expression \(f_a(bw)=\operatorname{arsinh}(b\sqrt{(\cosh^2 f_a(bw)-1)/b^2})\) near \(b=0\), for positive normalized \(w\).
+Calibrate \(\kappa>1\) by \(\kappa-1=[f_a(b\kappa)+f_a(b)]/b\). At \(b=0\) its analytic equation in \(\varepsilon=b^2\) has the simple root \(\kappa_0=(1+\beta)/(1-\beta)\), \(\beta=\sqrt{\tanh(a)/a}<1\); this exact law matches \(CE\). The other \(E\)-anchor wires and the three own anchor wires match exactly. For \(b\ge0\), the same expression can be written in the form \(f_a(bw)=\operatorname{arsinh}(b\sqrt{(\cosh^2 f_a(bw)-1)/b^2})\) near \(b=0\), for positive normalized \(w\); its odd continuation provides analyticity after division by \(b\).
 
 For a positive exterior folded point \((z,bW)\), its \(A_\pm\)-anchor distances \(r_\pm=\sqrt{(z\mp a)^2+b^2W^2}\) determine
 \[
@@ -72,3 +72,14 @@ The three anchor wires, all fifteen anchor-exterior wires, the four singleton-to
  8x_Qu_Q+4x_Q\tanh(x_Q)w_Q^2>29.63.
 \]
 They are obtained from \({\cal R}(2z,2u,w,w)\) and the actual same-page lengths \(2z\). The strict signs persist, giving exactly 26 distances, with the mismatches a matching of two edges.
+
+
+## Standalone direct finite witness at \(b=1/1000\)
+
+The independent-scope tape \(\texttt{atg-r166-isosceles-eight-exact-26-explicit-finite-q84.mjs}\) checks one actual positive-scale placement directly. It uses the same book layout and exact hyperboloid formulas, with \(b=.001\) fixed and \(\kappa\) a seventh unknown. The seven rows are the actual \(CE\) wire and the six distances in the table. Each residual is
+\[
+\frac{\cosh d_H-\cosh d_{\rm book}}{b^2(1+\cosh d_{\rm book})},
+\]
+whose strictly positive denominator does not change the equation. The two \(A_\pm\) cosines are still built into each exterior point, not included as approximate residuals. The singleton and \(C\) still have their actual opposite/positive transverse signs, respectively.
+
+Because the direct positive-scale hyperboloid coordinates are large and nearly cancel, the replay uses a finer directed scale \(10^{84}\) and forms its point preconditioners by signed decimal Gaussian elimination, not a floating inverse. The final fixed rational preconditioner has a fully interval-verified derivative norm \(<5.65\cdot10^{-17}\) and center shift \(<1.886\cdot10^{-63}\) on a closed radius \(10^{-39}\) sup-norm box. Invertibility of the preconditioner follows from the same norm bound. All normalized heights exceed \(.170\) and \(x_Q-x_P>.0000904\). The two omitted wires each have strictly positive residual in the above cosh scaling, with exact lower bound \(.3886\). Thus the same 26-wire accounting holds at this literal finite scale independently of any estimate on the implicit family's neighborhood.
