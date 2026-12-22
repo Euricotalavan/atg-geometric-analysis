@@ -55,3 +55,20 @@ holds because the two even sides agree in value at zero, in derivative there, an
              dx^2+e^{2x}\big(ds^2+(1+s^2)dt^2\big)
 \]
 is a genuinely priced instance of (1). Its outer radial planes have curvature \(-1\); its fibre plane has curvature \(-1-e^{-2x}(1+s^2)^{-2}\), since the inner Gaussian curvature is \(-g''/g=-(1+s^2)^{-2}\). Thus the result includes a smooth variable-curvature nested warped product not produced merely by taking one convex Euclidean-base warp with flat fibre. There is no assumption here that arbitrary curved fibres, arbitrary two-sided seams, or overlapping prescribed old prices can be glued.
+
+
+## 4. Exact compact hinge criterion and a complete hyperbolic-strip fibre
+
+Let \(g>0\) be \(C^2\) and convex on a compact interval \([a,b]\), \(a<b\). It is uniformly approximable there by globally positive finite affine-hinge sums if and only if the affine function
+\[
+          m(s)=g(s)-\frac12\int_a^b |s-r|\,g''(r)\,dr
+\tag{4}
+\]
+is nonnegative at both endpoints. Indeed \(m''=0\) on the interior. For sufficiency, replace it globally by \(|m(s)|\), add the same positive hinge integral, and approximate that integral by positive finite sums uniformly on the interval. One can add a vanishing positive constant so every approximating sum is globally strictly positive. For necessity, if \(g_j\) are affine-hinge sums tending to \(g\) uniformly on \([a,b]\), their positive distributional second derivative measures on the interior converge against every smooth compactly supported test to \(g''(r)\,dr\). An interior kink at \(r\) of mass \(\mu\) contributes exactly \(\frac12\mu|s-r|\) to the full hinge sum, and all other terms are nonnegative. Thus for either endpoint \(s\), \(g_j(s)\) bounds below the corresponding integral against \(g_j''\) with any smooth cutoff \(0\le\chi\le1\) supported in the interior. Pass to the limit and exhaust \((a,b)\) with cutoffs. The endpoint condition (4) follows. This is a characterization of **this positive hinge compiler**, not a general metric-price obstruction.
+
+For \(g(s)=\cosh s\) and \([a,b]=[-R,R]\) the residual is the constant \(\cosh R-R\sinh R\), by evenness and by evaluating the integral at zero. Hence the sharp condition for this representation is \(R\tanh R\le1\). On that whole range, including equality, the explicit global positive convex extension
+\[
+        \widetilde g_R(s)=\cosh R-R\sinh R+
+                    \frac12\int_{-R}^R |s-r|\cosh r\,dr
+\]
+equals \(\cosh s\) on the strip and is affine with derivative \(\pm\sinh R\) outside. (Take \(R>0\); a zero-width strip is an ordinary line.) Its integral is strictly positive at every \(s\) because the measure has positive density on a nondegenerate interval. The extension admits global locally uniform positive hinge approximants. Spatial clamping to \([-R,R]\) never increases length in either the extended metric or the true hyperbolic Fermi metric, since their coefficient outside the strip increases outward and clamping also decreases the spatial speed. Thus the complete strip \(([-R,R]\times\mathbb R,ds^2+\cosh^2 s\,dt^2)\) with its **actual intrinsic hyperbolic distances** embeds isometrically into the positively compiled full scalar fibre. It inherits the finite planar-line-chain approximations by using the same marks in that full extension. The main theorem therefore prices an outer convex warp over this actual hyperbolic-strip fibre. Larger strips or the entire hyperbolic plane are not ruled out by this argument; only the specified hinge representation fails on the larger symmetric caps.
