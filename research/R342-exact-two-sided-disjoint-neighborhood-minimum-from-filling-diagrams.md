@@ -4,7 +4,7 @@ Let \(U=(u_1,\ldots,u_g)\), \(V=(v_1,\ldots,v_g)\) be actual opposite complete d
 
 There are two exact finite decisions:
 1. The **minimum total geometric intersection** of a pair of whole actual newcomer systems in these two neighborhoods.
-2. For any specified slots \(i,j\), the **minimum intersection of one actual A- and B-meridian** eligible as disjoint replacements in those respective slots. This decides whether these local neighborhoods contain an actual weak pair or a genuine intersection-one pair, even if the best total diagram need not contain such witnesses.
+2. For any specified slots \(i,j\), the **minimum intersection of one actual A- and B-meridian** eligible as disjoint replacements in those respective slots. This decides whether these local neighborhoods contain an actual weak pair or a pair with intersection at most one, even if the best total diagram need not contain such witnesses. A minimum of one certifies a genuine intersection-one pair; a minimum of zero does not separately decide existence of a pair with exactly one intersection.
 
 Both reduce without loss to finite marked frontiers with **each** newcomer component meeting the opposite original system at most \(C\), not just to a preselected finite sample of candidate curves.
 
