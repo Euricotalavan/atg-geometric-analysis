@@ -2,7 +2,7 @@
 
 Take four exterior marks in different open pages of a literal Euclidean book. Allow arbitrary heights \(h_i>0\), arbitrary spine longitudes \(x_i\), and ties of either coordinates. Assume their complete six-wire table agrees exactly with a curvature \(-1\) hyperbolic realization. Then **at most 46,983 distinct spine positions** can match all four exterior feeds. We require no spine-to-spine wires to match. This is a coarse uniform bound, not an exclusion of four feeds, a sharp zero count, or an upper bound on unrestricted exterior book-page capacity. The equal-height three-root theorem is a separate sharper case.
 
-For the actual old hyperboloid vectors choose a nonzero linear dependence \(v\). This dependence kernel equals the kernel of the old cosh Gram matrix in every realization of the fixed table: the Lorentz span contains a timelike vector and is nondegenerate. The relation and a necessary equation for the spine position \(t\) is
+For the actual old hyperboloid vectors choose a nonzero linear dependence \(v\). This dependence kernel equals the kernel of the old cosh Gram matrix in every realization of the fixed table: the Lorentz span contains a timelike vector and is nondegenerate. The relation gives a necessary equation for the spine position \(t\) is
 \[
  F(t)=\sum_i v_i\cosh\sqrt{(t-x_i)^2+h_i^2}=0 .
 \]
