@@ -1,0 +1,11 @@
+# R173: one exterior outsider at each anchor endpoint
+
+**Statement.** Under the cubic, guarded, \(3+2+2+1\) assumptions of the exactly-one-anchor-endpoint theorem, suppose K and L tend to the two distinct A anchor longitudes \(0,1\), and the remaining exterior outsider J tends to \(r\notin\{0,1\}\). Then the 27-wire match is impossible. This does not treat a roster with no regular J.
+
+Use the same variables and identities as that theorem. At an endpoint with a positive limiting anchor cubic depth, its outsider must have zero cubic depth by the site product. The opposite H orientation of q is impossible on this row because \(Z+Y\) is nonzero there while \(x(x-1)=0\). In the same orientation, J has \(w_r\ne0\) and fixes the guarded reference heading, then the endpoint direct reference derivative has nonzero horizontal coefficient \(-va/3\) and zero vertical coefficient when the endpoint is oriented to longitude 0. Thus the exact row is impossible. Apply this at both endpoints to conclude \(a=b=0\). With both zero, any positive cubic endpoint outsider depth is likewise impossible: the opposite orientation again fails \(Z+Y\), and in the same orientation the horizontal coefficient is \(v d/3\ne0\) at an endpoint oriented to longitude 0. Hence \(d_K=d_L=0\).
+
+Now \(\ell=0,\ \eta=w\). J has \(w_r\ne0\), so it is type D, \(d_J=-w_r/2>0\), and \(r\) is outside \([0,1]\). The opposite H orientation of q fails at J because \(Z_J+Y_J=2\ell(r)=0\), contrary to its nonzero opposite signed equation. For the same H orientation, the exact local sign calculation of the exactly-one-anchor theorem applies at both endpoints: it requires only a regular comparator and zero limiting anchor and outsider cubic depths at the endpoint in question. At 0 we have \(e=-c\ne0\) and
+\[
+ D_0=2c(G-c/10)=\frac65c^2r ,
+\]
+using the D formula with \(b=0\). At 1 reorient the chord by \(x\mapsto1-x\), preserving the transverse direction and \(c\), to obtain the corresponding \(D=(6/5)c^2(1-r)\). One of these two nonzero quantities is negative. That endpoint's exact sign calculation forces a negative actual depth, both for the flipped and for the unflipped H transfer. This contradicts an open-page match and proves the stated exclusion.
