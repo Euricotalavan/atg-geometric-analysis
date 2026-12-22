@@ -59,6 +59,6 @@ The actual [R160d](R160d-retuned-centre-point-two-proof.md) \(F_1\) root at \(t_
 \]
 again using the increasing time envelope. The .242 ceiling therefore needs only the actual retained first contact and tangent of the .2 path, not the entire fourth bank or any later fixed outputs.
 
-The short directed rational and hyperbolic constant check is atg-r161-fixed-prefix-first-two-bank-ceiling-q36.mjs. These are scoped necessary bounds rather than a claim that the displayed ceilings are sharp. An extension by a reselected two-bank design must change the calibrated initial physical jet or leave the stated topology; a .3 target cannot be reached by a later ramp or moving owner horizons alone.
+The short directed rational and hyperbolic constant check is atg-r161-fixed-prefix-first-two-bank-ceiling-q36.mjs. These are scoped necessary bounds rather than a claim that the displayed ceilings are sharp. An extension reaching the respective ceiling by a reselected two-bank design must change the calibrated initial physical jet or leave the stated topology; a .3 target cannot be reached by a later ramp or moving owner horizons alone.
 
 Replay: `node code/atg-r161-fixed-prefix-first-two-bank-ceiling-q36.mjs`. Exact constants and analytic hypotheses were independently checked.
