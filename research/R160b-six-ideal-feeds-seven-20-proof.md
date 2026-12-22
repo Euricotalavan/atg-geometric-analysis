@@ -10,7 +10,7 @@ For a pair write \(s=x_i-x_j\), \(u=v_i-v_j\), and \(g=h_i-h_j\) if same page, \
 \[
  C_{ij}=\cosh\sqrt{s^2+g^2}-\cosh s-\tfrac12e^{-x_i-x_j}u^2.
 \]
-Keep the fourteen equations \(C_{ij}=0\) for all unordered pairs except \(\{2,6\}\). In particular \(\{3,5\}\), the other within-page pair, is retained with the height difference; all twelve interpage pairs are retained with height sums. Fix \((x_1,h_1,v_1)=(-1,1.7,0)\) and \(x_3=1\). The active variables are
+Keep the fourteen equations \(C_{ij}=0\) for all unordered pairs except \(\{2,6\}\). In particular \(\{3,5\}\), the other within-page pair, is retained with the height difference; all thirteen interpage pairs are retained with height sums. Fix \((x_1,h_1,v_1)=(-1,1.7,0)\) and \(x_3=1\). The active variables are
 \[
  (x_2,h_2,x_4,h_4,x_5,h_5,v_2,v_3,v_4,v_5,h_3,x_6,h_6,v_6).
 \]
