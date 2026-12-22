@@ -198,3 +198,75 @@ The identities in §6 hold in fact for **every** actual reverse over \(P\). For 
 Let \(g\in N_{A,0}\). Its actual period path in the source \(P\)-cover may be open, but projects to a **closed** lift in the planar A-cover. For every fixed A deck translate, the coefficient of the projected scalar cocycle \(R\to R_A\) is the signed intersection of that closed lift with the projection of the true compact source cycle. Indeed each projected parametrized contact aligns with one residual B deck translate before summing the coefficients. These are two compact closed cycles in a planar surface, so that coefficient is zero. Principal coboundaries also project to zero on \(N_{A,0}\), as its A monodromy is trivial. Summand projection therefore gives \(d(g)\in I_B L\), and this is zero in the whole \(H_1(N_A)\) by the actual five-term map of §6. Thus both reverses induce the same map on the entire A-cover homology. The B argument is identical. In particular each agrees with the literal native presentation identity constructed in §6. This does not imply \(d(g)\in J_{\rm mix}L\) on every source element, and does not eliminate the equivariant mixed intersection defect.
 
 Independent analytic review checked that the actual period path may be open in the full cover but is closed after projection to the planar factor; the residual deck alignment gives the signed intersection cancellation on that cover.
+
+
+## 9. Exact finite removal of the whole pure wedge quotient
+
+Write \(J_{\mathrm m}=I_A I_B\). For an arbitrary finite source cocycle correction as in §7, do not assume that the \(Y_i\) are isotropic. The actual corrections are \(s'(g)=d(g)s(g)\) with \(d(g)=-\sum d^0_{Y_i}(g)X_i\), for true compact \(Y_i\in L_0\), \(X_i\in L\). Put \(h_{ij}=\mathcal F_0(Y_i,Y_j)\). The exact update is
+\[
+ \omega'=\omega+\sum_i[X_i\wedge S_0Y_i]
+              +\sum_{i<j}[X_i\wedge h_{ij}X_j]
+              +\sum_i\tfrac12[X_i\wedge h_{ii}X_i].                \tag{14}
+\]
+Here every wedge is taken in \((\Lambda^2_{\mathbb Z}L)_P\). The last half is the **integral signed half**: write \(h_{ii}=\sum_{q}\gamma_q(q-q^{-1})\) over one representative from each nonidentity inverse pair, and read this term as \(\sum_q\gamma_q[X_i\wedge q X_i]\). This is independent of representatives.
+
+Indeed in §7 the exact \(S_0,T\) corrections are \(D,D^\dagger\), whether or not the pool is isotropic. The two linear terms in their product are \(B_{\sum [X_i\wedge S_0Y_i]}\). The remaining term acts on \(W\) by
+\[
+ DD^\dagger(W)=-\sum_{i,j}\mathcal F(W,X_i)h_{ij}X_j .
+\]
+For \(i<j\) pair the two ordered terms using \(h_{ji}=-h_{ij}^*\); the result is precisely \(B_{[X_i\wedge h_{ij}X_j]}(W)\). For \(i=j\), the operator of the indicated integral signed half gives \(-\mathcal F(W,X_i)h_{ii}X_i\): simultaneous deck transport turns \([X_i\wedge q^{-1}X_i]\) into \(-[X_i\wedge qX_i]\). The injective exact defect operator of §3 proves (14), rather than merely a necessary scalar evaluation.
+
+One actual finite correction now arranges
+\[
+       \omega'\ \in\ 
+       \big\langle[X\wedge Z]:X\in L,\ Z\in J_{\mathrm m}L\big\rangle
+                \ \le\ (\Lambda^2_{\mathbb Z}L)_P .                \tag{15}
+\]
+Write the supplied defect as a finite sum \(\omega=\sum_i[X_i\wedge Z_i]\). The proved exact isomorphism \(S_0\bmod J_{\mathrm m}\) of §5 lets us choose actual finite \(Y_i\in L_0\) with \(S_0Y_i\equiv Z_i\bmod J_{\mathrm m}L\). If explicit witnesses are needed, enumerate finite native source module elements until this congruence holds; membership in \(J_{\mathrm m}L\) is tested in the fixed split finite free embedding by the two actual factor projections. A split projection gives \(J_{\mathrm m}L=L\cap J_{\mathrm m}R^n\) in that embedding. Use (14) with the source \(Y_i\) and target pulses \(-X_i\). The linear term now cancels the original wedge modulo the subgroup in (15). Every mixed-color quadratic term has a leg in \(J_{\mathrm m}L\), since true planar cover projection gives \(\mathcal F_0(L_0,L_0)\subset J_{\mathrm m}\).
+
+For the same-pulse term use an integral argument rather than dividing by two after the quotient. The star-stable additive decomposition
+\[
+        R=\mathbb Z\cdot1\ \oplus I_A^{\rm factor}
+                 \oplus I_B^{\rm factor}\ \oplus J_{\mathrm m}
+\]
+implies that the kernel of the two pure projections on the signed quotient \(R/\langle1,q+q^{-1}\rangle_{\mathbb Z}\) is exactly the signed image of \(J_{\mathrm m}\). Here \(I_A^{\rm factor},I_B^{\rm factor}\) mean the two pure summands, not their extended ideals. Since \(h_{ii}\) has both pure projections zero, its signed half \([\sum_q\gamma_q q]\) has both pure projections zero as well: \(r\mapsto r-r^*\) is injective on each free factor's signed quotient. Thus this signed half has a representative \(r_i\in J_{\mathrm m}\), and the last term of (14) is \([X_i\wedge r_iX_i]\). It too has a mixed leg. Equivalently (15) is exact vanishing in \((\Lambda^2_{\mathbb Z}(L/J_{\mathrm m}L))_P\), by the exterior-square quotient followed by right exact coinvariants. No torsion-freeness of that quotient is asserted or needed. The correction has not changed the pure **kernel** comparison because \(D\) itself takes values in \(J_{\mathrm m}L\); it need not be the identity as a correction cocycle on every source generator modulo that ideal.
+
+## 10. Any finite literal reverse wedge window can be set exactly
+
+Fix an actual split embedding \(L\hookrightarrow R^n\) from the stable module theorem. It gives an injective map on wedge coinvariants, with retraction. In the ambient finite free module use the ordinary color blocks: a pair of coefficients at \(u,v\in P\) has relative label \(u^{-1}v\); for a repeated color use the signed inverse quotient. Prescribe any finite set of these literal coefficient positions. From an arbitrary supplied reverse one can make an actual finite source-cocycle correction whose new defect agrees on those positions with any other **specified actual finite wedge class**. In particular it can agree with zero there. The correction can preserve (15) if already achieved, and can leave the entire actual reverse homomorphism unchanged modulo any prescribed finite mixed augmentation filter.
+
+It suffices to insert a specified finite difference \(\eta=\sum_\ell[X_\ell\wedge W_\ell]\) in the monitored window. The standard source has true compact seeds \(Y,Z\) with \(\mathcal F_0(Y,Z)_t=\epsilon=\pm1\): in the actual standard native row, \(C_{ij}\) and \(S'_i\) for \(i\ne j\) give \(v_{ij}\) in (12). For one summand use two distinct source-pulse indices with these seeds and target vectors
+\[
+                rX_\ell,\qquad \epsilon\, t^{-1}r W_\ell .
+\]
+The mixed quadratic term in (14), after simultaneous transport by \(r^{-1}\), has the contribution \([X_\ell\wedge W_\ell]\) from the \(t\)-coefficient. Its other terms use relative deck transport \(r^{-1}q t^{-1}r\), with \(q\ne t\). After expanding the two fixed finite free-coordinate supports, a monitored satellite would require \(r^{-1}(q t^{-1})r\) to hit a fixed element. Exclude its (possibly empty) centralizer coset. Same-index quadratic terms involve only nonidentity displacements, so their supports are excluded by the same calculation, and their signed halves introduce no new displacements. Linear terms pair a movable pulse with the fixed true image \(S_0(Y)\) or \(S_0(Z)\), and exclude only finitely many \(r\). In successive pairs each cross term with an earlier **fixed** pulse similarly excludes only finitely many \(r\). The finite avoiding argument of the [forward coefficient interpolation](R404-exact-finite-displacement-interpolation-by-true-compact-pairs.md), §2 applies verbatim: for every nonidentity element in a conjugation constraint use one nontrivial free factor coordinate and its infinite-index cyclic centralizer. Include inverse positions in the monitored list, so changing from one color order to the other cannot hide a collision. This is one finite cocycle correction; all pairs are placed before applying (14), which includes every cross term.
+
+For a chosen filter \(J_N=I_A^N I_B^N\) with \(N\ge1\), replace the two **source** seeds by \(Y=\mu Y^0,Z=\nu Z^0\) with the actual binomial factors of the forward interpolation §3. The distinguished coefficient at \(t\) is retained by its word-length isolation argument. The actual cocycle is \(J_N L\)-valued because \(\mu,\nu\) multiply the corresponding scalar duals on the right by their involutions. Each \(S_0(Y_i)\) is in \(J_N L\) and each mixed quadratic wedge has a leg there. For a same-index term with \(Y_i=\mu_iY_i^0\), its half has the literal integral expression
+\[
+          \sum_q \gamma_q [\,\mu_i^*X_i\wedge q\,\mu_i^*X_i\,],
+       \qquad \mathcal F_0(Y_i^0,Y_i^0)=\sum_q\gamma_q(q-q^{-1}).
+\]
+Both of its legs are filtered; this is the exact same signed half under transport of each coefficient, not division in a quotient with possible torsion. Thus the correction to the defect has a leg in \(J_N L\) in every term. In particular it retains (15) and any desired finite augmentation order, as well as the actual homomorphism modulo the selected filter.
+
+The satellites avoid only the finitely monitored coordinates. Neither (15) nor this literal interpolation establishes a single finite correction annihilating the entire reverse defect, or a true reverse lift into the discrete surface group.
+
+
+## 11. Exact no-satellite reverse moves from orthogonal source reserves
+
+There is a finite full-ring move on a specific real submodule of the remaining mixed defect. Let \(Y,Z,U,V\) be genuine compact classes of the **standard source** \(L_0\). Assume each is self-isotropic, \(\mathcal F_0(U,V)=0\), and all pairings between \(\{Y,Z\}\) and \(\{U,V\}\) vanish in the entire group ring. Put \(h=\mathcal F_0(Y,Z)\), which need not vanish. Starting from **any** supplied reverse \(s\), for arbitrary \(r,s_1\in R\) use (14) with four source slots \(Y,Z,U,V\) and the respective true target coefficients
+\[
+       r S_0(U),\qquad s_1 S_0(V),\qquad
+       r^* S_0(Y),\qquad s_1^* S_0(Z).                            \tag{16}
+\]
+By simultaneous deck transport \([r X\wedge W]=[X\wedge r^*W]\); therefore the first and third linear terms cancel exactly, as do the second and fourth. All four self halves are zero. The only quadratic term is the ordered \(Y,Z\) term. Thus the full exact change is
+\[
+                      \omega'-\omega
+                =[\,S_0(U)\wedge r^* h s_1 S_0(V)\,].              \tag{17}
+\]
+This calculation does not presume that any of the four **target** images are isotropic. If \(U,V\) are the same actual cycle, one simply has two source slots with that same compact dual; the same cancellation is literal and (17) is a genuine signed same-cycle wedge. In particular one does not replace either \(r\) or \(s_1\) by an augmentation or by a commutative scalar.
+
+The kernel map difference satisfies \(D(U)=D(V)=0\), since all their pairings against the four source slots vanish. Hence the two target endpoints in (17) stay exactly fixed during this operation. Decompose any \(\zeta\in RhR\) as a finite sum of two-sided products and repeat (16), taking the current images of \(Y,Z\) each time. The net change is exactly \([S_0(U)\wedge\zeta S_0(V)]\) with no extra support outside that polynomial. In particular, whenever a specified actual component of the defect is the negative of such a wedge, it can be removed in finitely many true phases without affecting any other wedge coefficient. Because \(h\in J_{\mathrm m}\), the entire move preserves the exact mixed-wedge condition (15). If an actual congruence of the homomorphism itself modulo a two-sided star-stable ideal is also required, restricting both \(r,s_1\) to that ideal makes the four actual cocycle targets lie there; the corresponding exact operation uses that restricted two-sided product.
+
+These source reserves are real in the literal standard source. In two selected handles \(i\ne j\), take \(Y=C_{ij}-S'_j\), \(Z=S'_i\) of §7; (12) gives \(\mathcal F_0(Y,Y)=\mathcal F_0(Z,Z)=0\) and \(h=(1-a_i)(1-b_j)\). The true two-handle region can be chosen disjoint from a remaining native handle. For \(g\ge3\) its simple native separator gives the choice \(U=V=S'_k\) for a remaining handle \(k\). For \(g\ge4\) two remaining native separators give distinct independent source endpoints, or a disjoint source block with an actual isotropic row from (13) gives the required pair. All cross-pairings of curves in physically disjoint source regions vanish for every deck translate. No common separator or isotope pair is assumed in the actual strong target. This proves finite cancellation of these whole signed mixed wedge directions, not that an arbitrary remaining mixed defect decomposes into directions available from the registered source reserves.
+
+Independent analytic review checked the exact reverse wedge update and integral signed half, the actual pure-quotient reduction, monitored reverse interpolation with exact cochain filter, and the orthogonal-source-reserve four-pulse cancellation and fixed endpoints. No general defect factorization, isotropic target pair, or discrete reverse lift is asserted.
