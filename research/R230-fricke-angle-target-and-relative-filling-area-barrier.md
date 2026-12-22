@@ -51,7 +51,7 @@ For a closed genus-\(g\) filled surface \(A_D=A=4\pi(g-1)\), \(B=0\), this gives
 
 ## 3. Metric forcing target, not a uniform bound
 
-If \(R\) is a minimal essential carrier of some nontrivial common-kernel class under the strong hypothesis, every such class carried by \(R\) fills it relatively; otherwise a further essential interior cut moves that class to a strictly smaller carrier. Any pair of genuine opposite disk geodesics lying in \(R\) has its actual based commutators in \(R\), with geodesics still carried there (convex lifting, excluding peripheral common powers). It follows from §§1–2 that every one of their actual crossings obeys
+If \(R\) has globally minimal essential-carrier complexity among carriers of all nontrivial common-kernel classes under the strong hypothesis, every such class carried by \(R\) fills it relatively; otherwise a further essential interior cut moves that class to a strictly smaller carrier. Any pair of genuine opposite disk geodesics lying in \(R\) has its actual based commutators in \(R\), with geodesics still carried there (convex lifting, excluding peripheral common powers). It follows from §§1–2 that every one of their actual crossings obeys
 \[
  J_x\ \ge\ \cosh\!\left(\frac{\sqrt{A^2+B^2}}8\right).
 \]
