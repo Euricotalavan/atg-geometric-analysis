@@ -1,4 +1,4 @@
-% Single-file manuscript. Compile twice with pdfLaTeX.
+% Single-file manuscript. Revision 1.1. Compile with pdfLaTeX until references stabilize.
 \documentclass[11pt,a4paper,reqno]{amsart}
 \usepackage[T1]{fontenc}
 \usepackage{lmodern,amsmath,amssymb,amsthm}
@@ -45,6 +45,10 @@ prescribing three sufficiently small positive separations gives
 exactly $128$ labelled distance matrices in the three-page book
 near the calibrated triangle. Conversely, if pairs on distinct pages coalesce at distinct
 finite centers, at most three centers can occur unless all are collinear.
+For four pages we certify a three-dimensional family of seven-point
+metrics in general position. The family is relatively open among
+the metrics realizable in both spaces, and each of its members
+determines its book realization up to isometry.
 \end{abstract}
 \maketitle
 \markboth{Hyperbolic configurations in Euclidean books}{Hyperbolic configurations in Euclidean books}
@@ -154,6 +158,23 @@ the center labels even when two side lengths or two separations
 coincide. It makes no assertion about sequences with $t\to0$ or
 $t\to\infty$.
 
+In every noncollinear seven-point realization in four pages,
+three pages contain two points each and the fourth contains one
+(Proposition~\ref{up:count}). We find a family of such configurations
+by imposing a rank condition on the hyperbolic Gram matrix.
+
+\begin{theorem}[Four pages, computer-assisted]\label{intro:four}
+One has
+\[
+ 7\le N_{\gp}(4)\le N(4)\le 8 .
+\]
+The set of labelled seven-point distance matrices realized in both
+$\HH$ and $\Book_4$ contains a nonempty relatively open subset
+which is a three-dimensional real analytic submanifold of $\R^{21}$.
+Each of its matrices is in general position and determines its
+realization in each space up to isometry.
+\end{theorem}
+
 \subsection*{Relation to distance geometry}
 The question of which constant-curvature planes contain a given
 metric quadruple goes back to Wald. We use the strict comparison
@@ -178,7 +199,9 @@ Section~\ref{cal:section} reduces calibration to a scalar equation
 and proves uniqueness. Section~\ref{lim:section} derives the cycle
 from planar incidence. Sections~\ref{sp:section} and~\ref{br:section}
 construct the six points and count the possibilities at bounded
-positive scales. Section~\ref{last} gives a numerical example.
+positive scales. Section~\ref{last} illustrates this construction
+numerically. The four-page theorem in Section~\ref{four} uses a
+separate interval calculation.
 
 \section{A bound from two-page unfoldings}\label{up:section}
 
@@ -752,7 +775,6 @@ The line of $W,Z$ misses the upper segment.}
 \label{fig:inc}
 \end{figure}
 
-\newpage
 \begin{theorem}[Coalescing pairs]\label{lim:rigidity}
 Fix $m\ge p\ge3$. For each $n$ let $p$ disjoint pairs
 $(P_{i,n},P'_{i,n})$ of distinct points of $\HH$ embed simultaneously
@@ -1219,7 +1241,7 @@ configuration is fixed. Thus differing sign patterns cannot give
 the same matrix, proving the count and uniqueness.
 \end{proof}
 
-\begin{proof}[Proofs of the introductory theorems]
+\begin{proof}[Proofs of Theorems~\ref{main}--\ref{intro:count}]
 Proposition~\ref{up:count} bounds the cardinality and determines
 the page counts in the equality case. Theorem~\ref{sp:theorem}
 applied, for example, to $2:3:4$ attains six in general position.
@@ -1232,9 +1254,7 @@ Theorem~\ref{sp:theorem}. Finally, Theorem~\ref{br:theorem}
 implies Theorem~\ref{intro:count}.
 \end{proof}
 
-\clearpage
-\section{An example and a question}\label{last}
-\subsection*{Unequal separations}
+\section{Unequal separations in three pages}\label{last}
 Take $(a_0,b_0,c_0)=(2,3,4)$, so $(x,y,z)=(5/2,3/2,1/2)$.
 Equation~\eqref{cal:scalar} gives $t_0\simeq1.08510263$.
 For $(r_A,r_B,r_C)=(0.01,0.02,0.03)$, solving the three divided
@@ -1275,16 +1295,341 @@ distances. The smallest triangle slack, the sum of two shorter
 sides minus the longest, was approximately $2.33\cdot10^{-10}$.
 Thus rounding alone could obscure general position in this example.
 
-\subsection*{Four pages}
-Can seven hyperbolic points, not all on a geodesic, be realized
-in four pages? Theorem~\ref{main} gives
-$6\le N(4)\le8$. By Proposition~\ref{up:count}, seven points
-would have to occupy the open pages in counts $2,2,2,1$.
-In a limit where the three pairs shrink to distinct noncollinear
-centers, the limiting book triangle is determined by its side ratios. If the singleton also has a finite limit,
-its book position must reproduce the three limiting distances from
-the remaining closed page. This argument does not reduce arbitrary seven-point
-configurations to this limiting case.
+\section{Seven points in four pages}\label{four}
+
+For a fourth page we take a different approach. We allow all seven
+points to move, working directly in book coordinates. The requirement
+that the distances occur in $\HH$ then gives ten scalar equations.
+Once three geometric parameters are fixed, the system is square.
+We will also recover the book from the distances, including the
+assignment of the points to pages.
+
+Use the labels and page partition
+\begin{equation}\label{four:pages}
+ (A,B)\ \big|\ (P_-,P_+)\ \big|\ (Q_-,Q_+)\ \big|\ (D).
+\end{equation}
+Let $P$ be the hyperbolic midpoint of $P_-P_+$. For a joint
+realization with $P\ne A$, define
+\begin{equation}\label{four:parameters}
+ u=\cos\angle BAP,\qquad
+ v=\frac{d(Q_-,Q_+)}{d(P_-,P_+)},\qquad w=h_D .
+\end{equation}
+Thus $u$ uses a hyperbolic angle and $w$ uses the book.
+Put $\lambda=(u,v,w)$, $\lambda_0=(0.9,1,0.044)$ and
+\[
+ U=\{\lambda:\|\lambda-\lambda_0\|_\infty<10^{-13}\}.
+\]
+Identify a labelled distance matrix with its $21$ entries above
+the diagonal. Write $\mathcal M$ for the subset of $\R^{21}$ so
+obtained from seven distinct points admitting isometric realizations
+in both $\HH$ and $\Book_4$, with no prescribed partition.
+
+\begin{figure}[htbp]
+\centering
+\begin{tikzpicture}[scale=1.76,every node/.style={font=\small}]
+ \coordinate (A) at (0,1.515517);
+ \coordinate (B) at (.027459,.244873);
+ \coordinate (Pm) at (3.181129,-1.650239);
+ \coordinate (Pp) at (2.809385,-1.373776);
+ \coordinate (Qm) at (.099044,-.841109);
+ \coordinate (Qp) at (.078175,-.378302);
+ \coordinate (D) at (.472809,-.044);
+ \coordinate (Qr) at (.099044,.841109);
+ \draw[ink!60,line width=.5pt] (-.49,0)--(3.60,0)
+    node[above left,ink] {spine};
+ \draw[thick,ink] (A)--(B) (Pm)--(Pp) (Qm)--(Qp);
+ \draw[dashed,gray] (Qm)--(Pp);
+ \draw[accent,thick] (Qr)--(Pp);
+ \draw[accent,densely dotted] (Qm)--(Qr);
+ \foreach \x in {A,B,Pm,Pp,Qm,Qp}
+    \fill[ink] (\x) circle (1.3pt);
+ \node[left] at (A) {$A$};
+ \node[left] at (B) {$B$};
+ \node[below right] at (Pm) {$P_-$};
+ \node[above right] at (Pp) {$P_+$};
+ \node[left] at (Qm) {$Q_-$};
+ \node[left] at (Qp) {$Q_+$};
+ \fill[ink] (D) circle (1.3pt);
+ \fill[accent] (Qm) circle (1.3pt);
+ \draw[accent,fill=white] (Qr) circle (1.45pt);
+ \node[below right,inner sep=2pt] at (D) {$D$};
+ \node[above right,accent,inner sep=2pt] at (Qr) {$Q_-^*$};
+ \begin{scope}[shift={(2.34,1.16)}]
+  \draw[thin,ink] (-.5,0)--(.5,0) (-.5,-.045)--(-.5,.045)
+     (.5,-.045)--(.5,.045);
+  \node[above,font=\footnotesize] at (0,0) {one unit};
+ \end{scope}
+\end{tikzpicture}
+\caption{Unfolding each of the last three pages against the first.
+The drawing uses rounded coordinates from~\eqref{four:center}. Reflecting $Q_-$
+in the spine gives $Q_-^*$. The segment $P_+Q_-^*$ measures the book
+distance, while the dashed segment $P_+Q_-$ is shorter.}
+\label{fig:four}
+\end{figure}
+
+\begin{theorem}[Local classification in four pages]\label{four:theorem}
+There is a real analytic embedding $\mathcal D:U\to\R^{21}$ with
+$\mathcal D(U)$ a relatively open subset of $\mathcal M$.
+For each $\lambda\in U$, the matrix $\mathcal D(\lambda)$ is in
+general position, has parameters $\lambda$ in~\eqref{four:parameters},
+and determines its realization in each space up to isometry. Its page partition is~\eqref{four:pages}
+up to permutation.
+\end{theorem}
+
+\subsection{A distance test with ten equations}
+
+For the construction take $p_A=0$ and $p_B>0$. The variable $x\in\R^{13}$
+lists the six remaining abscissas in the order~\eqref{four:pages},
+then all seven heights. Form $s_{ij}=d_{ij}^2$ by~\eqref{book},
+and let
+\[
+ C_{ij}=f(s_{ij}),\qquad
+ f(s)=\cosh\sqrt{s}=\sum_{k=0}^{\infty}\frac{s^k}{(2k)!}.
+\]
+For an ordered list $I$, write $Ii$ for the list obtained by
+appending $i$, and use $C_{I,J}$ for a submatrix in the indicated
+orders. Set $I=(A,B,D)$ and $J=(P_-,P_+,Q_-,Q_+)$.
+
+\begin{lemma}\label{four:rank}
+Suppose the off-diagonal distances are positive and
+$\det C_{I,I}>0$. The distances occur in $\HH$ if and only if
+\begin{equation}\label{four:minors}
+ \det C_{Ii,Ij}=0\qquad(i,j\in J,\ i\le j),
+\end{equation}
+where the order is that of $J$. At a solution, a triple $T$ is
+noncollinear if and only if $\det C_{T,T}>0$.
+\end{lemma}
+
+\begin{proof}
+On the upper unit hyperboloid for the form
+$X_0Y_0-X_1Y_1-X_2Y_2$, the matrix of pairings is $C$.
+Thus its rank is at most three. Conversely the leading principal
+minors of $C_{I,I}$ have signs $+,-,+$, since $C_{AB}>1$.
+This block has one positive and two negative eigenvalues. Each
+determinant in~\eqref{four:minors} is $\det C_{I,I}$ times the
+corresponding entry of the symmetric Schur complement. Its vanishing
+gives a Gram representation in the same three-dimensional form,
+by expressing every remaining vector in the anchor basis with
+coefficients $C_{I,I}^{-1}C_{I,\{i\}}$.
+All vectors have squared norm one and positive pairing with $A$,
+so they lie on the same sheet. This realizes all distances and
+determines the vectors up to a common isometry. For three vectors
+the Gram determinant is the square of their coordinate determinant.
+Dependence is exactly collinearity on a hyperbolic geodesic.
+\end{proof}
+
+To prescribe the angle without introducing additional coordinates,
+put
+\[
+ a=C_{AP_-}+C_{AP_+},\quad b=C_{BP_-}+C_{BP_+},\quad
+ N=aC_{AB}-b,\quad
+ W=(C_{AB}^2-1)\bigl(a^2-2(1+C_{P_-P_+})\bigr).
+\]
+The hyperboloid vector of $P$ is the sum of the two endpoint
+vectors divided by $\sqrt{2(1+C_{P_-P_+})}$. Hence the hyperbolic
+cosine law gives $\cos\angle BAP=N/\sqrt W$ whenever $W>0$.
+Let $F(x;\lambda)$ consist of the ten left sides
+of~\eqref{four:minors}, in lexicographic order, followed by
+\begin{equation}\label{four:rows}
+ N^2-u^2 W,\qquad s_{Q_-Q_+}-v^2s_{P_-P_+},\qquad h_D-w .
+\end{equation}
+We will verify $N,W>0$, so squaring introduces no second branch.
+
+\subsection{A uniform interval certificate}\label{four:cert}
+
+All decimal numbers in this certificate are exact rationals.
+Let $x_0$ be the following center, with $p_A$ displayed for clarity,
+and put $X=\{x:\|x-x_0\|_\infty\le r\}$, $r=10^{-10}$.
+\begin{equation}\label{four:center}
+\begin{array}{c@{\qquad}rr}
+ &p&h\\ \hline
+ A&0&1.5155174775040984\\
+ B&0.0274594981956620&0.2448727049665409\\
+ P_-&3.1811289581451331&1.6502387316843934\\
+ P_+&2.8093847884351879&1.3737764531974833\\
+ Q_-&0.0990436721004691&0.8411085827249229\\
+ Q_+&0.0781753164347369&0.3783023264239531\\
+ D&0.4728091212874422&0.0440000000000000
+\end{array}
+\end{equation}
+The table specifies where to search. The exact configurations will
+be zeros of $F$ in $X$.
+
+\begin{lemma}[Computer-assisted bounds]\label{four:bounds}
+There is a rational matrix $M$ such that, throughout
+$X\times\overline U$,
+\begin{equation}\label{four:bounds-eq}
+ \|I_{13}-M D_xF(x;\lambda)\|_\infty<0.107,\qquad
+ \|M F(x_0;\lambda)\|_\infty<0.065r.
+\end{equation}
+Here the matrix norm is the maximum absolute row sum. On $X$ all
+heights, $p_B$, $N$ and $W$ are positive, $0<s_{ij}\le25$ for
+$i\ne j$, and every three-element set $T$ satisfies
+$\det C_{T,T}>1/25000$.
+\end{lemma}
+
+\begin{proof}
+We specify the calculation so that it can be repeated independently.
+The accompanying file \texttt{check\_seven.py} implements it with
+integers and rational arithmetic. Enclose each scalar by an interval
+with endpoints in $10^{-60}\mathbb Z$, rounding products and
+quotients outwards. Evaluate determinants by expansion along the
+first row, and propagate the thirteen partial derivatives by the
+sum and product rules. For $0\le s\le25$ truncate the series for $f$
+at $k=40$ and differentiate the polynomial for $f'$. Enlarge the
+upper endpoints by upper bounds for
+\[
+ 2s^{41}/82!\qquad\text{and}\qquad 82s^{40}/82!,
+\]
+respectively. Each tail is bounded by twice its first
+term, since subsequent ratios are less than $1/2$.
+
+For $M$ take the exact rational inverse of the matrix of midpoints
+of the derivative intervals at $(x_0,\lambda_0)$. Rational elimination
+has thirteen nonzero pivots. Enclose the entries of $M$ on the same
+grid for the subsequent products. Evaluate $D_xF$ on
+$X\times\overline U$ and $F$ on $\{x_0\}\times\overline U$.
+Summing upper bounds for the absolute entries of each error row
+and taking maxima gives~\eqref{four:bounds-eq}. The sign and
+determinant tests use the same interval evaluation on $X$.
+\end{proof}
+
+For every $\lambda\in\overline U$, the map
+$x\mapsto x-MF(x;\lambda)$ has Lipschitz constant at most $0.107$
+on $X$ and sends it into the box of radius $0.172r$ about $x_0$.
+Its unique fixed point $x(\lambda)$ is a zero of $F$.
+The derivative bound also implies that $D_xF$ is invertible.
+Local analytic solutions therefore agree on $U$ by uniqueness in
+$X$. Lemma~\ref{four:rank} now gives an analytic family of distance
+matrices $\mathcal D(\lambda)$ in general position. We next show
+that the parameters survive passage to distances and that nearby
+matrices cannot come from other page assignments.
+
+\subsection{Reconstructing the book}\label{four:recover}
+
+For a four-element set $K$ with first label $i$ in the order
+\eqref{four:pages}, put
+\[
+ E_K=\det(s_{ij}+s_{ik}-s_{jk})_{j,k\in K\setminus\{i\}} .
+\]
+This vanishes for four points in a Euclidean plane, since the
+matrix is twice the Gram matrix based at $i$. For the partition
+\eqref{four:pages}, the three unions of two doubletons are planar.
+For each of the other $32$ sets, the interval calculation on $X$
+gives
+\begin{equation}\label{four:quartets}
+ |E_K|>1/4000 .
+\end{equation}
+In any realization in $\Book_4$, Proposition~\ref{up:count} forces
+occupancies $2,2,2,1$ with no spine point. The three planar quartets
+are therefore forced. Their pairwise intersections identify the
+three doubletons, leaving $D$ alone.
+
+Place the first page in the upper half-plane and unfold each
+other page against it as in Figure~\ref{fig:four}. Write
+$z_i=(p_i,h_i)$ for $i=A,B$ and $z_i=(p_i,-h_i)$ otherwise.
+For labels on different pages among the last three,
+\begin{equation}\label{four:gaps}
+ g_{ij}=\tfrac14(s_{ij}-|z_i-z_j|^2)=h_i h_j .
+\end{equation}
+In particular all these products are positive and the $2\times2$
+matrix of products between the two pairs has rank one.
+
+Fix $z_A,z_B$ in the plane at the prescribed distance, without
+fixing the spine. The distances to these two anchors determine
+each other $z_i$ up to reflection across the line $z_Az_B$.
+The following strict inequalities on $X$ resolve this ambiguity.
+Write
+\[
+ \eta_i=\det(z_B-z_A,z_i-z_A),\qquad
+ H_{ij}=s_{AB}h_i h_j-\eta_i\eta_j.
+\]
+Using the entries in~\eqref{four:center} with the same interval
+radius $r$, the checker gives
+\begin{align}
+ &\eta_i>0\quad(i\ne A,B),\qquad
+ |\det(z_{P_+}-z_{P_-},z_{Q_-}-z_{P_-})|>1/2,\notag\\
+ &H_{P_-D}<-2,\qquad
+ \det(H_{P_iQ_j})_{i,j\in\{-,+\}}<-1/125 .
+ \label{four:flip}
+\end{align}
+These checks and~\eqref{four:quartets} involve only polynomials.
+
+Choose the orientation placing $P_-$ on the positive side of the
+anchor line. In the anchor frame the signed ordinate of $z_i$ is
+$\eta_i/d_{AB}$. The two members of either pair must keep the same
+relative signs as in the given unfolding, since reflecting just
+one changes their squared distance by $4\eta_i\eta_j/s_{AB}>0$.
+If one endpoint of a cross-page pair is reflected, its candidate
+product in~\eqref{four:gaps} becomes $H_{ij}/s_{AB}$. Reflecting
+$D$ thus contradicts positivity using $P_-$. Reflecting both
+$Q$ points contradicts the rank-one condition using the $P$ pair.
+This determines the entire unfolded configuration up to a plane
+isometry.
+
+The positive heights follow from~\eqref{four:gaps}. For instance
+\[
+ h_D=\sqrt{\frac{g_{DP_-}g_{DQ_-}}{g_{P_-Q_-}}},\qquad
+ h_i=g_{iD}/h_D\quad(i=P_\pm,Q_\pm).
+\]
+The signed distance to the spine is an affine function on the
+unfolding, taking values $-h_i$ at these five positions. Three of
+them are noncollinear by~\eqref{four:flip}, so the function and
+its zero line are unique. This recovers the remaining heights and
+all abscissas up to translation and reversal.
+
+\newpage
+\begin{proof}[Proof of Theorem~\ref{four:theorem}]
+The reconstruction proves uniqueness in the book, and
+Lemma~\ref{four:rank} gives uniqueness in $\HH$. To see that the
+reconstruction is analytic, set $z_A=(0,0)$ and $z_B=(d_{AB},0)$
+in a moving frame. For each remaining label the intersection of
+the two anchor circles selected above has coordinates
+\[
+ \left(\xi_i,\sqrt{s_{Ai}-\xi_i^2}\right),\qquad
+ \xi_i=\frac{s_{Ai}-s_{Bi}+s_{AB}}{2d_{AB}} .
+\]
+The radicands are strictly positive by~\eqref{four:flip}.
+The formulas for the heights and
+the linear system for the signed distance are analytic. For the
+abscissas use the unit tangent to the recovered line oriented so that
+$p_B>p_A$, and translate to $p_A=0$. All these formulas extend
+analytically to an ambient neighborhood of the distance data,
+whether or not those data are realizable. Together
+with~\eqref{four:parameters} and $u=N/\sqrt W$ they give a left
+inverse of $\mathcal D$ on the image. This proves injectivity,
+continuity of the inverse and rank three everywhere.
+
+It remains to check relative openness. Fix any $\lambda\in U$
+and let $d'$ be a matrix in $\mathcal M$ sufficiently close to
+$\mathcal D(\lambda)$. We do not assume that a realization of $d'$
+is close to the chosen one. The strict triple and quartet tests first
+force general position and the same partition. The finitely many
+two-circle candidates depend continuously on $d'$. Each wrong sign
+pattern at $\mathcal D(\lambda)$ violates either a within-pair
+distance, positivity of a product or the rank-one condition
+in~\eqref{four:gaps} by a strict margin. These exclusions persist
+for $d'$. The reconstructed coordinates are therefore
+close to $x(\lambda)$, hence interior to $X$, and the recovered
+parameters are in $U$. They solve the same thirteen equations.
+Uniqueness in $X$ puts the matrix in $\mathcal D(U)$, as required.
+\end{proof}
+
+\subsection*{The remaining case}
+Theorem~\ref{four:theorem} proves the lower bound in
+Theorem~\ref{intro:four}, and Theorem~\ref{main} gives the upper
+bound. Can eight hyperbolic points that do not all lie on a geodesic
+be realized in four pages? If so, can they be in general position?
+Each open page would have to contain two points. Our local result concerns the seven-point locus
+and leaves both eight-point questions open.
+
+\subsection*{Reproducibility}
+The supplementary program \texttt{check\_seven.py} verifies
+Lemma~\ref{four:bounds} and the bounds~\eqref{four:quartets}
+and~\eqref{four:flip} using the Python~3 standard library.
+The separate program \texttt{check\_splittings.py} uses
+\texttt{mpmath} for the illustration in Section~\ref{last}.
+The proofs for three pages are independent of both programs.
 
 \begin{thebibliography}{99}
 

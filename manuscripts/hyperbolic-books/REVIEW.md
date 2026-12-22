@@ -2,13 +2,35 @@
 
 **Manuscript** [Hyperbolic configurations in Euclidean books](hyperbolic-books.pdf)
 
-Six AI assistants divided the work among proof reconstruction, a literature check, numerical checks and two separate critical readings of the combined manuscript. The reviews were internal. This record documents the objections tested and the resulting revisions. It carries no external peer-review decision or formal certification.
+For the original version, six AI assistants divided the work among proof reconstruction, a literature check, numerical checks and two separate critical readings of the combined manuscript. The reviews were internal. This record documents the objections tested and the resulting revisions. It carries no external peer-review decision or formal certification.
 
-## Revisions prompted by review
+## Revision 1.1 — seven points in four pages
+
+Three AI assistants independently checked geometric reconstruction, interval arithmetic and a separate numerical model. Two read the integrated theorem and proof against [check_seven.py](check_seven.py). The revision specifies that one of the seven labels must be alone on its page. No particular label must be the singleton in an arbitrary example. The angle definition now excludes a midpoint coinciding with its vertex.
+
+**Certificate.** The [R147 proof](../../research/R147-seven-hyperbolic-points-in-four-euclidean-pages.md) solves eleven equations for one parameter triple. Section 8 supplies a second proof from the book coordinates. We checked that the anchor block has inertia $(1,2)$, the ten bordered minors annihilate the entire symmetric Schur complement and the positive pairings put the vectors on one hyperboloid sheet. The two signs lost by squaring the angle and the length ratio are fixed by strict positivity. The proof needs no identity between roots computed in different coordinate systems.
+
+**Arithmetic.** We checked the outward rounding for signed products, division by positive integers, the value and derivative tails after degree 40 in $s$, and the use of a single fixed rational inverse of the midpoint Jacobian at the center. The Jacobian test uses the full product of the coordinate and parameter boxes. The residual test fixes the coordinate center and leaves the parameters free. Normal and optimized Python runs both passed. The bounds below are strict and use the matrix infinity norm.
+
+| Check on the indicated boxes | Certified bound |
+| --- | ---: |
+| Maximum absolute row sum of the derivative of the contraction | < 0.107 |
+| Displacement at the center | < 6.5e−12 |
+| 35 principal hyperbolic triple determinants | > 1/25000 |
+| 32 absolute doubled Euclidean Gram determinants | > 1/4000 |
+| Absolute determinant of the three unfolded positions used for the spine | > 1/2 |
+| Singleton reflection test | < −2 |
+| Two-pair reflection determinant | < −1/125 |
+
+**Could the same distances hide a different book?** The only three planar quartets force the doubletons by their pairwise intersections. After fixing the orientation of the first pair, reversing one endpoint breaks its within-pair distance. Reversing the singleton violates a positive height product. Reversing the other pair violates a rank-one condition. The reconstructed affine signed distance determines the spine. These tests act on the distance data, so even a putative distant realization of a nearby table must give the same normalized chart. The analytic inverse proves rank three and rules out additional nearby branches.
+
+**Independent numerical check.** A 100-digit Poincaré disk solve used all 21 distance equations and three parameter constraints, including eight perturbations of the central parameters. The largest observed distance discrepancy was below $4\times10^{-100}$. This diagnostic is separate from the interval proof. Neither the computation nor the theorem classifies all seven-point metrics or settles the eight-point problem.
+
+## Original three-page review
 
 1. **Which side is longest?** In the scalar equation, $z$ is the offset opposite the distinguished longest side. Applying the equation in an arbitrary labelling could reject a valid triangle. Theorems 1.2 and 3.1 now explicitly put the longest side in the $c$ position before using that equation or specifying the order along the spine.
 2. **Can a short pair straddle the spine?** An earlier count assumed that each prescribed pair occupied one page. Lemma 4.3 removes this hypothesis for three pages. Two straddling pairs would approach two distinct spine points while the third pair stays off the spine. The incidence lemma applies to any pairing in an unfolding. It forces one displacement to become horizontal, with the sum of the two heights negligible relative to that pair's own length. First variation would then equate a hyperbolic angle to its strictly larger Euclidean comparison angle. Theorem 6.1 now allows arbitrary page assignments.
-3. **Which limits are controlled?** Theorem 4.2 fixes the number of pages and pairs and takes the angle at the moving center before passing to the limit. The four-page discussion in Section 7 conditions its conclusion about the singleton on a finite limit. A general reduction of the seven-point problem to a collapsing family remains open.
+3. **Which limits are controlled?** Theorem 4.2 fixes the number of pages and pairs and takes the angle at the moving center before passing to the limit. The new four-page construction in Section 8 does not require any collapsing limit.
 4. **What exactly is counted?** The abstract and Theorems 1.3 and 6.1 distinguish the fixed ratios and pair lengths from the moving scale. All six labels, including the distinction between center and companion, are retained.
 
 ## Attempts to break the proofs
@@ -54,4 +76,4 @@ The limiting scale is approximately 1.08510262535494. These are floating-point d
 
 ## Editorial status
 
-The anonymous draft has been compiled and visually inspected. Its 85 internal PDF links resolve to pages in the document. The original research notes and earlier manuscript remain separate. AI assistance included mathematical derivations, drafting, editing, checking and code. Before submission, the authors should verify the proofs and attribution, decide on authorship, and adapt the manuscript and disclosure to the selected journal. The literature check does not establish priority.
+The anonymous draft has been compiled and visually inspected. The internal PDF links resolve to pages in the document. The original research notes and earlier manuscript remain separate. AI assistance included mathematical derivations, drafting, editing, checking and code. Before submission, the authors should verify the proofs and attribution, decide on authorship, and adapt the manuscript and disclosure to the selected journal. The literature check does not establish priority.
