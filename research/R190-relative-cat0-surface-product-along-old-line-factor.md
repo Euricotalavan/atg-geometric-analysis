@@ -1,0 +1,30 @@
+# A CAT(0) surface times a Hilbert factor, attached along the full prescribed old line factor
+
+Fix one admitted finite field and the R181 all-finite-dimensional relative Euclidean selector, on its inherited admissible full pure input. Let a compatibly priced old \(X\) contain an actual complete flat \(F=\mathbb R_x\times_2\mathbb R_y\times_2 E\), where \(E\) is a separable real Hilbert space. Let \(S\) be a complete globally CAT(0) metric topological surface **without boundary**, with a designated complete geodesic \(L\) parameterized by arclength. There is a relative compatible extension retaining the entire given full price on X and containing an actual isometric \(S\times_2 E\), with the **literal** identification
+\[
+ (L(x),u)=(x,0,u)\in F,\qquad x\in\mathbb R,\ u\in E .
+\]
+Every mixed distance between F and \(S\times E\) is exactly the intrinsic detour through \(L\times E\). Other mixed distances involving old spectator sites outside F, and the fresh full pure price, are not prescribed.
+
+This is the thick-factor supplement to the [relative complete CAT(0)-surface theorem](R190-relative-cat0-surface-along-arbitrary-registered-old-line.md), using the [exact thick seam comparison](R190-relative-hyperbolic-plane-product-with-wide-old-line.md). It applies to every smooth Hadamard surface and the whole CHRT-smoothed class of that relative theorem, not just hyperbolic planes, and retains the actual old thick price.
+
+In the smooth stage choose the baseline geodesic perpendicular to L, making L exactly the central normal Fermi fibre. For any combined finite menu use the actual finite active root \(\mathbb R_x\times_2\mathbb R_y\times_2 E_0\subset F\), where \(E_0\) is the finite span of target factor coordinates and of all named old F coordinates for which a mixed row is tested. Pick one actual compact convex \(C\subset E_0\) containing those coordinates. Replace every actual compact alternating scalar epigraph seam \(K_i\) of the relative surface proof by \(K_i\times C\) in the true registered complete higher-dimensional flat. Distinct seams still have opposite signs and are disjoint; root path and its two wings are attached via R181 with their exact full old prices and positive older pure relays. The same exact product-of-seams metric applies to any two marked pages, including an arbitrary old active-root point off its central rail. Old X-sites outside the active root never supply an assumed relay.
+
+For any such pair the true scalar planar-chain detour length \(D\) and thick distance are related by
+\[
+ D_E=\sqrt{D^2+\|v-u\|^2}.
+\]
+Indeed Minkowski gives the lower from \(\sum_j(\ell_j,w_j)\), where \(\ell_j\) are the actual planar leg lengths and the w sum to \(v-u\). At a true minimum planar tuple, choose \(w_j=(\ell_j/D)(v-u)\) if \(D>0\); all factor contacts lie on the same \([u,v]\subset C\), giving equality. A same-page pair or zero planar separation is already given by the corresponding actual pure/product line. This exact comparison includes the first pure leg from the arbitrary named old F-site; its factor coordinate was put in C.
+
+The scalar comparisons in the relative surface proof are uniform on its finite rectangles and preserve the actual central rail labels. Since \(a\mapsto\sqrt{a^2+\|v-u\|^2}\) is 1-Lipschitz on \(a\ge0\), the thick errors are no larger. For an old \(p\in\mathbb R^2\) and new \(q\in S\), the limiting thick root-to-new row has the form
+\[
+ \sqrt{D(p,q)^2+\|v-u\|^2},\qquad
+ D(p,q)=\min_x \big[d_{\mathbb R^2}(p,(x,0))+d_S(L(x),q)\big].
+\]
+It is exactly the intrinsic mixed detour through \(L\times E\): apply the same two-leg Minkowski inequality to any actual shared contact \((L(x),w)\), then at a minimizing \(x\) use the contact \(w\) at proportion of its first scalar leg length to the scalar sum along \([u,v]\). Zero scalar sum is the literal common-line case. The scalar minimizer exists by coercivity of the first real old Euclidean norm.
+
+For nonsmooth S, use the same primary CHRT smooth approximation and exact old arclength alignment from §2 of the relative surface proof, always on the underlying complete simply connected smooth spaces as verified there. All target/old shared line representatives have exactly the original arclength parameter; the geodesic-alignment errors on every finite bracket and the scalar detour errors go to zero as already proved. Place their factor coordinates **unchanged** in E; the product distance and thick root detour inherit the same absolute bounds. Thus no factor distortion or stability of a prescribed pure price on a smoothed surface has been assumed.
+
+Direct the full old-support and desired thick surface menus over the same field, always including one fixed old shared anchor and taking sufficiently small smoothing then sufficiently fine mesh. Each stage uses only truly finite-dimensional active factor directions and their actual inherited full old flat prices; all spectators in X retain their prescribed full prices. Cofinal completion/transport supplies full \(S\times E\), all literal shared labels, and the exact mixed rows from the entire F. It is not a direct infinite-dimensional Euclidean selector and does not claim arbitrary curved hypersurface gluing.
+
+If \(E=\ell_2(\mathbb R)\) and the old price is already invariant under a genuine strongly continuous isometric \(O(E)\)-action fixing the displayed x,y coordinates and acting naturally on E, the optional R187 extreme-amenability step can also select the fresh full price invariant under the simultaneous reserve action, with old prices unchanged. The fixed common anchor bounds unspecified mixed distances, the displayed metric and detour requirements are invariant, and tensor transport gives a jointly continuous action on the nonempty compact full-price class. Neither an abstract noncontinuous extension of the rotations nor an arbitrary old noninvariant price is covered by this optional clause.
