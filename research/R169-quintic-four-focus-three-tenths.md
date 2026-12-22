@@ -1,0 +1,37 @@
+# R169: a connected three-tenths four-focus band with true owner graphs and genuine eventual tails
+
+**Theorem.** In the same admitted fixed-field geometric-selector setting as the earlier optical constructions, there is one reselected compatible price for the centered right-angle hyperbolic cross on \(X_{\pm1},X_{\pm2},X_{\pm3},X_{\pm4}\) and Y phases \(|t|\le .30\), together with both sufficiently eventual signed Y rays. Its marked-wire metric has \(d(X_{\pm j},Y_t)=\operatorname{arcosh}(\cosh j\cosh t)\) and the ordinary straight-axis distances. The remaining compact-to-eventual gap is not included. This is a new actual reselection, not a continuation of the fixed R167b head jets or an extension retaining the prescribed R163 price.
+
+Use the literal first prefix on \(0\le x\le .71\)
+\[
+ p(x)=.24-.30182x+\frac{.31750}{2}x^2-\frac{.53144}{6}x^3
+ +\frac{1.18513}{24}x^4-\frac{1.89660}{120}x^5 .
+\]
+Its third derivative is a concave quadratic with exact strictly negative maximum; \(p''(.71)>0\) and \(p'(.71)<0\), \(p(.71)>0\). Thus the whole prefix is truly positive, decreasing and convex. Apply the same exact first incidence root \(x+p(x)\sinh t/\tanh j-t=0\) and monotonicity bounds as for R168's quartic. The four regenerated physical zero-axis rows have minimum directed margin above .00700313, including true first vertical leg and each exact later previous-to-next axial marker.
+
+The earlier true \(F_1,F_2,F_3\) terminal owners are certified on closed phase ranges \(0\le t\le .71,\ .444,\ .374\), respectively, in 16/16/126 accepted directed cells. Each earlier generated owner path is inside the already certified previous real owner's domain, with strict inward/forward and correct signed curvature as well as signed angular derivative. No hidden point-screen exception on \(F_3\) is allowed. All fourth target phases \(0\le t\le .30\) use these genuine earlier owner curves, not a synthetic extrapolated chart. The first three target families at those same phases are already covered by these three wider real owner domains; their identical physical contacts are used in the finite selection.
+
+The exact checker uses a real right-side incidence bracket. For signed height \(g(x)=\sigma y(x)>0\) of an older convex chart and a genuine incoming leftgoing direction \(E=(E_x,E_y)\), the signed incidence residual is
+\[
+ R(x)=\sigma(P(x)-Q)\cdot JE
+     =-\sigma E_y(x-Q_x)+E_x(g(x)-\sigma Q_y).
+\]
+Since \(E_x<0\) it is concave in \(x\). A certified positive station to the left of a strictly negative right bound gives a unique inward crossing between them, regardless of residual behavior on the rest of the chart. The true axial equality is handled separately at phase zero by the actual line and derivative lift, so nearby positive phases have the proper branch. For every interval enclosure, directed midpoint residual tightening uses the true incoming \(V=Q'\) and angular rate \(\omega\): for a fixed owner station \(R'=-\sigma[V\cdot JE+\omega(P-Q)\cdot E]\). Interval Newton is used only when the appropriate local derivative divisor is strictly separated from zero; absence of a valid sign bracket does not produce a proof. At the final ellipse, the stationary budget gives \(D'=-V\cdot E\), hence \(L'= \omega v\cdot JE\) for \(L=D+v\cdot E,\ v=Q-F_j\), and \((D^2-\|v\|^2)'=-2V\cdot N\) with \(N=v+DE\). These are rigorous enclosures of the exact physical branch; both terminal arms are still verified positive without squaring away their signs. True supports additionally require signed ordinates, inward normal, advancing contact, and signed curvature.
+
+The exact quintic-to-exponential pulse reconnect is an actual part of the first bank: join the literal quintic endpoint \(.71\) to the literal R164 exponential \(.24e^{-1.12x}\) at \(1.8\) by positive curvature between .001 and 1. The exact lower/upper moment margins are \(>.11419598\) and \(>.00459497\). The whole first graph is therefore positive decreasing convex across the physical join. No continued intermediate owner geometry is inferred from this first-bank splice. The compact owner coordinates and the real eventual exponential owner families on sufficiently late phases have positive signed heights and rightward normal components. Use the two-way compact/tail tangent support and bounded true station shifts from R168 quartic/R165 to choose one finite late cutoff. All late birth stations are past \(1.8\) beyond that cutoff; the R164 recursion is the very same literal first-bank calculation, not a reused full spectral character.
+
+The independently checked join of the fourth-focus partition is
+\[
+[0,.09375]\cup[.09375,.16]\cup[.16,.23]\cup[.23,.30],
+\]
+with \(106+95+64+68=333\) accepted exact closed cells. Every join and final endpoint is an equality of integer-scaled phase labels. The global optical guard has recorded directed lower bound
+\[
+ 515127268770444968571739559428062/10^{36}>.0005151272687
+\]
+(the minimum recorded outward lower endpoint); the active derivative floors are \(x'>.008\) and correctly signed angular rate \(>.0001\). The three remaining blocks have exclusively inside flags (285, 192 and 204 respectively); the frozen prefix likewise checks the same three genuine inside relays at every accepted phase by its strict guard. The complete verified upper endpoint is .30, beyond the different compact .24 construction of R163.
+
+This is one physical compact geometry, not a patchwork of four independently priced spectra. The physical/owner program body preceding target coverage is byte-identical in the original prefix, owner-only certifier, and split runner. The shared fixed prefix and actual owner graphs with strict genuine inward roots force the same coordinates at each common endpoint. A later inward hit on a ray would exclude any earlier hit on that same genuine convex graph by its own supporting tangent, so choosing local sign brackets does not change the route. The two-arm terminal then has a unique physical arm. Strict forward and correctly signed curvature on the consecutive verified intervals give one convex fourth terminal graph; the prior three owner charts are already real through every required earlier and target phase.
+
+The genuine convex compact and late owner charts support each other at all used relay labels. Predeclare all real adjacent pure short guards and exact axial markers, compile their mixed products successively by the same admitted fixed-field selector as R168 and R163, and use the real short-geodesic conditions to obtain the full optical paths. The common first Y axis and actual vertical germ at O permit the two canonical axial sign copies through a sufficient endpoint for every finite mixed sample. Fixed-field compactness then retains the signed band and both eventual signed rays at one scale, with no prices in the gap implied and no old character retained. All hypotheses and sign copies are the same mechanically as in the .1 proof once the physical curves are checked.
+
+[Directed exact source](../code/r169-quintic/atg-r169-quintic-directed-block-q36.mjs) and [joined exact cells](../code/r169-quintic/atg-r169-all-cells-q36.json). The separate exact origin/connector and older-owner prefix runners have narrower roles. Full `.30` coverage is obtained only from the frozen exact prefix plus all three closed block receipts with the same owner certificates. No calculation in this result certifies the missing compact-to-tail gap or the entire hyperbolic plane.
