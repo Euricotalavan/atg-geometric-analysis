@@ -56,6 +56,8 @@ Which metric spaces admit one compatible system of tensor spectral prices? This 
 
 [Exact actual disk-cut minima via marked tree gauges](research/R225-actual-disk-cut-minimum-via-marked-tree-gauges.md): independently reviewed equivalence of complete disk-system crossing-vector and ordered-free-basis/vertex-gauge optimization. At a fixed free basis, finite min-cut descent yields componentwise optimal color counts using actual marked Cayley-tree geometry; extraction gives actual meridian system. Variable-basis global optimization and a uniform small common-kernel class remain unresolved.
 
+[Effective colored common-kernel circuit test and fixed-rank countercontrol](research/R226-effective-cut-circuit-test-and-relative-rank-countercontrol.md): independently reviewed regular-language and cyclic HNN test with actual witnesses for every prescribed finite signed cuff sequence in a fixed complete disk system. An explicit abstract onto free-group model has unbounded relative pure-element witness cost at fixed ranks, so rank and onto alone do not supply a uniform bound; no claim of an actual Heegaard counterexample.
+
 ### Geometric results
 
 | Result | Status and scope |
