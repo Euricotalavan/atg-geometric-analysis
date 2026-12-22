@@ -1,0 +1,21 @@
+# R165 supplement: exact matching criterion in the guarded R164 three-anchor chamber
+
+Let \(T=\{3,5,8\}\), \(F=\{1,2,4,6,7\}\). Suppose a fixed hyperbolic eight-site table has the following guarded data. There is a Euclidean reference four-page book with site \(8\) on its spine, \(3,5\) in one open page, \(F\)-pages \(\{1,7\},\{2,6\},\{4\}\), and exact matches on all \(T\)-pairs, all \(T\)-to-\(F\) pairs, and the seven \(F\)-pairs
+\[
+\mathcal G=\{12,14,16,24,27,46,67\}.
+\]
+The three Euclidean anchors are noncollinear. In the common unfolded plane the exterior folded coordinates are \(Z_r=(x_r,-h_r)\), \(h_r>0\), and every exterior triple is noncollinear. Finally, the 65 hyperbolic quartets other than \(T\cup\{r\}\), \(r\in F\), have strictly nonzero Euclidean Gram determinant. These are the same strict geometry and Gram hypotheses checked for the main finite R164 table; the present criterion allows variation of its other three hyperbolic lengths as long as these hypotheses remain true.
+
+Define the set of exceptional exterior cross distances
+\[
+ \mathcal B=\{rs\subset F:\ d_{\mathbb H}(r,s)^2\ne |Z_r-Z_s|^2+4h_rh_s\}.
+\]
+It is a subset of \(\{17,26,47\}\). **The fixed table admits at least 26 matches in a literal book of at most four pages if and only if \(\mathcal B\) is contained in a two-edge matching.** The proposed book need not designate any spine incidence.
+
+For necessity use the fixed 65-quartet incidence classification in the R165 four-page sharpness note: it depends only on the list of nonplanar quartets above, not on any measured ratio. Any two designated omissions are disjoint exterior edges \(A,B\); cases II and IV (anchors split between two open pages) are excluded by the same two-center reflection argument, using the hypothesis that every exterior triple is noncollinear. In cases I and III all exterior folded positions must equal the \(Z_r\)'s by the three anchor feeds. All retained exterior pairs must be cross-page. After aligning the anchor plane, the actual positive alternate depth on exterior points is one affine signed-distance function \(h'(Z)\), since every exterior folds to the same side of the alternate spine; its gradient has norm one. The original depth function \(h(Z)=-Z_y\) also has unit gradient. Along every retained \(\mathcal G\)-edge the ratios \(b_r=h'(Z_r)/h_r>0\) satisfy \(b_rb_s=1\).
+
+The connectedness and odd-cycle analysis of the sharpness proof show that either all \(b_r=1\), or \(14\) was omitted and the ratios are \(c\) on \(\{1,4,7\}\), \(c^{-1}\) on \(\{2,6\}\). In the latter case the affine function \(h'-c h\) vanishes at the three noncollinear positions \(Z_1,Z_4,Z_7\), so is identically zero. Taking gradient norms gives \(c=1\). Thus the alternate spine line equals the original after anchor alignment. In particular type III with all three anchors in an open page is impossible; in type I the spine anchor must be label 8. All retained cross distances therefore have the original cross value, which requires \(\mathcal B\subseteq\{A,B\}\).
+
+For sufficiency extend the exceptional set to any two-edge matching \(A,B\) in \(F\). Use the original anchor page and spine, put the exterior pairs \(A,B\) in two different other pages, and put the remaining exterior label in the fourth page. Give each exterior label its original longitude and positive depth. All anchor feeds remain the same; all exterior pairs except the designated \(A,B\) now are across pages and have the desired lengths precisely because they do not belong to \(\mathcal B\). This constructs at least 26 matches, with no new realization assumption outside the book.
+
+For the original R164 all three pairs \(17,26,47\) belong to \(\mathcal B\), so it is sharp at 25. More usefully, for any nearby parametrized family with the same guards, closing the exceptional cross condition on \(26\) alone cannot produce a 26-wire witness, because the remaining two exceptions \(17,47\) share vertex 7. Closing the \(47\) or \(17\) cross condition has a different, feasible incidence pattern, provided no other guards are lost. Equality on the *within-page* \(17\) wire is not the same as equality of its exterior cross condition; the criterion uses the latter throughout. No such additional equality is asserted here.
