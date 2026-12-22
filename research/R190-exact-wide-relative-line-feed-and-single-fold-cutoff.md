@@ -71,3 +71,27 @@ The actual denominator is positive by the identity and the strict positive numer
  N'\cdot W'=\lambda^2\big[(D\coth D-1)(1-a\coth D)-Da\|u'(x)\|^2\big].
 \]
 The extra term can only lower the expression, so \(a\le\tanh D\). By continuity this also holds at the interval endpoints. Therefore \(a_*<\tanh D\) even at the endpoints, forcing \(R<R_T\) for the named regular architecture. It says nothing about multiple folded pages, non-smooth or otherwise different controls, or general compatible relative realizations.
+
+
+## 5. A two-phase obstruction beyond the cutoff, without differentiable tags
+
+A strict crossing of this cutoff cannot be bypassed merely by selecting an arbitrarily oscillatory tag for each sample while keeping one folded Q and one jointly supported hull. Let a central folded route of length \(T\) be present, so \(\|U\|\le T\), and consider any compact station interval \(J\) strictly outside the cutoff on one sign. Every exact two-arm gate there must still have \(a_x\ge a_*(x)>\tanh D(x)\) by the elementary same-fold length identity, with no continuity assumption. For \(x_i<x_j\) in J put \(\delta=x_j-x_i\), write subscript i/j for actual gate data, and \(\bar k=(D_j-D_i)/\delta\). The two exact reciprocal whole-hull support tests would give
+\[
+ 0\le (N_j-N_i)\cdot(W_j-W_i)
+ =\delta(D_jk_j-D_i k_i-\delta)
+   +\delta[a_j(k_j-\bar k)+a_i(\bar k-k_i)]
+   -(D_j a_i+D_i a_j)(1-v_i\cdot v_j).
+\]
+The identity uses only \(W_i=A_i+a_i v_i,\ N_i=Z-A_i-D_i v_i\), and the exact unit initial base component \(-k_i\). For arbitrary unit factor tags one has
+\(1-v_i\cdot v_j\ge1-k_i k_j-\lambda_i\lambda_j\). On the smooth compact J,
+\[
+ 1-k_i k_j-\lambda_i\lambda_j
+     =\frac{(k'_i)^2}{2\lambda_i^2}\delta^2+O(\delta^3),\qquad
+ k_j-\bar k=\bar k-k_i=\frac12k'_i\delta+O(\delta^2)
+\]
+(the middle equality means their indicated leading terms agree). Because \(0<a_i,a_j<D\) uniformly, division by \(\delta^2\) bounds the putative nonnegative term above by
+\[
+ \lambda_i^2(D_i\coth D_i-1)
+            \left[1-\tfrac12(a_i+a_j)\coth D_i\right]+O(\delta).
+\]
+For small enough \(\delta\) this is strictly negative uniformly on J, since \(a_*(x)-\tanh D(x)\) has a strictly positive minimum there. Hence two sufficiently close such phases together with the central route already falsify the simultaneous support certificate regardless of tag dimension, lack of continuity, or choice of folded U from one finite menu to another. This finite obstruction **uses** the exact common folded terminal and reciprocal real support rows, not metric coincidence alone. At the borderline \(R=R_T\) the regular smooth theorem in §4 applies; this finite argument does not assert a strict floor uniformly when menus approach that boundary and \(\|U\|\uparrow T\).
