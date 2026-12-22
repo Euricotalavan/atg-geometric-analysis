@@ -4,6 +4,12 @@ Which metric spaces admit one compatible system of tensor spectral prices? This 
 
 ## Start here
 
+### Topology: common-kernel systoles
+
+[Conditional weak reduction when the projected systole has at most three crossing pairs](research/R192-common-kernel-six-edge-conditional.md): independently reviewed geometry, planar covers, signs and exhaustive 120 rotation orders (plus reflections); no general bound on crossing pairs and no new Poincaré proof. Eight-edge supports classified, not eliminated.
+
+### Geometric results
+
 | Result | Status and scope |
 |---|---|\n| [Thin warped-polytope doubles and convex footprint capture](research/R191-thin-warped-polytope-doubles-and-convex-footprint-capture.md) | Independently reviewed: genuine facet-pyramid thin convex enlargement doubles across nonflat warped compact polytope fibre, one selected entire old B price remains. Separate arbitrary closed convex hyperplane footprint prism/convex domains with orthogonal projection capture; only restricted mixed rows asserted. Not arbitrary independently preassigned old prices. |
 | [Commuting Killing phase trees with actual full curved vertex sheets](research/R191-commuting-killing-station-trees-with-curved-vertex-sheets.md) | Independently reviewed: finite complete metric phase tree with independent regular edge curves in a true commuting isometry action and jointly priced B powers. Each vertex is an actual full B, exact phase-dependent edge warps, one compatible joint price. Arbitrary edge directions allowed, not cyclic meshes or arbitrary old prices. |
