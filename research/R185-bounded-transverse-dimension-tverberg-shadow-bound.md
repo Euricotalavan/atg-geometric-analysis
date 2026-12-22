@@ -1,0 +1,45 @@
+# Bounded transverse dimension forces wide Hilbert shadows to thin
+
+This note strengthens the conditional tree-median concentration result. It concerns a genuinely priced convex product \(C\times_2\mathbb R^n\), with C a CAT(0) transverse factor. **Finite covering dimension is an extra hypothesis**, not inferred from CAT(0), and the actual optimal-free extension of a tripod seed is not known to obey it. We use one common price, no averaging or projection of tensor prices.
+
+## 1. Bounded covering dimension: the Tverberg estimate
+
+Let \(F\) be convex in the actual product, with the binary-diagonal width of every finite subset of F bounded above by \(w\). Suppose \(\dim_{\rm cov} C\le d<\infty\), where \(\dim_{\rm cov}\) is Lebesgue covering dimension (the open-cover dimension with an order-\(d+1\) refinement), not Hausdorff, metric, or linear dimension. For a power of two \(q\ge4\), set
+\[
+ D=2d+1,\qquad N=(D+1)(q-1)+1,\qquad N\le n .
+\]
+If \(F\)'s Euclidean shadow contains \(N\) points \(b+\beta e_i\) for orthonormal vectors \(e_i\) and \(\beta>0\), then
+\[
+ w\ \ge\ \beta\sqrt{\frac{\pi}{D+1}}\,
+                       \mathbb E\max_{1\le j\le q/2}G_j .          \tag{1}
+\]
+In particular one can assume a shadow ball but only the indicated points are used.
+
+**Continuous interpolation.** Choose lifts \(P_i=(c_i,b+\beta e_i)\in F\), and map the simplex \(\Delta^{N-1}\) continuously into F using the following left-associated *fixed-order* geodesic interpolation. For one point it is constant. For \(N>1\), if \(\lambda_N<1\), take the previous \(N-1\) interpolation with weights \((\lambda_1,\ldots,\lambda_{N-1})/(1-\lambda_N)\) and move a fraction \(\lambda_N\) along its geodesic to \(P_N\); at \(\lambda_N=1\) use \(P_N\). All values remain in the convex F. Zero weights delete their corresponding vertices, including the inductive convention when all earlier weights are zero. Continuity away from \(\lambda_N=1\) follows from continuous geodesic interpolation in a CAT(0) space. At the exceptional vertex the distance to \(P_N\) is at most \((1-\lambda_N)\) times a fixed bound, since all finite iterated interpolations remain in the convex ball about \(P_N\) containing the lifts. Thus it is continuous on the entire simplex and on each face. Its Euclidean coordinate is **exactly** \(b+\beta\sum_i\lambda_i e_i\), by induction and the actual product geodesic. No linear structure in C is asserted.
+
+**Common fibre.** The transverse image \(K\subset C\) is compact metrizable, hence closed, and \(\dim_{\rm cov}K\le d\) by monotonicity on closed subsets. In fact this bound on the one compact image suffices even if the full C is larger-dimensional. The [Nöbeling embedding theorem, Kihara §2.2/Theorem 2](https://www.cambridge.org/core/services/aop-cambridge-core/content/view/S2050509420000523a/pdf/brouwer_invariance_theorems_in_reverse_mathematics.pdf#page=6) gives an injective continuous embedding \(K\hookrightarrow\mathbb R^{2d+1}\). Compose it with the transverse interpolation. Apply the prime-power topological Tverberg theorem: for \(q\) a prime power, every continuous map from the \((D+1)(q-1)\)-simplex to \(\mathbb R^D\) takes points on q pairwise vertex-disjoint faces to a common value. See [Volovikov, *Mathematical Notes* 59 (1996), 324–326](https://www.mathnet.ru/eng/mzm1735) (Euclidean instance) and the explicit Euclidean statement in [Blagojević–Frick–Ziegler, *Tverberg plus constraints*, Introduction](https://arxiv.org/pdf/1401.0690#page=2). Our q is always a power of two; the prime in this topological theorem imposes **no** restriction on the spectral ground field.
+
+Through injectivity of the embedding these interpolated points all lie in one genuine Euclidean fibre of the original product. At least \(q/2\) of the disjoint faces use at most \(2(D+1)\) vertices, since together the faces use at most \(N\le (D+1)q\). Keep \(q/2\) such points. Their displaced Euclidean vectors relative to b are orthogonal because their weight supports are disjoint, and their lengths are at least \(\beta/\sqrt{2(D+1)}\) by Cauchy–Schwarz and \(\sum\lambda_i=1\). For these points the actual Euclidean mean-width law [EGT Theorem 5.3](https://mathcommunity.github.io/oai-math-revised/papers/Euclidean-geometry-in-the-asymptotic-spectrum-of-tensors-November-24-2026/paper.pdf#page=26) gives \(\sqrt{2\pi}\,\mathbb E\max_j a_jG_j\) at their lengths \(a_j\). Writing each independent centered Gaussian of variance \(a_j^2\) as the sum of one with variance \(\beta^2/[2(D+1)]\) and an independent centered remainder, conditional Jensen for the maximum gives (1). The fibre points are all in F, so their width cannot exceed w.
+
+Since \(\mathbb E\max_{j\le q/2}G_j\to\infty\), no positive shadow ball radius can persist as \(n\to\infty\) with bounded \(w,d\). It suffices to take the largest usable power of two q for any n. The estimate does not require any uniform metric covering numbers. It is also not a general shadow-width comparison \(W(\operatorname{pr}A)\le W(A)\).
+
+## 2. Consequence for wide tripod seeds with bounded transverse extensions
+
+Consider the setting of the tree-median note but replace its real-tree requirement by a uniform covering-dimension bound d on the actual transverse factors of the common, genuinely priced product extensions containing the optimizing free points (or merely a uniform bound on each compact barycentric image used above). The old controller width w can be bounded uniformly, for the literal three-arm controller by \(\sum r_i\). Every finite subset of the free set has width at most w by iterating intersecting submodularity over the shared controller; the intersection of that free set with the product is convex.
+
+If every old unit direction \(e\) at the chosen target height \(h>0\) has capacity deficit at least \(\beta\), the minimizing free point \(z_e=(c_e,u_e)\) satisfies \(\langle e,u_e\rangle\ge\beta\) by projecting the actual product distance to \(V_e=(o,h e)\). Separation gives a radius-\(\beta\) ball in the *closed* Euclidean shadow. The shadow is convex, and every smaller centered ball belongs to the actual shadow: in finite dimension the interior of the closure of a convex set belongs to the set, by choosing then perturbing a small surrounding simplex. Apply (1) to the smaller balls and take their radii up to \(\beta\). Therefore
+\[
+ \inf_{\|e\|=1}\bigl(h-M_{V_e}(S)\bigr)
+ \ \le\ \frac{w\sqrt{(D+1)/\pi}}
+                {\mathbb E\max_{j\le q/2}G_j}.                \tag{2}
+\]
+All capacity minima can instead be replaced by approximate minima with arbitrarily small uniform error in the displayed inequalities, provided they are in the same product and condition there. If such **bounded-dimensional transverse free extensions** exist in arbitrarily large Euclidean widths with the transverse arm sizes fixed, (2) supplies some directions of vanishing absolute deficiency, and the earlier simultaneous coincident-tip selector would realize the tripod product (choosing \(h\ge\min r_i\)). This is conditional on controlling the **new** extension, not just the original priced book. It is not a distinct-endpoint nonflat gluing theorem.
+
+## 3. Two elementary variants
+
+* If C is a convex subspace of an \(\ell^2\) product of d real trees, one needs only \(2^d k\) orthogonal lifts to get k in one actual fibre, with lengths \(\ge\beta 2^{-d/2}\). Pair by a tree median in each successive coordinate as in the tree-median note. Already fixed coordinates are constant along the next pair geodesics. Supports of today’s vectors are disjoint unions of yesterday’s; \(\|(1-\lambda)u+\lambda v\|\ge \min(\|u\|,\|v\|)/\sqrt2\) for orthogonal u and v. All steps remain in the convex participating space. The width lower is then \(\beta\sqrt{2\pi}\,2^{-d/2}\mathbb E\max_{j\le k}G_j\). This applies to actual convex tree-product subspaces, not to arbitrary CAT(0) cube metrics simply described by finitely colored hyperplanes.
+* With no dimension assertion, suppose instead the relevant bounded transverse footprint is covered by \(L(\eta)\) balls of radius \(\eta>0\) about actual points of C. Among n orthogonal lifts take \(k=\lfloor n/L(\eta)\rfloor\) in one ball. Transport each binary diagonal slot to the corresponding point in the common true fibre at its center via actual distance at most \(\eta\), so
+\[
+ w+k\eta\ \ge\ \sqrt{2\pi}\,\beta\,\mathbb E\max_{j\le k}G_j
+\]
+(for \(k\ge1\); any smaller k may be used). This uses the actual EGT slot-moving inequality, not a nonexpansive-projection principle. A uniform covering number bound at every fixed \(\eta\) even across a sequence of products suffices for vanishing shadow radius: first pick desired k and \(\eta=1/k\), then the ambient Euclidean dimension sufficiently large. For a single proper C, the transverse footprint of free labels is in the ball of radius w about the projection of O (free-set width bounds their pairwise distances), so the covering hypothesis holds. A merely finite topological dimension does not imply uniform metric covering numbers; that is why the Tverberg proof above is separate.
