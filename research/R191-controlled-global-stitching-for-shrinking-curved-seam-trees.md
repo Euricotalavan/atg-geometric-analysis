@@ -44,3 +44,27 @@ A fixed Euclidean semicircle of radius \(r>0\) with its two endpoints and \(n-1\
                     e_n=2s(1-\cos(\pi/(2n)))=\Theta(\ell_n^3),
 \]
 so the aggregate over all junctions is \(\Theta(\ell_n^2)\). In particular the individual defect is \(o(\ell_n)\). Nevertheless the pure route length tends to \(\pi r\), while its two endpoints are at exact distance \(2r\). Thus mere \(o(\delta)\) local test errors at the physical leg scale do not force global straightness for a growing-depth route. Even the borderline \(O(\delta^3)\) per turn may allow a fixed long-route loss when \(N\) is of order \(1/\delta\). This is an explicit failure of naive turn-error accumulation inside one fully compatible Euclidean price, **not** a counterexample to the shrinking-seam double theorem or to spectral realization.
+
+## 5. Stronger quadratic bound from a single whole-polygon majorizer
+
+There is a direct strengthening that requires no repeated remote-defect recurrence. In any actual CAT(0) space take a path of positive geodesic legs of total length \(L\), with each internal junction tested by its two adjacent pure leg probes at equal actual radius \(s_i>0\), at most **their own two adjacent lengths** (no restriction relative to the first side). Suppose their true distance is at least \(2s_i-e_i\), \(0\le e_i\le2s_i\). Put
+\[
+     A=\sum_i\arccos\!\left(1-\frac{e_i}{2s_i}\right).
+\]
+When \(A\le\pi/2\), the actual output length \(D_{\rm out}\) satisfies
+\[
+             0\le L-D_{\rm out}\le L(1-\cos A).
+\tag{2}
+\]
+
+Indeed close the actual path by its actual endpoint geodesic, and apply [Reshetnyak majorization, AKP *Alexandrov Geometry: Foundations*, Theorem 9.56 and Proposition 9.54](https://anton-petrunin.github.io/book/arXiv.pdf#page=137) to the whole closed rectifiable curve. Take the convex Euclidean majorizer with its arclength-preserving, distance-nonincreasing boundary tracing. Every listed boundary subarc corresponding to a true geodesic leg or the true closing geodesic is itself one straight Euclidean side of exactly that length: its Euclidean chord is between the actual distance (by the short map) and its boundary arclength, here equal. Thus each radius-s probe has its exact straight-side parameter in this **one** polygon. Its model chord is at least the actual test, not the reverse.
+
+Write \(\theta_i\in[0,\pi]\) for the nonnegative exterior turn at a model junction, taking a consistent orientation of the convex boundary. The model probe chord is \(2s_i\cos(\theta_i/2)\), so \(\theta_i\le2\arccos(1-e_i/(2s_i))\). The unwrapped headings of the modeled route legs therefore span an interval of width at most \(2A\le\pi\). Projection onto the midpoint direction of that heading interval gives at least \(L\cos A\) as the Euclidean endpoint displacement. Its length is **exactly** the actual output distance, since it is the closing boundary chord; no lower model diagonal has been passed to an actual diagonal. The degenerate segment majorizer is understood with its usual double boundary traversal; if any internal heading reverses it incurs turn \(\pi\), and the same estimate applies (or take the limiting polygon statement). A zero-length closing chord contributes just its repeated label; for \(A<\pi/2\) the conclusion itself excludes it when \(L>0\).
+
+Consequently (1) may be sharpened, when \(N\arccos(1-\omega(\delta)/(2\kappa))\le\pi/2\), to
+\[
+ D-d_{\rm sel}\ \le\ 4\kappa\delta+
+ D\left[1-\cos\!\left(N\arccos(1-\omega(\delta)/(2\kappa))\right)\right].
+\tag{3}
+\]
+The actual matching, rate aggregation and terminal trimming from §§1–2 are unchanged. It is a quadratic rather than linear bound in the accumulated small-turn parameter, with the same sufficient criterion \(N\sqrt{\omega(\delta)}\to0\); it does not change the semicircle counterexample or permit unrestricted growing depth without a rate.
