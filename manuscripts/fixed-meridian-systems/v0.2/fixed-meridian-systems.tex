@@ -1,0 +1,612 @@
+% Manuscript 0.2. Compile until cross-references stabilize with pdfLaTeX.
+\documentclass[11pt,a4paper,reqno]{amsart}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage[width=154mm,height=236mm,headheight=14pt,headsep=6mm]{geometry}
+\usepackage{amsmath,amssymb,amsthm,tikz}
+\usepackage[expansion=false]{microtype}
+\definecolor{ink}{RGB}{24,55,84}
+\definecolor{accent}{RGB}{0,106,103}
+\usepackage[colorlinks=true,linkcolor=ink,citecolor=accent,urlcolor=ink,pdftitle={Slide distance to a primitive meridian in genus two}]{hyperref}
+\usepackage{bookmark}
+\numberwithin{equation}{section}
+\setcounter{tocdepth}{1}
+\raggedbottom
+\clubpenalty=10000
+\widowpenalty=10000
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\newcommand{\ord}{d_{\mathrm{ord}}}
+\newcommand{\marked}{d_{\mathrm{mark}}}
+\newcommand{\len}[1]{\ell\bigl(#1\bigr)}
+\newcommand{\res}[2]{\lvert #1\rvert_{#2}}
+\newcommand{\F}{\mathbb F}
+\newcommand{\Z}{\mathbb Z}
+\newcommand{\Tree}{\mathcal T}
+\newcommand{\UU}{\mathcal U}
+\title[Slide distance to a primitive meridian]{Slide distance to a primitive meridian\\ in genus two}
+\date{}
+\subjclass[2020]{57K30, 20E05}
+\keywords{Heegaard diagram, disk slide, primitive element, free product}
+\begin{document}
+\begin{abstract}
+Given a complete pair of disks on one side of a genus-two Heegaard splitting,
+how many slides expose a disk primitive on the other side?
+We construct diagrams of the three-sphere with $5m+7$ displayed intersections
+for which exactly $m$ slides are needed, even with unrestricted bands.
+A shortest path uses only bands disjoint from the marked opposite meridians.
+We compute the distance using the incidence tree of disk pairs and triples.
+For the corresponding free-group problem with arbitrary conjugators
+we prove the weaker necessary condition $F_{d+1}\ge m$ on the number
+$d$ of moves. The proof gives two exact lengths in a free product of
+cyclic groups. We also give a bounded-depth decision procedure for
+slides preserving the marking.
+\end{abstract}
+\maketitle
+
+\section{Two ways to count slides}
+
+Let $M=A\cup_\Sigma B$ be a genus-two Heegaard splitting.
+A \emph{complete pair} in a handlebody consists of two disjoint meridian
+disks whose complement after cutting is a ball. Mark complete pairs on
+both sides and denote their boundary systems by $\alpha$ and $\beta$.
+We call a $B$ disk \emph{primitive} if its boundary represents a member
+of a free basis of $\pi_1(A)$. This is equivalent to the existence of an
+$A$ disk whose boundary meets it once
+\cite{Gordon} (see also \cite[Lemma~3.1]{CKL}). Such a dual disk can be chosen from the entire
+handlebody, independently of the marking $\alpha$.
+
+An \emph{ordinary slide} replaces either disk of the current $B$ pair
+by its band sum with one parallel copy of the other disk. The core of the
+band is an embedded arc in $\Sigma$ joining the distinct boundary curves
+and otherwise disjoint from them. The other disk is retained.
+The result is again complete, as can be seen by cutting along the
+retained disk and pushing the band sum across the resulting disk spot.
+The core may cross $\alpha$ arbitrarily, and isotopies are free.
+Write $\ord$ for the least number of ordinary slides until the pair
+contains a primitive disk. We keep the splitting fixed throughout.
+
+For the \emph{marked} distance $\marked$ the diagram is transverse,
+the band misses $\alpha$, and the copy duplicates each old crossing in a
+small transverse rectangle. Between slides we allow isotopies preserving
+$\alpha$ setwise. Thus no crossing can be removed by pushing a curve
+across $\alpha$. Both distances are zero if the initial pair succeeds
+and infinite if there is no successful sequence.
+
+\begin{theorem}\label{thm:main}
+For each integer $m\ge2$ there is a genus-two diagram $D_m$ of $S^3$
+with $5m+7$ displayed intersections such that
+\[
+                 \ord(D_m)=\marked(D_m)=m .
+\]
+A shortest sequence retains one of the original disks throughout.
+\end{theorem}
+
+The input pair matters. Cho and McCullough \cite{CMdepth} measure
+tunnel depth from an individual disk to the primitive vertex in a
+quotient of the disk complex. Here each step carries a complete pair
+forward. The retained disk in Theorem~\ref{thm:main} is disjoint from
+the final primitive disk, even as the required number of slides tends
+to infinity. The proof uses their incidence tree \cite{CMtree} before
+taking any quotient. We identify a connected target in this tree
+and compute the distance to it along a sequence of embedded bands.
+
+The geometric restriction on a slide has an algebraic counterpart.
+In the free group $\F=\langle a,b\rangle$, allow one entry of a pair
+to be replaced by a product of one conjugate of each entry, in either
+order and with either sign for each. Conjugation, inversion and
+reordering of the entries cost nothing. Call the replacement a
+\emph{product move}. The band and the two old curves have a regular
+neighbourhood that is a pair of pants. Reading its boundary relation
+shows that each slide induces a product move. We impose no realizability
+condition on the conjugators in the algebraic problem.
+
+\begin{theorem}\label{thm:algebra}
+Put $F_0=0$, $F_1=1$, and $F_{i+2}=F_{i+1}+F_i$.
+For $m\ge2$ start with the pair
+\[
+            x=a^2b^3,\qquad y=a^{2m+1}b^{3m+1}.
+\]
+If a primitive entry $z$ occurs after $d$ product moves, then
+$F_{d+1}\ge m$. If also $[z]=\pm[x]$ in the abelianization of $\F$,
+then $F_{d+1}\ge 2m+1$.
+\end{theorem}
+
+The first estimate gives $d\ge\log_\varphi m$ for
+$\varphi=(1+\sqrt5)/2$, since $F_{d+1}\le\varphi^d$.
+The proof uses a planar estimate for products of conjugates.
+Finally we consider the search problem with a marking.
+
+\begin{theorem}\label{thm:search}
+For a finite piecewise-linear genus-two diagram $D$ and an integer $d\ge0$,
+it is decidable whether $\marked(D)\le d$.
+\end{theorem}
+
+\section{The diagrams and the upper path}\label{sec:family}
+
+\subsection{Signed slopes}
+Set $P=2m+1$ and $Q=3m+1$. Take two copies of the oriented flat torus
+$\mathbb R^2/\Z^2$. On each draw two directed straight curves through
+the origin with the following slope vectors in the indicated order.
+\[
+  \text{left}\quad (2,1),\ (P,m)
+  \qquad\qquad
+  \text{right}\quad (-3,1),\ (-Q,m).
+\]
+The determinants are $-1$ and $1$. Thus on each torus the two curves
+are simple and meet only at the origin. Excise small open disks there,
+meeting each curve in a single interval and avoiding the vertical
+meridians at first coordinate $1/2$. Glue the two boundary circles,
+matching the terminal end of each arc to the initial end of the
+corresponding arc on the other side. The opposite determinant signs
+give opposite cyclic orders, so this matching reverses boundary orientation.
+Denote the two resulting disjoint curves by $S$ and $T_0$.
+
+Use the vertical meridians as $\alpha$. Their complement after cutting
+is a four-holed sphere, so they define a handlebody $A$. Read words in
+$\F=\pi_1(A)=\langle a,b\rangle$ by recording signed crossings of
+$\alpha$. Choose positive directions to be increasing first coordinate
+on the left and decreasing first coordinate on the right.
+Starting at the entries into the left torus, we obtain
+\begin{equation}\label{eq:words}
+   x=a^2b^3,\qquad y=a^P b^Q,\qquad
+   u=[x]=(2,3),\qquad v=[y]=(P,Q).
+\end{equation}
+The number of crossings is $5+P+Q=5m+7$. As $\det(u,v)=-1$, the two
+curves are independent in $H_1(\Sigma;\Z)$ as well. A disconnected
+cut surface would give a nonzero relation by taking the oriented
+boundary of a component incident to another component.
+Hence $S,T_0$ cut $\Sigma$ into a four-holed sphere. Capping its
+boundary and identifying the paired disk spots on the boundary of
+a ball constructs $B$. We also use $S,T_0$ for the corresponding disks.
+
+The presentation $\langle a,b\mid x,y\rangle$ of $\pi_1(M)$ is trivial.
+Indeed, $a^2=b^{-3}$ and $a^P=b^{-Q}$ imply
+$a=a^P(a^2)^{-m}=b^{-1}$ and then $a^2=a^3$.
+The slides below give a direct identification of $M$.
+
+\subsection{A sequence of embedded bands}
+Call the gluing circle the seam. Label a crossing $+$ if it enters
+the left torus and $-$ otherwise. Parametrize the seam by $\mathbb R/\Z$
+so that $S_+,T_{0,-},S_-,T_{0,+}$ occur at $0,1/4,1/2,3/4$.
+At step $j$ the current pair is $S,T_j$, with $T_{j,+}$ at a point
+$t_j\in(1/2,1)$ and the other three crossings unchanged.
+
+Choose a thin parallel copy of $S$ on the side facing the gap from
+$t_j$ to $1$. Its crossings are $1-\varepsilon$ and $1/2+\varepsilon$,
+with $\varepsilon$ so small that
+$1/2+\varepsilon<t_j<1-\varepsilon$.
+The two displacements have opposite signs because $S$ crosses the seam
+in opposite directions. Take the subarc $[t_j,1-\varepsilon]$ as the
+core of the band to this copy. Its interior meets no curve.
+The two incident strands point into the left torus, so the splice
+traverses the copy in reverse. The two joined crossings disappear,
+and the remaining crossing of the copy enters the left torus at
+$t_{j+1}=1/2+\varepsilon$. This proves the induction on the cyclic order.
+At each stage transversality and compactness allow a smaller seam
+collar meeting the curves only in the crossing strands and missing
+the earlier connecting arcs and $\alpha$.
+
+\begin{figure}[ht]
+\centering
+\begin{tikzpicture}[x=1cm,y=.86cm,>=stealth,thick]
+\foreach \i in {0,6.8}{
+ \begin{scope}[xshift=\i cm]
+ \draw[gray,dashed,thin] (-.38,0)--(5.6,0);
+ \draw[ink] (0,1)--(0,-1);
+ \draw[ink,->] (0,.6)--(0,.18);
+ \draw[ink] (5.2,-1)--(5.2,1);
+ \draw[ink,->] (5.2,-.65)--(5.2,-.17);
+ \node[below,ink] at (0,-1) {$S_-$};
+ \node[below,ink] at (5.2,-1) {$S_+$};
+ \end{scope}}
+\draw[accent] (2.5,-1)--(2.5,1);
+\draw[accent,->] (2.5,.27)--(2.5,.83);
+\node[below,accent] at (2.5,-1) {$T_{j,+}$};
+\draw[ink,densely dashed] (.67,1)--(.67,-1) (4.53,-1)--(4.53,1);
+\draw[ink,->] (.67,.74)--(.67,.25);
+\draw[ink,->] (4.53,.25)--(4.53,.74);
+\draw[accent,very thick] (2.5,0)--(4.53,0) node[midway,below] {\small band};
+\node[above] at (2.6,1.1) {\small Before the slide};
+\begin{scope}[xshift=6.8cm]
+\draw[accent] (.67,-1)--(.67,1);
+\draw[accent,->] (.67,.26)--(.67,.76);
+\node[below,accent] at (1.15,-1) {$T_{j+1,+}$};
+\draw[accent,rounded corners=4pt] (4.53,1)--(4.53,.19)--(2.5,.19)--(2.5,1);
+\draw[accent,rounded corners=4pt] (2.5,-1)--(2.5,-.19)--(4.53,-.19)--(4.53,-1);
+\draw[accent,->] (2.5,.37)--(2.5,.84);
+\draw[accent,->] (4.53,-.37)--(4.53,-.84);
+\node[above] at (2.6,1.1) {\small After the slide};
+\end{scope}
+\end{tikzpicture}
+\caption{The seam interval from $S_-$ to $S_+$, with the left torus
+above. The dashed copy of $S$ becomes part of the new target.
+The crossing $T_{j,-}$ outside the picture stays fixed.}\label{fig:seam}
+\end{figure}
+
+To track the word with its basepoint, let $L_j$ and $R_j$ be the
+crossing strings from $T_{j,+}$ to $T_{j,-}$ and back, respectively.
+From the new positive crossing we first traverse the reversed left
+arc of the copy, then the old left arc. On the right the order is
+reversed. With no letters on the connectors, the raw strings satisfy
+\[
+ L_{j+1}=a^{-2}L_j,\qquad R_{j+1}=R_j b^{-3}.
+\]
+Hence $T_j$ has $P+Q+5j$ displayed crossings, while its freely reduced
+word for $0\le j\le m$ is
+\begin{equation}\label{eq:target}
+                   a^{P-2j}b^{Q-3j}.
+\end{equation}
+In particular $T_m$ represents $w=ab$, primitive since $(ab,b)$
+is a basis. This proves $\ord(D_m)\le\marked(D_m)\le m$.
+
+A dual disk for $T_m$ now gives a cancelling pair. Destabilizing gives
+a genus-one splitting of the same simply connected manifold. In a
+genus-one splitting, the minimal intersection number of the two
+meridian slopes is the absolute exponent of the single relator in the
+infinite cyclic group of the first solid torus. Triviality forces
+intersection one. Such a pair of slopes is a torus basis, giving the
+standard gluing for $S^3$. The original splitting is therefore a
+stabilization of this standard genus-one splitting.
+
+\section{Distance in the tree of disk pairs and triples}\label{sec:tree}
+
+Work in the standard genus-two splitting of $S^3$.
+Consider the simplicial complex of nonseparating disks of $B$.
+A vertex is an isotopy class, and distinct vertices span a simplex
+if they have disjoint representatives. In genus two each disjoint
+pair is complete. Indeed, cutting along one disk gives a solid torus
+with two spots. If the second disk is boundary parallel there, the
+disk it cuts off on the boundary contains zero, one, or two spots,
+making the original disk inessential, parallel to the first, or
+separating, respectively. Hence the second disk cuts the solid torus
+into a ball.
+
+Let $\Tree$ have the pairs and triples of the complex as its vertices,
+with edges given by inclusion. We use two facts from the disk-complex
+literature.
+\begin{enumerate}
+\item $\Tree$ is a tree. For each disk $E$ the subgraph $\Tree_E$
+of pairs and triples containing $E$ is connected. In the barycentric
+subdivision this subgraph is the link of the original vertex $E$.
+See Cho and McCullough \cite[\S4, especially Theorem~4.1 and the
+preceding paragraph]{CMtree}.
+\item The complex spanned by primitive disks is connected
+\cite[\S5, Theorem~5.3 and its consequence]{CMtree}. In particular
+one can pass between any two primitive disks by a chain of primitive
+disks with consecutive members disjoint. This also follows by successive
+outermost-arc surgeries on a primitive disk toward another in minimal
+position. The surgery disks are primitive and can be pushed off the
+previous disk while reducing intersection with the destination.
+\end{enumerate}
+Define the target subgraph
+\[
+          \UU=\bigcup_{E\ {\rm primitive}}\Tree_E .
+\]
+Consecutive links in the chain in (2) share the vertex given by
+the corresponding pair. Thus $\UU$ is a connected subtree.
+Membership requires only one primitive constituent. This enlarges the
+primitive subtree in \cite[\S5]{CMtree}, whose vertices have all
+constituents primitive.
+
+\begin{proposition}\label{prop:tree}
+For a complete pair $K$ in the standard genus-two splitting of $S^3$,
+the ordinary slide distance to a pair containing a primitive disk is
+\[
+              \ord(K)=\left\lceil
+                 \frac{\operatorname{dist}_{\Tree}(K,\UU)}{2}
+                       \right\rceil ,
+\]
+where each incidence edge has length one.
+\end{proposition}
+
+\begin{proof}
+A slide produces a disk disjoint from both old disks after a small
+push. Its relative class in $H_2(B,\partial B;\Z)$ is a signed sum
+of the two old basis elements. It is therefore nonseparating and
+distinct up to isotopy from both. The old and new pairs are joined
+through their triple by two incidence edges. Every successful sequence
+thus gives the lower bound in the formula.
+
+Conversely, let a triple contain a given pair. We can realize the triple
+with the current representatives of that pair. Indeed, isotopic
+disjoint boundary multicurves can be aligned by an ambient isotopy
+on the surface. The corresponding disks can then be aligned one
+at a time by removing interior intersection circles and using
+irreducibility of the handlebody and of the solid torus cut along the
+first disk. Cut along the pair.
+The third disk in the resulting four-spotted ball partitions the
+spots into two sets of two. A side with at most one spot would give
+an inessential or parallel disk. Each side contains one spot of each
+old disk, since otherwise gluing back the two spot pairs would leave
+the third disk separating. On one side, the part of the sphere outside
+the spots is a pair of pants. An arc joining the two spots in it
+gives a slide with the third boundary as the band sum. This realizes
+the prescribed disk class, since disks in a ball with isotopic boundaries
+are isotopic. Either old disk may be retained.
+
+We may use the desired representative at every step. Indeed, two
+representatives of a pair have isotopic boundary multicurves.
+After matching boundaries, the disks can be matched successively
+by innermost-circle removal and irreducibility of the cut handlebody.
+
+Now follow a shortest path from $K$ to $\UU$, realizing each successive
+pair--triple--pair segment by a slide. If the path ends at a triple,
+append one edge to a pair containing a primitive constituent of that
+triple. This uses exactly the stated number of slides.
+\end{proof}
+
+\begin{proof}[Proof of Theorem~\ref{thm:main}]
+Let $K_j=\{S,T_j\}$ and $H_j=\{S,T_{j-1},T_j\}$ for $1\le j\le m$,
+and put $K_0=\{S,T_0\}$. The walk
+\[
+                K_0,H_1,K_1,H_2,\ldots,K_{m-1},H_m,K_m
+\]
+has no backtracking. Indeed the vectors $v-ju$ of the $T_j$
+are distinct up to sign and different from $\pm u$ by independence
+of $u,v$. Thus consecutive pair vertices differ, as do consecutive
+triple vertices. The walk is a geodesic.
+
+For $r,s\ge2$, killing $a^rb^s$ in $\F$ gives a group surjecting
+onto the noncyclic group $(\Z/r)*(\Z/s)$. Killing a primitive element
+would give $\Z$. This excludes $S$ and, by \eqref{eq:target}, every
+$T_j$ with $j<m$. The first vertex in $\UU$ is therefore $H_m$.
+A geodesic entering a connected subtree first meets it at a nearest
+vertex, by uniqueness of paths in a tree. Hence
+$\operatorname{dist}_{\Tree}(K_0,\UU)=2m-1$.
+Proposition~\ref{prop:tree} gives $\ord(D_m)=m$, and the marked
+path of Section~\ref{sec:family} gives equality for $\marked$ as well.
+\end{proof}
+
+\section{An obstruction allowing arbitrary conjugators}\label{sec:algebra}
+
+The incidence tree uses actual disks. We now prove
+Theorem~\ref{thm:algebra} without assuming any underlying diagram.
+
+\subsection{Counting occurrences}
+Expand each entry after a sequence of product moves as a product of
+conjugates of $x^{\pm1}$ and $y^{\pm1}$. Count the $x$ factors before
+cancellation, ignoring letters inside conjugators. Inversion reverses
+the order and changes signs, while conjugation acts on each factor,
+so neither operation changes this count. A product move adds the
+two counts and retains one of them. Starting with $(1,0)$, the counts
+in decreasing order after $d$ moves are at most $(F_{d+1},F_d)$
+componentwise, by induction. For an entry $z$ write
+\begin{equation}\label{eq:count}
+       [z]=c u+e v,\qquad |c|\le n\le F_{d+1},
+\end{equation}
+where $n$ counts its $x$ factors and $c,e$ are the signed counts
+of $x,y$ factors.
+
+Let $q$ impose $a^P=b^Q=1$. Since $P$ is odd and $3$ is coprime
+to $Q$, we may write the quotient as
+\[
+ G=\langle C\mid C^P=1\rangle *\langle D\mid D^Q=1\rangle,
+ \quad C=q(a^2),\quad D=q(b^3).
+\]
+Then $q(x)=CD$ and $q(y)=1$. Let $\ell(g)$ be the minimum number
+of conjugates of $(CD)^{\pm1}$ with product $g\in G$.
+This number is finite since imposing $CD=1$ leaves a cyclic
+group of order dividing $\gcd(P,Q)=1$. It is invariant under
+conjugation and inversion, and $\len{q(z)}\le n$.
+
+\subsection{A planar estimate}
+For an integer $r$ put $\res{r}{k}=\min_{j\in\Z}|r-jk|$.
+A syllable is a nonidentity power in one free factor.
+
+\begin{lemma}\label{lem:region}
+Let $W$ be a cyclically alternating word of at least two syllables in
+$G$. If $W$ is a product of $n$ conjugates of $(CD)^{\pm1}$,
+then some syllable $C^r$ has $\res{r}{P}\le n$, or some syllable $D^s$
+has $\res{s}{Q}\le n$.
+\end{lemma}
+\begin{proof}
+Join the presentation complexes of the two cyclic factors by an
+interval. Realize the given equality by a map of a disk with $n$
+open disks removed to this space. On the outer circle trace $W$,
+crossing the interval once at each change of factor. On each inner
+circle trace a signed copy of $CD$ with the appropriate boundary
+orientation. To see that the map exists, cut along disjoint arcs
+from the outer circle to the holes in the order of the factors.
+Map the arcs along the conjugating paths, choosing basepoint paths
+on the outer circle as necessary. The remaining disk has null-homotopic
+boundary by the product equality, so it can be filled.
+
+Take a piecewise-linear representative relative to these boundary
+paths. Collapse the two factor spaces to the respective endpoints
+of the interval to obtain a height function. At an interior height
+different from all vertex values its level set consists of disjoint
+proper arcs and circles, each mapped to a point. Cut along the level set.
+Each region maps into one factor space with a half-interval attached.
+The sum of its oriented boundary exponents is zero modulo that factor's
+order, since the total oriented boundary is null-homologous there.
+Each inner circle supplies one contribution of magnitude one in each
+factor, and the cut edges supply none.
+
+Mark a point on each outer syllable and group these points by region.
+Every block has a single factor colour. This partition is noncrossing.
+Indeed, two interleaving pairs belonging to distinct blocks could be
+joined by disjoint arcs through their respective regions. Capping all
+inner circles would then give two disjoint arcs with alternating
+endpoints in a disk, which is impossible.
+
+There is a singleton block. Otherwise choose a directed gap between
+distinct points of one block with the fewest intervening points among
+all such gaps. Alternation puts a point of the other colour inside
+the gap. All points in its block must be inside too, by noncrossing.
+That point and another in its block give a shorter gap, a contradiction.
+The region of a singleton balances its one outer exponent against at
+most $n$ inner contributions of magnitude one. This proves the estimate.
+\end{proof}
+
+\subsection{Primitive words}
+Put $w=ab$ and $p=w^2b$. The pair $(p,w)$ is a basis, by the
+successive changes $(a,b)\to(w,b)\to(w,p)\to(p,w)$.
+We use the rank-two fact that abelianization gives a bijection between
+oriented primitive conjugacy classes and coprime integer vectors
+\cite[Corollary~3.2]{OZ}, \cite[\S2.1]{LX}.
+A coprime nonnegative pair has a positive primitive representative in
+the chosen basis. Indeed, subtract the smaller positive coordinate
+from the larger until reaching a coordinate vector, allowing a final
+subtraction at equality. Reverse the steps by Nielsen substitutions.
+For example $w\mapsto pw$ adds the second coordinate to the first.
+
+Suppose now that $z$ is primitive and $F_{d+1}<m$. Orient $z$ so
+that $e>0$ if $e\ne0$. Its coordinates in the basis $(p,w)$ are
+$(c+me,e)$ because $[p]=u$ and $v=mu+[w]$. For $e>0$ both
+coordinates are positive by \eqref{eq:count}. For $e=0$ primitivity
+forces $c=\pm1$, so after orienting we may use $p$ itself.
+Thus $z$ up to conjugation and inversion is a positive word in $p,w$.
+
+In $G$ one has
+\[
+      q(a)=C^{m+1},\qquad q(b)=D^{-m},\qquad q(b^2)=D^{m+1}.
+\]
+Each block $p=abab^2$ or $w=ab$ starts in the first factor and
+ends in the second. Its syllables alternate and have residue distances
+at least $m$. These properties persist cyclically under any positive
+concatenation. Lemma~\ref{lem:region} gives $\len{q(z)}\ge m$,
+contradicting \eqref{eq:count}. This proves the general bound.
+
+\begin{proposition}\label{prop:lengths}
+The quotient lengths satisfy
+\[
+                 \len{q(w)}=m,\qquad \len{q(p)}=2m+1.
+\]
+\end{proposition}
+\begin{proof}
+The first lower bound follows from Lemma~\ref{lem:region}.
+For the second, consider
+\[
+          q(p)=C^{m+1}D^{-m}C^{m+1}D^{m+1}.
+\]
+If an expression used $n\le2m$ factors, their signed count would be
+$1$ modulo $Q$ by projection to the $D$ factor. In $[-2m,2m]$
+this forces the count to be $1$. Thus $n$ is odd and $n\le2m-1$.
+
+Apply the region construction of Lemma~\ref{lem:region}. If the two
+outer $C$ syllables belonged to different regions, each would require
+at least $m$ inner $C$ contributions. These sets of contributions are
+disjoint. Similarly separate regions for the two $D$ syllables require
+at least $m+(m+1)$ inner $D$ contributions. Both alternatives exceed
+$n$. Consequently each pair lies in a single region of its own colour,
+contradicting noncrossing.
+
+For the upper bounds change one letter $D^\epsilon$ at a time to
+$C^{-\epsilon}$, where $\epsilon=\pm1$. If $U,V$ are the words
+before and after a change, $UV^{-1}$ is conjugate to
+$D^\epsilon C^\epsilon$, itself conjugate to $(CD)^\epsilon$.
+For $q(w)$ the $m$ changes leave $C^{2m+1}=1$.
+For $q(p)$ the $2m+1$ changes leave
+$C^{2(m+1)+m-(m+1)}=1$. Telescoping the successive differences
+gives both bounds.
+\end{proof}
+
+If $[z]=\pm u$ and $z$ is primitive, uniqueness gives $p$ up to
+conjugation and inversion. Proposition~\ref{prop:lengths} and
+\eqref{eq:count} give $2m+1\le F_{d+1}$, completing the proof of
+Theorem~\ref{thm:algebra}. The exact lengths count conjugates in $G$.
+Realizing an expression by product moves, or by embedded bands, would
+require additional information.
+
+\section{Finite search with a marking}\label{sec:search}
+
+Cut $\Sigma$ along $\alpha$ to obtain a four-holed sphere. Cut this
+sphere along the resulting $\beta$ arcs and any closed $\beta$ curves.
+Each resulting face is planar. The two sides of a cut $\beta$ segment
+are its \emph{banks}. Keep both banks also for a closed curve with no
+crossings. A marked slide has its core in one face, joining banks
+of distinct $\beta$ curves away from the crossings.
+
+\begin{lemma}\label{lem:orbits}
+Fix two distinct feet on the boundary of a connected planar face with
+$h$ boundary circles. Under homeomorphisms fixing the boundary pointwise,
+proper simple arcs between the feet have one orbit if the feet lie on
+distinct circles, and $2^{h-1}$ orbits otherwise.
+\end{lemma}
+\begin{proof}
+For feet on different circles, a thin neighbourhood of the circles
+and the arc is a pair of pants with a single interior frontier.
+Its complement is connected and planar with prescribed boundary.
+For feet on the same circle, the neighbourhood of that circle and
+the arc has two interior frontiers. The intervals between the feet
+distinguish the two sides. Planarity separates the remaining circles
+into two labelled sets, one on each side.
+
+Conversely attach a planar piece on each frontier with its assigned
+boundary circles, allowing a disk for an empty set. Classification of
+compact planar surfaces identifies the result with the face. The
+same classification applied piece by piece identifies any two
+realizations of the same allocation. The identifications can match
+the arcs on their neighbourhoods and the given boundary parametrizations
+by adjustments in collars. This proves both counts.
+\end{proof}
+
+\begin{proof}[Proof of Theorem~\ref{thm:search}]
+For each eligible pair of banks choose one foot on each.
+Reparametrizing a segment on both banks simultaneously moves any
+foot to the chosen one. Such a reparametrization extends over a thin
+neighbourhood away from $\alpha$. The same holds on a closed curve.
+One representative of each orbit in Lemma~\ref{lem:orbits} suffices.
+Indeed the boundary-fixing face homeomorphism extends by the identity
+and glues to a homeomorphism of $\Sigma$ preserving both systems.
+It extends across both handlebodies by extending over the paired disks
+and then over the cut balls. It carries the thin copies and transverse
+rectangles to equivalent choices and preserves primitivity. Consequently
+every continuation of one slide has a corresponding continuation from
+its representative. For example, different winding numbers across
+an annulus can give the same orbit.
+
+Representatives can be found by enumerating simple polygonal arcs with
+rational vertices in triangulated faces, using rational feet. Test the
+boundary allocation by cutting along the candidate. Every orbit has
+such a representative by polygonal approximation relative to the feet,
+so the known orbit counts guarantee termination. For each representative
+try both choices of disk to replace. Store the full marked diagram of
+the child, including the new crossings in their actual order.
+
+At each node read the two words and test primitivity. Reject a word
+whose exponent vector is not coprime. For a coprime vector, invert
+generators as necessary to make the coordinates nonnegative. Construct
+the positive primitive representative as in Section~\ref{sec:algebra}.
+Compare cyclic reductions up to rotation, which decides conjugacy in
+a free group. The rank-two bijection makes this test exact.
+Searching this finitely branching tree through depth $d$, including
+the initial node, proves the theorem.
+\end{proof}
+
+The three results leave separate questions. Does allowing arbitrary
+conjugators in Theorem~\ref{thm:algebra} shorten the minimum for any
+$m$? For diagrams beyond the family $D_m$, when does a shortest path
+to the subtree $\UU$ admit bands respecting a given marking?
+The finite search tests a prescribed bound and gives no general
+termination criterion for unbounded marked reachability.
+
+\begin{thebibliography}{9}
+\bibitem{CKL}
+S. Cho, Y. Koda, and J. H. Lee,
+\href{https://doi.org/10.1016/j.topol.2020.107092}{Disk surgery and the primitive disk complexes of the $3$-sphere},
+\emph{Topology Appl.} \textbf{272} (2020), 107092.
+\bibitem{CMtree}
+S. Cho and D. McCullough,
+\href{https://doi.org/10.2140/gt.2009.13.769}{The tree of knot tunnels},
+\emph{Geom. Topol.} \textbf{13} (2009), 769--815.
+\bibitem{CMdepth}
+S. Cho and D. McCullough,
+\href{https://doi.org/10.1090/S0002-9947-2010-05248-1}{Tunnel leveling, depth, and bridge numbers},
+\emph{Trans. Amer. Math. Soc.} \textbf{363} (2011), 259--280.
+\bibitem{Gordon}
+C. McA. Gordon,
+\href{https://doi.org/10.1016/0166-8641(87)90093-9}{On primitive sets of loops in the boundary of a handlebody},
+\emph{Topology Appl.} \textbf{27} (1987), 285--299.
+\bibitem{LX}
+J. Lee and B. Xu,
+\href{https://doi.org/10.1090/tran/7953}{Bowditch's Q-conditions and Minsky's primitive stability},
+\emph{Trans. Amer. Math. Soc.} \textbf{373} (2020), 1265--1305.
+\bibitem{OZ}
+R. P. Osborne and H. Zieschang,
+\href{https://doi.org/10.1007/BF01389191}{Primitives in the free group on two generators},
+\emph{Invent. Math.} \textbf{63} (1981), 17--24.
+\end{thebibliography}
+\end{document}

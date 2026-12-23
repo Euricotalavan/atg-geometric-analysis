@@ -4,6 +4,8 @@ Which metric spaces admit one compatible system of tensor spectral prices? This 
 
 ## Start here
 
+[English manuscripts, PDFs and verification programs](#manuscripts)
+
 **Latest topology research update (R432–R439):** [Actual reductions, marked kernel and surgery certificates, and open problems](research/R439-native-topology-research-update.md). This index separates the independently reviewed conditional results and exact replay files from the unresolved general existence problem. No new proof of Poincaré is claimed.
 
 ### Topology: common-kernel systoles
@@ -763,9 +765,13 @@ The strongest results are analytic research proofs with independent model review
 
 ## Manuscripts
 
-- [Hyperbolic configurations in Euclidean books](manuscripts/hyperbolic-books/) · [PDF](manuscripts/hyperbolic-books/hyperbolic-books.pdf) · [LaTeX](manuscripts/hyperbolic-books/hyperbolic-books.tex). Revision 1.1. Sharp six-point bound and local splitting count for three pages, with a certified three-parameter family of seven-point metrics and unique realizations in four pages.
-- [Six hyperbolic points in a priced Euclidean book, v0.1](manuscripts/six-hyperbolic-points-in-a-priced-euclidean-book-v0.1.md). Working draft; the later general-position and calibration results are in R143 above.
-- [Finding a primitive meridian by slides relative to a fixed disk system, v0.1](manuscripts/fixed-meridian-systems/v0.1/README.md). Working draft; fixed-system scope, not an alternative Poincaré proof.
+| Paper | Files | Main result |
+| --- | --- | --- |
+| [Hyperbolic configurations in Euclidean books](manuscripts/hyperbolic-books/), rev. 1.2 | [PDF](manuscripts/hyperbolic-books/hyperbolic-books.pdf) · [LaTeX](manuscripts/hyperbolic-books/hyperbolic-books.tex) | The maximum size of a noncollinear configuration in three pages is six. In four pages a three-parameter family of seven-point metrics is uniformly separated from all restrictions of eight-point realizations. The global eight-point question remains open. |
+| [Slide distance to a primitive meridian in genus two](manuscripts/fixed-meridian-systems/v0.2/), v0.2 | [PDF](manuscripts/fixed-meridian-systems/v0.2/fixed-meridian-systems.pdf) · [LaTeX](manuscripts/fixed-meridian-systems/v0.2/fixed-meridian-systems.tex) | The displayed diagrams of the three-sphere require exactly $m$ ordinary slides. A shortest path also respects the marking. A separate Fibonacci obstruction holds for algebraic moves with arbitrary conjugators. |
+| [Common-kernel systoles and weak reduction of Heegaard splittings](manuscripts/common-kernel-systoles/) | [PDF](manuscripts/common-kernel-systoles/common-kernel-systoles.pdf) · [LaTeX](manuscripts/common-kernel-systoles/common-kernel-systoles.tex) | A closed orientable splitting of genus at least two is weakly reducible exactly when some hyperbolic metric admits a common-kernel systole with at most three crossing pairs in projection. The existence of such a metric from simple connectivity alone is not proved here. |
+
+Earlier drafts include [Six hyperbolic points in a priced Euclidean book, v0.1](manuscripts/six-hyperbolic-points-in-a-priced-euclidean-book-v0.1.md) and [Finding a primitive meridian by slides relative to a fixed disk system, v0.1](manuscripts/fixed-meridian-systems/v0.1/README.md).
 
 The [R179 cell-bound Lean candidate](lean/candidates/R179SeparatedEpigraphCellBound_UNVERIFIED.lean) is uncompiled and not counted as a verified theorem. The full new geometric results use analytic proofs and the cited price-selection inputs.
 
@@ -784,7 +790,7 @@ Browse the [research notes](research/), [replay scripts](experiments/), or [firs
 
 - [R29–R30: cofacial bands and bounded-depth search](research/R30-bounded-cofacial-slide-search.md). The search carries actual marked diagrams, not only words.
 - [R31–R35: exact examples and uniform fixed-system obstructions](research/R35-uniform-two-slide-obstruction.md). The first three examples have minimum depths 2, 3 and 4 for bands avoiding the fixed A system.
-- [R37–R40: bounds for ordinary slides](research/R40-fibonacci-unrestricted-slide-bound.md). Allowing arbitrary A crossings, a primitive after d slides still requires the Fibonacci number F_(d+1) to be at least m in this marked family. The bound is not a new proof of the Poincaré theorem.
+- [R37–R40: bounds for ordinary slides](research/R40-fibonacci-unrestricted-slide-bound.md). Allowing arbitrary A crossings, a primitive after d slides still requires the Fibonacci number F_(d+1) to be at least m in this marked family. For the same geometric family the [revised manuscript](manuscripts/fixed-meridian-systems/v0.2/) computes the exact ordinary slide distance $m$ using the disk complex.
 - [R41: nine-point hyperbolic cross and a routing gap](research/R41-hyperbolic-nine-cross-routing-gap.md). An exact metric product and a fixed spectral wedge where general assisted contraction beats independent routing; no common spectral realization of the hyperbolic cross is claimed. [Rational routing checks](experiments/check-r41-nine-cross-routing.mjs).
 - [R42: a binary phase contraction saturates the routing cap](research/R42-binary-phase-routing-cap.md). An explicit two-copy contraction with genuine phase coupling; the dual still rules out improvement by this two-tree construction.
 - [R43: one three-terminal star beats the fixed routing cap](research/R43-single-site-star-routing-gain.md). One phase-only auxiliary covector suffices in some finite power; an explicit table and a hyperbolic spectral realization remain open.

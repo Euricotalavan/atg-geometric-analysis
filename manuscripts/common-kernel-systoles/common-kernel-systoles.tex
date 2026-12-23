@@ -1,0 +1,798 @@
+% Standalone manuscript. Compile with pdfLaTeX until references stabilize.
+\documentclass[11pt,a4paper,reqno]{amsart}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,amssymb,amsthm}
+\usepackage[width=154mm,height=236mm,headheight=14pt,headsep=6mm]{geometry}
+\usepackage{microtype,tikz}
+\definecolor{ink}{HTML}{183754}
+\definecolor{accent}{HTML}{006A67}
+\usepackage[colorlinks=true,linkcolor=ink,citecolor=accent,urlcolor=ink,
+  pdfauthor={},pdftitle={Common-kernel systoles and weak reduction of Heegaard splittings}]{hyperref}
+\usepackage{bookmark}
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{corollary}[theorem]{Corollary}
+\newtheorem{lemma}[theorem]{Lemma}
+\numberwithin{equation}{section}
+\newcommand{\Z}{\mathbb Z}
+\newcommand{\supp}{\operatorname{supp}}
+\setcounter{tocdepth}{1}
+\raggedbottom
+\clubpenalty=10000
+\widowpenalty=10000
+\displaywidowpenalty=10000
+
+\begin{document}
+\title{Common-kernel systoles and weak reduction\\of Heegaard splittings}
+\subjclass[2020]{Primary 57K30. Secondary 30F45, 57K20}
+\keywords{Heegaard splitting, weak reduction, hyperbolic surface, systole, intersection number}
+\begin{abstract}
+Let a closed Heegaard surface of genus at least two carry a hyperbolic
+metric. Consider the cover corresponding to the loops that contract in
+both handlebodies. We prove that the splitting is weakly reducible
+if and only if some hyperbolic metric admits a systole of this cover
+whose projection has at most three unordered pairs of coincident
+visits. No assumption on the fundamental group of the three-manifold
+is required. The signed intersections of the systole
+with its translates have zero sums in each coordinate of the splitting
+homomorphism. These identities exclude one and two crossing pairs and
+force a rank-two abelian group of labels at three pairs. We construct
+disk boundaries in a regular neighborhood of the projected curve.
+For the converse we shrink a pants decomposition and use a uniform
+trace estimate for null-homologous geodesics on a pair of pants.
+At four pairs we classify the signed supports allowed by the
+intersection identities.
+\end{abstract}
+\maketitle
+\markboth{Common-kernel systoles and weak reduction}{Common-kernel systoles and weak reduction}
+
+\section{The crossing criterion}
+
+Let $M=A\cup_\Sigma B$ be a Heegaard splitting of a closed connected
+orientable three-manifold, with $g=\operatorname{genus}(\Sigma)\ge2$.
+An essential simple closed curve on $\Sigma$ that contracts in both
+handlebodies bounds a compressing disk on each side by Dehn's
+lemma~\cite{Papa}. What information survives if the shortest curve
+contracting on both sides has self-intersections?
+
+Fix a basepoint and write $\Pi=\pi_1(\Sigma)$. The inclusions induce
+epimorphisms $\alpha\colon\Pi\to F_A=\pi_1(A)$ and
+$\beta\colon\Pi\to F_B=\pi_1(B)$ onto free groups of rank $g$.
+The splitting homomorphism and its associated regular cover are
+\[
+ \Phi=(\alpha,\beta),\qquad K=\ker\Phi,\qquad
+ p\colon X=\widetilde\Sigma/K\longrightarrow\Sigma.
+\]
+Equip $\Sigma$ with any hyperbolic metric and $X$ with its pullback.
+A \emph{systole} of $X$ is a shortest noncontractible closed geodesic.
+Such curves exist by Lemma~\ref{lem:short}. For a systole
+$c\colon S^1\to X$ parametrized once, set $\gamma=p\circ c$ and define
+\[
+ N(c)=\#\bigl\{\{u,v\}\subset S^1\mid u\ne v,\ \gamma(u)=\gamma(v)\bigr\}.
+\]
+A point with $m$ visits contributes $\binom m2$, so a triple point
+accounts for three pairs.
+
+A splitting is \emph{weakly reducible} if it admits compressing disks on
+opposite sides with disjoint boundaries, and \emph{strongly irreducible}
+otherwise. A common disk boundary makes the splitting \emph{reducible}
+and gives a weak reduction by taking a parallel copy on one side.
+
+\begin{theorem}\label{thm:main}
+For every systole $c$ of $X$, the number $N(c)$ is finite and is
+either zero or at least three. If $N(c)=0$, the projection is a
+common disk boundary. If $N(c)=3$, every neighborhood of $\gamma$
+in $\Sigma$ contains either a common disk boundary or two disjoint
+essential simple closed curves bounding disks on opposite sides.
+In particular, for a strongly irreducible splitting, every such
+systole for every hyperbolic metric has $N(c)\ge4$.
+\end{theorem}
+
+Minimizing $N(c)$ over all metrics and systoles distinguishes reducible
+splittings from weakly reducible splittings without a common meridian.
+
+\begin{theorem}\label{thm:iff}
+A splitting is weakly reducible if and only if there exists a
+hyperbolic metric on $\Sigma$ for which some systole of $X$ has
+$N(c)\le3$. A metric admitting $N(c)=0$ exists exactly for reducible
+splittings. For a weakly reducible splitting without a common disk
+boundary, one can choose the metric so that every systole of $X$
+has $N(c)=3$.
+\end{theorem}
+
+The homomorphism $\Phi$ is classical in the work of Stallings and
+Jaco~\cite{Stallings,Jaco}. With $N_A=\ker\alpha$ and $N_B=\ker\beta$,
+van Kampen gives $\pi_1(M)=\Pi/(N_A N_B)$. Indeed, each handlebody
+group is a quotient of $\Pi$, and their pushout imposes both sets
+of relations. The product map $\Phi$ is onto precisely when this
+quotient is trivial. If $\Pi=N_A N_B$, then $\alpha(N_B)=F_A$ and
+$\beta(N_A)=F_B$, giving both coordinate subgroups. Conversely, if
+$\Phi$ is onto, every element of $\Pi$ has the same $\alpha$-image
+as some element of $N_B$, whence $\Pi=N_A N_B$.
+
+We work with the deck group
+$G=\Phi(\Pi)\le F_A\times F_B$. The main observation is that the
+signed intersections of $c$ with its translates form a matrix on
+the full product, extended by zero off $G$. Each row and column
+sums to zero because the intermediate covers corresponding to
+$N_A$ and $N_B$ are planar. At three crossing pairs this forces
+commutativity on the projected graph, making it possible to read
+off disk boundaries from two planar configurations. To prove the
+converse, Section~\ref{sec:converse} uses short cuffs to confine
+the projected systoles to individual pairs of pants. A trace
+comparison there reduces the shortest null-homologous classes to
+six seam crossings. Section~\ref{sec:eight} examines the signed
+support at four crossing pairs.
+
+\begin{corollary}\label{cor:genus}
+If $\pi_1(M)=1$ and some systole has $N(c)\le3$, the given splitting
+is reducible. Cutting along a reducing sphere and capping gives two
+simply connected closed manifolds with induced splittings of strictly
+smaller positive genera.
+\end{corollary}
+
+\begin{proof}
+If $M$ is reducible, Haken's theorem~\cite{Haken} gives a reducing sphere
+for the splitting. If $M$ is irreducible, apply the Casson--Gordon
+theorem~\cite{CG} to the weak reduction from Theorem~\ref{thm:main}.
+The alternative of a closed two-sided incompressible surface of
+positive genus is impossible since its fundamental group would
+inject into $\pi_1(M)$.
+
+The two disks with common boundary form a sphere $S$ after smoothing.
+It separates since $H_1(M;\Z/2)=0$, for otherwise a loop would cross
+it just once. Its equator $S\cap\Sigma$ therefore separates $\Sigma$.
+Essentiality gives positive genera on both sides adding to $g$.
+Cutting each handlebody along its disk leaves handlebodies. On each
+side of $S$ cap by a ball bisected by a disk spanning the equator.
+Each half-ball attaches along a disk, preserving the handlebody type.
+The two capped manifolds have fundamental groups whose free product
+is $\pi_1(M)$ by van Kampen, so both groups are trivial.
+\end{proof}
+
+This argument uses no identification of $M$ with a standard manifold.
+The metric construction in Theorem~\ref{thm:iff} starts from
+compressing disks. It does not supply such disks from simple
+connectivity alone.
+
+\section{Signed intersections in the common cover}
+
+\begin{lemma}\label{lem:short}
+The group $K$ is nontrivial and $X$ has a systole. Every systole is
+embedded. Its distinct deck translates are transverse wherever they meet,
+and any two meet at most once.
+\end{lemma}
+
+\begin{proof}
+Each of $N_A,N_B$ contains a nontrivial meridian. Choose nonidentity
+elements $u\in N_A$, $v\in N_B$. They act by hyperbolic translations
+on $\mathbb H^2$. If their axes agree, conjugate $v$ in $\Pi$ so that
+the axes differ. Such a conjugation exists since a group preserving
+one geodesic cannot act cocompactly on the plane, by invariance of
+distance to the geodesic. Normality preserves membership in $N_B$.
+The resulting elements do not commute, so $1\ne[u,v]\in K$.
+
+Only finitely many conjugacy classes in $\Pi$ have translation
+length at most any fixed $L$. Conjugate each axis to meet a compact
+fundamental domain. The corresponding isometry then moves some point
+of that domain a distance at most $L$, giving only finitely many
+choices by proper discontinuity. Thus the positive lengths in $K$
+have a minimum $\ell$. A minimizing axis projects to a closed geodesic
+in $X$. Every noncontractible rectifiable loop in $X$ has length at
+least $\ell$ by lifting it to a path between points related by a
+nonidentity element of $K$. A repeated visit on a minimizing loop
+would cut it into two shorter loops, at least one noncontractible.
+
+The stabilizer of the compact image of $c$ is finite by proper
+discontinuity, hence trivial since $G$ is torsion-free. Geodesic
+uniqueness now rules out tangencies with nonidentity translates.
+For two intersections, join them by the shorter arc on each curve.
+The resulting loop of length at most $\ell$ cannot be nullhomotopic,
+since the two lifted geodesic segments would then have the same
+endpoints and coincide. Shortening at a transverse corner gives a
+contradiction. This is the usual systolic intersection argument
+(cf.~\cite[p.~655]{FP}), applied here to a possibly infinite-area cover.
+\end{proof}
+
+Orient $\Sigma$, all its covers and $c$, and use the left deck action.
+On $F_A\times F_B$ define
+\[
+ I(s)=
+ \begin{cases}
+ c\cdot sc,&s\in G\setminus\{1\},\\
+ 0,&\text{otherwise},
+ \end{cases}
+\]
+where the dot denotes algebraic intersection, with the tangent to
+$c$ first.
+
+\begin{proposition}\label{prop:matrix}
+The entries of $I$ lie in $\{0,1,-1\}$, with finite support of size
+$2N(c)$. They satisfy
+\begin{equation}\label{eq:balance}
+ I(s^{-1})=-I(s),\qquad
+ \sum_{b\in F_B}I(a,b)=0,\qquad
+ \sum_{a\in F_A}I(a,b)=0 .
+\end{equation}
+\end{proposition}
+
+\begin{proof}
+The first assertion follows from Lemma~\ref{lem:short} and proper
+discontinuity. Each ordered pair $(u,v)$ of distinct coincident
+visits determines a unique $s\in G$ with $c(u)=s c(v)$.
+Embeddedness implies $s\ne1$, and the one-intersection bound makes
+this a bijection onto the support. Interchanging $u,v$ inverts $s$
+and reverses the local sign.
+
+Let $Y_A=\widetilde\Sigma/N_A$. This surface is the connected
+boundary of the universal cover of $A$, since the boundary map on
+fundamental groups is onto. Cutting $A$ along a complete system
+of $g$ meridian disks gives a ball. Copies of the ball assemble
+along a tree in the universal cover. On the boundary this glues
+spheres with holes along paired circles. Every compact subset lies
+in a planar subsurface from a finite subtree, enlarging it if
+necessary to put the subset in its interior. Thus compact closed
+curves have zero algebraic intersection, as one also sees by
+capping the boundary circles of that subsurface.
+
+Write $q_A\colon X\to Y_A$ for the intermediate projection. For
+$a\ne1$ in $F_A$ the parametrized curves $q_Ac$ and $a q_Ac$
+are transverse. Indeed, at any meeting with parameters $u,v$,
+their projections to $\Sigma$ agree and $u\ne v$ by freeness of
+the action on $Y_A$. The unique deck element relating $c(u)$ and
+$c(v)$ has first coordinate $a$ by equivariance. Conversely every
+such meeting upstairs contributes once with the same sign. Hence
+\[
+ 0=(q_Ac)\cdot(a q_Ac)=\sum_{b\in F_B} I(a,b).
+\]
+This argument only uses elements of $G$ that occur at meetings.
+In particular it requires no lift with label $(a,1)$. The row at
+$a=1$ sums to zero by inversion. The argument for $B$ gives the
+column identities.
+\end{proof}
+
+Regard the support as a signed simple bipartite graph with row and
+column vertices in separate copies of $F_A$ and $F_B$. Omit isolated
+vertices. Each vertex has equally many edges of each sign. Thus the
+edges partition into simple cycles, each of even length at least four.
+
+\begin{lemma}\label{lem:six}
+If $0<N(c)\le3$, then $N(c)=3$. For some $a\ne1$ and $b\ne1$, the
+positive entries are exactly
+\[
+ (a,1),\qquad (1,b),\qquad (a^{-1},b^{-1}),
+\]
+and the negative entries are their inverses.
+\end{lemma}
+
+\begin{proof}
+Two edges cannot form a cycle. With four edges the graph would be
+a rectangle with alternating signs. Inversion must exchange the two
+vertices on each side, since the only possible fixed vertex on each
+side is the identity. This preserves the signs, contradicting
+\eqref{eq:balance}.
+
+Six edges give a single six-cycle. Each side has three vertices
+closed under inversion, hence an identity and an inverse pair.
+As $I(1,1)=0$, choose $a,b$ so that $(a,1)$ and $(1,b)$ are
+positive. The other edge in row $a$ is negative. It cannot be
+$(a,b^{-1})$ since column $b^{-1}$ already has its negative edge
+at $(1,b^{-1})$. This forces $(a,b)$ and gives the claim by inversion.
+\end{proof}
+
+\section{From three crossing pairs to disks}\label{sec:ribbon}
+
+If $N(c)=0$, then $\gamma$ is embedded. It is essential since
+$\pi_1(X)\to\Pi$ is injective. Its class belongs to $K$, so Dehn's
+lemma applies on both sides. In view of Lemma~\ref{lem:six}, it remains
+to treat $N(c)=3$.
+
+\subsection{Labels in a regular neighborhood}
+The three pairs occur either at three double points or at a single
+triple point. In the latter case take a small evenly covered disk
+about the point meeting only the three branches. In a Klein chart
+they are straight with distinct slopes after a generic choice of
+horizontal coordinate. Move one graph vertically by a small constant
+near the center, tapering the displacement smoothly to zero near
+the ends. For small enough displacement the three derivatives retain
+their strict order, and each pair still crosses exactly once with
+unchanged sign. The three crossings are now distinct. The homotopy
+lifts in the same three sheets, so the deck labels of the three
+pairs are unchanged. We use this perturbation only to form an
+immersed graph and take an arbitrarily small closed regular
+neighborhood $P$ of it in $\Sigma$.
+
+Number the crossings according to the positive entries in
+Lemma~\ref{lem:six}. All their labels belong to
+\[
+ H=\langle(a,1),(1,b)\rangle\le G,\qquad H\cong\Z^2.
+\]
+Use additive coordinates on $H$ in this ordered basis. The three
+positive labels become
+\begin{equation}\label{eq:tags}
+ e_1=(1,0),\qquad e_2=(0,1),\qquad e_3=-e_1-e_2 .
+\end{equation}
+At crossing $i$ call the two visits $+i,-i$ so that the lift of
+$+i$ is the positive deck element applied to the lift of $-i$.
+Here and below the lift follows $c$ or its perturbed copy.
+The ordered tangents at $+i,-i$ give the positive orientation.
+The rays at the vertex thus occur counterclockwise in the order
+\begin{equation}\label{eq:rays}
+ +\mathrm{out},\quad -\mathrm{out},\quad
+ +\mathrm{in},\quad -\mathrm{in}.
+\end{equation}
+
+Choose the lift of $-i$ as reference at vertex $i$. Visits $+i,-i$
+then have offsets $e_i,0$ from that reference. If a directed edge
+runs from a visit of offset $d$ to one of offset $d'$, its lift
+starting at the reference ends at offset $d'-d$ at the next
+reference. Indeed, translate the actual lifted edge by the inverse
+of its starting offset. For successive edges the deck elements
+multiply in path order under the left action. They all lie in $H$,
+so reverse edges negate their vectors and concatenation adds them.
+
+As $P$ retracts to the graph, these sums compute the image of every
+loop in $P$ under $\Phi$, up to conjugation from the choice of
+basepoint and lift. Both triviality and triviality in either
+coordinate are preserved under conjugation. In particular the
+label defines a homomorphism
+\[
+ \lambda\colon H_1(P;\Z)\longrightarrow \Z^2.
+\]
+An interval of the parameter circle between the two visits to
+crossing $i$ gives a closed walk with label $\pm e_i$ by telescoping.
+A simple closed curve of label $\pm e_1$ is essential in $\Sigma$ and
+contracts in $B$. A simple closed curve of label $\pm e_2$ is essential
+and contracts in $A$.
+
+If $P$ has positive genus, embed a torus with one boundary component
+in its interior. The boundary is a commutator, hence trivial under
+$\Phi$. It is essential in $\Sigma$, since a disk on its other side
+would make $\Sigma$ a torus. This gives a common disk boundary.
+We now suppose $P$ is planar.
+
+\subsection{The two planar configurations}
+Join the two visits to each crossing by a chord of the parameter
+circle. Two chords \emph{interlace} when their endpoints alternate.
+Every chord interlaces an even number of others. To see this, split
+the circle at its two visits to the chosen crossing and close the
+two intervals by disjoint local connectors. The connectors are
+available because each interval pairs adjacent rays
+in~\eqref{eq:rays}. The resulting two curves meet once at each
+interlacing chord and nowhere else. Their intersection modulo two
+is zero on the sphere obtained by capping $P$. With three chords,
+either no two interlace or every two interlace.
+
+\begin{figure}[tb]
+\centering
+\begin{tikzpicture}[x=1cm,y=1cm, line cap=round, line join=round,
+                    every node/.style={font=\small}]
+\begin{scope}
+\fill[ink!5,rounded corners=8pt] (-3,-1.2) rectangle (3,1.2);
+\draw[ink!50,rounded corners=8pt] (-3,-1.2) rectangle (3,1.2);
+\foreach \x/\lab in {-1/M_i,1/M_3}{
+ \draw[draw=ink,fill=white,thick] (\x,0) circle (.44);
+ \node at (\x,0) {$\lab$};
+}
+\draw[accent,very thick] (-1,0) circle (.61);
+\draw[ink,very thick] (-1,-.84) -- (1,-.84)
+ arc[start angle=-90,end angle=90,radius=.84]
+ -- (-1,.84) arc[start angle=90,end angle=270,radius=.84];
+\node[accent] at (-2.32,0) {$\pm e_i$};
+\node[ink] at (2.4,0) {$\pm e_j$};
+\node at (0,-1.57) {(a) Nested circles};
+\end{scope}
+\begin{scope}[shift={(7.2,0)}]
+\draw[ink!70,thick] (-2,0) .. controls (-1,1.6) and (1,1.6) .. (2,0)
+  .. controls (1,-1.6) and (-1,-1.6) .. (-2,0) -- (2,0);
+\draw[accent,very thick] (-1.50,.16) .. controls (-.65,1.31) and (.65,1.31)
+  .. (1.50,.16) -- cycle;
+\draw[ink,very thick] (-1.50,-.16) .. controls (-.65,-1.31) and (.65,-1.31)
+  .. (1.50,-.16) -- cycle;
+\foreach \x in {-2,0,2} \fill[ink] (\x,0) circle (2pt);
+\node[left] at (-2,0) {$2$};
+\node[right] at (2,0) {$1$};
+\node[fill=white,inner sep=1pt,font=\scriptsize] at (.24,0) {$3$};
+\node[accent] at (0,.50) {$\pm e_1$};
+\node[ink] at (0,-.50) {$\pm e_2$};
+\node at (0,-1.57) {(b) A planar theta graph};
+\end{scope}
+\end{tikzpicture}
+\caption{Disjoint representatives in the two planar cases. In (a)
+one circle follows $M_i$ and the other surrounds $M_i$ and $M_3$.
+In (b) the cycles share the path from $2$ through $3$ to $1$.
+The two curves are drawn on opposite sides of this path. Only the
+relevant part of the neighborhood is shown.}
+\label{fig:curves}
+\end{figure}
+
+\smallskip
+\noindent\emph{No interlacing.}
+At least two chords have cyclically consecutive endpoints. Indeed,
+if a chord is nonconsecutive, the remaining four endpoints must
+split into two nonempty even sets on its two sides. Each set is a
+consecutive pair.
+
+For such a consecutive pair $i$, one side of the edge between its
+visits closes through a single sector at $i$, giving a boundary
+component $M_i$ of $P$. Orient every boundary component with $P$
+on its left. We claim that
+\[
+ \lambda(M_i)=-e_i
+\]
+for either order of the visits. In the order $+i,-i$ the edge goes
+from the first to the fourth ray of~\eqref{eq:rays}. Its right side
+closes across their common sector, running forward with offset
+change $0-e_i$. In the order $-i,+i$ the edge goes from the second
+to the third ray. Its left side closes, running backward with offset
+change $-(e_i-0)$. Thus the signs agree.
+
+If $M_1,M_2$ are both available, take parallel copies of them.
+Otherwise we have $M_i$ and $M_3$ for some $i\in\{1,2\}$. Join
+these boundary circles by an embedded arc with interior in
+$\operatorname{int} P$. A thin neighborhood of the two collars and
+the arc is a pair of pants. Its third boundary $D$ satisfies
+\[
+ \lambda(D)=-\lambda(M_i)-\lambda(M_3)=e_i+e_3=-e_j,
+ \qquad \{i,j\}=\{1,2\},
+\]
+by its oriented boundary relation. A parallel copy of $M_i$
+inside the pair of pants is disjoint from $D$
+(Figure~\ref{fig:curves}a). These two nested circles suffice.
+
+\smallskip
+\noindent\emph{All pairs interlace.}
+Ignoring signs, the cyclic word is $1,2,3,1,2,3$ up to reversing
+the reading direction. Each remaining chord has one end on each
+side of chord $1$, and the two orders agree because $2$ and $3$
+interlace. The intervals from the first to the second $1$ and from
+the first to the second $2$ give simple cycles in the graph with
+labels $\pm e_1,\pm e_2$. They share precisely the path
+$2\to3\to1$. Their other edges are distinct edges between $1$ and
+$2$, so their union is a theta graph with one subdivided edge.
+
+A small regular neighborhood of this subgraph in $P$ is planar
+with Euler characteristic $-1$, hence a pair of pants.
+Its three boundary curves retract onto the three cycles of the
+theta graph, one for each choice of two of its three paths.
+Indeed, in the capped sphere each pair of paths bounds a disk
+on the side away from the third. Two distinct boundaries therefore
+give the desired disjoint representatives (Figure~\ref{fig:curves}b).
+
+In both planar cases each representative is essential on $\Sigma$
+by its nonzero label and contracts on its designated side. Dehn's
+lemma gives the two compressing disks with exactly these boundaries.
+All constructions took place in an arbitrarily small neighborhood
+of the original projection. This completes the proof of
+Theorem~\ref{thm:main}.\hfill$\square$
+
+\section{Realizing the crossing bound}\label{sec:converse}
+
+We now vary the metric. The relevant local model is a hyperbolic
+pair of pants with three short cuffs of equal length. In this
+section a geodesic in a pair of pants is called null-homologous
+if its integral homology class in the pair of pants vanishes.
+
+\begin{lemma}\label{lem:pants}
+There are hyperbolic pairs of pants with equal geodesic cuff
+lengths tending to zero for which the shortest nonconstant
+null-homologous closed geodesics have bounded length and exactly
+three transverse double points.
+\end{lemma}
+
+\begin{proof}
+We compare all balanced words by a uniform estimate. In the upper half-plane let
+\[
+ U=\begin{pmatrix}0&-1\\1&1\end{pmatrix},\qquad
+ D=\begin{pmatrix}-A&s\\-s&A\end{pmatrix},
+ \qquad A=\cosh t,\quad s=\sinh t,\quad t>0.
+\]
+The first matrix acts by a M\"obius transformation of order three,
+and the second by a reflection, using $\bar z$ in place of $z$.
+The fixed lines of the three reflections $D_i=U^iDU^{-i}$, for
+$i\in\Z/3$, have disjoint endpoint intervals. Indeed, the endpoints
+for $D$ are $(A\pm1)/s$ in $(0,\infty)$, and $U$ cycles the three
+intervals cut out by $0,-1,\infty$. Truncate the region between the
+axes by their three common perpendiculars, one per pair. This gives
+a right-angled hexagon. Glue two copies along the three sides on
+the axes, called seams. The perpendiculars double to three equal
+cuffs by symmetry. Their lengths tend to zero as $t\to0$, since
+each length is the translation length of $D_iD_j$ for $i\ne j$,
+whose absolute trace tends to $2$ by the matrices below.
+
+The dual graph has two vertices joined by the three seam edges and
+is a spine of the pants. Every nontrivial free homotopy class gives
+a cyclically reduced walk, recorded by its seam indices
+$i_1,\ldots,i_n$, with $n$ even and successive indices distinct
+cyclically. One also specifies the starting hexagon. The class is
+null-homologous exactly when each index occurs equally often in odd
+and even positions, since these count opposite traversals of the
+same edge. We call such words balanced. They use all three indices,
+as a reduced word in two indices alternates. Hence $n\ge6$.
+
+Unfolding successive hexagons across seams gives holonomy
+$D_{i_1}\cdots D_{i_n}$ up to conjugacy. Its absolute trace is
+$2\cosh(\ell/2)$ for geodesic length $\ell$. Moving the initial
+power of $U$ cyclically to the end gives the product of factors
+$DU^{i_{k+1}-i_k}$, with $i_{n+1}=i_1$. Since $U^3=-I$, we can
+choose signs so the two transitions $+1,-1$ modulo three give
+\[
+ DU=\begin{pmatrix}s&A+s\\ A&A+s\end{pmatrix},
+ \qquad
+ -DU^{-1}=\begin{pmatrix}A+s&A\\ A+s&s\end{pmatrix}.
+\]
+Every entry is nonnegative and nondecreasing for $t\ge0$.
+Thus the trace at $t=0$ bounds the absolute trace from below,
+uniformly over the words.
+
+To compute that bound put
+\[
+ L=\begin{pmatrix}1&1\\0&1\end{pmatrix},\qquad
+ R=L^{\mathsf T},\qquad J=\begin{pmatrix}0&1\\1&0\end{pmatrix}.
+\]
+At zero the factors are $JL,LJ$. Using $JLJ=R$ and $J^2=I$,
+the trace is that of a word in $L,R$. At odd positions replace
+a positive transition by $L$ and a negative one by $R$, reversing
+this rule at even positions. Indeed the odd factors have $J$ on
+the left and the even ones have $J$ on the right after this
+replacement, leaving only a conjugation by $J$.
+
+The binary letter changes between positions $k$ and $k+1$
+exactly when $i_k,i_{k+1},i_{k+2}$ are all distinct. The number
+of changes is even and is at least four for a balanced word.
+Zero changes would use only two seam indices. With two changes
+the seam walk consists of two alternating blocks on different
+pairs of indices. Both junctions must carry the unique index
+shared by these pairs. Each private index would therefore occur
+in only one parity, contradicting balance.
+
+If $n=6$, each index occurs once in each parity. The two occurrences
+are opposite since they cannot be adjacent. Up to relabelling the
+word is $012012$, and its trace at zero is
+$\operatorname{tr}((LR)^3)=18$. For $n\ge8$ and exactly four
+changes, write the binary word cyclically as $L^aR^bL^cR^d$ with
+all exponents positive. Its trace is
+\[
+ 2+(a+c)(b+d)+abcd\ \ge\ 2+2(n-2)+(n-3)\ \ge\ 19 .
+\]
+Here the first product is minimized when one sum is two, and the
+second when three exponents are one. With at least six changes,
+retain one letter from each of six successive runs. This gives
+trace $18$, and reinserting each omitted letter strictly increases
+the trace. Indeed, by cyclicity of trace the increase is an
+off-diagonal entry of the remaining product, positive because the
+product contains both letters. The integer trace is again at least
+$19$. By continuity the balanced six-letter words have
+absolute trace below $19$ for all sufficiently small $t>0$.
+Their transitions are either all positive or all negative. The
+two displayed transition matrices are conjugate by $J$, so the
+traces agree at every $t$. These words give precisely the shortest
+nontrivial balanced classes.
+
+\begin{figure}[tb]
+\centering
+\begin{tikzpicture}[x=1.62cm,y=1.62cm,>=stealth,
+                    line cap=round,line join=round,
+                    every node/.style={font=\small}]
+\foreach \s in {-1,1}{
+  \begin{scope}[xscale=\s]
+  \fill[ink!4] (0,.57735)--(1,1.1547)--(2,.57735)
+      --(2,-.57735)--(1,-1.1547)--(0,-.57735)--cycle;
+  \draw[ink,thick] (0,.57735)--(1,1.1547)
+      (2,.57735)--(2,-.57735) (1,-1.1547)--(0,-.57735);
+  \draw[ink!70,densely dashed,thick] (1,1.1547)--(2,.57735)
+      (2,-.57735)--(1,-1.1547);
+  \draw[accent,very thick] (0,0)--(1.5,.86603)--(1.5,-.86603)--cycle;
+  \draw[accent,very thick,->] (.49,.2829)--(.85,.49075);
+  \draw[accent,very thick,->] (1.5,.24)--(1.5,-.14);
+  \draw[accent,very thick,->] (.94,-.5427)--(.59,-.3406);
+  \fill[ink] (1.5,.86603) circle (1.45pt) (1.5,-.86603) circle (1.45pt);
+  \node[above] at (1.57,.97) {$1$};
+  \node[below] at (1.57,-.97) {$2$};
+  \end{scope}
+}
+\draw[ink!70,densely dashed,thick] (0,-.57735)--(0,.57735);
+\fill[ink] (0,0) circle (1.45pt);
+\node[above] at (0,.56) {$0$};
+\end{tikzpicture}
+\caption{The two hexagons unfolded along seam $0$, drawn schematically.
+Identify the remaining dashed sides in pairs with matching labels.
+The arrows then trace a single curve. At each seam midpoint the
+two visits continue straight across on different branches.}
+\label{fig:seams}
+\end{figure}
+
+To see their geodesics directly, join the three seam midpoints
+in each hexagon by a geodesic triangle (Figure~\ref{fig:seams}).
+The hexagon has a reflection
+symmetry across the perpendicular bisector of each seam. Indeed,
+that reflection interchanges the two adjacent cuff segments,
+which have equal lengths and meet the seam at right angles.
+It then interchanges the other two seams, also of equal lengths.
+At a seam midpoint the two outgoing triangle sides are therefore
+symmetric about the normal. When the hexagons are glued, a side
+arriving from one seam continues straight towards the remaining
+seam in the opposite hexagon. This traces a single closed geodesic
+with seam sequence $012012$ up to relabelling. It uses all six
+triangle sides once. Starting in the other hexagon amounts to
+shifting the sequence by three, and reversing the order reverses
+the geodesic. Thus it represents every balanced six-letter word
+up to orientation and cyclic shift. The two triangles have disjoint
+interiors in different hexagons, and their sides meet transversely
+at precisely the three seam midpoints.
+\end{proof}
+
+\begin{proof}[Proof of Theorem~\ref{thm:iff}]
+Theorem~\ref{thm:main} gives one implication. For the converse
+suppose first that there is a common disk boundary. Include it in
+a pants decomposition and glue copies of the pants of
+Lemma~\ref{lem:pants} along the decomposition. Write $\epsilon$
+for their common cuff length. The collar lemma
+\cite[Theorem~4.1.1]{Buser} gives a lower bound
+\[
+ 2\operatorname{arcsinh}\bigl(1/\sinh(\epsilon/2)\bigr)
+\]
+on the length of any closed geodesic crossing a cuff. This tends
+to infinity. For sufficiently small $\epsilon$ a base systole is
+therefore a cuff, since it is simple and every simple closed
+geodesic disjoint from the cuffs is peripheral in its pants.
+The common cuff then lifts to a systole in $X$ with $N=0$.
+
+Now let $x,y$ be disjoint meridians in $A,B$ respectively, with
+no common disk boundary anywhere on $\Sigma$. The curves are
+nonisotopic. Join them by an arc with interior disjoint from both,
+using a component of the cut surface incident to both. Such a
+component exists by connectedness. The two collars and a band along
+this arc form a pair of pants $P_0$. Its third cuff has nontrivial
+image in both factors by the pants relation, since each of $x,y$
+has nontrivial image on the opposite side. It is essential and
+parallel to neither. Extend $P_0$ to a pants decomposition.
+
+For any pants component $Q$ of the cut surface, consider the
+restriction of $\Phi$ to $\pi_1(Q)$. If its kernel is nontrivial,
+each factor map has nontrivial kernel. Apply the Loop Theorem
+\cite{Loop} on each side to a slightly shrunken copy of $Q$ in
+$\Sigma$, so that even cuffs identified in the gluing are separate.
+An essential simple loop in a pair of pants is parallel to a cuff.
+Consequently each factor kills a cuff. These cuffs must be distinct,
+and neither factor can kill two since the pants relation would then
+kill all three. Taking the two killed cuffs, based along disjoint arcs, as free generators,
+their images thus generate independent infinite cyclic groups in
+opposite factors. It follows that
+\[
+ \ker\bigl(\Phi|_{\pi_1(Q)}\bigr)=[\pi_1(Q),\pi_1(Q)].
+\]
+This equality also follows directly for $P_0$ from $x,y$.
+Here the pants groups inject into $\Pi$, for instance by the
+geodesic boundary realization of the decomposition.
+
+Glue copies of the same pants as before with $\epsilon$ small.
+A shortest null-homologous geodesic of $P_0$ lifts closed to $X$
+and has bounded length by Lemma~\ref{lem:pants}. The collar bound
+therefore prevents the projection of any systole of $X$ from
+crossing any cuff. No cuff or nonzero power of a cuff belongs to
+$K$, by the absence of common disk boundaries and torsion-freeness
+of $G$. Hence the projection lies in the interior of some $Q$,
+where it must be null-homologous by the kernel equality. It has
+minimum length among such geodesics there, since they all lift
+closed. It has exactly three double points by Lemma~\ref{lem:pants},
+since the interior of $Q$ embeds in $\Sigma$.
+\end{proof}
+
+\section{The signed support at four pairs}\label{sec:eight}
+
+The next size admits a complete description at the level of
+\eqref{eq:balance}. A rectangle means all four edges between two
+rows and two columns. It is alternating if adjacent edges have
+opposite signs.
+
+\begin{proposition}\label{prop:eight}
+Suppose $N(c)=4$. The signed support is the union of two
+edge-disjoint alternating rectangles exchanged by inversion with
+sign reversal. They share zero, one or two vertices. In the
+one-vertex case the shared vertex is the identity in its factor.
+In the two-vertex case the graph is $K_{2,4}$ or $K_{4,2}$, with
+the two common vertices an inverse pair.
+
+More precisely, for some $a_1\ne a_2$ in $F_A$ and $b_1\ne b_2$ in $F_B$,
+the positive labels can be ordered as
+\begin{equation}\label{eq:four}
+ g_1=(a_1,b_1),\quad g_2=(a_2,b_2),\quad
+ g_3=(a_1^{-1},b_2^{-1}),\quad g_4=(a_2^{-1},b_1^{-1}).
+\end{equation}
+Conversely every alternating rectangle and its sign-reversed inverse
+with disjoint edge sets satisfy the signed identities.
+\end{proposition}
+
+\begin{proof}
+The cycle decomposition gives a simple eight-cycle or two
+edge-disjoint rectangles. Index the vertices of an eight-cycle
+by $\Z/8$ in cyclic order. Signs alternate. A side-preserving
+rotation shifts by an even number, preserving signs. A
+side-preserving reflection $i\mapsto r-i$ has $r$ even and fixes
+two vertices differing by four. They lie on the same side,
+impossible for inversion. This excludes the eight-cycle.
+
+Two edge-disjoint rectangles cannot share both a row and a column,
+as they would share the edge joining them. If they share at most
+one vertex, they are the only simple cycles. Each alternates by
+balance at its vertices of degree two, including the case of one
+shared vertex where three such vertices suffice. Inversion cannot
+fix an alternating rectangle by the argument of
+Lemma~\ref{lem:six}. Hence it exchanges the two, fixing their
+shared vertex if present.
+
+For two common vertices, interchange the factors if necessary so
+the support is $K_{2,4}$. Inversion exchanges the rows $a,a^{-1}$.
+The four columns form two inverse pairs, since an involution of
+four objects fixes an even number of them and at most one column
+can be fixed. At every column $v$, column balance and inversion give
+\[
+ I(a,v)=-I(a^{-1},v)=I(a,v^{-1}).
+\]
+Thus one column pair is positive on row $a$ and the other negative.
+Choose one column from each pair for the first rectangle and their
+inverses for the second. These rectangles alternate and are exchanged
+as required.
+
+Write $(a_1,b_1),(a_2,b_2)$ for the two positive entries of the first
+rectangle. Inverting its negative entries gives the remaining two
+in~\eqref{eq:four}. Conversely, each alternating rectangle already
+has zero row and column sums. Adding its disjoint sign-reversed
+inverse enforces antisymmetry and preserves those sums.
+\end{proof}
+
+In general, multiplication in $G$ depends on the order of the factors. For example,
+\[
+ g_1g_4=(a_1a_2^{-1},1),\qquad g_1g_3=(1,b_1b_2^{-1}).
+\]
+Both products are nontrivial and each is killed by one coordinate.
+The identities give no prescription for representing these ordered
+products by disjoint embedded curves in the projected neighborhood.
+In particular, the converse in Proposition~\ref{prop:eight} concerns
+signed matrices alone. Geometric realization of such a matrix and
+weak reduction at four pairs require further arguments.
+
+\begin{thebibliography}{99}
+
+\bibitem{Buser}
+P. Buser, \emph{Geometry and Spectra of Compact Riemann Surfaces},
+Progr. Math., vol.~106, Birkh\"auser, Boston, MA, 1992.
+
+\bibitem{CG}
+A.~J. Casson and C.~McA. Gordon,
+\href{https://doi.org/10.1016/0166-8641(87)90092-7}{Reducing Heegaard splittings},
+\emph{Topology Appl.} \textbf{27} (1987), 275--283.
+
+\bibitem{FP}
+F. Fanoni and H. Parlier,
+\href{https://nyjm.albany.edu/j/2016/22-29.html}{Filling sets of curves on punctured surfaces},
+\emph{New York J. Math.} \textbf{22} (2016), 653--666.
+
+\bibitem{Haken}
+W. Haken, Some results on surfaces in $3$-manifolds,
+in \emph{Studies in Modern Topology}, Math. Assoc. Amer., 1968, 39--98.
+
+\bibitem{Jaco}
+W. Jaco,
+\href{https://doi.org/10.1090/S0002-9947-1969-0253340-0}{Heegaard splittings and splitting homomorphisms},
+\emph{Trans. Amer. Math. Soc.} \textbf{144} (1969), 365--379.
+
+\bibitem{Papa}
+C.~D. Papakyriakopoulos,
+\href{https://doi.org/10.2307/1970113}{On Dehn's lemma and the asphericity of knots},
+\emph{Ann. of Math.} (2) \textbf{66} (1957), 1--26.
+
+\bibitem{Loop}
+J. Stallings,
+\href{https://doi.org/10.2307/1970146}{On the loop theorem},
+\emph{Ann. of Math.} (2) \textbf{72} (1960), 12--19.
+
+\bibitem{Stallings}
+J. Stallings,
+\href{https://doi.org/10.1515/9781400882076-011}{How not to prove the Poincar\'e conjecture},
+in \emph{Topology Seminar Wisconsin, 1965}, Ann. of Math. Stud.,
+vol.~60, Princeton Univ. Press, Princeton, NJ, 1966, 83--88.
+
+\end{thebibliography}
+\end{document}

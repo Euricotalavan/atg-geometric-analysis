@@ -4,6 +4,21 @@
 
 For the original version, six AI assistants divided the work among proof reconstruction, a literature check, numerical checks and two separate critical readings of the combined manuscript. The reviews were internal. This record documents the objections tested and the resulting revisions. It carries no external peer-review decision or formal certification.
 
+## Revision 1.2 — nonextension and uniform separation
+
+**What if the old points move?** The proof starts with a fixed normalized realization anywhere in the Section 8 coordinate box. For hypothetical extendible matrices converging to the family, a subsequence of the old coordinates on the family converges inside that box, even at the edge of the parameter domain. The strict reconstruction tests force the same normalized chart for the competing realizations. This yields a uniform separation for the family. Relative openness alone would give separation only on compact subfamilies.
+
+**What if the eighth point approaches the singleton or goes arbitrarily far away?** The near test subtracts the equations at the singleton and divides by the positive radius before taking intervals. The far test uses reciprocal radius and removes the exponential growth. Both closed domains include the limiting faces. Four rational circle charts cover every direction.
+
+**Replay.** We matched all coordinate intervals and page labels in [check_seven.py](check_seven.py) and [check_nonextension.py](check_nonextension.py) by rational comparison after moving the singleton to the third position. An independent reading checked the coefficients from Cramer's rule, signed division, the two series tails, and the exponential decay at the endpoint. The ordinary and optimized Python runs agree.
+
+| Radial coordinate | $(-,-)$ | $(-,+)$ | $(+,-)$ | $(+,+)$ | Undecided |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| Distance | 27 | 9 | 8 | 27 | 0 |
+| Reciprocal distance | 2,392 | 2,986 | 508 | 2,865 | 0 |
+
+The 128 numerical branches and all 8,128 pair comparisons below were rerun. The proof of Theorem 9.1 concerns exact extension of the stated family. The capacity question for other seven-point metrics stays open.
+
 ## Revision 1.1 — seven points in four pages
 
 Three AI assistants independently checked geometric reconstruction, interval arithmetic and a separate numerical model. Two read the integrated theorem and proof against [check_seven.py](check_seven.py). The revision specifies that one of the seven labels must be alone on its page. No particular label must be the singleton in an arbitrary example. The angle definition now excludes a midpoint coinciding with its vertex.

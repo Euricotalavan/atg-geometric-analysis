@@ -1,8 +1,8 @@
 # Hyperbolic configurations in Euclidean books
 
-[Read the paper (PDF)](hyperbolic-books.pdf) · [LaTeX source](hyperbolic-books.tex) · [Seven-point certificate](check_seven.py) · [Six-point example](check_splittings.py) · [Internal review](REVIEW.md)
+[Read the paper (PDF)](hyperbolic-books.pdf) · [LaTeX source](hyperbolic-books.tex) · [Seven-point certificate](check_seven.py) · [Nonextension certificate](check_nonextension.py) · [Six-point example](check_splittings.py) · [Internal review](REVIEW.md)
 
-**Revision 1.1** · 19 pages · Anonymous manuscript in metric geometry. A Euclidean book consists of half-planes glued along a common boundary line. We ask how many points of the hyperbolic plane can be placed in such a book while preserving every pairwise distance.
+**Revision 1.2** · 21 pages · Anonymous manuscript in metric geometry. A Euclidean book consists of half-planes glued along a common boundary line. We ask how many points of the hyperbolic plane can be placed in such a book while preserving every pairwise distance.
 
 ## Results
 
@@ -10,6 +10,13 @@
 - **Triangle calibration.** Fix strict side ratios. A book with at least three pages can match both the sides and the angles of the hyperbolic triangle at some scale exactly when one side is uniquely longest. The positive scale is unique, simple and real analytic in the ratios.
 - **Three-page classification.** Split each vertex into a labelled center and companion. Fix the ratios above with a unique longest side, and allow the center scale to vary in a fixed compact subinterval of $(0,\infty)$ containing the calibration scale in its interior. Every sufficiently small positive triple of independently prescribed pair lengths gives precisely **128 labelled distance matrices** realized in both spaces for three pages. The page assignment follows from the distances. The count retains all six labels.
 - **Four pages.** Theorems 1.4 and 8.1 give $7\le N_{\mathrm{gp}}(4)\le N(4)\le8$. A relatively open subset of the labelled seven-point metrics common to the hyperbolic plane and the four-page book is a three-dimensional real analytic manifold. Its metrics are in general position and determine both realizations up to isometry. Each has three pairs and a singleton on separate open pages. Whether eight points fit remains open.
+- **Nonextension.** Theorem 9.1 gives one positive lower bound on the sup-norm distance between this entire family and every seven-point restriction of an eight-point metric common to the two spaces. It permits all placements of the old points. The theorem gives no numerical value for this separation.
+
+## What changed in revision 1.2
+
+Section 9 rules out an eighth point on the singleton page, even in the limits where it collides with the singleton or escapes to infinity. Four linear consequences of the hyperbolic Gram equations suffice. This version combines the uniform coordinate test with reconstruction from Section 8 to obtain separation in distance coordinates. Section 8 now writes out the analytic inverse on a neighborhood of the data. The disk distance formula in Section 7 matches the numerical program.
+
+The [fixed-configuration argument](../../research/R151e-fixed-seven-all-ABD-no-go.md) and the [family exclusion](../../research/R188-r147-family-no-exact-eighth-any-book-layout-proof.md) are antecedents. The paper uses its own coordinate box and a separate integer certificate. It does not require a comparison of the sizes of the two parameter domains.
 
 ## What changed in revision 1.1
 
@@ -19,7 +26,7 @@ The three independent parameters are the cosine of the hyperbolic angle $\angle 
 
 ## Reproduction
 
-The source contains all three figures and the bibliography. Run the following in this directory with a standard TeX Live installation including AMS classes, Latin Modern, TikZ, microtype, hyperref and bookmark.
+The source contains all three figures and the bibliography. Run the following in this directory with a standard TeX Live installation including AMS classes, Latin Modern, TikZ, booktabs, microtype, hyperref and bookmark.
 
 ~~~sh
 latexmk -pdf -interaction=nonstopmode -halt-on-error hyperbolic-books.tex
@@ -29,13 +36,14 @@ Alternatively, run `pdflatex hyperbolic-books.tex` until the cross-references st
 
 ### Four-page proof
 
-Run the interval certificate from this directory with Python 3. It uses only the standard library and takes no input.
+Run both interval certificates with Python 3.9 or later. They use only the standard library and take no input.
 
 ~~~sh
-python check_seven.py
+python3 check_seven.py
+python3 check_nonextension.py
 ~~~
 
-The program checks the uniform contraction in Lemma 8.3, all 35 triple determinants, the 32 excluded quartets and the reflection tests. Every inequality is decided with integers and rational numbers. The geometric implications are proved in Section 8.
+The first program checks the uniform contraction in Lemma 8.3, all 35 triple determinants, the 32 excluded quartets and the reflection tests. Every inequality is decided with integers and rational numbers. Section 8 proves the geometric implications. The second program verifies the exclusion in Section 9. It discards 71 terminal rectangles near the singleton and 8,751 in the reciprocal distance coordinate, with none undecided.
 
 ### Three-page illustration
 

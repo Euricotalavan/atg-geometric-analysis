@@ -1,9 +1,9 @@
-% Single-file manuscript. Revision 1.1. Compile with pdfLaTeX until references stabilize.
+% Single-file manuscript. Revision 1.2. Compile with pdfLaTeX until references stabilize.
 \documentclass[11pt,a4paper,reqno]{amsart}
 \usepackage[T1]{fontenc}
 \usepackage{lmodern,amsmath,amssymb,amsthm}
 \usepackage[width=154mm,height=236mm,headheight=14pt,headsep=6mm]{geometry}
-\usepackage{microtype,tikz}
+\usepackage{microtype,tikz,booktabs}
 \definecolor{ink}{HTML}{183754}
 \definecolor{accent}{HTML}{006A67}
 \usepackage[colorlinks=true,linkcolor=ink,citecolor=accent,urlcolor=ink,
@@ -48,7 +48,9 @@ finite centers, at most three centers can occur unless all are collinear.
 For four pages we certify a three-dimensional family of seven-point
 metrics in general position. The family is relatively open among
 the metrics realizable in both spaces, and each of its members
-determines its book realization up to isometry.
+determines its book realization up to isometry. The entire family
+is separated by a positive distance from the seven-point metrics
+that extend to eight points in both spaces.
 \end{abstract}
 \maketitle
 \markboth{Hyperbolic configurations in Euclidean books}{Hyperbolic configurations in Euclidean books}
@@ -172,7 +174,9 @@ The set of labelled seven-point distance matrices realized in both
 $\HH$ and $\Book_4$ contains a nonempty relatively open subset
 which is a three-dimensional real analytic submanifold of $\R^{21}$.
 Each of its matrices is in general position and determines its
-realization in each space up to isometry.
+realization in each space up to isometry. The subset can be chosen
+at positive sup-norm distance from every seven-point restriction
+of an eight-point metric common to both spaces.
 \end{theorem}
 
 \subsection*{Relation to distance geometry}
@@ -200,8 +204,10 @@ and proves uniqueness. Section~\ref{lim:section} derives the cycle
 from planar incidence. Sections~\ref{sp:section} and~\ref{br:section}
 construct the six points and count the possibilities at bounded
 positive scales. Section~\ref{last} illustrates this construction
-numerically. The four-page theorem in Section~\ref{four} uses a
-separate interval calculation.
+numerically. Section~\ref{four} constructs and classifies the
+seven-point family. Section~\ref{nonext} rules out extensions by
+testing the possible positions of an eighth point, including the
+limits of collision and escape to infinity.
 
 \section{A bound from two-page unfoldings}\label{up:section}
 
@@ -1288,7 +1294,9 @@ The computed tilts, in radians, are
  (-0.0006376164,\,0.0098634635,\,0.0002077465).
 \]
 At 100 decimal digits of working precision, direct evaluation of
-$2\operatorname{artanh}|(w-z)/(1-\bar z w)|$
+\[
+ 2\operatorname{arsinh}\frac{|w-z|}{\sqrt{(1-|z|^2)(1-|w|^2)}}
+\]
 for each disk pair $z,w$ and of~\eqref{book} on the unrounded
 coordinates gave discrepancies below $10^{-95}$ for all fifteen
 distances. The smallest triangle slack, the sum of two shorter
@@ -1578,7 +1586,6 @@ them are noncollinear by~\eqref{four:flip}, so the function and
 its zero line are unique. This recovers the remaining heights and
 all abscissas up to translation and reversal.
 
-\newpage
 \begin{proof}[Proof of Theorem~\ref{four:theorem}]
 The reconstruction proves uniqueness in the book, and
 Lemma~\ref{four:rank} gives uniqueness in $\HH$. To see that the
@@ -1590,15 +1597,24 @@ the two anchor circles selected above has coordinates
  \xi_i=\frac{s_{Ai}-s_{Bi}+s_{AB}}{2d_{AB}} .
 \]
 The radicands are strictly positive by~\eqref{four:flip}.
-The formulas for the heights and
-the linear system for the signed distance are analytic. For the
-abscissas use the unit tangent to the recovered line oriented so that
-$p_B>p_A$, and translate to $p_A=0$. All these formulas extend
-analytically to an ambient neighborhood of the distance data,
-whether or not those data are realizable. Together
-with~\eqref{four:parameters} and $u=N/\sqrt W$ they give a left
-inverse of $\mathcal D$ on the image. This proves injectivity,
+In particular the map
+\[
+ d\longmapsto \left(
+ \frac{N}{\sqrt W},\ 
+ \frac{d(Q_-,Q_+)}{d(P_-,P_+)},\
+ \sqrt{\frac{g_{DP_-}g_{DQ_-}}{g_{P_-Q_-}}}
+ \right)
+\]
+is analytic on an ambient neighborhood of the data. On the image
+it is a left inverse of $\mathcal D$. This proves injectivity,
 continuity of the inverse and rank three everywhere.
+
+For realizable data with these signs, recover the signed distance
+to the spine by affine interpolation at $P_-,P_+,Q_-$.
+The determinant in~\eqref{four:flip} makes the solution continuous.
+Orient the unit tangent to the spine so that $p_B>p_A$, and
+translate to $p_A=0$. Thus the normalized coordinates also vary
+continuously with the data.
 
 It remains to check relative openness. Fix any $\lambda\in U$
 and let $d'$ be a matrix in $\mathcal M$ sufficiently close to
@@ -1615,21 +1631,171 @@ parameters are in $U$. They solve the same thirteen equations.
 Uniqueness in $X$ puts the matrix in $\mathcal D(U)$, as required.
 \end{proof}
 
+\section{Seven-point metrics that admit no eighth point}\label{nonext}
+
+Call $d\in\mathcal M$ \emph{extendible} if it is the restriction
+to the first seven labels of an eight-point metric realizable in
+both $\HH$ and $\Book_4$. The old points may be placed anew in
+either space. Let $\mathcal E$ denote the set of extendible matrices.
+
+\begin{theorem}[Nonextension, computer-assisted]\label{nonext:thm}
+There is an $\eta>0$ such that
+\[
+ \|\mathcal D(\lambda)-d'\|_\infty\ge\eta
+ \qquad(\lambda\in U,\ d'\in\mathcal E).
+\]
+In particular, no member of $\mathcal D(U)$ is extendible.
+\end{theorem}
+
+\begin{proof}
+First take any joint realization with partition~\eqref{four:pages}
+and normalized book coordinates in the box $X$ of~\eqref{four:center}.
+We show that no eighth point $E$ can be added to this book realization.
+By Proposition~\ref{up:count}, $E$ would have to share the open
+page of $D$. We shall exclude every position on that page by four
+linear tests. We then use reconstruction to allow the old points
+to move.
+
+\smallskip
+\noindent\emph{Four necessary equations.}
+On the unit hyperboloid with form $x_0y_0-x_1y_1-x_2y_2$, the old vectors
+$Y_i$ have Gram entries $C_{ij}=\cosh d_{ij}$. For $I=(A,B,D)$ and $j\in
+J=\{P_-,P_+,Q_-,Q_+\}$ set
+\[
+ G=C_{I,I}, \qquad b_j=G^{-1}C_{I,\{j\}}, \qquad
+ L_j(c)=c_j-\sum_{i\in I}(b_j)_i c_i.
+\]
+The program \texttt{check\_nonextension.py} verifies $\det G>0$ over $X$.
+Thus $Y_j=\sum_{i\in I}(b_j)_iY_i$. Pairing with any new vector $Y_E$
+forces all four equations
+\begin{equation}\label{nonext:linear}
+ L_j(c(E))=0,\qquad c_i(E)=\cosh d(i,E),\qquad j\in J.
+\end{equation}
+We only need these linear conditions. In particular they also hold at
+$E=D$. This coincidence must be removed before we can exclude arbitrarily
+small positive distances.
+
+\smallskip
+\noindent\emph{Near the singleton.}
+Unfold the other pages against the page of $D$. In this new drawing, put
+$z_D=(p_D,h_D)$ and $z_i=(p_i,-h_i)$ for $i\ne D$. Only distances to $E$
+are measured here. Write $E=z_D+rv$ with $r>0$, $|v|=1$, and put
+$a_i=z_D-z_i$, $\ell_i=|a_i|$, $u_i=|a_i+rv|$. We allow every direction,
+even those taking $E$ outside its page.
+
+For $0<r\le 1/4$ subtract the equations at $D$ and divide by $r$. With
+$\operatorname{sinhc} x=\sinh(x)/x$ and $\operatorname{sinhc} 0=1$, the
+entries become
+\begin{equation}\label{nonext:near}
+ \frac{\cosh u_i-\cosh\ell_i}{r}
+ =\left(a_i\cdot v+\frac r2\right)
+ \operatorname{sinhc}\!\left(\frac{u_i+\ell_i}{2}\right)
+ \operatorname{sinhc}\!\left(\frac{u_i-\ell_i}{2}\right).
+\end{equation}
+This follows from the difference of two hyperbolic cosines and
+$u_i^2-\ell_i^2=2r\,a_i\cdot v+r^2$. The right side is continuous at $r=0$,
+including the index $D$.
+
+\smallskip
+\noindent\emph{The unbounded region.}
+For $r\ge 1/4$, set $t=1/r$. Rationalizing the difference of lengths gives
+\[
+ \delta_i=u_i-r=\frac{2a_i\cdot v+t\ell_i^2}{1+|v+t a_i|}.
+\]
+The triangle inequality gives $|\delta_i|\le\ell_i<6$, with the last bound
+checked on $X$. Multiply the equations~\eqref{nonext:linear} by $2e^{-r}$,
+giving entries
+\begin{equation}\label{nonext:far}
+ 2e^{-r}\cosh u_i=e^{\delta_i}+e^{-2/t}e^{-\delta_i}.
+\end{equation}
+At $t=0$ the second term extends continuously by zero. This accounts for
+all distances, including sequences escaping to infinity.
+
+\smallskip
+\noindent\emph{Interval exclusion.}
+Cover the circle by taking the four sign pairs $(s_1,s_2)\in\{-1,1\}^2$ in
+\[
+ v=\frac{(s_1(1-k^2),2s_2 k)}{1+k^2},\qquad 0\le k\le1.
+\]
+For each pair, start with $[0,1/4]\times[0,1]$ in $(r,k)$
+for~\eqref{nonext:near} and $[0,4]\times[0,1]$ in $(t,k)$
+for~\eqref{nonext:far}. Evaluate the four $L_j$ with the indicated entries
+and with coefficients enclosed by Cramer's rule on $X$.
+In~\eqref{nonext:far} intersect the enclosure of $\delta_i$ with $[-6,6]$
+before exponentiation. Discard a box once one residual interval excludes
+zero. Otherwise bisect a longest side, preferring $k$ in a tie. Round the
+midpoint down to the grid and retain it in both children. Failure to decide
+a box of maximum side at most $10^{-7}$ aborts the program.
+
+Endpoints are multiples of $10^{-32}$. Integer floor and ceiling operations
+enclose products and divisions, and integer square roots enclose radicals.
+To evaluate $e^x$ for $0\le x\le128$, expand $e^{x/256}$ to degree 24 and
+square eight times. Use reciprocals for negative arguments and
+$e^{-128}<2^{-128}<10^{-32}$ for the far negative tail. For
+$\operatorname{sinhc}$ use the even series through degree 56 on $[-6,6]$.
+The two initial truncation errors are bounded by
+\[
+ \frac{2(1/2)^{25}}{25!}<10^{-32},\qquad
+ \frac{2\cdot6^{58}}{59!}<10^{-32},
+\]
+since each successive tail ratio is below $1/2$. The program rounds
+outwards at each step and adds one grid unit for each series remainder
+before further operations.
+The counts of discarded terminal rectangles are
+\begin{center}
+\begin{tabular}{@{}lrrrrr@{}}
+\toprule
+Entries & $(-,-)$ & $(-,+)$ & $(+,-)$ & $(+,+)$ & Total\\
+\midrule
+Near,~\eqref{nonext:near} &27&9&8&27&71\\
+Far,~\eqref{nonext:far} &2,392&2,986&508&2,865&8,751\\
+\bottomrule
+\end{tabular}
+\end{center}
+Every terminal rectangle excludes at least one necessary equation.
+This proves the assertion for the fixed realization, uniformly
+over all admissible book coordinates in $X$.
+
+\smallskip
+\noindent\emph{Separation in the space of distance matrices.}
+Suppose the asserted separation fails. Take $\lambda_n\in U$ and
+$d_n\in\mathcal E$ with $\|d_n-\mathcal D(\lambda_n)\|_\infty\to0$.
+Pass to a subsequence with $\lambda_n\to\lambda_*\in\overline U$
+and $x(\lambda_n)\to x_*\in X$. The contraction estimate of
+Section~\ref{four:cert} gives $\|x_*-x_0\|_\infty\le0.172r_X$,
+where $r_X=10^{-10}$ is the radius of $X$. In particular $x_*$
+is interior to $X$. By continuity, $d_n$ tends to the matrix
+of $x_*$, and all the strict reconstruction tests
+of Section~\ref{four:recover} hold at $x_*$.
+
+For each $d_n$ choose a realization that admits an eighth point.
+As in the proof of Theorem~\ref{four:theorem}, the quartet and
+reflection tests force the partition~\eqref{four:pages} and the
+same choices of signs for all sufficiently large $n$. Reconstruction
+then gives normalized coordinates converging to $x_*$. In particular
+they belong to $X$ eventually, contradicting the interval exclusion.
+This last step uses no restriction on the parameters of $d_n$.
+\end{proof}
+
 \subsection*{The remaining case}
 Theorem~\ref{four:theorem} proves the lower bound in
 Theorem~\ref{intro:four}, and Theorem~\ref{main} gives the upper
 bound. Can eight hyperbolic points that do not all lie on a geodesic
 be realized in four pages? If so, can they be in general position?
-Each open page would have to contain two points. Our local result concerns the seven-point locus
-and leaves both eight-point questions open.
+Each open page would have to contain two points. By
+Theorem~\ref{nonext:thm} every seven-point restriction, in every
+labelling, would have to stay a positive distance from our family.
+Both eight-point questions remain open.
 
 \subsection*{Reproducibility}
 The supplementary program \texttt{check\_seven.py} verifies
 Lemma~\ref{four:bounds} and the bounds~\eqref{four:quartets}
-and~\eqref{four:flip} using the Python~3 standard library.
+and~\eqref{four:flip}. The program \texttt{check\_nonextension.py}
+verifies the interval exclusion in Theorem~\ref{nonext:thm}.
+Both use only the Python~3.9 standard library or later.
 The separate program \texttt{check\_splittings.py} uses
 \texttt{mpmath} for the illustration in Section~\ref{last}.
-The proofs for three pages are independent of both programs.
+The proofs for three pages are independent of all three programs.
 
 \begin{thebibliography}{99}
 
