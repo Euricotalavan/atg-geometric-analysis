@@ -1,0 +1,23 @@
+# Exact unmarked census identifications of the two short hyperbolic theta partial fillings
+
+In the real twelve-hit tetrahedral theta chart, the [actual three-cusp partial fillings](poincare-r03-twelve-hit-theta-short-noncoordinate-restorations-have-exact-hyperbolic-triangulations.md) \(xy^2\) and \(x^3y\) are the compact cores of the census manifolds \(\mathrm{ooct02\_00002}\) and \(\mathrm{o9\_44210}\), respectively. These conclusions identify the unmarked compact cores by exact isomorphism signatures and true changes of triangulation, not numerical volume or isometry searches. The surviving actual original slope markings are independently [tracked in the original triangulations](poincare-r03-twelve-hit-theta-two-short-hyperbolic-restorations-have-exact-surviving-marked-cusp-shapes.md); transferring them to a database decoration demands an additional marked comparison.
+
+For the actual nine-tetrahedron \(x^3y\) filling, the bare classic signature of the specified folded-layer tetrahedron table is
+\[
+                      \texttt{jLvvQQQagihighhgijgkjjkgkjg}.
+\]
+The [official orientable cusped census entry, \(\mathrm{o9\_44210}\)](https://github.com/3-manifolds/snappy_manifolds/blob/23178e3b85d7584616b90a620e8470c421e09a22/manifold_src/original_manifold_sources/orientable_cusped_census.csv#L61873) has that exact bare prefix before its separate peripheral suffix. The exact face-pairing match follows from [Burton's complete signature](https://arxiv.org/pdf/1110.6080#page=34), not merely equality of a recorded volume.
+
+For \(xy^2\), the actual eight-tetrahedron bare signature is \(\texttt{ivvPQQcfhgfghfhgaupupupup}\). The [official octahedral census entry, \(\mathrm{ooct02\_00002}\)](https://github.com/3-manifolds/snappy_manifolds/blob/23178e3b85d7584616b90a620e8470c421e09a22/manifold_src/original_manifold_sources/platonic_manifolds/octahedral_orientable_cusped_census.csv#L6) has bare triangular subdivision signature \(\texttt{iLvLQQcbegfehhghtatatvffv}\). Both reach exactly the same bare signature \(\texttt{kvLLAPQkcehfihjhjijvvpdagvvfoc}\) by two actual \(2\to3\) local moves:
+\[
+\begin{array}{c|c|c|l|c|c}
+\text{start}&(t,f)&(t',P)&\text{first result}&(t,f)&(t',P)\\\hline
+xy^2&(0,0)&(1,0123)&\texttt{jvLLAQQefgfghiihicaeadmacwg}&(1,2)&(4,0213)\\
+\mathrm{ooct02\_00002}&(0,3)&(3,0123)&\texttt{jvLALQQdceifhghiibbbeaobvcg}&(4,2)&(5,0123)
+\end{array}
+\]
+Here \(t,f\) means tetrahedron index and opposite-vertex face, with zero-based labels in the canonical decoding of the signature **immediately preceding** that move. \(t',P\) denotes the recorded paired tetrahedron and the four-image face permutation. Each pair uses distinct tetrahedra. At an intermediate stage canonically decode its new signature before taking the second move.
+
+For independent exact replay of a move, retain the first old tetrahedron's abstract labels \(0,1,2,3\); give the second old tetrahedron the same three shared face labels via \(P\), and label its pole \(4\). The two poles are then \(f,4\). For each of the three old shared-face vertices \(q\), introduce the tetrahedron \((f,4,r,s)\) where \(r,s\) are the other two old shared-face labels in increasing order. Pair its internal faces by identical abstract labels, and carry the six outside face alignments by those same abstract labels. Keep all other old adjacent face identifications. This is an actual identity-on-boundary replacement of two halves of an abstract bipyramid by its three-tetrahedron subdivision. Any further original identifications of the bipyramid boundary are then quotiented via the same boundary maps, so the move preserves the actual ideal manifold and its compact core. Encode via all canonical labelings in the stated Burton convention; the four replayed moves are those listed above.
+
+The octahedral row also records the actual augmented knotted trivalent graph link code \(\texttt{lcgbcIkhLBJecGaFD}\), confirmed by the [official SnapPy Platonic census documentation](https://snappy.computop.org/platonic_census.html). The [ordinary cusped table, physical line 16856](https://github.com/3-manifolds/snappy_manifolds/blob/23178e3b85d7584616b90a620e8470c421e09a22/manifold_src/original_manifold_sources/orientable_cusped_census.csv#L16856) lists \(\mathrm{t12039}\) with the same database hash, but that hash comparison is not needed: the exact octahedral database match has the displayed actual bipyramid replay. No claim is made about a complete exceptional filling catalogue for either recognized three-cusped manifold.

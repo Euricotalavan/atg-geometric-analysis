@@ -6,7 +6,7 @@ Which metric spaces admit one compatible system of tensor spectral prices? This 
 
 [English manuscripts, PDFs and verification programs](#manuscripts)
 
-**Latest topology research update (R469):** [Primitive-pair reciprocal forcing, exact marked optimization and all-winding recognition](research/R469-primitive-pair-reciprocal-forcing-exact-marked-optimization-and-all-winding-recognition.md) — actual longitudinal reciprocal case excluded; primitive-pair triangle lens and noncyclic opposite order-five gate, exact filling-class optimizer and quantitative marked distance bound, plus full recognition of the supplied phase-zero equal two-strip family. No general Poincaré proof.
+**Latest topology research update (R470):** [Exact small-contact destabilization, minimal marked atlases, and fixed-parent finiteness](research/R470-exact-small-contact-destabilization-minimal-marked-atlases-and-fixed-parent-finiteness.md) — actual five- and six-crossing genus-two chart classifications, effective minimal marked compressionbody atlas, unique simply connected filling on a fixed coherent two-cusp family, and at most 24 genuine residual pairs per fixed double-coherent parent; all 33 named second theta restorations certified hyperbolic. No general Poincaré proof.
 
 ### Topology: common-kernel systoles
 
