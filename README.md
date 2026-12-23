@@ -6,7 +6,7 @@ Which metric spaces admit one compatible system of tensor spectral prices? This 
 
 [English manuscripts, PDFs and verification programs](#manuscripts)
 
-**Latest topology research update (R442):** [General carrier reductions and exact native-link invariants](research/R442-general-carrier-reductions-and-native-link-invariants.md). Scoped, independently checked results; no general Poincaré proof. [R441](research/R441-carrier-recuts-and-figure-eight-eight-twelve.md) · [R440](research/R440-native-width-carrier-and-figure-eight-update.md).
+**Latest topology research update (R443):** [Actual exterior width reductions and native hyperbolic-link obstruction](research/R443-exterior-width-and-original-hyperbolic-link.md). Scoped, independently checked results; no general Poincaré proof. [R442](research/R442-general-carrier-reductions-and-native-link-invariants.md) · [R441](research/R441-carrier-recuts-and-figure-eight-eight-twelve.md).
 
 ### Topology: common-kernel systoles
 
