@@ -1,0 +1,53 @@
+# One low instanton tail bounds the true fiber genus in arbitrary rank-one filling
+
+Retain the actual exterior, integral homology sphere \(M=E(\mu)\) with \(\dim I^\#(M)=1\), true core \(K\), Seifert genus \(h\ge1\), and rank parameters \(r,\nu\) of the [rank-winding companion](poincare-native-instanton-rank-winding-ceiling-and-trefoil-exception.md). Write \(k=\dim KHI(-M,K,h)\). Both orientations give the same \(k\), by orientation duality and the symmetry of the two meridional sutures. The theorem below needs neither a priori \(M=S^3\) nor an actual nonmeridional L-space surgery.
+
+## 1. A general top-rank lower bound from the two signed tails
+
+The two large signed integer rank surpluses over \(n\) are \(r+\nu\) and \(r-\nu\). Work in a choice of orientation whose negative-tail surplus is \(\delta\). Use the \(C_n(i),T_{n,i},B_{n,i}\) groups of the [two-tail borderline proof](poincare-r03-native-rank-two-almost-lspace-figure-eight-borderline.md), §§1–2. The exact same primary large negative surgery formula and odd rank argument, without assuming \(\delta=2\), give
+\[
+  c_i:=\dim C_n(i)>0 \text{ odd},\quad c_{-i}=c_i,\quad
+  \sum_{i=-h}^h(c_i-1)=\delta .
+\]
+Let \(b=\dim B_{n-1,h-1}\). In the two stable downward triangles composing \(T_{n,h}\to B_{n-1,h-1}\to T_{n-2,h}\), the two arrow ranks are
+\[
+  e=(k+b-c_h)/2,\qquad f=(k+b-c_{h-1})/2 .
+\]
+The mixed compositions vanish in **both** orders (for the other order shift the first downward triangle by two indices); thus \(e+f\le\min(k,b)\) using stable dimensions, and \(c_h+c_{h-1}\ge 2\max(k,b)\). For \(h\ge2\) both indices contribute a distinct mirrored pair to the surplus. Applying in the low-tail orientation proves
+\[
+  r-|\nu|\ \ge\ 4(k-1)\quad (h\ge2).
+\]
+For \(h=1\) the same argument gives \(r-|\nu|\ge2(k-1)\), since the central grade \(0\) is counted once. In particular \(r-|\nu|\le2\) forces \(k=1\) and a genuine fibered exterior whenever \(h\ge2\). This uses the rank-one KHI fiber proof in the companion; an arbitrary detected top rank is not being read off untwisted 0-surgery. For an actual alternate of rank \(R\), order \(d\) and winding \(q\), the weaker numeric input \(R<d+4q\) suffices for this \(h\ge2\) fiber conclusion, because \(R\ge d+q(r-|\nu|)\) and \(r-|\nu|\) is even.
+
+## 2. An actual local trace comparison, robust to either bundle decoration
+
+Let \(n_F\) be the true \(\Gamma_n\) dimension-minimum index, equivalently the last zero of the map \(F_n:\Gamma_n\to I^\#(-M)\) in the general-ambient [Li–Ye Main Theorem, Lemmas 2.16 and 6.12](https://arxiv.org/pdf/2206.10077#page=11), as in borderline §3. The following implication is the local surgery square of [Ghosh–Li–Wong, Lemma 5.12 proof](https://arxiv.org/pdf/1910.01758#page=33), applied in the actual exterior:
+\[
+ F_{-a-1}\ne0\ \Longrightarrow\
+ \text{some decorated trace map }I^\#(M)\longrightarrow I^\#(M_a(K),\lambda)
+ \text{ is nonzero}, \qquad a>0.
+\]
+Here \(M_a(K)=E(a\mu+\ell)\); the target is allowed either actual mod-2 bundle. The proof of the square is local, as follows. On the actual boundary and an inward collar take \(\alpha=\mu\) and \(\beta=a\mu+\ell\), with the \(\alpha\) push-off deeper than the \(\beta\) push-off on concentric copies of the torus. The source sutures are \(\Gamma_{-a-1}\). Both collar loops meet the two sutures in two points before their push-off, and \(\alpha,\beta\) have absolute intersection one on the boundary. The two pushed curves are disjoint in one genuine collar. The four maps come from surgery with the actual torus framings along these two disjoint pushed curves. Disjoint 2-handle composition on a common sutured closure gives a commuting square up to nonzero scalar. Choose the usual closure determinant data on the source and extend over the two handles independently; the two histories are the same marked cobordism. The left map is the actual \(F_{-a-1}\), by the collar interpretation of Li–Ye Lemma 2.16 and its proof. The SL/SO bundle decoration on the right is not assumed to have a prescribed parity. The sutured-to-punctured identifications of the corner maps are [Li–Ye Remark 2.17](https://arxiv.org/pdf/2206.10077#page=12), so no use of an \(S^3\)-only knot invariant is made.
+
+For the lower-left term, the \(\alpha\)-surgery on \(E\) retains the outer torus and gives the sutured solid torus connected-summed in its interior with the **actual** \(M\). To see the collar topology, write \(T^2\times I=S^1_\mu\times(S^1_\ell\times I)\). Removing a fiber-neighborhood makes \(S^1_\mu\) times a pair of pants. The torus-framed \(0\)-slope is the regular fiber. Choose a returning arc from the fill boundary to itself separating the two other boundaries in the pants, lift its vertical annulus and cap its two rims by parallel disjoint meridian disks of the filling torus. Each capped side is an actual solid torus with meridian \(\mu\): it is the product over the corresponding remaining annulus with the fiber filled by those disks. Gluing back the inner \(E\) identifies one capped side as \(M\), leaving the other outer sutured solid torus. Its displayed \(\Gamma_{-a-1}\) sutures are product sutures, while the \(\Gamma_\mu\) alternative has rank zero, by the actual solid-torus calculation in [GLW Lemma 5.4 proof](https://arxiv.org/pdf/1910.01758#page=28). Connected sum in the interior multiplies those ranks by \(\dim I^\#(M)=1\), by [Baldwin–Sivek splicing Lemma 4.1](https://arxiv.org/pdf/2103.08087#page=12).
+
+For the upper-right term, the \(\beta\)-surgery gives the actual filling \(M_a(K)\) minus a local unknot neighborhood: the annulus from the original core \(K\) to its single longitudinal push-off \(\beta\) caps by the \(\beta\)-surgery disk to a disk for that unknot. This disk misses the deeper \(\alpha\) and its boundary slope \(\beta\) meets the old \(\Gamma_{-a-1}\) sutures twice. Thus this sutured corner is the punctured \(M_a(K)\) after the product contact 1-handle identification. The lower-right term gives punctured \(M\): \(\alpha\), disjoint from the unknot disk, is the actual meridian of the original \(\beta\) before its surgery; its \(0\)-surgery reverses the actual \(a\)-framed trace by the genuine dual 2-handle. The lower horizontal map is an isomorphism: the other term in the \(\beta\)-surgery exact triangle after \(\alpha\) is exactly the meridionally sutured solid torus connected-summed with \(M\), of rank zero (the boundary twist replacing \(\Gamma_{-a-1}\) by \(\Gamma_\mu\) is the same slope-one twist as in the GLW square). Nonzero \(F_{-a-1}\) therefore makes the right vertical map nonzero; by orientation duality it is the advertised decorated trace map. All of the topology was on the old collar, the true original solid torus, and ordinary 2-handle duality, not on a chosen \(S^3\) identification of \(M\).
+
+Now suppose \(a>0\) is even and \(a>\nu\). The two odd neighbors have no nontrivial boundary bundle, so both ranks \(\dim I^\#(M_{a\pm1}(K))=r+|a\pm1-\nu|\) differ by exactly 2. The framed surgery exact triangles on either side, with either bundle of \(M_a(K)\), force the middle rank uniquely: each is within 1 of both odd ranks. The argument is literally the initial two-neighbor part of [Baldwin–Sivek II §7](https://arxiv.org/pdf/2206.11531#page=29), but requires no assertion that \(\nu\) is odd in an arbitrary \(M\) because \(a>\nu\) is strict. For the even \(a\)-trace, the two possible decoration classes in \(H_2(W,\partial W;\mathbb F_2)\) restrict bijectively to \(H_1(M_a(K);\mathbb F_2)\): the map from absolute \(H_2(W;\mathbb F_2)\) is multiplication by the capped Seifert surface's self-intersection \(a\), zero mod 2, and the remaining groups are calculated by the one 2-handle. Hence each possible trace map is exactly one of the two variants of the standard framed surgery triangle \(M\to M_a(K)\to M_{a+1}(K)\) (vary the meridian cycle as in [Baldwin–Sivek I Theorem 2.4 and equations (2.3)–(2.4)](https://arxiv.org/pdf/2004.08699#page=11)). For either variant the third rank is one **larger** than the middle rank, so the first map from the line is zero. This proves, safely for either decoration,
+\[
+  a>0\text{ even},\quad F_{-a-1}\neq0\quad\Longrightarrow\quad \nu\ge a .
+\]
+The oddness of \(\nu\) and a general comparison of ambient Floer concordance invariants have not been assumed.
+
+## 3. Consequences in the next rank layer
+
+Suppose \(r-|\nu|=2\) and \(h\ge2\). Then \(\nu\ne0\) by the two-tail theorem. Orient the true pair so \(\nu>0\); the opposite orientation has negative-tail surplus 2. The exact \(C_n\)-roster and bypass argument there give \(T_{n,1-h}=B_{n,h-1}=0\). The \(U_T,U_B\) compatibility kills all \(F_n\) from normalized upper grades at least \(1-h\) and lower grades at most \(h-1\). The absolute adjunction grade bound says the maximum normalized upper grade on which \(F_n\) can be nonzero is no less than \(-h\) in the following exact sense: stable centered \(F_n\) is an isomorphism at \(T_{n,-h}\), equivalently at \(B_{n,h}\) on the other end of the central range, by Li–Ye II Lemma 2.19(4). Hence \(\tau^+=-h,\tau^-=h\) in the opposite orientation and \(n_F=2h\) there, so \(n_F=-2h\) in the chosen orientation. Set \(a=2h-2\), an even positive integer; \(-a-1=-2h+1>n_F\), so §2 proves \(\nu\ge 2h-2\). Conversely the actual \(2h-1\) trace has a closed capped genus-\(h\) Seifert surface of self-intersection \(2h-1\). The trace vanishes by [Baldwin–Sivek I Prop. 2.5](https://arxiv.org/pdf/2004.08699#page=12), which applies to a cobordism with \(b_1=0\) and any decoration. In the standard framed triangle this gives \(\nu\le2h-1\), since if \(2h-1<\nu\) the rank formula would make the trace map nonzero. Thus:
+\[
+ h\ge2,\quad r-|\nu|=2
+ \ \Longrightarrow\ 
+ E\text{ fibers and }|\nu|\in\{2h-2,\,2h-1\}.
+\]
+
+In particular \((r,|\nu|)=(3,1)\) has \(h=1\). Its top KHI rank is exactly 2: the bypass estimate gives \(k\le2\), and \(k=1\) would give an actual genus-one fiber bundle, already classified with its rank-one meridional fillings as figure-eight or trefoil, with respective parameters \((2,0)\) and \((1,\pm1)\) even after the true nonmeridional rank-one trefoil re-marking. None gives \((3,\pm1)\).
+
+One direct slope application is \(0<d<q,\ R=4q-d\) for an actual alternate. Orient to \(p=d\). Any opposite sign or \(\nu=0\) would make \(q\) divide \(d\), by the rank formula and parity. Thus \(\nu>0,\ r+\nu=4\). The option \((2,2)\) is impossible by the exact \(r=\nu=2h-1\) low-excess theorem, leaving \((3,1)\), hence **actual genus one with top rank two**. This includes the next hyperbolic IHS numerical branch \(R=4q-1\). It supplies a geometric restriction, not an arbitrary genus-one nearly-fibered recognition or a general Poincaré proof.
