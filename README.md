@@ -6,7 +6,7 @@ Which metric spaces admit one compatible system of tensor spectral prices? This 
 
 [English manuscripts, PDFs and verification programs](#manuscripts)
 
-**Latest topology research update (R466):** [Marked longitudinal hyperbolicity and original kernel width](research/R466-marked-longitudinal-hyperbolicity-and-original-kernel-width.md) — actual conditional reciprocal hyperbolicity and unique SU(2)-cyclic homology-sphere slope; bilateral diskbusting separator width and exact side intersection; no general original recognition.
+**Latest topology research update (R467):** [Reciprocal hyperbolicity, actual eight-hit descent and marked metric limits](research/R467-reciprocal-exterior-hyperbolicity-eight-hit-descent-and-marked-metric-limits.md) — all scoped reciprocal panels root-free and exteriors hyperbolic; actual marked eight-hit original one-core descent; weighted cut-graph obstruction and attainable marked NPC infimum. No general Poincaré proof.
 
 ### Topology: common-kernel systoles
 
