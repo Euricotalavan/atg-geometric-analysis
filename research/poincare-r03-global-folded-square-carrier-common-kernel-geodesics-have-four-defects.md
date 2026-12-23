@@ -1,0 +1,38 @@
+# Common-kernel geodesics have at least four genuine cubical defects
+
+Take an actual genus-$g\ge2$ strongly irreducible Heegaard splitting of an integral homology sphere, with the marked complete systems and mutual zero-wave/no-bigon hypotheses of the [folded square carrier](poincare-r03-global-punctured-folded-carrier-and-native-square-completion.md), §1. For these choices the genuine signed face-dual graph immerses in the marked rose. The metric below is the dual square metric of this one diagram, not a metric on arbitrary co-systems. No representative is assumed simple or an edge path.
+
+## 1. The actual cubical map and its angles
+
+Use one Euclidean unit square dual to each real crossing of the native cuffs. Its four sides are the existing physical transverse bands; adjacent squares are glued by their actual common side. Its vertices correspond to the actual disk faces. This is a square cone metric on the original $\Sigma$ (the dual cell structure of the original filling diagram). Each disk face has at least four sides, so each vertex link is a metric circle of length at least $2\pi$, with every link edge of length $\pi/2$.
+
+The genuine map to $X=R_A\times R_B$ is isometric on each square onto the square of the corresponding actual $(A_i,B_j)$ pair, with each native sign preserved. At an actual vertex its link map is an embedding into the full metric bipartite graph of oriented $A$ and $B$ directions. Indeed, injectivity on link vertices is exactly the signed face-graph immersion; link edges join the incident pairs at that face, and distinct edges of the face link cannot have the same endpoints (the face has at least four genuine sides). In the interior of an actual edge the adjacent square germs cannot fold: if they had the same target square germ there then at an end vertex their two incident link edges would coincide. Thus only actual disk-face vertices can turn the image of an intrinsic local geodesic into a path that is not locally geodesic.
+
+At a vertex visit of an intrinsic geodesic, its two radial directions have distance at least $\pi$ in the actual link. A shorter route in the target link must traverse an entire edge not in the actual link: the latter is an embedded subgraph containing both direction points, and a path starting and ending on it can leave and re-enter only at its link vertices. Such a full edge has length $\pi/2$. Therefore the angle between the image rays is at least $\pi/2$. More precisely the angle in the cube complex is the link distance capped at $\pi$; if it is exactly $\pi/2$, the whole shortest shortcut is one missing link edge, with both direction points its actual endpoints. The curve then enters and leaves on real edge directions of opposite colours. An actual four-sided face cannot be a fault, because its embedded four-cycle is the full bipartite subgraph on its two directions of each colour, and any excursion outside it uses at least two full link edges. We call a visit a **fault** precisely when its image angle is strictly less than $\pi$.
+
+## 2. At least four faults, and the exact four-fault case
+
+Let a nontrivial class in the common kernel of the two inclusions be represented by an intrinsic closed geodesic. Every nontrivial free homotopy class of this compact cone surface has such a length-minimizing representative, for example by compactness of bounded-speed loops, retaining a free class under sufficiently close uniform approximation. A closed local geodesic has only finitely many cone-vertex visits: accumulation would give repeated visits to one vertex inside a small cone chart, where a locally geodesic segment cannot go from the vertex back to itself.
+
+The image loop lifts **closed** to the CAT(0) product $T_A\times T_B$ of the two actual rose universal covers. Between faults the image is locally geodesic, including at fault-free cone visits, and so is one geodesic segment in the product. It is nonconstant on every positive-length subarc because the map is length preserving on each local radial segment or square chart. There cannot be zero or one fault: this would give a nonconstant product geodesic with coincident endpoints (or a closed local geodesic). Two faults would give a retraced product segment, with angle zero at its endpoints, contrary to §1. Three faults give a geodesic triangle with three distinct vertices and all its angles at least $\pi/2$, contrary to the CAT(0) angle sum at most $\pi$.
+
+If there are exactly four faults, all four image vertices are distinct: an opposite repetition would give a retrace at an intervening fault, and consecutive repetition would make one of the sides constant. Join an opposite vertex pair by a product diagonal. The triangle angle inequality at its ends, followed by the two CAT(0) triangle angle sums, bounds the quadrilateral's angle sum by $2\pi$. Since each angle is at least $\pi/2$, all four equal $\pi/2$. By §1 each turn is a missing full link edge between genuine opposite-colour directions. Each product segment which starts in a pure factor direction stays in that factor, because the geodesic in an $\ell^2$ product has component geodesics of constant speeds. The four segments therefore form a genuine rectangle given by a geodesic interval in each tree. Since square interiors map to square interiors, the four corresponding source segments are actual pure-colour edge paths. This rectangle can repeat vertices in the original diagram; no embedding has been asserted.
+
+In fact such a source rectangle cannot have an embedded boundary in the original surface. If it did, the two true handlebody inclusions both kill its nontrivial simple boundary, so Dehn's lemma gives two genuine opposite meridian disks. A parallel copy of one rim gives a weak reduction, contradicting strong irreducibility. In particular, whenever four faults occur there must be a repeated physical vertex in the cyclic source edge path, not just two equal target labels.
+
+## 3. What original simple connectivity adds
+
+Let $G=\pi_1\Sigma$ and let $q_A,q_B$ be the two actual projections onto the handlebody free groups. Van Kampen expresses $\pi_1M$ as the quotient of $G$ by the product of the two normal kernels. Thus if the original $\pi_1M=1$, each $g\in G$ factors as an element of $\ker q_A$ times one of $\ker q_B$. Applying the two projections separately shows that
+\[
+                  \Phi=(q_A,q_B):G\longrightarrow P=F_A\times F_B
+\]
+is onto. For $K=\ker\Phi$, the five-term group homology sequence gives
+\[
+ H_2(G;\mathbb Z)\longrightarrow H_2(P;\mathbb Z)\longrightarrow
+ K/[G,K]\longrightarrow H_1(G;\mathbb Z)\longrightarrow H_1(P;\mathbb Z).
+\]
+The last map is an isomorphism by the genuine integral-homology-sphere marking. The first groups are $\mathbb Z$ and $\mathbb Z^{g^2}$, since the actual surface and the graph product are classifying spaces. The matrix of the image of the surface class in the product tensor basis is the cross cup-product matrix on the two pulled-back rank-$g$ cohomology groups. They are complementary by the $H^1$ isomorphism and individually isotropic because each comes from a graph. The whole surface cup form is unimodular, so this cross matrix is unimodular: its determinant squared is the determinant of the surface form. In particular the image of the surface class is a nonzero primitive vector in $\mathbb Z^{g^2}$. Exactness yields
+\[
+                         K/[G,K]\ \cong\ \mathbb Z^{g^2-1}.
+\]
+Thus the actual simply connected case supplies $g^2-1$ independent kernel coinvariant classes, whose nonzero representatives obey the geometric defect condition above. This does not force a four-fault representative, a simple common-kernel curve, an actual characteristic window, or a genus change.
