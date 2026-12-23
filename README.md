@@ -6,7 +6,7 @@ Which metric spaces admit one compatible system of tensor spectral prices? This 
 
 [English manuscripts, PDFs and verification programs](#manuscripts)
 
-**Latest topology research update (R432–R439):** [Actual reductions, marked kernel and surgery certificates, and open problems](research/R439-native-topology-research-update.md). This index separates the independently reviewed conditional results and exact replay files from the unresolved general existence problem. No new proof of Poincaré is claimed.
+**Latest topology research update (R440):** [Actual width, common-kernel carriers and the native figure-eight residual](research/R440-native-width-carrier-and-figure-eight-update.md). These scoped, independently checked results do not establish a general Poincaré proof. [Previous update (R432–R439)](research/R439-native-topology-research-update.md).
 
 ### Topology: common-kernel systoles
 
