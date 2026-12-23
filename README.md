@@ -6,7 +6,7 @@ Which metric spaces admit one compatible system of tensor spectral prices? This 
 
 [English manuscripts, PDFs and verification programs](#manuscripts)
 
-**Latest topology research update (R446):** [Distance-four carriers and native exterior rigidity](research/R446-distance-four-carriers-and-native-exterior-rigidity.md). Scoped, independently checked results; no general Poincaré proof. [R445](research/R445-actual-carrier-geometry-and-short-meridian-obstructions.md) · [R444](research/R444-connected-width-and-marked-mixed-filling-obstructions.md).
+**Latest topology research update (R447):** [Marked recuts and the native fibred surgery family](research/R447-marked-recuts-and-native-fibred-surgery-family.md). Scoped, independently checked results; no general Poincaré proof. [R446](research/R446-distance-four-carriers-and-native-exterior-rigidity.md) · [R445](research/R445-actual-carrier-geometry-and-short-meridian-obstructions.md).
 
 ### Topology: common-kernel systoles
 

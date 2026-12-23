@@ -1,0 +1,41 @@
+# The true symmetric fibre midpoint is the actual reciprocal alternate
+
+Keep the genuine trace-three reciprocal chart \(P=P_{BD}\), its old \(\ell,\lambda,\mu=\lambda+k\ell\), and both actual new pairs \((\xi_i,\eta_i)\). On its new tori let
+\[
+ f_B=2\eta_B-\xi_B,\qquad f_D=2\eta_D+\xi_D
+\]
+be the two true half-knot slopes in the respective primitive product coordinates. As unoriented slopes they are the symmetric middle pair \(\xi_B-2\eta_B,\ \xi_D+2\eta_D\). Write \(R=P(\mu)\) for the original two-core exterior, \(E=P(\xi_B,\xi_D)\) for its distinct old accessory, and \(Y=E(\lambda)=X(a)\) for its genuine reciprocal alternate, with the physical central binding meridian \(a=m_A\). Then the exact marked midpoint satisfies
+\[
+       R(\xi_B-2\eta_B,\xi_D+2\eta_D)
+                   = P(\mu,f_B,f_D)\ \cong\ Y .
+\]
+This is an actual homeomorphism, not just a group quotient computation or a recognition of the original closed \(M=R(\xi_B,\xi_D)\).
+
+## 1. Fill the two true half-knot slopes and exhibit the real nonseparating sphere
+
+Use the [native closed longitude splitting and actual cap core](poincare-r03-native-klein-cap-dual-core-two-syllable-and-essential-punctured-torus.md), retaining the two deep tubes on the \(W\) side. In the [actual drilled Klein cap](poincare-r03-native-three-cusp-actual-positive-exchange-via-skew-klein-cap-section.md), §1, the true \(V^\ast=V_K\setminus\nu(k_B\cup k_D)\) is a circle bundle over the genuine pants. Its regular-fibre slopes on the filled inner tori are exactly \(f_B\) and \(f_D\) up to sign; on its outer torus it is the true \(a\) after the original \(X\) marking. This uses the literal \((2,p_i)\) half-tapes closed along the actual old divider disk, not the individual new meridians.
+
+One can see the sphere directly in the old \(W\) splitting, before its \(\ell\)-half handle is attached. On each torus product cut on the real old dividing disk \(D_s\), filling \(f_i\) produces a true solid torus with outer meridian the corresponding physical half contour. Choose the same simple chord in the two copies of the divider spot, joining the two genuine ends of the two half contours. On each side its union with the actual open \(J_i\) half on the outer boundary is an embedded meridian curve by the \((2,p_i)\) marking. It bounds a meridian disk with interior off the boundary and hence off the spot; this is an actual disk in that filled solid torus since the slope is its restoring meridian, not just a winding-zero statement. The disks glue along their identical chord when restoring \(D_s\). Their union, rounded in the divider collar, is a genuine properly embedded disk \(D_J\) in the new boundary sum handlebody \(W'\), with boundary exactly the actual \(J\) tape. The circuit \(J\) is nonseparating on \(\partial W'\): collapse the separating sum circle to a point so the two capped punctured tori form a wedge, and its homology is the two genuine meridian classes from the two distinct summands, each nonzero. Thus \(D_J\) is a nonseparating meridian of the actual genus-two handlebody; cutting it gives a genuine solid torus.
+
+Attach the physical \(W\)-side half of the old \(\ell\) filling 2-handle. Its central disk spans the actual same \(J\). Together with \(D_J\) and the short actual annular rounding this makes a sphere \(S\). Inside the handle it meets the genuine old filling cocore interval \(D_U\) once transversely at the disk center; the remainder of \(D_U\) and the other half \(D_X\) do not meet it. The deep simultaneous meridian refills do not move the old half-handle, so this is one actual intersection with the old \(\ell\)-dual knot \(D\), not a homology intersection computation. A neighborhood of \(D_J\) in \(W'\), together with the new 2-handle along its lateral annulus, is \(S^2\times I\); the rest of \(W'\) is its actual cut solid torus attached along the two disk faces. Cutting on \(S\) and capping its two sphere boundaries consequently leaves a solid torus, relative to the other whole torus \(T\). Equivalently the true filled \(V^\ast\) is a solid-torus connected sum with \(S^1\times S^2\), with \(S\) as the standard nonseparating sphere.
+
+The surviving outer meridian of this actual solid-torus summand is \(a\). Indeed a genuine proper base arc of the pants from the outer boundary to one filled inner boundary has vertical preimage an annulus with outer rim \(a\); cap its inner rim with a meridian disk in that actual \(f_i\)-filled tube. This gives a disk nullhomotoping \(a\) in the filled \(V^\ast\). Its outer boundary lies on the actual \(T\), away from the sum sphere and in the true solid-torus summand after the sphere cut. Inclusion of that summand's group is injective by the actual connected sum; hence \(a\) is also null there, and it is primitive on \(T\). Thus \(a\) is the real solid-torus meridian. Gluing \(X\) by the unchanged actual interface now gives the actual
+\[
+                 P(\ell,f_B,f_D)\cong Y\#(S^1\times S^2),
+\]
+and cutting the particular sphere \(S\) and capping yields the specified \(Y=X(a)\) in its actual marking.
+
+## 2. Change only the original old slope
+
+An embedded two-sided sphere intersecting an embedded circle once has a standard regular neighborhood together with that circle: take the sphere product collar and the interval completing the circle from one boundary sphere to the other; its regular tube is a single handle between the two boundary spheres. The resulting neighborhood has one sphere boundary and, after capping it, is the actual \(S^1\times S^2\), with the circle the ordinary core. This is a local product construction and cannot introduce a knotted portion of the circle inside this neighborhood; away from the sphere collar its prescribed tube is precisely the one handle. Its complement in the present manifold is the punctured manifold obtained by cutting \(S\) and capping the two spheres: the two caps and the joining tube form a genuine deleted ball after that cut (two balls joined by one 1-handle). Hence this complement is the genuine punctured \(Y\), even if the exterior part of the circle before taking its regular neighborhood winds through \(Y\).
+
+Apply this to the actual \(S,D\) of §1. Drilling \(D\) inside that punctured \(S^1\times S^2\) neighborhood leaves a genuine punctured solid torus. The old filling slope \(\ell\) is the meridian of the drilled core; it is also the meridian of this exterior solid torus, exhibited by the punctured sphere \(S\) before its boundary collar is shrunk. The actual original old slope \(\mu\) has \(\Delta(\mu,\ell)=1\) on that same torus. Filling the punctured solid torus along \(\mu\) therefore replaces it by a ball: with the puncture capped this is the genuine genus-one pair of solid tori with meridians intersecting once, hence \(S^3\) by the standard dual disk cancellation; removing the puncture again removes an actual ball. It follows, rel the complement of this standard neighborhood, that the actual \(P(\mu,f_B,f_D)\) is \(Y\). Neither the isotopy of an unmarked nullhomotopic knot in an unknown manifold nor a closed Poincaré theorem is used.
+
+## 3. Optional consequence of the actual exchange, not a recognition of the original endpoint
+
+In the true signed meridian lattice of \(R\) put \(z=\xi_D-\xi_B\) additively and \(j=k-f\), where \(f\) is the signed primitive page framing (distinct from the cusp labels \(f_i\)). Then \(\eta_B=jz,\ \eta_D=-jz\) by the actual linking calculation. The family
+\[
+              M_t=R(\xi_B+t\eta_B,\ \xi_D-t\eta_D),
+                   \qquad t\in\mathbb Z ,
+\]
+consists of integral homology spheres: the two attaching classes are \(\xi_B+tjz,\ \xi_D+tjz\), an integral basis. The [actual positive cusp exchange](poincare-r03-native-three-cusp-actual-positive-exchange-via-skew-klein-cap-section.md), §2, sends these fillings to \(M_{-t-4}\) by the actual peripheral maps. The midpoint \(t=-2\) is the unique fixed pair in that family; the genuine involution extends over it by exchanging the two actual supplied solid tori, and this midpoint is the already identified \(Y\). In particular \(M_0\cong M_{-4}\) by the marked exchange, but this does not extend a self-map preserving the original meridian pair at \(t=0\), nor identify that original \(M_0\) as \(Y\) or as \(S^3\).
