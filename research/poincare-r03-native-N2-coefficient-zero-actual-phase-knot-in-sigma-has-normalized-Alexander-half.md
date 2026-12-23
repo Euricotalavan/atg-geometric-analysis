@@ -1,0 +1,42 @@
+# The actual coefficient-zero N2 phase knot in the \(\sigma\) completion has normalized Alexander coefficient \(1/2\)
+
+Keep the genuine both-onto coefficient-zero marked reference of the [actual two-phase link](poincare-r03-native-N2-actual-reference-phase-framings-and-algebraically-split-three-link.md), §2, with \(U\cup A\cup B\) in its genuine standard \(\lambda\)-completion. Perform the true old \(\sigma\)-attachment to the \(U\)-exterior and leave the actual phase knot \(B\) in place; discard \(A\) in this note. Then \(B\) is a nullhomologous knot in the real standard genus-one \(L(2,r)\), for \(\sigma=2m_U+r l_U\), \(r=\pm1\), and its rational Alexander polynomial normalized to be symmetric and equal to one at one is
+\[
+                        \Delta_{B,\sigma}(t)=\frac{t+t^{-1}}2 .
+\]
+In the variable \(z=t^{1/2}-t^{-1/2}\) its normalized \(z^2\)-coefficient is \(1/2\). The calculation uses the actual marked zero surgery on this particular knot in the reference \(\sigma\)-completion; it does not change or identify the original \(\mu\)-completion.
+
+## 1. The true median zero surgery has a marked Seifert-side filling description
+
+All reference isotopes in the phase positioning carried the *literal old cusp*, and the restored \(\sigma\)-torus is attached with its original meridian. Thus after \(\sigma\)-filling one may undo the old-core relocation, using the same actual ambient map as in the reference construction. In the original reference \(\sigma\)-cap, the actual phase knot \(B\) is the shallow pushoff of one cap-disjoint boundary of the actual median annulus and its two actual cap pockets ([symmetric reference §2](poincare-r03-native-N2-both-onto-matched-reference-turns-have-a-symmetric-original-fill.md)). Restoring the \(\sigma\)-torus restores those two cap disks in the median annulus. Forgetting \(A\), one may slide \(B\) across the actual annulus to the true middle \(c\) in the sewn surface \(\Sigma\). Along this slide the tangent-to-\(\Sigma\) annular normal line carries its surface parallel to the surface parallel of \(c\): move by parallel levels of the same annular coordinate, and extend the move into a genuine normal collar. The restored cap pockets are now ordinary disks of \(\Sigma\), not deleted endpoint disks that this slide must avoid. No framing twist is inserted.
+
+Before this slide, \(B\) has integral linking zero with \(U\). A connected orientable Seifert surface for \(B\) can be chosen in the \(U\)-exterior: start with an ordinary one, make it transverse to \(U\), pair successive opposite intersections along \(U\), and remove them by tubing along that interval in an arbitrarily small neighborhood of \(U\). Continue, using successively nested radial thicknesses if intervals overlap, until it misses \(U\); the boundary \(B\) and its framing stay fixed. The carried surface is still present in the \(\sigma\) completion, proving integral nullhomology of \(B\) and giving its ordinary zero longitude there. This is the same surface parallel used for the phase framing, since it was the ordinary zero longitude in the genuine \(S^3\) by the reference framing proof. Thus the just-described annular slide identifies the extra surgery on this longitude with the actual **surface-framed** filling of \(c\) between the two banks \(X_{\rm ref},W^*\). The old \(\sigma\) completion itself is the true slope \(2/r\) surgery on the actual unknot \(U\), a standard genus-one \(L(2,r)\), not a recognition from finite group.
+
+Drill the actual median \(c\) from the reference \(\sigma\)-cap and fill along its surface parallel. The two real bank sheets in a transverse disk to \(c\) give the two parallel curves of that slope on its actual boundary torus. Choose two disjoint meridian disks of the replacement solid torus ending at those two curves. Its two genuine \(D^2\times I\) sectors attach, one to each real lateral annulus of the old banks. Thus the filled manifold is the actual boundary-torus sewing
+\[
+                            W_c\ \cup_{\partial}\ X_{\rm ref}[c] ,
+\]
+where each piece receives the real \(2\)-handle on the actual \(c\). This is the two-sector version of the literal [marked seam surgery](poincare-r03-native-N2-both-ten-contact-banks-give-a-marked-triple-seam-surgery.md), §1; we use only the local sector construction, no ten-contact assumption. On the actual both-onto reference \(X_{\rm ref}=P\times I\) with the **median** third cuff on \(c\times I\), the attaching annulus can be taken to be that whole lateral annulus by enlarging its collar. The piece \(X_{\rm ref}[c]\) is literally \((P\cup_c D^2)\times I\), hence it is a genuine solid torus. The other side is exactly the [calculated \(W_c\)](poincare-r03-native-N2-third-rim-compresses-crosscap-half-to-two-four-seifert.md), §§1–4, since the two reference markings changed the outside banks, not this actual crosscap side or its real \(c\)-collar.
+
+The filled closed manifold has rational first Betti number one: it is zero surgery on the actual nullhomologous \(B\) in a rational homology sphere, and the zero longitude already vanishes in its exterior first homology by the surface above. Equivalently the true knot meridian generates the exterior rational \(H_1\), by the pair sequence before and after putting back the knot tube. Thus, when viewed as the indicated solid-torus filling of \(W_c\), the actual meridian of \(X_{\rm ref}[c]\) must be the unique primitive rational longitude. Section 4 of the genuine \(W_c\) computation gives that longitude **on this torus** as \(f+4a\), with \(f=x^4\) the actual regular fibre and the very oriented surviving cuff \(a=x^{-1}R x^{-2}\), up to based conjugacy, in
+\[
+                 \pi_1(W_c)=\langle x,R\mid R^2=x^4\rangle.
+\]
+Here \(R\) denotes the old Seifert-side group letter, not the integer \(r\) in the actual \(U\)-surgery slope. The boundary basis elements commute. With one common base choice the new meridian therefore kills \(x^4(x^{-1}R x^{-2})^4\) (taking \(a\) up to conjugacy does not change this conclusion because \(x^4\) is central), and the actual closed zero surgery group is
+\[
+           \left\langle x,R\ \bigm|\
+                  R^2x^{-4},\quad x^4(x^{-1}R x^{-2})^4
+           \right\rangle .
+\]
+Its primitive integral free character is \(x\mapsto1,\ R\mapsto2\) up to a simultaneous sign, directly from this abelianization. Therefore it agrees up to sign with the true knot meridian character extended over the zero surgery (that character was primitive since a true meridian has degree one). No additional peripheral information is taken from the presentation.
+
+## 2. Exact cyclic Alexander module and the unchanged knot cover
+
+Use \(\Lambda=\mathbb Q[t,t^{-1}]\) for the cyclic cover of the actual zero surgery in §1, with the signed character just stated. The presentation \(2\)-complex computes its \(H_1\) cyclic homology, since that homology is the rationalized abelianization of the kernel of the indicated primitive character, with deck action by a character-one element. In the usual Fox chain, \(\partial_1=(t-1,t^2-1)\) has kernel generated over \(\Lambda\) by \(\bigl(-(t+1),1\bigr)\). For the first relator the \(R\)-Fox coefficient is \(1+t^2\). For the second put \(a=x^{-1}R x^{-2}\), which evaluates to \(t^{-1}\), and note \(\partial a/\partial R=x^{-1}\). The \(R\)-coefficient is thus
+\[
+ t^4(1+t^{-1}+t^{-2}+t^{-3})t^{-1}
+   =t^3+t^2+t+1=(t+1)(t^2+1).
+\]
+Both image columns lie in the displayed kernel, so these second coordinates determine them. The module is exactly \(\Lambda/(t^2+1)\). Reversing the deck generator replaces \(t\) by its inverse and leaves this symmetric order unchanged.
+
+The actual knot-exterior cyclic cover has the same \(H_1(-;\mathbb Q)\) module as this zero-surgery cover. Indeed the boundary cover is a cylinder whose loop is a lift of the actual zero longitude, while the attached solid torus lifts to \(D^2\times\mathbb R\) since its complementary core has degree one. The lifted longitude already bounds a lift of the actual Seifert surface of §1: a class carried by that surface has zero meridional character, computed by pushing it off the surface in its genuine normal collar. The cyclic-cover Mayer–Vietoris sequence then leaves \(H_1\) unchanged; both pieces and their intersection are connected, and the only boundary \(H_1\) generator maps to zero. It follows that the actual knot Alexander order over \(\mathbb Q\) is \(t^2+1\) up to a unit. Symmetry and \(\Delta(1)=1\) give exactly \((t+t^{-1})/2=1+z^2/2\), as asserted.

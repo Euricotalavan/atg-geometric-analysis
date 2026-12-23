@@ -1,0 +1,38 @@
+# The genuine non-left-orderable infinite opposite excludes the small signed sector coefficient
+
+Keep the actual connected four-cuff planar rank-three chart in the original simply connected least-genus-three \(M=Z(m)\), selected true \(N_A=L(5,2)\) and genuine infinite noncyclic \(N_B\). Its actual three-hit opposite has Seifert base \(S^2(2,3,p)\), and \(3\nmid p\) by [the combined true-sector obstruction](poincare-r03-infinite-order-five-opposite-cone-orders-divisible-three-excluded.md). If \(\pi_1(N_B)\) is not left-orderable, the genuine circuit cannot have the smaller signed sector coefficient: in the mixed notation of [the marked linking theorem](poincare-r03-infinite-order-five-mixed-three-hit-ribbon-and-marked-sector-linking.md), §§1–3, \(|e_B|\ne1\); in the coherent notation of [the marked linking supplement](poincare-r03-infinite-order-five-coherent-three-hit-excludes-cone-multiple-of-three.md), §3, \(|f_B|\ne1\). No other circuit signs or original recognition are concluded.
+
+## 1. Actual pure characters and the marked fibre exponent
+
+The actual hyperbolic exterior \(Z\) and the genuine reducing \(c\)-fill satisfy the assumptions of the [general rank-one instanton slope and even-order theorem](poincare-r03-even-order-reducing-instanton-l-space-filling-and-finite-planar-opposite-obstruction.md), §§1–2. Indeed the non-left-orderable genuine Seifert rational homology sphere \(N_B\) and the actual lens are instanton L-spaces by [Alfieri–Baldwin–Dai–Sivek, Corollary 1.4](https://arxiv.org/pdf/2010.03800#page=2), and the genuine framed connected sum has their product rank. Thus positive orientation gives \(n=5s=2g-1\), with \(s=|H_1(N_B)|\). In particular \(s\) and \(p\) are both odd by the true Seifert determinant, and \(\gcd(s,6)=1\) since \(3\nmid p\) (the determinant is a unit modulo six). Moreover \(\gcd(s,p)=\gcd(6,p)=1\), again by that determinant and normalized coprime cone coefficient. The genuine linking with the selected lens gives \(s\equiv\pm2\bmod5\), so \(s\ge7\).
+
+Let \(t\) denote the projection of the actual old meridian, generating \(C_s\). Suppose the smaller signed coefficient occurs. In the mixed chart the real fibre is \(x_0^P\) and the real projected meridian is \(\pm Yx_0\) in homology; \(P\equiv6Y\bmod s\), giving the fibre class \(t^{\pm6}\). In the coherent chart the actual \(b\)-first free-lattice coordinate of the \(a\) core \(\gamma\) is \(G\), with \(2G\equiv\pm3P\bmod s\), and the actual fibre \(x_0^P\) has coordinate \(3P\). The smaller signed coefficient makes the actual meridian projection \(\pm\gamma/3\). This again gives the true fibre class \(t^{\pm6}\). The same two linking computations give \(5P\equiv\pm6\bmod s\). Since \(|P|=p\), the true classes \(u_2,u_3,u_p\) of the three Seifert sector-core circles have exponents, up to signs, \(3,2,5\) in \(t\): each cone order times its solid-torus core class is the genuine regular fibre, and all these orders are units modulo \(s\).
+
+By [the actual Euler polynomial and positive-chain input](poincare-r03-both-lens-cap-binary-marked-torsion-excludes-third-pairing-order-seven.md), §1, the genuine symmetric alternating Alexander polynomial has the two top consecutive coefficients \(1,-1\); this uses the actual rank-one ambient, the true positive surgery and the genuine fibredness and next-to-top argument, not that the whole opposite is a lens. Thus its fold \(D\) modulo \(t^n-1\) still has coefficients in \(\{-1,0,1\}\). By [the actual regular-fibre character theorem](poincare-r03-infinite-planar-opposite-regular-fibre-characters-and-mixed-cyclotomic-factors.md), §§1–2, all mixed character values vanish and all nontrivial pure character values are nonzero when \(3\nmid p\). These are the exact Fourier inputs needed for the same binary deduction, and give
+\[
+             D_j=A_{j\bmod5}+B_{j\bmod s}-1,\qquad A_i,B_j\in\{0,1\}.
+\]
+No assertion about the Alexander polynomial being that of a particular classical knot is used.
+
+## 2. Simultaneous torsion in the true pure \(B\) ring
+
+Work over the one semisimple coefficient ring \(\mathbb Q[t]/(1+\cdots+t^{s-1})\), using the same actual \(t\) for every nontrivial \(s\)-character. Remove the three actual singular-fibre solid tori from \(N_B\). The remainder is a true pair of pants times the regular fibre circle. In the inverse-of-determinants torsion convention of the binary theorem, its torsion is \(1-t^{\pm6}\) up to one signed monomial. To check the exponent and avoid separate character phases, use genuine product cells: the fibre chain is the same based two-term acyclic chain with unit \(t^{\pm6}-1\) over the whole ring. Filter by base cells; the shifted fibre torsions multiply with exponent \(\chi(\text{pants})=-1\), giving one numerator. This computation is unaffected by the actual base character because its boundary maps lie in lower filtration terms.
+
+The three actual filled solid tori are also acyclic over this ring: the genuine order of each core exponent is \(s\). Each contributes the inverse of \(1-t^{u_j}\) up to one signed monomial. The genuine interface tori are acyclic of torsion one up to such a unit (their fibre circle has the same unit differential and their base circle has Euler characteristic zero). Applying the standard based torsion multiplicativity in one fixed cell structure along these true torus gluings, the opposite has torsion
+\[
+                \tau(N_B)=\pm t^k\frac{1-t^6}
+                             {(1-t^3)(1-t^2)(1-t^5)}
+\]
+in that ring; independent inversions of actual fibre/core orientations change only the one signed monomial. This is the local product proof of the Seifert calculation; in particular it never divides by a character with trivial fibre. The based multiplicativity and surgery conventions are the same as [Turaev, §6 and Appendix 1](https://arxiv.org/pdf/math/0101108#page=21).
+
+For the actual connected sum at a pure \(B\)-character the \(A\) lens is trivial as a coefficient system. It contributes the scalar five as in the [pure marked torsion computation](poincare-r03-both-lens-cap-binary-marked-torsion-excludes-third-pairing-order-seven.md), §2. This step still holds when the other summand is not a lens: puncture both at their actual closing 3-balls and join their 0-cells and closing 3-cell along the real sum sphere. The two lens cells on that side contribute the independent degree-two-to-degree-one acyclic pair with boundary scalar five; the other genuine punctured side and its degree-three map are unchanged up to one sign and deck phase. Thus the combined torsion is \(5\tau(N_B)\) up to one signed monomial. From the genuine \(c\)-surgery it is also \(\Delta_K(t)/(1-t)^2\) up to such a unit, by the actual annular-torus-exterior chain calculation in that same pure marked result. Here \(\Delta_K(t)=D(t)=5B(t)\) in the pure \(B\) ring, by the CRT fold above. Comparing and cancelling yields
+\[
+ (1-t^2)(1-t^5) B(t)
+       =\pm t^j(1-t)^2(1+t^3).
+\]
+The cancelled factors \(1-t^3,1-t^6\) are units in this ring, and \(1+t\) is too since \(s\) is odd. Dividing by \(1-t^2=(1-t)(1+t)\) on the appropriate sides gives
+\[
+                  (1-t^5)B(t)=\pm t^j(1-t)(1-t+t^2)
+              =\pm t^j(1-2t+2t^2-t^3).
+\]
+This equality extends to the full ring modulo \(t^s-1\): both sides also vanish at the trivial character. The left coefficients are differences of two binary entries, whereas the right has coefficients of absolute value two at distinct residues since \(s\ge7\). Contradiction. The proof uses the supplied actual two-sector marks and the smaller coefficient, not any bound on the cone order.
