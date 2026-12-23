@@ -6,7 +6,7 @@ Which metric spaces admit one compatible system of tensor spectral prices? This 
 
 [English manuscripts, PDFs and verification programs](#manuscripts)
 
-**Latest topology research update (R481):** [Marked common kernels, short normal generation, and actual subsurface selection](research/R481-actual-common-kernel-reconstruction-and-sharp-marked-selection-criteria.md). Genuine fixed regular polygon width-four recognition in every genus ≥2; original high-distance kernel-width obstructions, exact spectral length recovery, and simultaneous old-domain selection. No general Poincaré proof. Includes marked cap symmetry and supplied low-complexity compressible-hole reductions.
+**Latest topology research update (R482):** [Actual hole normalization, mixed-rank descent, and marked distance-three surgery](research/R482-actual-malnormal-closure-and-lower-mixed-rank-reduction.md). Geometric malnormal closure and effective no-fold carriers under a uniform original distance guard; exact spherical mixed rank and a lower-rank finite-type criterion; genuine distance-three chart and restoring-winding constraints. No general Poincaré proof.
 
 ### Topology: common-kernel systoles
 

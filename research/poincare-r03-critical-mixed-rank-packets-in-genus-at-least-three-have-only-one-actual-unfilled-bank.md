@@ -1,0 +1,39 @@
+# Critical mixed-rank packets in genus at least three have only one actual unfilled bank
+
+Fix a genuine integral homology sphere Heegaard pair of genus \(g\ge3\). Let \(\mathscr P\) be an actual common-kernel packet of mixed degree-two rank exactly \(g^2-g\). Then at most **one** of its original named banks admits a proper actual compressionbody with the same positive boundary in which the whole packet already dies. Every such proper compressionbody has just one actual lower torus, and its compression homology is one fixed hyperplane in the applicable original meridional lattice. Consequently for a fixed packet on a fixed marked surface, the original marked pairs of this critical rank can only occur as one of finitely many whole pairs or as **one actual marked torus filling** of a finite list of actual compact parents. No material requires finite fundamental group, high distance, or normal generation.
+
+Moreover if an actual representative union of the packet misses an essential simple rim, all missed rims have homology in one and the same pure bank line. When a proper compressionbody exists, that line is in the opposite old bank and is dual to its fixed compression hyperplane. This does not claim existence of a missed rim, or uniqueness of its isotopy class.
+
+## 1. The exact degree-two space of an actual one-torus row
+
+Use the original \(E=L_A\otimes\mathbb Q\) and identify \(L_B\otimes\mathbb Q=E^*\) by the cross symplectic pairing. The genuine mixed quotient is \(\operatorname{End}(E)/\mathbb Q I\), under bivector contraction, and \(x\wedge v\) has \(E\)-block \(x\otimes v\). The original surface relation acts by a scalar. Let \(U\) be the actual packet span in this quotient.
+
+Suppose an actual proper \(C\) inside \(A\) kills the packet. In the notation of [the sharp relative rank theorem, §1](poincare-r03-an-actual-mixed-rank-threshold-forces-filling-and-finitely-many-whole-marked-banks.md), write \(h\ge1\) for its total negative genus and \(s\le h\) for its number of negative surfaces. That result gives
+\[
+                  g^2-g=\dim U\le g^2-1-gh+s.
+\]
+Thus \(h(g-1)\le g-1\), forcing \(h=s=1\); the only negative component is the actual torus. Let \(p:V\to V_C\) be the true boundary homology quotient. Its kernel is a hyperplane \(D\subset E\), and \(E^*\) injects with image complementary to \(p(E)\). Choose \(v\ne0\) in the actual covector line annihilating \(D\) and \(a\in E\) with \(v(a)=1\). Complete it to a paired basis on the original level. Up to the ordinary sign choice, the true surface relation maps under \(\Lambda^2p\) to \(p(a)\wedge p(v)\): the other \(g-1\) first-bank entries are in the actual kernel \(D\). This image is nonzero because \(p(E)\) and \(p(E^*)\) are complementary and \(v\ne0\).
+
+The sole nonzero degree-two relation line in \(\pi_1(C)\simeq F_{g-1}*\mathbb Z^2\) is the bivector of the actual lower torus. By functoriality the old relation image above lies on it, so this is exactly the line \(\mathbb Q(p(a)\wedge p(v))\). For an original mixed representative \(X=\sum_\ell x_\ell\otimes w_\ell\), its exterior image before making the target quotient is
+\[
+           \sum_\ell p(x_\ell)\wedge p(w_\ell)
+                       =p(a)\wedge p\!\left(\sum_\ell v(x_\ell)w_\ell\right)
+                       =p(a)\wedge p(vX).
+\]
+The map \(w\mapsto p(a)\wedge p(w)\) is injective on \(E^*\). Consequently the kernel in the original mixed quotient is **exactly** the covector-line stabilizer
+\[
+                S_v=\{X:\ vX\in\mathbb Q v\}/\mathbb Q I .
+\]
+Its codimension is \(g-1\). The actual packet lies in this kernel because all members die in \(C\); equality of the dimensions forces \(U=S_v\).
+
+If instead a proper \(C'\) lies inside \(B\), the same actual calculation with the banks exchanged yields \(U=S_u=\{X:Xu\in\mathbb Q u\}/\mathbb Q I\) for the nonzero actual vector line in \(E\) annihilating its compression hyperplane in \(E^*\). No relation between a priori chosen lower torus markings is presumed.
+
+## 2. The two pure stabilizers cannot coincide, and the atlas implication
+
+The covector-line stabilizer consists exactly of the matrices preserving the hyperplane \(H=\ker v\). In dimension \(g\ge3\) this differs from the stabilizer of **any** vector line \(\mathbb Q u\). If \(u\in H\), take \(w\in H\) independent of \(u\), send \(w\) outside \(H\), and keep \(u\) in its line. If \(u\notin H\), send some nonzero \(w\in H\) to \(u\) and still preserve the line of \(u\). Extend linearly from a basis in either case. This proves distinctness in the full matrix algebra, and both spaces contain scalars, so they remain distinct modulo them. Also two different covector lines give different stabilizers of their hyperplanes: choose a vector in the first hyperplane outside the second and a vector in the second outside the first, and send the latter to the former, zero on the entirety of the first hyperplane. Similarly different vector lines have different stabilizers by choosing an endomorphism preserving just one of the two independent lines. Thus \(U\) determines at most one line of either pure kind, and it cannot be of both kinds.
+
+It follows that all proper killing compressionbodies within one actual bank have the same compression homology hyperplane, and that two opposite proper rows cannot occur in the same actual original pair. Now use the [effective finite marked compressionbody atlas](poincare-r03-the-finite-marked-compressionbody-atlas-is-effectively-constructible.md) for the fixed surface packet. The actual two banks are fillings of rows in this very same positive marking. Keep full rows and single-lower-torus rows; all other rows are excluded for an actual critical-rank realization by Section 1. Pair two full rows, or a full row with a single-torus row in either order. The latter form one fixed compact parent by gluing the original marked positive boundaries; its genuine remaining boundary is the actual negative torus. The original output pair is obtained by filling that torus with its marked solid torus, retaining the original splitting level. The alternative of two single-torus rows is excluded by the preceding actual opposing-kernel obstruction. This gives the finite covering list with the whole splitting marking, not just closed types or one independent marking per bank. Extra template parents or slopes may fail the homology or packet condition; there is no decision of admissible slopes in this assertion.
+
+## 3. A missed actual rim can only give the unique pure line
+
+If an actual missed rim separates the level, the [sharp threshold proof, §2](poincare-r03-an-actual-mixed-rank-threshold-forces-filling-and-finitely-many-whole-marked-banks.md) gives at least \(2g-2\) independent mixed linear constraints, contradicting the exact codimension \(g-1\) of \(U\). For a nonseparating missed rim with integral homology \((u,v)\) in the actual split coordinates, that same proof puts \(U\) in the subspace with \(Xu=\rho u\) and \(vX=\rho v\) for one scalar \(\rho\). If both \(u,v\) are nonzero, the map \(X\mapsto(Xu,vX)\) has rank \(2g-1\): its image is all pairs \((z,w)\) with \(v(z)=w(u)\), since one sets \(Xu=z\) and chooses the value of \(X\) on each other basis vector with its prescribed evaluation against the nonzero \(v\). The inverse image of the allowable scalar line \(\{(\rho u,\rho v)\}\) has codimension \(2g-2\), and keeping or removing the scalar identity does not change that codimension. This is again too large. Thus each missed actual rim is homologically pure; its corresponding line-stability subspace has exactly codimension \(g-1\), so must be all of \(U\). Section 2 gives the claimed unique pure bank and homology line for every missed witness. When a proper \(C\) occurs, its forced line from Section 1 agrees. No step makes representative choices for different missed witnesses disjoint or identifies their isotopy classes.

@@ -1,0 +1,23 @@
+# The actual coherent opposite cusp has an exact dual-disk contact minimum
+
+Use an actual genus-two exact-distance-three chart \(a,c_1,c_2,b\), with the original \(A\)-side crossings of \(a,c_2\) coherent. Write \(k=i(a,c_2)\ge2\), and keep \(X_A\), its seams \(x_A,z_A\), and the actual old \(a\)-spot annulus \(L_A\) in the [four-holed cut](poincare-r03-the-actual-distance-three-four-holed-cut-has-two-marked-pared-handlebodies.md). Let \(p\le k/2\) be the smaller actual family of coherent spans from the [two spot strips](poincare-r03-the-actual-coherent-distance-three-cusp-has-an-exact-spot-and-rotation-primitivity-test.md), and use \(\sigma\bmod k\) from the [original marked homology coordinates](poincare-r03-coherent-opposite-cusp-primitivity-is-a-congruence-in-the-original-level-homology.md).
+
+The minimum of \(i(\partial D,z_A)\) over all actual \(X_A\)-disks \(D\) with \(i(\partial D,x_A)=1\) is exactly
+\[
+                             p=\|\sigma\|_k .
+\]
+A genuine vertical disk in \(L_A\times I\) realizes it with coherent \(z_A\)-contacts. Therefore this actual cusp pair is Type I exactly when \(\sigma\equiv\pm1\bmod k\), with no condition on the actual rotation. The other primitive branch of the coherent rotation test need not be Type I; if it has \(p\ge2\), it is not Type I. No statement is made about noncoherent cusps.
+
+## 1. A genuine disk cohomology evaluation gives the lower bound
+
+Choose the actual free homology basis \(x_A,y_A\) of \(X_A\), where \(y_A\) traverses the original one-handle with co-core \(a\). Orient \(z_A\) so its \(y_A\)-charge is \(k\); in this basis its homology is \(m x_A+k y_A\), where \(m\equiv\sigma\bmod k\) by the true level-to-piece calculation. The physical two spot strips give \(m\equiv\pm p\bmod k\), with \(1\le p\le k/2\). Here \(\|m\|_k=\min_{q\in\mathbb Z}|m+qk|\) really equals \(p\).
+
+Orient any actual \(D\) meeting \(x_A\) once. Intersection with \(D\) gives an integral functional \(f_D:H_1(X_A)\to\mathbb Z\). Evaluation on a rim curve equals its signed boundary intersection with \(\partial D\), up to the one common surface orientation convention: push the oriented rim into a proper collar transverse to the actual disk. Thus \(|f_D(x_A)|=1\). Its value on the \(z_A\)-class is \(\pm m+k f_D(y_A)\). Every representative of the two actual rim classes has at least the absolute signed number of contacts, so \(i(\partial D,z_A)\ge\|m\|_k=p\), irrespective of the disk's location or any other diagram.
+
+## 2. Join the two real capped spots across the smaller span family
+
+In the actual original level cut at \(a,c_1\), temporarily cap the two \(c_1\)-rim circles by the two named spots. On the resulting annulus the coherent \(c_2\)-spans go from one \(a\)-bank to the other; their genuine rectangles are cyclically ordered. Each actual \(c_1\)-spot is in a different rectangle. Join them across the shorter of the two cyclic chains of rectangles, stopping at the two actual spot boundaries. In each visited rectangle choose the connecting actual arc between the two successive sides; at the first and last use the indicated spot boundary. This is a proper embedded arc of the **uncapped four-holed surface** joining its two actual \(c_1\)-rims, missing both \(a\)-rims, and crossing exactly the \(p\) separating spans from that shorter chain. These crossings have one sign: the arc crosses each successively from the same angular side and every oriented span runs from the first \(a\)-bank to the second. If the chains are tied use either one. No other spans or spot discs are entered.
+
+After attaching back the actual \(a\)-disk spots but before restoring its real handle, that very arc is a spanning arc \(\xi\) of \(L_A\) on the positive copy of the old \(A\)-torus, disjoint from both real attaching feet. The genuine disk \(\xi\times I\) in \(L_A\times I\) remains a proper disk after attaching the one old handle. Its lower span crosses the actual \(x_A\)-core once. On the positive side it meets the old \(c_2\) at the \(p\) coherent contacts just counted. Its vertical ends are on the physical \(c_1\) walls, disjoint from the narrow old \(c_2\)-collar; restoring the opposite outer \(J_B\) collar transports precisely these contacts to the actual \(z_A\)-core. Thus this true disk realizes both desired intersection numbers simultaneously, with no bank-rim change. It is essential and nonseparating by the one signed \(x_A\)-contact.
+
+In particular a simultaneous one-hit disk exists if and only if \(p=1\), since the lower estimate applies to every actual \(x_A\)-dual disk and the physical arc realizes the measured minimum. This is exactly the Type-I criterion on these original marks.
