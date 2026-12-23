@@ -4,6 +4,8 @@ Which metric spaces admit one compatible system of tensor spectral prices? This 
 
 ## Start here
 
+**Latest topology research update (R432–R439):** [Actual reductions, marked kernel and surgery certificates, and open problems](research/R439-native-topology-research-update.md). This index separates the independently reviewed conditional results and exact replay files from the unresolved general existence problem. No new proof of Poincaré is claimed.
+
 ### Topology: common-kernel systoles
 
 [Conditional weak reduction when the projected systole has at most three crossing pairs](research/R192-common-kernel-six-edge-conditional.md): independently reviewed geometry, planar covers, signs and exhaustive 120 rotation orders (plus reflections); no general bound on crossing pairs and no new Poincaré proof. Eight-edge supports classified, not eliminated. [Hand-checkable ribbon proof](research/R192-six-edge-analytic-ribbon-proof.md) removes the need to trust the finite computation. [Classical reduction and capped-genus induction audit](research/R192-common-kernel-classical-reduction-audit.md): the remaining obstacle is to force weak reduction for larger support.
