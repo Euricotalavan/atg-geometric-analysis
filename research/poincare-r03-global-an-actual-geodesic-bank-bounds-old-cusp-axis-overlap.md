@@ -1,0 +1,29 @@
+# An actual geodesic bank bounds overlap of translates of the old cusp axis
+
+Use the genuine four-rim reciprocal exterior \(E_f\) of the [pure undrilled theorem](poincare-r03-global-every-pure-resewing-of-the-fixed-residual-banks-has-a-hyperbolic-old-exterior.md), with its original two marked banks and an arbitrary pure re-sewing on the actual \(Q\). Assume at least one of the actual fixed banks has a complete finite-volume hyperbolic structure with its actual \(Q^\circ\) as the totally geodesic boundary and its two actual labelled annular cusps. The bank geometry is intrinsic to that marked bank; no geodesic assertion for the sewn \(Q^\circ\) in the ambient exterior is required.
+
+In the actual amalgam tree of \(G=\pi_1(E_f)\), let \(P\) be the old torus group and \(L_P\) its true four-turn cusp axis. Its setwise stabilizer is exactly \(P\). Two distinct translates of \(L_P\) can share at most two edges; any shared turn must be at the bank not supplied with the geodesic hypothesis. If both banks have that hypothesis, two distinct translates share at most one edge. These are overlap bounds in the unfilled marked tree only. They do not imply a \(C'(1/6)\) condition for a distance-one old meridian, whose translation length is four, or a Freiheitssatz for killing it.
+
+## 1. In a geodesic bank the four directed physical turn cosets are distinct
+
+Write the actual amalgam \(G=F_A*_{K}F_B\) with edge \(e_0\), \(K=\pi_1(Q)\) and \(F_X=\pi_1(X)\). Label the actual old rim edges cyclically by \(0,1,2,3\). Use [the true alternating cusp description](poincare-r03-global-an-unpowered-opposite-reciprocal-bank-gives-a-hyperbolic-actual-exterior.md), §1: in each actual panel joining consecutive labelled rims use its positive transverse span \(t_i\) in the proper bank group, so \(t_i c_{i+1}t_i^{-1}=c_i\). The actual \(Q\)-access paths are used in defining each \(t_i\). Put \(w_0=1\), \(w_i=t_0\cdots t_{i-1}\) for \(1\le i\le3\), and \(v=t_0t_1t_2t_3\). The true edges \(v^n w_i e_0\) tile the axis in that order. The pure re-sewing retains these physical labels and the marked subgroup data in each bank.
+
+Fix the geodesic bank \(F_X\). For each rim label \(i\), let \(s_i\in F_X\) be the directed span of its unique \(X\)-panel, pointing from rim \(i\) to its other end. Thus it is the appropriate actual \(t_j\) or \(t_j^{-1}\); at the edge \(v^n w_i e_0\) the distinct next edge of the cusp axis at its \(X\)-vertex is \(v^n w_i s_i e_0\). The four \(X\)-turns are indexed by the four possible initiating rims, including both actual ends of each of its two panels.
+
+In this actual geodesic bank,
+\[
+                  K\cap s_i K s_i^{-1}=\langle c_i\rangle .
+\]
+Indeed the geodesic boundary plane stabilized by \(K\) and its translate by the directed true span \(s_i\) are distinct boundary lifts. The two planes meet the same lifted true annular cusp as its two boundary planes, so they share that cusp point at infinity. Distinct boundary planes of the developed convex universal cover have disjoint interiors and share at most one ideal point. A nontrivial element preserving both planes can therefore only be parabolic at that point: a loxodromic stabilizing both would have two shared fixed ideal endpoints, and the manifold group is torsion-free. The stabilizer of that cusp point in the initial boundary plane group \(K\) is exactly the actual primitive rim cyclic \(\langle c_i\rangle\), and that whole cyclic also stabilizes the second plane by the physical span identity. This calculation is intrinsic to the actual geodesic bank; the peripheral directions involve no newly chosen access paths.
+
+If \(K s_i K=K s_j K\), write \(s_j=k_1s_i k_2\) with \(k_1,k_2\in K\). The two exact intersections give \(\langle c_j\rangle=k_1\langle c_i\rangle k_1^{-1}\). Distinct labelled boundary cyclics in the actual four-holed sphere are nonconjugate even up to nonzero powers, so \(i=j\). Also when \(K s_i K\) is compared with itself by \(k_1s_i=s_i k_2\), the same intersection calculation gives \(k_1\in\langle c_i\rangle\). This distinguishes the two directions of one physical panel as well as the two different panels.
+
+## 2. A shared turn at the geodesic bank forces identical axes
+
+Suppose \(gL_P\) and \(L_P\) share a turn at an \(X\)-vertex. Order its two shared edges by choosing either of them first. In the original source line, the first edge of the preimage turn is \(a e_0\), with \(a=v^n w_i\) for a unique integer \(n\) and rim slot \(i\). The actual second edge is \(a s_i e_0\); this does not presume that the chosen edge-order points along the positive cusp direction. In the target line, the first edge is \(b e_0\), \(b=v^{n'}w_j\), and the second edge is \(b s_j e_0\). Since \(e_0\) has stabilizer \(K\), the first equality says \(g a=b k\) with \(k\in K\). The second says \(s_j^{-1}k s_i\in K\). Consequently the marked turn double cosets agree, so §1 gives \(i=j\), and then \(k\in K\cap s_i K s_i^{-1}=\langle c_i\rangle\). Because \(w_i c_i w_i^{-1}=c_0\), it follows that
+\[
+                g=v^{n'}w_i k w_i^{-1}v^{-n}\in \langle c_0,v\rangle=P .
+\]
+Conversely every element of this genuine cusp subgroup preserves the axis (\(v\) translates along it and \(c_0\) fixes it pointwise).
+
+In a tree the intersection of two lines is connected if nonempty. Any segment of three edges contains turns in both banks, so distinct translates sharing no turn in the geodesic bank can share at most two edges. If both banks are geodesic with the literal marking, applying the same proof at either type forbids every shared turn. Taking equal entire axes gives the setwise stabilizer conclusion. The actual transverse cusp word still has exactly four alternating turns; this comparison alone says neither what happens after adding the old meridian relation nor what survives a deep cyclic cap.

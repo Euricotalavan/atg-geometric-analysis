@@ -6,7 +6,7 @@ Which metric spaces admit one compatible system of tensor spectral prices? This 
 
 [English manuscripts, PDFs and verification programs](#manuscripts)
 
-**Latest topology research update (R472):** [Twelve-contact separating pairs, low-contact common kernels and marked seam geometry](research/R472-twelve-contact-separating-pairs-and-seam-geometry.md) — all 1123 nonunit theta prefixes excluded, every supplied opposite separating filling pair of ≤12 intersections forces genuine genus-two destabilization under trivial group, all six seven-contact charts, six of 25 eight-contact charts under simple connectivity, and exact cusp growth for fixed pure pseudo-Anosov powers on actual residual banks. No general Poincaré proof.
+**Latest topology research update (R473):** [Explicit common-kernel comparison, deep turn rigidity and marked higher-contact exteriors](research/R473-capped-turn-rigidity-and-sixteen-contact-arithmetic-exteriors.md) — for actual Heegaard distance at least three, $P\le\lfloor2I_K^2\rfloor$ and $I_K\le4P$; an effective fixed-reference re-marking comparison, 14 of 25 supplied eight-contact charts under simple connectivity, exact marked Gaussian, Eisenstein and quartic exteriors, and strengthened fixed-bank cap geometry. The global simply-connected genus-only bound is still open; no general Poincaré proof.
 
 ### Topology: common-kernel systoles
 
