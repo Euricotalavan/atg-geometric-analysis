@@ -6,7 +6,7 @@ Which metric spaces admit one compatible system of tensor spectral prices? This 
 
 [English manuscripts, PDFs and verification programs](#manuscripts)
 
-**Latest topology research update (R474):** [Effective geometric width, marked kernel degeneration and actual two-contact carriers](research/R474-effective-geometric-width-marked-degeneration-and-two-contact-carriers.md) — Whitehead and disk-pants effective reformulations of the unproved genus-wise simply connected bound, a genuine geometric partial-section destabilization theorem, precise marked Chabauty escape, moving nonannular projections localized near disk sets, actual twisted-bank two-contact structure, and scope-limited branched-cover controls. No general Poincaré proof.
+**Latest topology research update (R475):** [Unique two-contact cuffs, dual skeleton rigidity and a kernel-crossing bound](research/R475-unique-two-contact-cuffs-and-universal-kernel-crossing-bound.md) — actual dihedral corridor recognition, uniqueness of two-contact cuffs, uniform self-intersection lower bounds and genus-two equality replay, marked twist-grid finiteness, genuine branched and cable-cap recognition gates, and simultaneous connected multicuff projection bounds. No general Poincaré proof.
 
 ### Topology: common-kernel systoles
 
