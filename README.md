@@ -6,7 +6,7 @@ Which metric spaces admit one compatible system of tensor spectral prices? This 
 
 [English manuscripts, PDFs and verification programs](#manuscripts)
 
-**Latest topology research update (R444):** [Connected exterior width and marked mixed-filling obstructions](research/R444-connected-width-and-marked-mixed-filling-obstructions.md). Scoped, independently checked results; no general Poincaré proof. [R443](research/R443-exterior-width-and-original-hyperbolic-link.md) · [R442](research/R442-general-carrier-reductions-and-native-link-invariants.md).
+**Latest topology research update (R445):** [Actual carrier geometry and short-meridian obstructions](research/R445-actual-carrier-geometry-and-short-meridian-obstructions.md). Scoped, independently checked results; no general Poincaré proof. [R444](research/R444-connected-width-and-marked-mixed-filling-obstructions.md) · [R443](research/R443-exterior-width-and-original-hyperbolic-link.md).
 
 ### Topology: common-kernel systoles
 
