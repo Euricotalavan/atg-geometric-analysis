@@ -1,0 +1,29 @@
+# The infinite reciprocal cap forces freely trivial quadrilaterals in the actual old null disk
+
+## 1. An exact short-word obstruction in the actual cap group
+
+Keep the original simply connected four-rim winding-one chart with both named cap groups noncyclic. By [the exact finite/infinite side theorem](poincare-r03-global-two-noncyclic-reciprocal-caps-have-exactly-one-finite-side.md), the infinite named cap Y is closed, orientable and irreducible, with torsion-free noncyclic group G, finite cyclic H₁, and no projectively irreducible PSL₂(C) representation. Write a,b for the two actual transverse marked generators of G. In the abstract free group on these same letters, **no nonempty cyclically reduced word of length at most five is trivial in G**.
+
+First, no nontrivial infinite cyclic subgroup of G can be normal. The [Seifert fibre space theorem, Gabai, *Convergence groups are Fuchsian groups*, Corollary 2, printed p. 395](https://scispace.com/pdf/convergence-groups-are-fuchsian-groups-48ipg9xzod.pdf#page=1) applies to this actual closed orientable irreducible manifold with infinite group, with no appeal to the closed geometrization theorem. If Y were Seifert, then [Sivek–Zentner, *A menagerie of SU(2)-cyclic 3-manifolds*, Theorem 1.2 and Remark 1.3, PDF p. 2](https://zentner.app.uni-regensburg.de/menagerie.pdf#page=2) give a nonabelian SU(2) representation: the only SU(2)-abelian Seifert manifolds with cyclic H₁ have cyclic fundamental group. The resulting projective representation has no fixed point, since a common line for a unitary image would make that image abelian. This contradicts the actual cap property. In particular, a relation equating nonzero powers of a generating pair is impossible: the common nontrivial power belongs to the center, hence gives an infinite cyclic normal subgroup. Nontriviality follows from torsion-freeness and from neither generator being trivial in a noncyclic group.
+
+Here is the complete list of nonempty cyclically reduced representatives, modulo cyclic rotation, inverse of the entire word, exchanging a and b, and independently inverting either named generator. Capital letters denote inverses. These operations are used to check an algebraic implication about the *same* generating pair, not to remark geometric arcs. The [exact short-word checker](poincare-r03-global-the-infinite-reciprocal-cap-forces-freely-trivial-quadrilaterals-check.js) enumerates all 372 words and verifies the orbit counts.
+
+| Length | Representatives |
+|---|---|
+| 1 | A |
+| 2 | AA, AB |
+| 3 | AAA, AAB |
+| 4 | AAAA, AAAB, AABB, ABAB, ABAb, ABab |
+| 5 | AAAAA, AAAAB, AAABB, AABAB, AABAb, AABaB, AABab |
+
+One label only forces a generator trivial by torsion-freeness; one occurrence of one label expresses it as a power of the other. AABB and AAABB equate nonzero powers as above. ABAB gives `(AB)²=1`, again collapsing to one generator. ABAb conjugates A to its inverse by B, producing the forbidden nontrivial infinite cyclic normal group. ABab is a commutator and would make the generated G abelian, hence cyclic by its actual abelianization.
+
+For the other length-five cases, put `q=a⁻¹,p=b⁻¹`. AABAB rotates to `(qp)²q`; its triviality expresses both q and p in the cyclic group of qp. AABaB rotates to `p q⁻¹ p q²=(p q⁻¹)² q³`, an equality of nonzero powers in the generating pair `(p q⁻¹,q)`, again impossible. AABAb gives `p q p⁻¹=q⁻²`; AABab gives `p q p⁻¹=q²`. For either sign (r=±2), the subgroups `p^i⟨q⟩p^−i` form a nested family for integer i. Their union N is normal in the generated G (it is invariant under p and contains q) and abelian. If any positive power p^m belonged to N, conjugation by it would fix q, yet iterating the actual relation gives `p^m q p^−m=q^{r^m}`. The infinite order of q and `r^m≠1` exclude this. Hence G/N is infinite cyclic, contrary to the actual finite H₁. This checks all cases without assuming a classification of arbitrary torsion-free group quotients.
+
+## 2. Nonempty actual quadrilateral sector
+
+Use the actual minimized original null disk from the [triangular-face theorem](poincare-r03-global-two-noncyclic-no-large-reciprocal-caps-force-an-actual-order-three-span.md). Every disk face on the infinite bank yields the word of its own signed actual panel-span labels in the capped group, since its joining arcs are on the true capped sphere. A corner word with at most five letters must freely reduce to the empty word by §1: otherwise its cyclic reduction has nonempty length at most five. Odd length cannot freely cancel. True monogons and bigons were already excluded at the topology stage. Thus the only infinite-bank disk faces with fewer than six corners are genuine four-corner faces whose signed span word is **freely trivial**. This conclusion concerns the algebraic word and makes no geometric cancellation assertion about a Q arc or the whole disk.
+
+Let v be the number of actual meridian holes, t the number of triangles, and r₄ the number of these four-corner infinite-bank faces. Let D_F,D_I count all disk faces on the finite and infinite banks respectively. Every true meridian hole has two panel corners on each actual bank. By the genuine Euler count and the fact that all triangles are on the finite bank,
+`v+1 ≤ D_F+D_I`, `4D_F−t ≤ 2v`, `6D_I−2r₄ ≤ 2v`.
+Elimination gives `4r₄+3t ≥ 2v+12`. There are at most (2v) triangular corners because each is on a distinct corner interval of the finite bank; hence `3t≤2v` and **(r₄≥3)**. If the finite bank has only one order-three span label, every hole supplies at most one triangular corner, and `3t≤v` sharpens this to `r₄≥ceil((v+12)/4)`. In either case any proof excluding these freely trivial quadrilaterals geometrically would exclude the remaining both-noncyclic configuration. Neither that exclusion nor original filling recognition is claimed here.

@@ -6,7 +6,7 @@ Which metric spaces admit one compatible system of tensor spectral prices? This 
 
 [English manuscripts, PDFs and verification programs](#manuscripts)
 
-**Latest topology research update (R467):** [Reciprocal hyperbolicity, actual eight-hit descent and marked metric limits](research/R467-reciprocal-exterior-hyperbolicity-eight-hit-descent-and-marked-metric-limits.md) — all scoped reciprocal panels root-free and exteriors hyperbolic; actual marked eight-hit original one-core descent; weighted cut-graph obstruction and attainable marked NPC infimum. No general Poincaré proof.
+**Latest topology research update (R468):** [Original two-contact recognition and algebraic marked NPC optimization](research/R468-original-two-contact-recognition-and-algebraic-marked-npc-optimization.md) — all actual two-contact disks and coherent one-panel three-contact disks recognize the original scoped reciprocal filling; bounded-cone algebraic optimum, finite candidate list, and quantitative contact gap. Actual twelve-hit theta short restorations analyzed. No general Poincaré proof.
 
 ### Topology: common-kernel systoles
 
