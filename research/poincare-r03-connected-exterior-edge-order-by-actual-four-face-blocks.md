@@ -134,3 +134,28 @@ Before the cancellations the proposed order builds only the reduced endpoints an
                      \quad\text{or smaller}.
 \]
 As before, concatenate its actual reverse with an independently justified old inside peak at most \(g-1\). In the connected least-genus irreducible simply connected setting, \(H-\min(k,r_e-1)\le g-1\) is then impossible. This gate can apply with only the actual endpoint vertices of \(e\) of genus at least two. It does not supply the marked vertex disks, infer the traces from homology, or assert an optimum among arbitrary orders.
+
+
+## 9. Nonannular charts save two more units per additional exterior component
+
+In an original reduced carrier chart assume **every actual \(Q\) face is nonannular** (there are already no disk faces). This occurs, for example, for the [rank-first selector at distance at least four outside the sole-annulus exception](poincare-r03-rank-first-carrier-selection-and-actual-annular-annex-distance.md). Write \(\ell\) for the number of actual exterior components, \(c\) for the total number of faces, \(v\) for the total number of genuine cut vertices, \(s=s_A+s_B\) for the original reduced disk counts and \(G_0\) for the original raw tunnel genus sum. The physical outside edge and block construction gives
+\[
+                    c_{\rm out}\ \le\ 4g-2s-2v+3\ell.
+\]
+In particular, if the original actual inside bound is \(\min(r_A,r_B)\le g-1\) in the reduced primitive-lid chart, the named least-genus residual is excluded whenever
+\[
+                         2s+2v\ \ge\ 2g+3\ell+2 .
+\]
+No existence or size of a sufficient chart is asserted. These are original-chart counts; a terminal disk recut can create annular and disk faces and need not satisfy them.
+
+Indeed, every original \(Q\) edge has actual free rank at least two. Every true cut vertex meets such an injecting face and therefore has genus at least two. In each connected component use the actual spanning-tree-first chronology of §2, and within it use the exact deficit formula of §7. If this component has \(v_i\) vertices, at the \(j\)-th tree block the deficit from \(H=G_i-c_i+1\) is at least
+\[
+               (v_i-j-1)+(j-1)=v_i-2:
+\]
+the two terms are, literally, the still unbuilt vertices' excess genera and the completed tree edges' excess ranks. At a non-tree edge block all \(v_i-1\) completed genuine tree edges already contribute their excess. The initial root level has at least the same saving by §7. Thus the actual total genus peak on this one component is at most \(H_i=G_i-c_i-v_i+3\). Every true boundary in that connected single-frontier process remains connected by §1, so the declared local complexity peak is \(a_i=2H_i-1\). Loops and parallel edges in the edge schedule need no new chronology; the original graph in this application has the genuine two opposite vertex types and \(v_i\ge2\).
+
+The final frozen complexity is \(f_i=2g(F_i)-1\). Since the raw \(G_i=g(F_i)+R_i\) and the genuine edge count satisfies \(c_i\ge v_i-1\), the declared gap is
+\[
+                a_i-f_i=2(R_i-c_i-v_i+3)\ \ge\ 4:
+\]
+each of the \(c_i\) original faces contributes at least one to \(R_i-c_i\). Now use the real disjoint-component order of [the sequential block theorem, §§1–2](poincare-r03-disjoint-exterior-block-order-improves-actual-thin-width.md), applying a full connected chronology before freezing that one actual \(F_i\). Every completed component saves at least four from the sum of the declared high levels, and every future component saves at least its gap of four since \(f_i\ge0\). At every stage all but the one active component are completed or future. Hence this genuine outside order saves at least \(4(\ell-1)\) from \(\sum_i a_i=2G_0-2c-2v+5\ell\). Reverse exactly these slots, keeping the actual final \(3\)-balls and the frozen-frontier accounting of that theorem. Substituting \(G_0=2g-s+c+\ell-2\) gives the displayed bound. The numerical condition makes it at most \(2g-2\); the independent actual inside genus bound makes the same true on the other side, giving the cited Scharlemann–Thompson contradiction. This is a strengthening of the original nonannular block estimate and does not assume any compression outside.

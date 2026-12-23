@@ -6,7 +6,7 @@ Which metric spaces admit one compatible system of tensor spectral prices? This 
 
 [English manuscripts, PDFs and verification programs](#manuscripts)
 
-**Latest topology research update (R449):** [Fibred native families and mixed genus-three recognition](research/R449-fibred-native-families-and-mixed-genus-three-recognition.md). Scoped, independently checked results; no general Poincaré proof. [R448](research/R448-framed-foliation-excludes-native-trace-three-branch.md) · [R447](research/R447-marked-recuts-and-native-fibred-surgery-family.md).
+**Latest topology research update (R450):** [Normalized eight-hit floor and rank-first carriers](research/R450-normalized-eight-hit-floor-and-rank-first-carriers.md). Scoped, independently checked results; no general Poincaré proof. [R449](research/R449-fibred-native-families-and-mixed-genus-three-recognition.md) · [R448](research/R448-framed-foliation-excludes-native-trace-three-branch.md).
 
 ### Topology: common-kernel systoles
 
