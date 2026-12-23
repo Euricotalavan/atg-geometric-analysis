@@ -1,0 +1,18 @@
+# The genuine homology-two opposite has an exact signed orientation and an off-unit family
+
+Keep the actual original simply connected least-genus-three connected four-cuff planar rank-three chart with selected \(N_A=L(5,2)\) and genuine infinite opposite of actual cone type \(S^2(2,3,p)\). Suppose \(s=|H_1(N_B)|=2\). Then in the genuine auxiliary right-trefoil model
+\[
+                    N_B=\epsilon S^3_{2/q}(T_{2,3}),\qquad
+                 p=|6q-2|,\qquad \epsilon q\equiv1\bmod4 .
+\]
+The sign is relative to the positive original \(+10\) surgery, not an orientation-free statement. The normalized old Alexander moment is
+\[
+                               a_2(K)=3+5\epsilon q .
+\]
+In particular at every such row with \(p\equiv16,20\bmod24\), the Alexander polynomial has a root outside the union of the unit circle and the negative real axis. No actual occurrence is claimed.
+
+Use the [marked trefoil transport](poincare-r03-actual-left-orderable-opposite-marked-trefoil-linking-orientation.md), §1, which yields the stated signed model, with \(q\) odd and nonzero by the genuine primitive attaching slope. The [even relative Rokhlin formula](poincare-r03-even-cone-planar-opposite-spin-rohlin-obstructions.md), §1, gives the actual unordered spin pair \(\{1,7\}\bmod16\) on the opposite cap in the original positive orientation, since \(s=2\) and the actual lens contributes zero. In the standard auxiliary \(+2\) right-trefoil surgery the two characteristic sublinks (empty and the trefoil) give \(\{1,7\}\); in the standard \(-2\) surgery they give \(\{15,9\}\), by genuine rank-one traces and trefoil Arf one. The [actual signed continued-fraction spin shift](poincare-r03-even-planar-opposite-marked-spin-scan-through-cone-five-hundred.md), §3 proof, applies directly to the auxiliary rational surgeries of fixed numerator two: at either fixed sign of \(q\), replacing \(|q|\) by \(|q|+2\) simultaneously adds eight to both values. Hence the unordered model pair before \(\epsilon\) is \(\{1,7\}\) when \(q\equiv1\bmod4\), and \(\{15,9\}\) otherwise. These are exchanged by orientation reversal. This proves the unique required sign \(\epsilon q\equiv1\bmod4\).
+
+In the [true Casson surgery convention](poincare-r03-mixed-nonorderable-order-five-opposite-casson-affine-restriction.md), §2, the actual trefoil model has \(\lambda(N_B)=\epsilon(\mathfrak s(q,2)-2q/2)=-\epsilon q\), since the Dedekind sum vanishes for every odd denominator (the only numerator-one sawtooth is zero). Equivalently one can apply the formula with positive denominator to the mirror trefoil if \(q<0\); its Alexander polynomial is unchanged. As the true lens term and the original Casson invariant both vanish, the original coefficient-ten surgery yields \(a_2(K)=5(\mathfrak s(1,10)+\epsilon q)=3+5\epsilon q\), as asserted.
+
+Now \(p=6|q|-2\) if \(q>0\), and \(p=6|q|+2\) if \(q<0\). The two congruence classes \(16,20\bmod24\) are exactly the case \(|q|\equiv3\bmod4\). The actual spin sign then gives \(\epsilon q=-|q|\), so \(a_2(K)\le -12\). For a normalized integral symmetric Laurent polynomial with nonzero \(\Delta(-1)\), if all its roots lie on the unit circle or negative real axis, their reciprocal pairs yield factors \(1+w(t+t^{-1}-2)\) with \(w>0\), as in the [actual cone-eight argument](poincare-r03-cone-eight-planar-opposite-forces-off-circle-alexander-root.md). Its genuine quadratic moment is the sum of these nonnegative contributions and cannot be negative. This proves the necessary root restriction for the stated entire homology-two family; a non-unit root alone gives no original recognition or contradiction.
