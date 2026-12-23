@@ -6,7 +6,7 @@ Which metric spaces admit one compatible system of tensor spectral prices? This 
 
 [English manuscripts, PDFs and verification programs](#manuscripts)
 
-**Latest topology research update (R471):** [Four systoles, exact small-contact charts, and marked seam rigidity](research/R471-four-systoles-exact-seven-contact-classes-and-marked-seam-rigidity.md) — genus-two kernel-systole ratio >4 smooth / ≥4 locally CAT(0) under distance ≥3, exact supplied seven-contact marked classes and small-contact reduction, 919/1123 genuine theta third prefixes excluded (204 remain), fixed-parent seam rigidity and bounded-position families. No general Poincaré proof.
+**Latest topology research update (R472):** [Twelve-contact separating pairs, low-contact common kernels and marked seam geometry](research/R472-twelve-contact-separating-pairs-and-seam-geometry.md) — all 1123 nonunit theta prefixes excluded, every supplied opposite separating filling pair of ≤12 intersections forces genuine genus-two destabilization under trivial group, all six seven-contact charts, six of 25 eight-contact charts under simple connectivity, and exact cusp growth for fixed pure pseudo-Anosov powers on actual residual banks. No general Poincaré proof.
 
 ### Topology: common-kernel systoles
 
