@@ -1,0 +1,37 @@
+# A simple unit root gives an effective per-exterior test for all marked SU(2)-trivial homology fills
+
+Keep an actual \(N2\) exterior in one of the three simple unit-root rows of the [marked Alexander and Herald gate](poincare-r03-native-N2-both-onto-alexander-roots-and-herald-slope-gate.md), §§1–2. A finite presentation of this very \(\pi_1(E)\), together with words for its actual old meridian \(\lambda\) and preferred longitude \(\ell\), suffices to compute an integer bound \(B(E)\) and decide exactly which \(E(\lambda+n\ell)\), \(n\in\mathbb Z\), admit **no nontrivial \(SU(2)\) representation**. Thus it also gives a finite necessary list for a trivial filled group. No actual numeric bound has been evaluated here, no uniform bound over distinct exteriors is asserted, and an \(SU(2)\)-trivial result is not a recognition of the original filled manifold.
+
+## 1. The semialgebraic peripheral set and the same marked abelian root
+
+Represent \(SU(2)\) by unit quaternions, with multiplication polynomial in four real coordinates and inversion on the unit sphere given by conjugation. For each generator take one unit quaternion, impose the true finite relators, and compute the two actual words. Require the images of at least two generators not to commute, by a strict positive sum of squares of their commutator differences. In \(SU(2)\) this is exactly complex irreducibility: an invariant line has invariant orthogonal complement, giving simultaneous diagonalization, and conversely commuting unitary matrices are simultaneously diagonalizable. In the indicated slice require the two original peripheral images to be
+\[
+                 \rho(\lambda)=a+bi,\quad b>0;\qquad
+                 \rho(\ell)=c+di,\quad c>0 .
+\]
+Their four real coordinates satisfy \(a^2+b^2=c^2+d^2=1\). These conditions do not lose any relevant conjugacy class near the selected root: a noncentral meridian uniquely orients its centralizer circle by its positive imaginary direction, and the commuting longitude is put on that same circle by simultaneous conjugation. Its signed coordinate \(d\) is the component of its imaginary part in the oriented meridian direction, so is continuous in that noncentral chart.
+
+For each sign of the strict inequality \(d\ne0\), eliminate the generator coordinates and keep the semialgebraic peripheral image in \(\mathbb R^4\) of **irreducible** representations. Here the projection and all further first-order tests are effective real quantifier elimination over rational or real algebraic coefficients; see the algorithm of [Basu–Pollack–Roy, *On the combinatorial and algebraic complexity of quantifier elimination*, JACM 43 (1996)](https://projects.csail.mit.edu/jacm/References/basupr1996%3A1002.html). The general component-description algorithm of [Basu–Pollack–Roy, *Computing the first Betti number and describing the connected components of semi-algebraic sets*, Theorem 10.2, arXiv physical p.24](https://arxiv.org/pdf/math/0603248#page=24) then lists formulas for the finitely many semialgebraically connected components of each strict-sign image. Over the real numbers these are connected in the usual topology.
+
+Choose a simple unit root \(e^{2i\alpha_0}\) of the actual finite Alexander polynomial, taking \(0<\alpha_0<\pi\). The corresponding algebraic peripheral point is \(P_0=(\cos\alpha_0,\sin\alpha_0,1,0)\), obtained by choosing the square root with positive imaginary part. Herald's published Corollaries 2 and 3 at this actual simple root give approaching irreducibles with nonzero small longitude angle of one strict sign: the derivative criterion was verified in the cited marked gate. Hence at least one computed sign component \(C\) has \(P_0\) in its closure. Indeed finitely many components cover the projected points from the approaching sequence, so one contains a subsequence tending to this **same** abelian root. This step only needs closure, not continuation through all singularities of a character variety. Choose such a component effectively by deciding, for each component formula, \(\forall\varepsilon>0\ \exists P\in C\) with \(\|P-P_0\|^2<\varepsilon^2\). Every point of the chosen component is the marked peripheral image of some irreducible representation by its original projection definition.
+
+## 2. The exact slope equation and an effective bound for both signs
+
+Find a positive integer \(K\) such that \(C\) contains a point with \(|d|>1/K\). A search over \(K=1,2,\ldots\) using the same first-order decision procedure halts, since \(C\) is nonempty and lies on one strict-sign side \(d\ne0\). There is no need to estimate infinitesimal derivatives of a deformation branch. Write the unique angles of any point of \(C\) as
+\[
+           a+bi=e^{i\alpha},\quad 0<\alpha<\pi,\qquad
+           c+di=e^{i\beta},\quad -\pi/2<\beta<\pi/2 .
+\]
+They are continuous on this slice, and \(\operatorname{sign}\beta=\operatorname{sign}d\). For an integer \(n\) of the opposite sign with \(|n|>4K\), the continuous real function \(f_n=\alpha+n\beta\) has positive values near \(P_0\) inside \(C\), since it tends to \(\alpha_0>0\). At the point with \(|d|>1/K\) one has \(|\beta|\ge|d|\), and \(f_n<\pi-4<0\). Connectedness gives a point of \(C\) with \(f_n=0\). At an actual irreducible representation above this point the exact equation
+\[
+                   \rho(\lambda)\rho(\ell)^n=1
+\]
+holds, so the representation descends to the actual filling by killing its actual meridian. This uses a real zero, with no angular ambiguity about multiples of \(2\pi\).
+
+For the other sign of \(n\), use the actual primitive homological character \(\chi:\pi_1(E)\to\mathbb Z\), \(\chi(\lambda)=1,\ \chi(\ell)=0\). Tensor any representation by the central sign \((-1)^{\chi}\), then conjugate by the unit quaternion \(j\), which sends \(i\) to \(-i\). These two operations preserve irreducibility and take the diagonal slice to a diagonal slice with
+\[
+                         (\alpha,\beta)\longmapsto(\pi-\alpha,-\beta).
+\]
+In particular it is a connected strict-side image, with limit angle \(\pi-\alpha_0\in(0,\pi)\) and a point with the same \(|d|>1/K\). Apply the preceding sign argument on that image to the other sign of \(n\). We do **not** send a specific filled representation by the central twist to a solution of the opposite slope equation: the twist changes the value of a word of odd \(\chi\)-degree. Instead we obtain a new actual zero by connectedness on the transformed side. Thus \(B(E)=4K\) bounds the possible \(SU(2)\)-trivial denominators for both signs.
+
+For each of the finitely many residual \(|n|\le B(E)\), directly add the polynomial relation \(\rho(\lambda)\rho(\ell)^n=1\) to the finite presentation test, using quaternion conjugation for negative powers, without imposing the diagonal slice. Real quantifier elimination decides existence of an irreducible representation of that filled group. Its first homology is zero: the true longitude is zero in \(H_1(E)=\mathbb Z[\lambda]\) and the new relation kills the primitive generator. Any reducible \(SU(2)\) representation of this filled group is therefore trivial, since it factors through its abelianization. This gives the exact finite \(SU(2)\)-trivial list claimed, conditional on the true marked input; it is not a decision test for a simply connected manifold.
