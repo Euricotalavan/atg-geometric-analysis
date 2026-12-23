@@ -6,7 +6,7 @@ Which metric spaces admit one compatible system of tensor spectral prices? This 
 
 [English manuscripts, PDFs and verification programs](#manuscripts)
 
-**Latest topology research update (R453):** [Rank-three distance two and limits of diagonal surgery](research/R453-rank-three-distance-two-and-diagonal-surgery-limits.md). Actual least-genus-three rank-three distance-two and specified N2 failed-pants recognition branches are closed; genuine standard-sphere controls limit the diagonal approach. No general Poincaré proof. [R452](research/R452-cyclic-cap-gates-and-marked-zero-surgeries.md) · [R451](research/R451-higher-mode-laminations-and-genuine-carrier-controls.md).
+**Latest topology research update (R454):** [Forced marked planar lens caps and genuine failed-pants N2 recognition](research/R454-planar-zero-unit-obstruction-and-native-toroidal-core.md). In an actual least-genus-three connected planar rank-three chart a marked auxiliary L(r,2), odd r≥5, is forced; a noncyclic opposite cap is spherical or Seifert. The entire actual failed-pants N2 chart is recognized under its stated hypotheses. Both-injective N2 and global forcing remain open; no general Poincaré proof. [R453](research/R453-rank-three-distance-two-and-diagonal-surgery-limits.md) · [R452](research/R452-cyclic-cap-gates-and-marked-zero-surgeries.md).
 
 ### Topology: common-kernel systoles
 
