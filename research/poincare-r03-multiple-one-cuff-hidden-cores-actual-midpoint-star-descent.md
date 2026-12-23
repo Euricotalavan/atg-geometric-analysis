@@ -111,3 +111,89 @@ Use the full **integer** corner table of §4, with extra exterior rows (no nativ
 * More generally, choose an actual \(r\)-by-\(r\) subtable with a perfect matching of literal unit entries and no other perfect matching in its full **integer nonzero support**. Contract the matched pairs, and direct an edge \(i\to j\) when the matched row \(i\) has a nonzero entry at the different matched column \(j\). A directed cycle would alternate with the chosen matching and give another perfect matching. Reverse topological order therefore makes all earlier-row/later-column entries literally zero. The same \(r\) actual cancellations apply. In particular a forest as full integer support, with every odd entry a genuine unit, suffices: a nonzero mod-two rank minor gives a matching of odd units and a forest cannot contain an alternating cycle.
 
 In both profiles the conclusion is a true contradiction to original least genus by the native and opposite protected co-cores of §4, not an inference of geometric contact from parity elimination.
+
+
+## 7. Connected pure incidence and planar maximal outside
+
+The **full** integer corner-incidence graph of the pure inside and outside components is connected. Along a regular projected cutoff edge exactly one of its two sides is pure. At each ordinary projected double the opposite pure regions are joined in that incidence graph, and their corner contours use all four real rays. Thus an incidence component owns every crossed projected support it touches in its entirety, and owns a wholly smooth support through that support's sole actual pure bank. Sum the full boundaries of the genuine pure regions in that incidence component after capping the two native cuffs. This is a null-homologous chain consisting of the owned supports, each used once. Independence of the marked \(p_*c_i\) forces the component to contain both supports of any label it owns. The genuine interlabel crossings in §5 join all labels. Every pure region has positive corner degree as proved there, so there is no isolated contourless component. This is the full pure incidence graph, distinct from the graph of actual inside handlebodies in §1.
+
+Suppose in addition \(l=\nu-h=2\), the maximal **combined** one-cuff height. Then every actual capped pure outside component is a disk. Thus the two physical native components are genuine annuli after removing their respective native caps, all extra outside components are actual disks, and
+\[
+                           \beta_0=2.
+\tag{8}
+\]
+This holds at any number of genuine crossings and is not just a bound on a ribbon menu.
+
+Indeed \(A_0\) and \(\tau A_0\) are now planar, and their capped homology images are the disjoint spans \(C_A=\langle c_i\rangle\) and \(\tau C_A\). Consider an embedded circle in the open common outside (a genuine rounded contour can be pushed inward here). Its cap class belongs to both spans and is zero. If the circle were essential in planar \(A_0\), the two actual cuff copies of each label would lie on the same side by their independent capped classes. Each side would contain some whole \(P_i\) and would have positive genus in the cap (even an annular \(P_i\) joined at its two cuffs raises the genus of that side). Thus the circle would be essential in the cap, and likewise essential in planar \(\tau A_0\). Choosing a whole \(P_i\) on one side and a whole \(\tau P_j\) on the other now contradicts the actual all-label overlaps of §5, including when \(i=j\). Hence every such circle is already null in \(A_0\).
+
+Any actual capped pure outside frontier contour lifts degree one because it is an embedded two-sided boundary contour. Pushing it into its region lifts to the common outside, so it is null in the cap and its projected contour bounds a unique disk there. The disk side must contain the given exterior region: otherwise at every real corner of that contour the unique outside quadrant is on the other side, and all projected support rays are in the closed disk or its boundary. The same holds at regular occurrences along the contour. Following the whole touched projected support stays in the disk, which would kill its nonzero class \(p_*c_i\). Hence the region is inside the disk side of each of its contours. If it had two distinct contours, their disk sides would be disjoint or nested, impossible for a connected region adjacent to both boundaries while contained in both. Thus the actual capped region is just that one disk, proving (8).
+
+For a tight geodesic/high and thin/low marking of §5, no whole deck cutoff lies inside planar \(A_0\), since its class \(\tau c_j\) does not lie in \(C_A\). The other family therefore cuts \(A_0\) along exactly \(m\) proper arcs. The pure outside lifts are precisely \(2b_0+4\) disks by (8). All mixed pieces are planar. Their total Euler characteristic is
+\[
+                 \chi_{\rm mix}=m-2(k+b_0+1).
+\]
+Each proper arc has exactly one mixed bank. A mixed disk needs at least two proper-arc sides: otherwise it bounds a smooth whole essential cuff, or a genuine bigon between two actual cutoff curves whose pairwise crossings realize geometric minimum in this marking. Hence \(m\ge2\chi_{\rm mix}\), giving
+\[
+                         m\le4(k+b_0+1)
+\tag{9}
+\]
+in this actual tight marking. Equality consists of genuine mixed rectangles: a zero-side mixed annulus would require two completely smooth cuff supports of the same label (all other capped classes are distinct, and no whole deck cutoff is in \(A_0\)); this is excluded by the individual own crossings. On the actual assembled frontier these rectangles are accompanied by the \(k\) genuine bank annuli, not a replacement of them by disks. Finally (8) and the actual Euler characteristics in §§1–3 give \(k_2=k+1+r\), so the actual clique with its loops gives \(r\ge\binom{k}{2}-1\). None of these bounds by itself supplies the missing physical pivots.
+
+
+## 8. Pruning the physical core set lowers the actual genus
+
+A low core has at least **two** projected core doubles, and thus at least eight projected cutoff doubles. In the exact thin strip model of §5, if its projected core graph had just one double, the two lobe loops would both be orientation odd: each lifts from one actual visit to the opposite B sheet at that site. The genuine regular neighbourhood of the graph has Euler characteristic \(-1\), is nonorientable, and has at least two actual frontiers since the native old and remaining cuff complement components are distinct. It is therefore \(N_{1,2}\). The full core traversal is the nonzero sum of both lobe classes, orientation even, hence is the unique nonzero even class of this neighbourhood, its true frontier class. The actual old exterior annulus caps one such frontier, contradicting \(p_*c_i\ne0\). The zero-double case was already excluded in §5. In thin actual position each projected core double gives one genuine pure inside disk (the two real upstairs transverse-strip rectangles are a deck pair) and four projected cutoff doubles; arbitrary ordinary cutoff representatives have at least the same total geometric intersections. Thus the low term in (7) can be improved from \(4(k-t)\) to \(8(k-t)\).
+
+Keep the physical thin chart when using the exact number of low own-overlap disks. In fact each true high core contributes **at least three** inside components labelled \(i,i\): forget the other cores and apply the genuine [one-cuff inside-component bound](poincare-r03-one-cuff-hidden-midpoint-inside-betti-bound.md), §6. The overlap with both labels \(i\) is the same real region before and after the other labels are forgotten (both horizontal endpoints already lie in \(P_i\)). Each low core contributes at least two such components in the actual thin chart by the preceding argument. Thus (6) sharpens to
+\[
+                          k_2\ge 3t+2(k-t)+\binom{k}{2}
+\tag{10}
+\]
+in that chart. Without requiring a thin low chart one can always use one same-label component for each low.
+
+For the actual genus comparison, write
+\[
+                     d_{\rm ext}=l+k-1-\beta_0\ge0
+\]
+using \(\ell=1\) and §5. The genuine common frontier has genus
+\[
+                  h+k_2-k+1-\delta_2
+                   =l+k+2+b_0-\beta_0 .
+\]
+These are the actual inside and exterior Euler calculations. Substitution in the physical amalgamation gives midpoint genus \(h+k_2-k+\beta_0\), hence excess \(r=k_2-2-d_{\rm ext}\) above \(\nu+1\).
+
+Now **delete any specified set of marked cores, retaining at least one high core**, without changing any of the retained physical supports, native markings, or actual closed filled \(M\). Construct the true midpoint splitting for the retained set. The actual outside is still nonorientable, and the retained set still has \(h'>k'\), so the same genus and weak-equality theorems apply. A true pure inside component survives exactly when neither of its two labels was deleted: its two real horizontal endpoints already determine the unordered label pair throughout it. No new pure inside component is created and none of the retained components is changed. If \(N\) is the number removed, then \(k'_2=k_2-N\). Thus the exact difference of the two actual splitting genera is
+\[
+                    r-r'=N+d'_{\rm ext}-d_{\rm ext}
+                           \ \ge\ N-d_{\rm ext}.
+\tag{11}
+\]
+This argument does **not** require the removed pieces to be disks, or the two reverse band budgets to agree. If \(N\ge r+d_{\rm ext}\), the pruned construction already has genus at most \(\nu+1\); strict descent or the real weak pair at equality is a contradiction. Such comparison uses two actual re-cuts of the same \(M\), not a formal cancellation of a parity rank.
+
+In particular at maximal combined height \(l=2\), \(d_{\rm ext}=k-1\) by the true outside disk theorem. Deleting one genuine core while keeping a high one loses at least \(k\) components (a loop and one edge for every other label), so the physical genus drops at least one. If the deleted core is low in the actual thin chart, its second own disk makes the drop at least two. In the latter case original excess \(r\le2\) is impossible by this genuine pruning and the protected weak equality. Deleting all but one high loses at least \(3(t-1)+2(k-t)+\binom{k}{2}\) inside components in the thin chart, and (11) correspondingly improves the actual genus. The remaining one-cuff case is not assumed to be closed; its own least-genus obstruction gives \(r'\ge1\). Equivalently, the maximal combined thin branch satisfies \(r\ge k+t-1+\binom{k}{2}\), in agreement with (10) and the exact maximal Euler identity.
+
+
+## 9. Maximal combined cores: the mixed Betti bound and a bounded planar ribbon core
+
+Keep the genuine maximal combined marking \(l=2\) of §7. Let \(Q_1\) be the compact cut-face surface of mixed points, with the actual corners retained. Put \(C=\langle c_1,\ldots,c_k\rangle\subset H_1(\bar S;\mathbb F_2)\), and set
+\[
+ \kappa=\operatorname{rank}_{\mathbb F_2}\bigl(\langle c_i,\tau_*c_j\rangle\bigr)_{i,j=1}^k .
+\]
+Then
+\[
+       b_1(Q_1;\mathbb F_2)\ \le\ \min(h-k,k-\kappa).
+\tag{12}
+\]
+In fact the mixed components with a fixed inside label \(j\) have total first Betti number at most \(h_j-1\). In particular all mixed components with a Möbius inside label are genuine disks.
+
+Choose the unique outside lift of each mixed component, so the lift of all components of label \(j\) is \(M_j=A_0\cap\tau P_j\), with actual corners kept. Capping the native cuffs does not change this mixed surface. The closures of the complementary components in \(\tau P_j\) are the actual overlap lifts with some \(P_i\). Every such component \(D\) meets \(\partial(\tau P_j)\) on an open interval. Indeed, otherwise it cannot even meet a transverse corner there: the overlap quadrant at a corner has an incident interval on that boundary. Thus all boundary curves of \(D\) would be whole physical \(P_i\) cutoff circles. Since their common capped class \(c_i\) is nonzero, a true boundary sum must use both. A whole cutoff boundary of \(P_i\) in the interior of \(\tau P_j\), on each of its two cuffs, forces \(P_i\subset\tau P_j\): the connected actual complement of \(\tau P_j\), containing the native caps outside \(P_i\), cannot cross those cuffs. For distinct labels this contradicts the individual self-overlap, since \(\tau P_i\subset P_j\) would miss \(P_i\). For equal labels the containment and the involution give equality, contradicting \(c_i\ne\tau_*c_i\).
+
+As a consequence \(H_2(D,D\cap M_j;\mathbb F_2)=0\): some actual open interval of its boundary is not in the relative attaching set, so the mod-two relative fundamental class cannot survive there. Excision over these real cut-face attachments and the pair sequence give
+\[
+               H_1(M_j)\hookrightarrow H_1(\tau P_j).
+\]
+This is the inclusion for the entire union of these mixed lifts, not a separate claim for each loop. The \(\tau P_j\) together inject on first homology into the cap by the true cutoff-pair calculation of §5. Hence the full mixed image injects, lies in \(\operatorname{im}H_1(A_0)=C\) by planarity, and lies in \(\tau_*V\) for \(V=\operatorname{im}H_1(P)\). The subspace \(V\) lies in \(C^\perp\) since the real cutoff classes pair trivially with all of their actual horizontal pieces; both have dimension \(2h-k\) when \(l=2\). Thus the mixed image is in \(C\cap \tau_* C^\perp\), of dimension \(k-\kappa\). For each label \(j\) it also lies in \(\tau_*\operatorname{im}H_1(P_j)\), of dimension \(2h_j-1\), and misses its \(h_j\)-dimensional subspace of deck translates of the localized A dual classes: \(C\) is in the A Lagrangian, and the A Lagrangian is transverse to its B translate. This proves the individual bound and (12).
+
+If \(\kappa=k\), all mixed faces are disks by (12), and all capped pure exterior faces are disks by §7. In the simultaneous tight marking (actual high cutoffs geodesic and true low collars thin), the cut-arc dual on the planar \(A_0\) is therefore a real ribbon spine. No whole \(\tau\)-cutoff lies in \(A_0\), since its nonzero class is in \(\tau_*C\), disjoint from \(C\). The arcs of the opposite cutoffs in \(A_0\) are all proper; their \(2m\) actual endpoints give \(m\) real edges, a strip for each cut arc. A disk cut piece is a vertex, with the cyclic order along its own actual boundary. Mark the four capped native lift vertices. Any leaf is one of these four: a one-arc uncapped disk face would be a true cuff bigon before capping, impossible in the tight chart. The thin low parallels realize minimal intersection with the opposite cuff curves, so the same bigon exclusion applies when a wall is a low parallel.
+
+Suppress only unmarked bivalent vertices, recording their chain lengths. The remaining marked ribbon graph has at most \(6k+2\) edges, independent of \(m\): its Euler characteristic is \(2-2k\), so \(\sum(\deg-2)=4k-4\). If \(L\) is the number of leaves, there are at most \(4k-4+L\) branch vertices, and at most \(4-L\) native bivalent vertices. Thus there are at most \(4k+4\) remaining vertices and at most \(6k+2\) edges. This is a statement about the actual planar cut spine with its native marks. Neither the arbitrary chain lengths nor the true opposite registration along them has been eliminated, and a protected disk-slide rectangle or pivot has not been inferred from this bounded spine.
