@@ -1,0 +1,25 @@
+# An exact effective catalogue of bounded optimized filling-class orbits
+
+Given \(g\ge2\) and a rational cutoff \(R_0\), one can compute an exact finite catalogue of the extended mapping-class orbits of **filling free homotopy classes** \(c\) on the closed genus-\(g\) surface for which
+\[
+                         J(c)=\inf_d \ell_d(c)/\sigma(d) \le R_0 .
+\]
+For each orbit it gives one word in the standard surface presentation, its exact real algebraic \(J(c)\), and an optimizing algebraic cone metric in the corresponding marking. The metric domain can be the smooth strictly negative, smooth NPC, or compatible locally CAT(0) metrics. The catalogue is exact for filling classes, not a test for whether any given orbit intersects an original subgroup.
+
+## 1. Finite candidates, then exact filtering
+
+Take the bounded triangulation and circuit enumeration of the [effective numerical superset theorem](poincare-r03-a-rational-bound-gives-an-effective-finite-algebraic-list-of-marked-optimum-candidates.md), §1, for the given genus and bound. Its bounded-chart construction also applies to an optimizer of an individual filling class, by the [exact individual-class theorem](poincare-r03-the-optimized-ratio-of-an-individually-supplied-filling-class-is-exactly-computable.md), §1: that class has a true normalized finite cone optimum whose cone points all lie on its trace, and the complement of its actual finite merged trace consists of disks by the genuine filling condition. Thus the bounded chart holds for this individual class independently of any handlebody marking. The edge circuit records every actual traversal, so proper powers are included rather than tacitly replaced by their primitive power.
+
+For each enumerated triangulation, use a combinatorial genus identification with the standard marked surface and express each named edge circuit by a word. Discard trivial words and determine which remaining words give filling classes by [Kudlinska, Theorem 1.1](https://d-nb.info/1208370375/34#page=1), the filling algorithm for a curve represented as a surface-group word. In the closed surface used here the filling condition of that theorem is exactly that every essential simple closed class has positive geometric intersection with the class. Apply the individual-class algorithm to all retained filling words; it terminates and supplies their actual \(J\) and algebraic optimum. Compare exactly with \(R_0\), discard values above it, and identify equal orbits by [Dahmani–Guirardel, Corollary 8.3, problem (W2)](https://arxiv.org/pdf/1002.2590#page=65) and Dehn–Nielsen–Baer, just as in the individual-class theorem. This uses the extended group, consistent with allowing metrics pulled back by either orientation of marking.
+
+Every remaining entry is a true filling orbit with \(J\le R_0\) by the exact tests. Conversely any such orbit has its own exact normalized cone optimizer and associated bounded chart described above. One of the enumerated circuits represents that same orbit, so it survives all filters (or is correctly identified with another surviving representative). This proves exactness and termination. It does not require computing a minimal-position representative of an arbitrary circuit by reading its unstraightened ribbon.
+
+## 2. The remaining marked issue is actual orbit occurrence
+
+For an actual original genus-\(g\) splitting of distance at least three with a nontrivial common kernel \(K\), every nontrivial class in \(K\) is a filling class. Otherwise choose an essential simple closed class with zero geometric intersection, and disjoint representatives of it and the \(K\)-class. The [actual relative Loop carrier argument](poincare-r03-five-arc-null-height-contact-budget-forces-an-original-proper-carrier-in-every-genus.md), §2, applied to the true component carrying the loop after cutting on the simple curve, gives an original meridian of each side disjoint from that curve. That would imply original distance at most two. Equivalently one can read this on a smooth negative representative and its actual capped ribbon.
+
+For any witnessed rational upper bound \(I_K\le R_0\), the optimized original ratio is exactly
+\[
+ I_K=\min\{J(c): [c]\text{ is a catalogue orbit with at least one actual free class in }K\}.
+\]
+Indeed for a representative in \(K\) the optimized individual \(J\) is at least \(I_K\). Conversely the [finite optimized ratios theorem](poincare-r03-fixed-genus-and-ratio-bound-give-only-finitely-many-optimized-marked-systolic-values.md), §2, supplies one actual class in \(K\) whose \(J\) equals \(I_K\). It is filling and has the required bound, hence occurs in the catalogue. This leaves a finite list of **orbit occurrence questions** in the original marked \(K\). Membership for one specified word is a different problem, and the algorithm above does not decide the existence of any word in the intersection of an entire orbit with \(K\). No original genus decrease or closed-manifold recognition follows without such a further marked input.

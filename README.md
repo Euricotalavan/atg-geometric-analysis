@@ -6,7 +6,7 @@ Which metric spaces admit one compatible system of tensor spectral prices? This 
 
 [English manuscripts, PDFs and verification programs](#manuscripts)
 
-**Latest topology research update (R468):** [Original two-contact recognition and algebraic marked NPC optimization](research/R468-original-two-contact-recognition-and-algebraic-marked-npc-optimization.md) — all actual two-contact disks and coherent one-panel three-contact disks recognize the original scoped reciprocal filling; bounded-cone algebraic optimum, finite candidate list, and quantitative contact gap. Actual twelve-hit theta short restorations analyzed. No general Poincaré proof.
+**Latest topology research update (R469):** [Primitive-pair reciprocal forcing, exact marked optimization and all-winding recognition](research/R469-primitive-pair-reciprocal-forcing-exact-marked-optimization-and-all-winding-recognition.md) — actual longitudinal reciprocal case excluded; primitive-pair triangle lens and noncyclic opposite order-five gate, exact filling-class optimizer and quantitative marked distance bound, plus full recognition of the supplied phase-zero equal two-strip family. No general Poincaré proof.
 
 ### Topology: common-kernel systoles
 
