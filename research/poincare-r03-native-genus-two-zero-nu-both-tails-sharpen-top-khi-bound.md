@@ -1,0 +1,34 @@
+# An exact two-tail top-rank improvement in the genuine genus-two zero-\(\nu\) case
+
+Let \(E\) be the actual genus-two knot exterior in an integral homology sphere \(M\) of framed instanton rank one with the actual rank parameters \((r,\nu)\) of the [one-tail genus bound](poincare-r03-one-tail-excess-two-fiber-genus-and-native-trace-bound.md). Suppose \(\nu=0\). In the same genuine meridional knot grading put \(k=\dim KHI(-M,K,2)\). Then
+\[
+                   k\le \left\lfloor\frac r4\right\rfloor .
+\]
+In particular \(k\le3\) at \(r=14\). This statement does not suppose a fibre, imply any particular exterior recognition, or compare top ranks of two different knot exteriors.
+
+Indeed both genuine orientations have the same stable tail surplus \(\delta=r\). In either orientation the exact stable rank totals and comparison estimate of the cited one-tail theorem give
+\[
+  2(c_2+c_1-2)+(c_0-1)=r,\qquad
+  c_2+c_1\ge2\max(k,b),\qquad b=\dim B_{n-1,1},
+\]
+with every meridional center-window \(c_j\) positive and odd and the usual centered symmetry \(c_{-j}=c_j\). In particular \(r\) is even. Put \(m=\lfloor r/4\rfloor\). Since \(c_2+c_1\) is even and \(c_0\ge1\), its exact upper bound from this equation is \(2(m+1)\) whether \(r=4m\) or \(r=4m+2\). Thus \(k\le m+1\), and if \(k=m+1\) then \(b\le m+1\) in each orientation.
+
+Use the true \(-1\)-to-\(-2\) upper endpoint bypass and its lower mirror as in [the actual rank-eight two-tail comparison](poincare-r03-rank-eight-zero-nu-excludes-top-rank-three.md). In either orientation their exact term dimensions are \((b,1,k)\). This uses the real extreme restriction of Li–Ye II Lemma 2.19(4), centered symmetry for the \(-1\) window, and the true meridional grade \(-2\) (respectively \(+2\)) in Lemma 2.4; it is not extrapolation from a rank-eight diagram. If \(k=m+1\), exactness forces \(b\ge m\), and the rank \((b+1-k)/2=(b-m)/2\) of the first arrow is integral. Since \(b\le m+1\), it follows \(b=m\) and that arrow is zero. It holds for both endpoint triangles and in both genuine orientations. For the low vacuous \(m=0\) case, if the stable entrance rank is positive this already contradicts \(b=0\); otherwise the same zero-arrow implication below applies.
+
+The literal compatibility \(F_nU_T\doteq F_n\) and \(F_nU_B\doteq F_n\) now kills all upper-window restrictions in grades at least \(-1\) and all lower-window restrictions in grades at most \(1\). The two actual outer \(j=\pm2\) restrictions remain isomorphisms by Li–Ye II Lemma 2.19(4). Thus the genuine endpoints are \(\tau^+=-2,\tau^-=2\) and the unique minimum integer-suture parameter is \(n_F=\tau^--\tau^+=4\) in both orientations (Li–Ye Main Definition 6.8 and Lemma 6.12(3), rank-one target). But orientation duality of the real meridional markings reflects \(n\leftrightarrow -n\), so a unique minimum cannot be \(4\) in both orientations. Hence \(k\ne m+1\).
+
+If the [genuine rank-sixteen alternate floor](poincare-r03-native-six-hit-cap-rank-sixteen-after-closing-genuine-fibred-reciprocals.md) is attained, its necessary tuple is \((r,\nu,D)=(14,0,16)\) and this estimate gives top \(KHI_E\) rank at most three. Independently, if its Alexander polynomial is trivial, the true top \(KHI_X\) rank must be four: it is an even, nonzero rank at most \(D/4=4\) by the true capped-Klein closure, and the actual irreducible-longitude theorem excludes rank two. These are statements about different sutured groups. A separate, actual equality of those ranks would therefore exclude the Alexander-trivial equality case, but that equality is not claimed here.
+
+
+## One small nonzero \(\nu\) and the Alexander-trivial rank floor
+
+The same saturation contradiction sharpens the one-tail bound to
+\[
+ k\le \left\lfloor\frac{r-|\nu|}{4}\right\rfloor
+ \qquad\text{when }|\nu|\le1.
+\]
+For \(|\nu|=1\), use just the actual orientation whose tail surplus is \(\delta=r-|\nu|\), which is even. In the displayed argument replace \(r\) by \(\delta\): saturation of the largest possible \(k\) again kills both genuine stable endpoint arrows in that orientation and gives \(n_F=4\), without using an equal tail in the other orientation. The other orientation has \(n_F=-4\) by the same actual reflection of integer sutures. Thus its \(F_{-3}\ne0\), and the actual even-\(2\) decorated trace square in [the one-tail theorem, §2](poincare-r03-one-tail-excess-two-fiber-genus-and-native-trace-bound.md) forces \(\nu\ge2\) in that orientation. This contradicts \(|\nu|=1\). Here the map \(F_{-3}\) is the actual sutured surgery map of the stated trace square, not an identification with a different framed integer-triangle map.
+
+Apply this to the unrecognized actual six-hit residual with \(\Delta_X=1\). The [norm-minimizing centred cut and common closure, §3](poincare-r03-native-nonfibered-centered-family-has-exact-genus-and-one-sutured-gut.md), used at the original \(s=2\), is the genuine comparison \(k_E=b_X\) of the two actual top ranks. In applying it in the old \(\mu\)-meridian marking on \(E\) rather than the \(\lambda\)-meridian marking used to name its other dual knot, use the top-Seifert-cut description, not equality of their full \(KHI\): both actual meridians meet the same longitude once, and the top group is in both cases \(SHI(E|R_2)\) for the same Seifert surface with its one annular cut suture. Changing orientation does not change that top rank. The top rank \(b_X\) is even and nonzero by its Alexander Euler term and the actual genus-one sutured tautness, and is not two by the true \(X(v)\) irreducibility obstruction. Hence \(k_E=b_X\ge4\), with no assumed fibering.
+
+Now \(h(E)=2\) gives \(|\nu|\le3\) in the rank-one ambient: orient \(\nu\ge0\); for \(\nu>3\) the integer ranks at \(+3,+4\) would decrease by one, forcing a nonzero \(+3\) trace map in the triangle, contrary to genus-two adjunction on its true capped surface of square three (the same simple rank-one trace calculation in the one-tail theorem, §3). The already verified [genus-two even value exclusion](poincare-r03-actual-genus-two-rank-one-filling-excludes-even-nu.md) excludes \(|\nu|=2\). Thus the only possibilities are \(0,1,3\) for \(|\nu|\). If \(\nu=0\), the proved two-tail bound and \(k_E\ge4\) give \(r\ge16\), so \(R_{\rm alt}=qr+1\ge16q+1\). If \(|\nu|=1\), the improved small-\(\nu\) bound gives \(r-|\nu|\ge16\) and hence \(D=r+|\nu|\ge18\). If \(|\nu|=3\), the ordinary one-tail bound yields \(r-|\nu|\ge12\), again \(D\ge18\). Since \(D\) is a multiple of four these two nonzero cases have \(D\ge20\) and \(R_{\rm alt}\ge20q-1>16q+1\). At equality in the Alexander-trivial rank floor \(R_{\rm alt}\ge16q+1\), necessarily \((r,\nu,D)=(16,0,16)\) and \(k_E=b_X=4\), by \(4b_X\le D\). This is a necessary condition, not a realization. In particular the general \(14q+1\) floor cannot be attained with a trivial Alexander polynomial.
