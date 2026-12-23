@@ -1,0 +1,21 @@
+# Higher-genus shortest compact boundaries pay for two genuine native ear loops
+
+Use the actual native common-kernel surface \(Z=\Sigma_K\) and the real strip crosscuts of [the smooth tightening theorem](poincare-r03-native-cancelled-edges-give-actual-compact-side-strips-under-smooth-tightening.md), §§1–3. Let \(L\) be the length of a shortest nontrivial closed curve of the genuine native metric in \(Z\). Let \(c\) be an essential simple compact-boundary class of least intrinsic length among all such classes in \(Z\), and \(\gamma\) its genuine intrinsic cone tightener. Write \(l_A,l_B\) for the leaf counts of its actual two factor hulls.
+
+If the true compact side of \(c\) has genus at least two, then
+\[
+                     \ell(\gamma)\ \ge\ 2L+2(l_A+l_B)\ \ge\ 2L+8 .
+\]
+More generally the first inequality holds whenever the chosen true strip crosscut matching described below is noninterleaving. This is a conditional length bound on the actual cover, not a comparison of arbitrary hyperbolic metric representatives, an original genus obstruction, or a claim that a given shortest compact side has higher genus.
+
+## 1. The actual selected visits and adjacent matched pairs
+
+Use one genuine cancelled opposite-colour edge and one true smooth strip crosscut at each leaf of either hull, exactly as in [the actual leaf-pairing proof](poincare-r03-native-at-most-thirteen-faults-force-genus-one-for-a-shortest-compact-boundary.md), §1. These give \(2(l_A+l_B)\) distinct selected pure gaps between actual faults, containing one genuine full-edge visit each. The distinct visits have the cyclic order of their approximating actual crosscut feet, after fixing the limiting visits in a subsequence. Each matched pair consists of the true forward and backward traversals of one and the same whole physical edge, in two distinct pure gaps. Neither mere equality of a letter nor equality of a product address is used to identify these edges.
+
+If the compact side has higher genus, [the actual alternating-strip cut theorem](poincare-r03-native-alternating-cancelled-strip-crosscuts-force-a-genus-one-shortest-compact-side.md), §§1–2, forbids interleaving of two chosen pairs at their distinct limiting visits. For a noninterleaving matching there are at least two adjacent matched pairs with disjoint empty-between-selected-visits intervals, as in the leaf-pairing proof. Use the orientation along the parameter circle to order the first and second visits of each adjacent pair in its empty interval. These two intervals are disjoint in parameter, not necessarily in their physical images.
+
+## 2. Two true shorter closed paths and the disjoint unit contribution
+
+For one adjacent pair choose the original direction of its first full edge traversal \(v\to w\); the second travels that same actual edge \(w\to v\). Delete the two whole traversal intervals. The intervening closed parameter range runs from the **actual source point** \(w\) back to \(w\), so gives a genuine loop in \(Z\). The range has positive length by the true gap argument: distinct maximal pure pauses at the same leaf cannot simply concatenate. It is an intrinsic local geodesic along its open arc, before making the final join. If this loop were nullhomotopic, its lift to the complete simply connected CAT(0) native surface would be a positive-length geodesic segment with identical endpoints, impossible. Thus its length is at least \(L\), regardless of its corner at \(w\). Do the same with the second adjacent pair. The two genuine nontrivial-loop intervals are disjoint. By adjacency they lie off every other selected gap and do not meet the interiors of their own two deleted full traversals.
+
+All \(2(l_A+l_B)\) selected whole traversals occupy distinct parameter intervals, each of true length one. They lie outside the two retained loop intervals except possibly at an endpoint. Consequently their lengths add to the two ear lengths as disjoint contributions to the length of \(\gamma\), proving the bound. The hulls are nondegenerate and each has at least two leaves, which gives the final \(2L+8\). No claim is made that the two retained loop interiors are disjoint in \(Z\), or that they are themselves smooth systoles.
