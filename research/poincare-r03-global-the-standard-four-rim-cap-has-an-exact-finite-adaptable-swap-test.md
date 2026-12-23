@@ -1,0 +1,37 @@
+# The standard four-rim cap has an exact finite adaptable swap test
+
+Use the same actual genus-three four-rim chart and genuine standard-ball cap on one side as in [the marked geodesic standard-cap theorem](poincare-r03-global-a-standard-four-rim-cap-gives-the-actual-bank-geodesic-boundary.md); name that cut bank \(H=B'\). Write \(F=\pi_1(H)\), \(K=\pi_1(Q)<F\) with the actual common \(Q\) basepoint. Use the four distinct actual \(Q\)-boundary classes \(p_1,\ldots,p_4\) with their **coherent boundary orientations in \(Q\)**. Write \(\sigma\) for the actual \(A\)-pairing of those four named rims. This is the particular double transposition that swaps the two complete \(B\) panels and exchanges the two ends of each actual \(A\) panel, as in [the adaptable marking theorem](poincare-r03-global-any-existing-correctly-marked-bielliptic-bank-swap-matches-the-original-four-rim-filling.md).
+
+There is a finite test for existence of any locally standard orientation-preserving involution of this \(H\) realizing that actual marked swap, without preselecting a boundary map. Its quotient is then a solid torus, and success recognizes the original \(M\) by the cited theorem. Failure rules out this marked bank action, not standardness of \(M\) by some other route; success is not forced.
+
+## 1. One actual integral matrix, and one transporter
+
+Give both true \(B_i\) core curves the common \(c\)-direction from the original solid torus. Their classes \(u_1,u_2\) form an integral basis of \(H_1(H)\): restoring the **two actual sector handles** kills these two annulus core classes and gives the actual standard ball cap, whose \(H_1\) is zero. Thus these two elements generate the rank-two free lattice and form a basis.
+
+For any desired marked action the coherent \(Q\)-boundary signs are opposite relative to \(c\) at the two ends of each actual \(A\) panel. An orientation-preserving exchange of these actual ends reverses the common \(c\)-direction. Consequently the only possible action on \(H_1(H)\) has matrix \(R\) given by
+\[
+ Ru_1=-u_2,\qquad Ru_2=-u_1.
+\]
+In particular this is a uniquely prescribed integral order-two matrix on the actual basis, not an independently chosen sign on each panel.
+
+By [Nielsen's rank-two theorem, cited and stated as Theorem 3.1 here](https://upcommons.upc.edu/bitstream/handle/2117/79983/pr640.pdf#page=7), \(\operatorname{Out}(F_2)\to\operatorname{GL}_2(\mathbb Z)\) is an isomorphism. Choose an effective lift \(\beta\in\operatorname{Aut}F\) of \(R\): in any supplied based meridian-cut basis of \(F\), express \(R\) in elementary integral operations and lift the swaps, inversions and shears to Nielsen generator operations. Directly \(\beta^2\) is inner since \(R^2=I\).
+
+Test whether \(L=\beta(K)\) and \(K\) are conjugate in \(F\), using [Kapovich–Myasnikov, Proposition 7.7 and Corollary 7.8](https://arxiv.org/pdf/math/0202285#page=17): fold the two actual finite sets of generators and compare their unbased labelled cores. If there is an isomorphism, align a vertex on each unbased core and write \(p,q\) for actual path labels from the old basepoints in the \(K,L\) graphs respectively to the matched vertices, keeping any trimmed stem. The same subgroup of loop labels \(S\) is read at these matched vertices. Therefore \(K=pSp^{-1}\), \(L=qSq^{-1}\), and \(g=pq^{-1}\) satisfies \(gLg^{-1}=K\). This computes a transporter, not just a yes/no conclusion about unpointed graphs.
+
+For this \(g\), set \(\alpha=\operatorname{Inn}(g)\beta\). In a basis of the actual based \(K\) obtained from a spanning tree in its folded graph, read each \(\alpha(p_j)\) and check whether it is \(K\)-conjugate to the **oriented** \(p_{\sigma(j)}\). Read each word by its based loop in that same graph and perform the usual cyclic word conjugacy check in the free basis of \(K\), allowing cyclic rotations but not inversion. These are four finite comparisons, using the four genuine surface orientations and exact labels.
+
+## 2. Necessity, sufficiency and independence of the transporter
+
+Any desired involution preserves the actual \(Q\). Choose the basepoint comparison path within this \(Q\). Its induced automorphism of \(F\) then preserves \(K\) and sends the four oriented \(K\)-conjugacy classes by \(\sigma\). It represents \(R\) and hence differs from \(\beta\) only by an inner automorphism of \(F\). Thus it provides a transporter.
+
+Any two transporters differ on the left by an element of \(N_F(K)=K\); this equality is the actual plane-normalizer calculation of the [marked geodesic double theorem](poincare-r03-global-a-marked-geodesic-double-realizes-an-order-two-bank-swap.md), applied to the geometric structure supplied for this actual standard cap. Therefore the four comparisons in \(K\) are unaffected by the choice of transporter. Choosing a different initial lift of \(R\) also changes only the inner representative, and gives the same test. This proves that failure is an actual obstruction to the specified swap, not just failure of a selected conjugator or fixed boundary phase.
+
+Conversely if the conjugacy and four comparisons pass, \(\alpha\) meets all the hypotheses of the marked geodesic double realization: it preserves the actual \(K\), has square inner by the rank-two theorem, and sends all four marked directed peripheral classes correctly inside \(K\). That theorem yields the actual marked locally standard involution and solid-torus quotient. The adaptable matching theorem supplies the stated recognition of the original filling. This finite test uses the actual input group data from \(H,Q\), not only a matrix test, and is distinct from testing a fixed boundary map.
+
+## 3. Local essential-free geometry does not force the involution
+
+For a local control, take Morimoto's explicit essential free 2-string tangle [Figure 1(1), physical p. 2](https://tunnel-knot.sakura.ne.jp/EssTori.pdf#page=2). It has an unknotted string, and its other string is knotted: the same source explicitly notes that a 2-string free tangle with both strings unknotted is trivial and hence not essential. Its genuine mirror double and its marked half have exactly the geodesic structures proved above for an essential free ball tangle; the geometric proof needs only that local ball pair.
+
+Nevertheless an annular-panel-exchanging homeomorphism of its actual string exterior cannot exist. Such a map would extend over the two actual string neighborhoods \(D^2\times I\) exchanging the two actual core arcs. To see this without any product assumption on the lateral annulus map, extend its two end-circle maps to the two actual end disks carrying center to center. The end disk maps and the actual lateral map then form a sphere map from one string-neighborhood ball to the other, preserving the two marked endpoint centers as a pair. In ball charts making each genuine core a diameter, cone this boundary map so it carries the first true diameter to the second. Use this extension and an independent extension on the other neighborhood (the inverse if the exterior map is an involution). This gives a homeomorphism of the true ball/string pair interchanging the two strings, which would preserve individual unknottedness. It contradicts the example.
+
+This is only a local cap-tangle countermodel to deriving symmetry from marked geodesic geometry and the essential free ball tangle alone. No occurrence of this example in a reciprocal original simply connected chart is asserted.

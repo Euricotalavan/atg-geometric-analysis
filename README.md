@@ -6,7 +6,7 @@ Which metric spaces admit one compatible system of tensor spectral prices? This 
 
 [English manuscripts, PDFs and verification programs](#manuscripts)
 
-**Latest topology research update (R465):** [Native compact-side geometry, marked reciprocal symmetry, and retained-stage obstructions](research/R465-native-compact-side-geometry-marked-reciprocal-symmetry-and-retained-stage-obstructions.md). In the genuine folded common-kernel cover, genus-one compact-boundary lengths satisfy 2L+4 ≤ L_tor ≤ 4L, zero literal trace has sharp lower bound 3L and a genuine theta normal form below 4L; a fixed supplied chart admits an exact finite shortest-compact-boundary test. Actual pure cyclic-cover four-holed spheres need not descend (power-tag curves are not simple downstairs). The four-rim genus-three reciprocal chart has conditional cap recognition and fixed bielliptic matching tests, including deciding a specified action by two genuine disk words. Actual retained-stage one-ended covers, virtual embeddings, marked cusp aspect s > 0.628909..., and conditional virtual stabilization have explicit scope. No new general Poincaré proof. [R464](research/R464-native-geodesic-degeneration-and-actual-partial-stage-structure.md) · [R463](research/R463-native-seam-distance-and-marked-kernel-structure.md).
+**Latest topology research update (R466):** [Marked longitudinal hyperbolicity and original kernel width](research/R466-marked-longitudinal-hyperbolicity-and-original-kernel-width.md) — actual conditional reciprocal hyperbolicity and unique SU(2)-cyclic homology-sphere slope; bilateral diskbusting separator width and exact side intersection; no general original recognition.
 
 ### Topology: common-kernel systoles
 

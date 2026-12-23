@@ -1,0 +1,33 @@
+# A longitudinal reciprocal lattice forces low-contact disks to be common
+
+Use the [actual maximal planar co-system chart](poincare-r03-global-maximal-planar-meridian-cosystems-give-exact-carried-kernels-and-a-reciprocal-graph.md), with its actual original \(M=E\cup_T W\), its injected complementary \(Q\subset E\), and the marked auxiliary \(W=S^3\setminus\operatorname{int}N(\Gamma)\) constructed there. Thus \(N=N(\Gamma)\) is the genuine graph neighborhood of genus \(\beta=\beta_1(\Gamma)\), the same identified \(T\) is its boundary, and each named old rim \(c_e\) is the true transverse co-core rim of the actual spatial edge \(e\). Assume the explicit longitudinal condition
+\[
+                    [c_e]=0 \quad\hbox{in }H_1(E;\mathbb Z)
+                    \quad\text{for every actual old rim.}
+\]
+This does not assert these rims trivial in the group of \(E\); indeed they are not, because the actual complementary \(Q\) injects. If an actual compressing disk \(D\) of \(E\) has at most four boundary crossings with the old rims, its own rim bounds an actual disk in \(N\). More generally for at most six boundary crossings the only possible nontrivial graph trace is the signed six-edge circuit on three distinct parallel edges described below. No actual compressor, the longitudinal condition, or the contact bound is forced.
+
+## 1. The true longitude kernel and the physical graph edge chain
+
+Let \(L_N=\ker(H_1(T;\mathbb Z)\to H_1(N;\mathbb Z))\). Choose a true spanning tree of the original realized graph. Cutting the actual co-core disks of \(N\) on the edges outside this tree leaves the regular neighborhood of the remaining tree with its cut spots, a genuine ball. Thus their named old rims are a complete meridian lattice basis for \(L_N\); every old rim lies in \(L_N\). In particular \(L_N\) is primitive and has rank \(\beta\).
+
+Let \(L_E=\ker(H_1(T)\to H_1(E))\). In the **original** oriented integral homology sphere, Mayer–Vietoris gives an isomorphism
+\[
+ H_1(T;\mathbb Z)\ \longrightarrow\
+ H_1(E;\mathbb Z)\oplus H_1(W;\mathbb Z)
+\]
+via the two actual inclusions with the usual one-side sign. Indeed the adjacent groups \(H_2(M)\) and \(H_1(M)\) are zero. The separate auxiliary identification with the exterior of the actual connected graph gives \(H_1(W)\cong H^1(\Gamma)\cong\mathbb Z^\beta\) by Alexander duality in the known \(S^3\). Therefore \(H_1(E)\) is free of rank \(\beta\), and \(L_E\) is primitive of rank \(\beta\). The explicit condition and the actual old basis give \(L_N\subset L_E\); since \(L_N\) is saturated in \(H_1(T)\) and their ranks agree, \(L_N=L_E\).
+
+For an actual compressor \(D\) put \(\delta=\partial D\), transverse to the old rims. Its boundary is zero in \(H_1(E)\), hence lies in \(L_N\). Collapse the actual vertex balls of \(N\) to their graph vertices and the tubes to the actual edge intervals. By the [physical graph reading](poincare-r03-global-one-actual-outside-disk-contact-gives-a-common-meridian-or-parallel-graph-edges.md), §1, the resulting path reads the signed old rim crossings, with any excursions in a rim collar that do not cross the actual rim discarded by homotopy. The graph edge trace has zero integral edge **chain**, not just zero after some identification of labels: it is a cycle of a graph, where there are no cellular two-boundaries, and its class in \(H_1(\Gamma)=H_1(N)\) is zero. Removing backtracks or cyclically choosing another starting point does not change that edge chain.
+
+## 2. The only short nontrivial trace uses three real parallel edges
+
+Orient all edges of the bipartite graph from its actual \(A\)-vertices to its actual \(B\)-vertices. A closed edge path then has even length, with signs alternating. Cyclically reduce its trace; this picks a conjugate loop with the same vanishing integral edge chain. A reduced nonempty length-two path has one positive edge and one negative edge and cannot have zero chain unless they are the same, a backtrack. At length four, the multiset of the two positive labels must be the multiset of the two negative labels. Either matching of these two occurrence lists puts an edge next to its inverse (cyclically), so again no reduced nonempty path exists. Consequently any \(\delta\) with at most four original seam crossings maps trivially to \(\pi_1(\Gamma)=\pi_1(N)\). Dehn's lemma supplies a true meridian disk in \(N\) with the exact same essential rim. It cannot be an old edge meridian even up to boundary isotopy because no old rim is nullhomotopic in the original \(E\).
+
+At length six a cyclically reduced zero-chain path must use three distinct positive labels. Otherwise, with two copies of one positive label, no negative gap between positive occurrences can be assigned that repeated label without at least one adjacent cancellation: two of the three positive positions repeat it, and every gap is adjacent to one of those two positions. This contradicts the required negative multiplicities. Thus the three labels are distinct. A negative gap is forced to take the unique label different from its two neighbors, while still preserving the required equal multiset. Up to cyclic direction and the names of the three actual edges, the full circuit is
+\[
+                      a\,b^{-1}\,c\,a^{-1}\,b\,c^{-1}.
+\]
+The successive \(a,b^{-1}\), \(c,a^{-1}\), and \(b,c^{-1}\) corners put the three positive edges on the same \(B\)-vertex. The other three corners put all of them on the same \(A\)-vertex. Hence these are exactly three real parallel edges attached at the same pair of actual block vertices. Any original trace of at most six contacts is therefore trivial in the graph, or has exactly six contacts, no cyclic cancellation, and this actual parallel-edge pattern. This is a necessary pattern for an exceptional compressor, not an existence assertion about its boundary arc geometry.
+
+When \(\beta=2\) and a short common meridian is nonseparating on the actual \(T\), the [actual common-handle transfer](poincare-r03-global-one-actual-outside-disk-contact-gives-a-common-meridian-or-parallel-graph-edges.md), §2, applies to this very disk regardless of its contact count: transfer its real disk neighborhood across \(T\) in the original \(M\) and the matching collar of its actual \(N\)-disk in the auxiliary sphere. This gives the real compressed original \(E_D\) and an actual knot exterior in the same standard \(S^3\). If that knot is nontrivial and the original group is trivial, the genuine torus amalgam, irreducibility of the actual \(E_D\), and Property P give standard original \(M\) exactly as there. The unknot with incompressible \(E_D\), the separating disk, and the genuine six-contact exception are not eliminated here.

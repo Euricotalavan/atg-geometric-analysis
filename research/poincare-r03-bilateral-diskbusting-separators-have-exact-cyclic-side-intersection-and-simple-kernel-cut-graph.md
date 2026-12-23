@@ -1,0 +1,10 @@
+# A bilateral diskbusting separator has exact cyclic side intersection
+
+Take the actual original Heegaard chart and a separating curve \(\alpha\) as in [the width-four theorem](poincare-r03-a-separating-curve-diskbusting-on-both-sides-cannot-be-crossed-twice-by-a-common-kernel-loop.md), with actual compact cut sides \(P_\pm\), a common basepoint on their true boundary, and \(\Phi=(u_A,u_B)\). Put \(G_\pm=\Phi(\pi_1(P_\pm))\) and \(\alpha_*=\Phi([\alpha])\ne1\). Then
+\[
+                         G_+\cap G_-=\langle\alpha_*\rangle .
+\]
+
+The literal separating curve gives \(\pi_1(\Sigma)=\pi_1(P_+)*_{\langle\alpha\rangle}\pi_1(P_-)\) by van Kampen. If some element of the intersection were outside \(\langle\alpha_*\rangle\), take its actual based preimages \(u,v\) in the respective sides. Neither belongs to the rim subgroup, so \(uv^{-1}\) is a nonempty reduced two-syllable word in this genuine amalgam. It lies in \(K\). It has an actual representative with two separator crossings: move the common seam stem endpoints to fixed points just inside each side and place the two seam-crossing transitions in the genuine product collar, retaining the based words and their inverse registration. This contradicts the width theorem. The reverse inclusion is the same physical oriented rim.
+
+Equivalently, the actual graph dual to the lifts of this separator in the \(K\)-cover is bipartite and has no parallel edges. The vertices are the actual components above the two cut sides, indexed by \((F_A\times F_B)/G_\pm\); the actual seam lifts are indexed by the corresponding cosets of \(\langle\alpha_*\rangle\). These registrations are ordinary lift/endpoint comparisons with the same chosen base seam, since \(\Phi\) is the joint deck marking. Two seams with the same two endpoints, after translating the first to the base seam, would be indexed by \(h\langle\alpha_*\rangle\) with \(h\in G_+\cap G_-\); the equality just proved makes them the same seam. Accordingly every nonempty reduced cyclic circuit has even length at least four. This is an actual cut graph statement, not a claim that the graph is a tree or that the original genus drops.

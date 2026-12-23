@@ -1,0 +1,36 @@
+# Two marked slope-pair tests give an actual original sphere recognition in the eight-hit chart
+
+Use the genuine genus-two saturated toral eight-hit chart and the [actual four capped-torus bases](poincare-r03-genus-two-eight-hit-exterior-has-one-marked-four-cusp-presentation.md), §§1–2. Let the original restoration on \(U,V,W,W'\) be given by the actual primitive slopes
+\[
+ x^\alpha y^\beta,\qquad
+ u^\kappa v^\lambda,\qquad
+ q^\gamma p^\delta,\qquad
+ r^\mu s^\nu,
+ \quad
+ (q,p)=(uyv,xvu^{-1}),\quad (r,s)=(uyx^{-1},xvy).
+\]
+The integers here are the actual physical restoration coefficients in those bases. On the same **original filled** splitting surface there are genuine opposite meridian representatives of the \(U,W\) slopes meeting exactly
+\[
+                         |\beta\delta|+|\alpha\gamma|
+\]
+times. Likewise the \(V,W'\) slopes have genuine opposite representatives meeting exactly
+\[
+                         |\lambda\mu|+|\kappa\nu|
+\]
+times. If either displayed count is zero or one, and the original manifold is an integral homology sphere, the original manifold is standard \(S^3\). This is a conditional actual marked slope test, not a claim that any of the counts is forced small or that every eight-hit filling is recognized.
+
+## 1. The simultaneous representatives in the actual leaf quadrilaterals
+
+For a true once-holed torus with two nonparallel disjoint essential proper arcs cutting it into a disk, the capped closures give an actual integral slope basis. A primitive closed slope can be represented simultaneously minimally against both arcs and any disjoint parallel copies. For clarity, use the marked polygon cut along the two arcs to identify the pair with the horizontal and vertical punctured lines on a flat torus with a small cap disk removed. Parallel copies are drawn beside those two proper arcs in their real bands. A generic straight closed representative of the desired primitive integral slope misses a sufficiently small cap and meets each transverse parallel representative the absolute determinant number of times, or misses it if the slopes are parallel. Transfer back by the actual marked disk and strip identifications. This establishes simultaneous **geometric** counts; we do not substitute homological algebraic intersection for geometric intersection. In particular a return of the resulting simple curve to the same bank of a physical parallelism rectangle would give an innermost actual bigon and is absent.
+
+Apply this in the actual \(a\)-half \(U\) to its true two \(b\)-arc bundles, with capped bases \(x,y\). A closed slope \(x^\alpha y^\beta\) therefore crosses each \(x\)-arc \(|\beta|\) times and each \(y\)-arc \(|\alpha|\) times. Its whole trace in \(W\) lies in the **two actual leaf quadrilaterals** of \(U\); its complementary trace lies in the large \(U\)-disk of the other \(b\)-side \(W'\). In either leaf, the curve is disjoint from the \(a\)-sides and has no same-\(b\)-bank return, so each segment spans its two different \(b\)-banks. There are exactly \(|\beta|\) such segments in the \(x\)-leaf and \(|\alpha|\) in the \(y\)-leaf. Read in the real once-holed torus \(W\), they are parallel proper arcs to \(I_0\) (the \(q^{\pm1}\) capped class) and \(I_2\) (the \(p\) class), respectively, since the two other sides of the very leaf quadrilaterals are the named actual \(a\)-intervals. A \(W\)-slope \(q^\gamma p^\delta\) can now be represented simultaneously minimally against these families, again by the genuine punctured-torus arc calculation. It crosses the former family \(|\beta|\,|\delta|\) times, and the latter \(|\alpha|\,|\gamma|\) times. There are no other intersections because the \(W\)-curve lies in the interior of that actual \(b\)-side and the \(U\)-curve lies in the interior of the actual \(a\)-side.
+
+On \(V\) the \(u\)-bundle is in the actual leaf meeting \(I_3,I_7\) of \(W'\), whose capped class is \(s^{\pm1}\), and the \(v\)-bundle is at \(I_1,I_5\), with class \(r\). A slope \(u^\kappa v^\lambda\) accordingly gives \(|\lambda|\) arcs parallel to \(s\) and \(|\kappa|\) parallel to \(r\) in \(W'\). The same geometric argument against \(r^\mu s^\nu\) gives the second stated count. All curves representing these primitive slopes bound their actual original disks: each is the prescribed meridian on the corresponding capped torus and can lie off its actual joining scar, so it bounds in that true solid torus before joining the opposite handle. The four signs used for the basis choices affect no absolute determinant.
+
+## 2. The original genus-one operations when a count is small
+
+If a count is one, these are genuine opposite stabilizing meridian disks in the original genus-two splitting. Destabilize that true pair, obtaining an actual genus-one splitting of the unchanged closed manifold. A genus-one Heegaard manifold of integral \(H_1=0\) is standard \(S^3\): its two actual solid-torus meridians have intersection one and its gluing is the standard one up to twists extending over the solid tori.
+
+If a count is zero, the two actual opposite disks are disjoint and individually nonseparating. Indeed their curves are the essential primitive meridians of two true solid torus summands, represented off the joining spots. Their integral homology classes on the original surface are independent: they are nonzero and lie in the two distinct meridian Lagrangians, whose intersection is zero by the integral-homology-sphere Mayer–Vietoris isomorphism. Compress the original genus-two surface along the two physical opposite disks. The actual disjoint independent nonseparating curves cut the surface into a connected genus-zero four-boundary surface (if their union separated, a component would yield an equality up to sign between the two nonzero homology classes). Capping the four true disks therefore gives one sphere.
+
+To track the two actual sides of this sphere, cut the original first handlebody on its nonseparating disk, leaving a true solid torus. Attach the other disk's genuine \(2\)-handle along its boundary in this cut boundary; this describes the first side of the new sphere, while reversing the roles gives the actual other side. The attaching curve is essential on that cut torus: in the surface cut along the first nonseparating rim the two new boundary components generate the single class of that rim, and capping them kills exactly that common class in the injected old-surface homology of this cut surface. If the other curve became null-homologous on the capped torus, its original homology would therefore be a multiple of the first rim, contrary to independence. Thus cutting and adjoining the actual opposite \(2\)-handles gives two connected genuine pieces with that sphere between them. Capping the sphere on each side completes in each case a true solid-torus filling of the cut solid torus (the \(2\)-handle and its sphere cap are the complementary solid-torus filling handles). Each capped piece is consequently a genus-one closed manifold. The original manifold is their actual connected sum at this sphere. Its integral \(H_1=0\) is the direct sum of the two capped \(H_1\)'s, so both vanish; both summands are genuine standard spheres by the preceding genus-one argument. This establishes the zero case without irreducibility or general closed recognition.
