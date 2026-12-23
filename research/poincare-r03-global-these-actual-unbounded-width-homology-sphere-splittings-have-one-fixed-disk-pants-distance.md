@@ -1,0 +1,21 @@
+# These actual unbounded-width homology-sphere splittings have one fixed disk-pants distance
+
+## 1. Exact eventual crossing of the fixed pants stratum
+
+Use the genuine fixed-bank family \(A\cup_\Sigma B_n\) from the [actual fixed-distance, unbounded-width theorem](poincare-r03-global-actual-homology-sphere-splittings-can-have-one-fixed-distance-and-unbounded-opposite-width.md), §§1–3, with \(B_n\) marked by \(T_\gamma^n\), where \(\gamma\) is its actual separating disk-busting curve on both sides. Write \(\mathcal P_A,\mathcal P_B\) for the sets of complete pants decompositions consisting of actual meridian rims of the two original handlebodies; thus \(\mathcal P_{B_n}=T_\gamma^n\mathcal P_B\). Write \(d_{\mathcal P}\) for the pants-graph distance and let \(\mathcal Q_\gamma\) be the nonempty set of pants vertices containing \(\gamma\). Then for all sufficiently large positive \(n\),
+\[
+d_{\mathcal P}(\mathcal P_A,\mathcal P_{B_n})
+ =
+D_{\mathcal P,*}:=
+\min_{Q\in\mathcal Q_\gamma}
+   \bigl(d_{\mathcal P}(\mathcal P_A,Q)+d_{\mathcal P}(Q,\mathcal P_B)\bigr).
+\]
+The right side is a finite integer: choose any \(Q\) containing \(\gamma\) and any true meridional pants endpoints; the pants graph is connected. All minima here are attained as minima of nonnegative integer path lengths. The right side is an upper bound for every \(n\), since \(T_\gamma^n\) fixes every such \(Q\) as a pants vertex.
+
+For the reverse inequality, the annular estimate in §2 of the cited theorem gives a constant \(C\) independent of both endpoint rims and of \(n\), with \(d_\gamma(a,b)\ge n+2-C\) for every actual \(a\in\mathcal D_A\) and \(b\in\mathcal D_{B_n}\). These endpoint projections are nonempty. Choose a minimizing pants path of length \(l\le D_{\mathcal P,*}\). If every vertex of the path has at least one cuff cutting \(\gamma\), select one such cuff at each vertex. Any two selected cuffs at consecutive vertices have geometric intersection at most two: common or mutually retained cuffs have zero intersection, and the two exchanged cuffs meet once in the elementary torus move or twice in the elementary four-holed-sphere move. For two cuffs cutting \(\gamma\), their annular distance is at most their intersection plus one, in the diameter-of-union convention used in the cited theorem whenever the distance exceeds one. If they coincide, the projection diameter is at most one. Consequently the selected cuffs give endpoint annular distance at most \(3l\) by the triangle inequality. If \(l=0\), any selected cuff at its single vertex gives endpoint diameter at most one. Taking \(n+2-C>\max(1,3D_{\mathcal P,*})\) eliminates these possibilities.
+
+There is therefore a vertex all of whose cuffs miss \(\gamma\). A maximal pants multicurve with this property must contain \(\gamma\): if \(\gamma\) were not parallel to any cuff it could be represented in the interior of one of its actual pairs of pants, and there every essential circle is peripheral. Thus the path passes through some \(Q\in\mathcal Q_\gamma\). Break it at that vertex. The first portion has length at least \(d_{\mathcal P}(\mathcal P_A,Q)\); applying the inverse actual twist to the second portion keeps \(Q\) fixed and makes the second endpoint an actual \(\mathcal P_B\) vertex. The combined length is at least \(D_{\mathcal P,*}\). This proves equality and shows that every minimum path for those \(n\) meets the fixed pants stratum.
+
+## 2. Scope of the control
+
+These very same actual integral homology spheres are hyperbolic with infinite fundamental group, least Heegaard genus \(g\), and one fixed exact Hempel distance, while the actual least opposite-disk intersection, actual one-rim complete-system width, and optimized common-kernel ratio tend to infinity. Hence even exact fixed disk-pants distance together with those topological controls does not bound the ratio on the full integral-homology-sphere locus. The [effective bounded disk-pants implication for simply connected originals](poincare-r03-global-bounded-actual-disk-pants-displacement-effectively-bounds-the-simply-connected-kernel-ratio.md) assumes trivial final group, so this is not a counterexample to it and no example here is claimed simply connected.

@@ -6,7 +6,7 @@ Which metric spaces admit one compatible system of tensor spectral prices? This 
 
 [English manuscripts, PDFs and verification programs](#manuscripts)
 
-**Latest topology research update (R473):** [Explicit common-kernel comparison, deep turn rigidity and marked higher-contact exteriors](research/R473-capped-turn-rigidity-and-sixteen-contact-arithmetic-exteriors.md) — for actual Heegaard distance at least three, $P\le\lfloor2I_K^2\rfloor$ and $I_K\le4P$; an effective fixed-reference re-marking comparison, 14 of 25 supplied eight-contact charts under simple connectivity, exact marked Gaussian, Eisenstein and quartic exteriors, and strengthened fixed-bank cap geometry. The global simply-connected genus-only bound is still open; no general Poincaré proof.
+**Latest topology research update (R474):** [Effective geometric width, marked kernel degeneration and actual two-contact carriers](research/R474-effective-geometric-width-marked-degeneration-and-two-contact-carriers.md) — Whitehead and disk-pants effective reformulations of the unproved genus-wise simply connected bound, a genuine geometric partial-section destabilization theorem, precise marked Chabauty escape, moving nonannular projections localized near disk sets, actual twisted-bank two-contact structure, and scope-limited branched-cover controls. No general Poincaré proof.
 
 ### Topology: common-kernel systoles
 
