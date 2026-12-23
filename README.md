@@ -6,7 +6,7 @@ Which metric spaces admit one compatible system of tensor spectral prices? This 
 
 [English manuscripts, PDFs and verification programs](#manuscripts)
 
-**Latest topology research update (R480):** [Original common-kernel coinvariant rank, integral whiskers, and marked projection criteria](research/R480-original-common-kernel-coinvariant-rank-and-marked-compressible-hole-criteria.md). Original rank g²−1 detects simple connectivity in every genus ≥2; integral whisker quotient and conditional simultaneous bilateral-hole selection, not a general Poincaré proof. Includes marked winding, actual symmetry, and fixed-chart controls.
+**Latest topology research update (R481):** [Marked common kernels, short normal generation, and actual subsurface selection](research/R481-actual-common-kernel-reconstruction-and-sharp-marked-selection-criteria.md). Genuine fixed regular polygon width-four recognition in every genus ≥2; original high-distance kernel-width obstructions, exact spectral length recovery, and simultaneous old-domain selection. No general Poincaré proof. Includes marked cap symmetry and supplied low-complexity compressible-hole reductions.
 
 ### Topology: common-kernel systoles
 

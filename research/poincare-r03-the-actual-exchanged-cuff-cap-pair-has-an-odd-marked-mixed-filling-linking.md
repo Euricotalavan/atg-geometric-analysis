@@ -1,0 +1,33 @@
+# The actual exchanged cuff-cap pair has an odd marked mixed-filling linking
+
+Use the actual genus-three rank-two cuff cap and its disjoint pair of curves exchanged by the actual involution \(\iota\) in [the marked geodesic-pair theorem](poincare-r03-the-actual-genus-three-cuff-cap-cannot-have-a-single-geodesic-in-its-marked-core-length.md). In particular its hypotheses supply the disjoint pair when \(p\ge25\). Keep the actual orientation of \(M=C(m_C)\), assumed simply connected there. Let \(D\) be the actual exterior of both curves in \(Z\). In the genuine mixed restoration of \(D\) to \(M\), the two new filling cores have **odd** linking number \(L\), and the actual peripheral marks satisfy the signed relations of §1. The quotient image of the paired cores also has odd linking with **each** of the two actual branch components of the cap action. No contradiction from these relations alone, universal curve forcing, or closed sphere recognition is claimed.
+
+## 1. Compute the signs at the two genuine mixed-filling tori
+
+Let \(T_1\) be the actual marked \(k^*\) cusp and \(T_2=\iota(T_1)\). The original fibre slope and restoration slope on \(T_1\) are \(f_1=f_C\), \(m_1=m_C\), in the original collar marking. Orient them arbitrarily, and set \(f_2=\iota(f_1)\), \(m_2=\iota(m_1)\) as oriented primitive slopes. The actual fill \(D(f_1,f_2)\) is \(Z\), \(D(f_2)\) is the original \(C\), \(D(m_1,f_2)\) is the original \(M\), and \(D(f_1,m_2)\) is the exchanged copy of \(M\). This uses invariant neighborhoods of a disjoint exchanged pair and the original first meridian, not merely labels in \(\pi_1\).
+
+Use the **two true mixed-filling meridians** \(m_1,f_2\) to orient their respective filled cores (positive meridian relative to the oriented ambient \(M\)). Denote the genuine preferred longitudes of these oriented cores by \(\lambda_1,\lambda_2\). Their meridian–longitude bases \((m_1,\lambda_1)\), \((f_2,\lambda_2)\) have the same orientation sign relative to their two exterior boundary orientations; this follows in each actual oriented tubular neighborhood from the same disk-normal and core-orientation convention. Let \(L\) be the oriented linking number of the two real cores in \(M\). The relative exact sequence for \((M,D)\) identifies \(H_2(M,D)=\mathbb Z^2\) with \(H_1(D)\) since \(M\) is an integral homology sphere. The two actual meridian disks give the ordered basis \(x=[m_1]\), \(y=[f_2]\). A Seifert surface of either real core, cut off at the two true tubes, gives
+\[
+                       [\lambda_1]=L y,\qquad [\lambda_2]=L x
+                       \quad\text{in }H_1(D).
+\]
+Indeed the two coordinates are linking numbers with the two oriented cores; the own preferred longitude has zero own linking, and its other linking is unchanged by pushing the corresponding core. The two mixed cores need not have been specified on the original Heegaard level.
+
+Write \(f_1=a m_1+d\lambda_1\), \(m_2=c f_2+e\lambda_2\) in the true torus groups. The coefficient \(a\) is the original integral cap coefficient (with the selected signs), since in \(D(f_2)=C\) the class of \(\lambda_1\) vanishes. In particular \(a\equiv2\bmod4\), \(|d|=p\) is odd and \(\gcd(a,p)=1\). The involution preserves the exterior orientation and carries the ordered pair \((m_1,f_1)\) on \(T_1\) to \((m_2,f_2)\) on \(T_2\); the determinants in the equally oriented bases just chosen are \(d\) and \(-e\), respectively. Hence \(e=-d\), not \(d\). Therefore the action on the original \(H_1(D)\) basis (columns are images) has the exact matrix
+\[
+                   A=\begin{pmatrix}-dL&a\\c&dL\end{pmatrix},
+           \qquad A^2=I,\qquad ac=1-p^2L^2.
+\]
+Since \(a\) is even, \(p\) is odd, and \(p^2L^2\equiv1\bmod2\), the actual \(L\) is odd. In fact the right side is divisible by \(8\), giving \(4\mid c\). The action \(A\) is the identity modulo two, so its two projections \((I\pm A)/2\) are integral. They give a direct sum of primitive rank-one eigensummands in \(H_1(D)\), since \(A\) has trace zero and order two.
+
+## 2. Recover the native sign on the cyclic cap group and the two branch parities
+
+On \(H_1(Z)=\mathbb Z/|a|\), the class of \(x\) is an actual generator. The induced \(\iota\) acts by \(-I\). Indeed its actual quotient is \(S^3\); after localizing at any odd prime, averaging the actual equivariantly subdivided chain groups identifies the invariant group with the quotient homology as in the native Klein-four proof. The invariant part therefore vanishes, leaving the negative eigensummand. On the two-primary part, which is exactly \(C_2\), every automorphism is the identity and that is also \(-I\). But the matrix above induces multiplication by \(-dL\) on \(H_1(Z)\), since \([f_2]\) has been killed. This gives the stronger one-sign relation
+\[
+                              dL\equiv 1\pmod{|a|}.
+\]
+In particular \(c=((1-dL)/a)(1+dL)\) with the original oriented \(a,d,L\); no replacement by an arbitrary square root of unity is allowed.
+
+Let \(J\) be the actual image of the two exchanged cores in the quotient sphere, and transport the full native Klein-four quotient along the isometry of the geodesic-pair proof. More explicitly, the genuine orientation double of \(Z\) and its two involutions are transported along that actual diffeomorphism, so the free unbranched character on \(Z\) is unchanged, being the unique nonzero character on the cyclic even-order \(H_1(Z)\). The transported quotient branch components are still the two distinct labelled \(K,U\). The first marked core \(k^*\) is a generator of \(H_1(Z)\) up to a unit: choose a longitude \(u m_1+v\lambda_1\) of its actual \(f_1\)-filled solid torus. The determinant equation \(av-du=\pm1\) gives \(\gcd(u,a)=1\), and inclusion in \(Z\) gives its core the class \(u x\) up to sign. Thus \(k^*\) has nontrivial monodromy in the true free orientation double.
+
+The knot \(J\) is disjoint from \(K\cup U\) and has two degree-one lifts in \(Z\). Its monodromy for the actual \(V_4\) cover on the unbranched complement consequently lies in \(\langle r\rangle=\{1,r\}\). Following one of the two lifts, the preceding true free-character computation says the monodromy is \(r\), not \(1\). The meridians of \(K,U\), respectively, map to \(j,rj\) in the native labels. In the complement of the two-link \(K\cup U\subset S^3\), their meridians are the genuine integral \(H_1\) basis, whose coordinates on \(J\) are its two linking numbers. As \(r=j(rj)\) in the Klein four group, both these linking numbers are odd. This conclusion uses the actual covering and actual core, not only the numerical cap determinant.

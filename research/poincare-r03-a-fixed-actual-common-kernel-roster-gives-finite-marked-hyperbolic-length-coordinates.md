@@ -1,0 +1,24 @@
+# A fixed actual common-kernel roster gives finite marked hyperbolic length coordinates
+
+For any actual marked genus-\(g\ge2\) Heegaard level, some fixed roster of at most \(12g-10\) actual common-kernel free classes gives a continuous embedding of its **marked hyperbolic** Teichmüller space by geodesic lengths. The roster depends on the true splitting and an ordinary marked length-coordinate choice, but not on the curvature-\(-1\) metric to be recovered. Specifically just **two** actual common-kernel lengths recover each specified ordinary marked length if one fixed marked axis-crossing flag is already known. The three-length formula recovers it without that flag. Neither assertion extends the finite coordinate conclusion to arbitrary NPC metrics.
+
+## 1. The crossing flag is a true invariant of the unchanged marking
+
+Keep two actual elements \(u\ne1\) and \(h\in K\) with \([u,h]\ne1\), choosing \(h\), for example, from the two genuine fixed kernel elements in [the three-length theorem, §1](poincare-r03-three-actual-common-kernel-lengths-recover-one-marked-hyperbolic-surface-length.md). Use the same based marking in the representations. In the eigenbasis of that theorem the \(u\)-axis of the actual marked deck action joins \(0,\infty\); the two endpoints of the actual \(h\)-axis are the real roots of
+\[
+                         c x^2+(d-a)x-b=0
+\]
+for the same lifted matrix \(H=(a,b;c,d)\). The coefficient \(bc\ne0\) by the nontrivial hyperbolic commutator trace, so all four axis endpoints are distinct and the two \(h\)-endpoints are finite and nonzero. The roots have product \(-b/c\). They are on opposite sides of \(0\) exactly when the actual axes cross, hence exactly when \(bc>0\).
+
+This specific crossing flag is independent of the marked hyperbolic metric. Identify the actual marked universal covers by an equivariant lift of the identity on the underlying marked level. Each old axis is a properly embedded line invariant under its own named isometry, made of the consecutive translates of one compact segment, and its image is the consecutive translates of the image of that compact segment by the same named isometry in the target metric. In the real target hyperbolic plane these segments converge to the respective attracting or repelling point as the translating exponent tends to \(+\infty\) or \(-\infty\), uniformly on a compact segment by the elementary dynamics of a hyperbolic isometry. Thus the image line has exactly the true two endpoint positions of the corresponding target axis and closes to an embedded arc in the closed disk. The two such image arcs preserve their actual number of crossings, zero or one. Two properly embedded arcs in the disk with four distinct boundary endpoints cross an odd number of times exactly when their ends alternate, by separation by one arc. Therefore the crossing of the two true target geodesics is the same as the crossing of the two original axes. This proves the needed flag without a comparison of the two marked translation lengths and without selecting any unrelated lifts of the closed curves.
+
+## 2. Recover the fixed ordinary coordinate roster
+
+For \(j=1,2\) let \(M_j=2\cosh(\ell([u^j,h])/2)\), and set \(\epsilon=-1\) for crossing axes and \(+1\) for disjoint axes. The exact signed trace formula of the three-length theorem gives
+\[
+        \frac{M_2-2\epsilon}{M_1-2\epsilon}
+               =4\cosh^2(\ell(u)/2),
+\]
+and \(M_1-2\epsilon>0\) there. Thus the \(u\)-length is recovered continuously from these two true \(K\)-lengths using the fixed flag and the positive inverse hyperbolic cosine. Choosing the flag once in any one reference marked metric makes it part of the fixed data; it is not another measurement in the metric to be recovered.
+
+Use [Luo, *Geodesic Length Functions and Teichmüller Spaces*, Corollary (b), PDF p. 5](https://arxiv.org/pdf/math/9801024#page=5) at zero punctures and zero boundary components. It supplies \(6g-5\) actual essential simple free classes whose ordinary marked hyperbolic trace coordinates embed the marked Teichmüller space. These coordinates are \(2\cosh(\ell/2)\), so are equivalently the actual marked lengths. For each choose a fixed based representative \(u\) and an actual \(h\) from the two fixed options, independently of the metric. Replace that ordinary coordinate by the two genuine kernel classes just described. The actual kernel roster is thus at most \(2(6g-5)=12g-10\); repetitions up to inverse or conjugacy only shorten it. Marked geodesic lengths are continuous. The inverse from the image of the new finite roster is continuous by the displayed coordinate recovery and the old marked embedding. This is a topological embedding for the unchanged original marked level, with no simple connectivity or integral homology sphere premise about the original closed manifold.
