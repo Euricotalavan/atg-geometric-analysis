@@ -1,0 +1,34 @@
+# The actual high-contact N2 outside bounds winding by three via reduced homotopies
+
+Keep the genuine both-injective reduced \(N2\) chart and the physical hypotheses of the [high-contact relative-malnormality theorem](poincare-r03-native-N2-high-contact-outside-face-is-malnormal-except-its-actual-cusp.md), §§1–3: the two actual pants maps have rank two, all three real cuffs are root-free on both banks, and every actual old meridian has at least five cuff contacts. Keep the true integral-homology-sphere alternate \(E(\lambda)\), the actual slopes
+\[
+ \mu=\delta\lambda+k\ell,\qquad
+ \sigma=2\varepsilon\lambda+\ell,\qquad
+ \delta,\varepsilon\in\{\pm1\},\quad q=|k|\ge2,
+\]
+and assume \(\pi_1(E(\mu))=1\) for the original actual filling. Then
+\[
+            \Delta(\mu,\sigma)\le5,\qquad q\le3.
+\]
+At \(q=3\), \(\delta=\operatorname{sgn}(\varepsilon k)\) is necessary. This is stronger than the earlier small cancellation bound in the same high-contact chart, by an independent reduced-homotopy argument. It does not force any of the chart conditions or recognize the remaining actual completions.
+
+## 1. On the actual outside face there is no essential basic homotopy of a nonperipheral loop
+
+Use the real two-rim genus-two surface \(F=\Sigma^\circ\), separating \(E=W^-\cup_F N\). It injects on both sides, and is essential, with both rims of the true slope \(\sigma\), by the [uncapped injection and slope argument](poincare-r03-native-N2-essential-crosscap-interface-bounds-original-winding-in-simple-exterior.md), §1, and the high-contact theorem. It is not a semifibre by the same actual annulus/half-ball cap: a semifibre would make the real capped outside a Dyck interval bundle, whose integral first homology has the forbidden \(\mathbb Z/2\) summand. The [high-contact hyperbolicity theorem](poincare-r03-native-N2-no-four-hit-meridian-and-root-free-cuffs-give-hyperbolic-sigma.md), §3, applies with this genuine \(\mu\) marking and makes this same \(E\) finite-volume hyperbolic, hence a simple knot manifold. Irreducibility of \(N\) follows from sewing the two actual irreducible old handlebodies along their injective annuli, and \(\pi_2(N)=0\) by the Sphere Theorem.
+
+Consider a basic homotopy on the \(N\) side with annular domain \(S^1\times I\), whose time-zero loop is essential in \(F\) in the sense of [Boyer–Culler–Shalen–Zhang, §2, printed p.2395](https://marc-culler.info/static/home/papers/Veggie.pdf#page=7): it is non-null and not freely homotopic into an actual boundary rim. Take its basepoint track; close its endpoint accesses by paths in \(F\) to view it as \(g\in B=\pi_1(N)\), with \(H_F=\pi_1(F)\). The two based boundary loops are conjugate by that track. If \(g\notin H_F\), the exact relative-malnormality theorem puts the nontrivial conjugate loop in an \(H_F\)-conjugate of a real peripheral cyclic subgroup. This contradicts nonperipherality of its time-zero loop (use \(g\) or \(g^{-1}\) according to the direction of basing).
+
+If \(g\in H_F\), the track is homotopic rel endpoints to a path in \(F\). Make that change by homotopy extension fixing both end circles. The two actual boundary loops are then conjugate by the new \(F\)-path in \(N\), hence in \(F\) by its injection. Cut the annular domain along the marked track, and fill its now null boundary word by a disk in \(F\) with exactly the same parametrized boundary. The original disk map after the track change and the new one agree on their boundary; their difference sphere is null in \(N\) since \(\pi_2(N)=0\). They are therefore homotopic rel boundary. Gluing the two copies of the track back gives a homotopy of the actual annular map rel its two end circles into \(F\). Thus the original basic homotopy was not essential as a map of pairs in [BCSZ, §3.1](https://marc-culler.info/static/home/papers/Veggie.pdf#page=12). This excludes all essential \(N\)-side basic homotopies starting at an essential loop of \(F\), not just embedded annuli.
+
+On the other side, the genuine \(W^-\) maps to its nonorientable base and \(H_F\) is its literal orientation subgroup of index two. Every element of \(\pi_1(W^-)\) acts by conjugation on \(H_F\) either by an inner conjugation or by the actual orientation-cover deck action up to inner conjugation. That action permutes the two actual cuff groups, as seen in the real interval bundle. Hence a basic homotopy on that side cannot carry a nonperipheral conjugacy class of \(F\) to a peripheral one.
+
+## 2. Reduced arc homotopies have length at most one
+
+Apply [BCSZ §§3.3–3.5, printed pp. 2401–2402](https://marc-culler.info/static/home/papers/Veggie.pdf#page=13) to any reduced homotopy of a proper essential path in the real \(F\) whose endpoint tracks lie in the actual \(\partial E\). Their admissible-pair-of-glasses construction uses exactly these tracks on the boundary torus: extend the two endpoints by the actual rim loops, then use the closed circuit \(l_1 b l_2 b^{-1}\). As in §3.5 this gives an annular reduced homotopy of the same length whose time-zero map is an essential, in particular nonperipheral, loop in \(F\) (not a circuit carried by either of the cuff loops). No claim about a homotopy after forgetting the boundary endpoint condition is needed. Since this \(F\) is separating, the basic stages of a reduced homotopy alternate its actual sides by §3.2. Such an annular homotopy cannot start on \(N\) by §1, and after one \(W^-\) stage its loop is still nonperipheral, so it cannot continue on \(N\). Thus the original reduced arc homotopy has length at most one.
+
+In the actual \(\mu\)-completion the group of \(F\) is no longer injective because the whole group is trivial. [BCSZ Corollary 2.3, printed p.2399](https://marc-culler.info/static/home/papers/Veggie.pdf#page=11) supplies its actual singular surface \((S,X,h)\) well positioned relative to \(F\) with \(S\) planar, \(n=|\partial S-X|=1\), and \(v=|X|\ge1\); the distinguished boundary slope is the actual \(\mu\). The two slopes are distinct since \(|k|\ge2\). [BCSZ Proposition 3.9, printed pp.2403–2404](https://marc-culler.info/static/home/papers/Veggie.pdf#page=15) then produces a reduced homotopy of an essential path in this very \(F\), with both endpoint tracks in the actual boundary torus, of length at least
+\[
+                \frac{2\,\Delta(\mu,\sigma)}{N(0,1,v)}-1 ,
+ \qquad N(0,1,v)=\max\{1,6+\lfloor-6/v\rfloor\}\le5.
+\]
+Here the numerator factor \(2\) is the real number of rims of \(F\), not a multiplicity from an auxiliary cover. The length at most one proves \(\Delta(\mu,\sigma)\le5\). Since the actual determinant is the odd number \(|\delta-2\varepsilon k|\), at least \(2q-1\), the winding bound and the sign requirement at \(q=3\) follow. This applies to that actual original trivial group without a closed-manifold recognition theorem.
