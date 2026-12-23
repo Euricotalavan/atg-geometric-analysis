@@ -6,7 +6,7 @@ Which metric spaces admit one compatible system of tensor spectral prices? This 
 
 [English manuscripts, PDFs and verification programs](#manuscripts)
 
-**Latest topology research update (R454):** [Forced marked planar lens caps and genuine failed-pants N2 recognition](research/R454-planar-zero-unit-obstruction-and-native-toroidal-core.md). In an actual least-genus-three connected planar rank-three chart a marked auxiliary L(r,2), odd r≥5, is forced; a noncyclic opposite cap is spherical or Seifert. The entire actual failed-pants N2 chart is recognized under its stated hypotheses. Both-injective N2 and global forcing remain open; no general Poincaré proof. [R453](research/R453-rank-three-distance-two-and-diagonal-surgery-limits.md) · [R452](research/R452-cyclic-cap-gates-and-marked-zero-surgeries.md).
+**Latest topology research update (R455):** [Marked linking restrictions and genuine N2 bridge alternatives](research/R455-marked-linking-and-native-bridge-alternatives.md). In the actual selected planar lens chart a spherical opposite forces r=7 or 11; at r≥7 a noncyclic opposite has a forced mixed alternating disk and marked prism-type cap. In the actual N2 handlebody/bridge branch both simple deck-double separation types recognize an original simply connected fill, and the chosen one-onto reference bridge is characteristic-simple precisely at zero phase. The phase, actual carriers and general forcing remain open; no general Poincaré proof. [R454](research/R454-planar-zero-unit-obstruction-and-native-toroidal-core.md) · [R453](research/R453-rank-three-distance-two-and-diagonal-surgery-limits.md).
 
 ### Topology: common-kernel systoles
 

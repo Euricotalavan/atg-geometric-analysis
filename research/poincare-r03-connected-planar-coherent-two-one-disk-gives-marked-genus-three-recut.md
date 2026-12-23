@@ -37,3 +37,28 @@ The genuine \([x],[y]\) form an integral basis of the torus obtained by adjoinin
                            \pm\bigl(M_y[x]-M_x[y]\bigr).
 \]
 This computes the true slope on the once-holed patch of the new original splitting, not a claim that it has a dual disk in \(H\), where that patch is injecting. No decrease of the original least genus follows from this computation.
+
+
+## 4. The actual meridian is diskbusting in the new \(H\)
+
+Keep the lens-side hypotheses of §3. Choose the positive winding orientation in \(U\) and name the two \(a\)-rectangles so that \(M_x=N+1\), \(M_y=N\) with \(N=(r-1)/2\ge2\). Interchanging their labels only cyclically conjugates the old \(a\)-word; its based comparison on the second annular edge can be chosen accordingly, giving the same marked presentation of §2. Orient the actual meridian \(\gamma\) of \(X\) so that its homology on \(L\) is \(N[x]-(N+1)[y]\).
+
+A cyclic word for this **actual** slope in the theta basis of \(\pi_1 L=F(x,y)\) is
+\[
+                              (x y^{-1})^N y^{-1}.
+\]
+Indeed the genuine meridian rim \(\gamma\) on the once-holed torus is nonseparating and gives a primitive conjugacy class in its free group (cut at it to a pair of pants and use a dual spanning arc for a basis). The displayed word is also primitive, by the basis \(x y^{-1},y^{-1}\) and then a shear. It has the indicated oriented primitive homology, which determines the primitive conjugacy class in rank two (equivalently apply [CGLS, Lemma 2.3.3](https://marc-culler.info/static/home/papers/CyclicSurgery.pdf#page=38) to the two primitive classes; the equal oriented homology leaves just the conjugacy alternative). Thus this calculation does not replace the actual meridian by a different slope with the same winding.
+
+In the actual \(H\)-basis \(t,y,s\) from §2, write \(S=s^{-1},T=t^{-1},Y_1=y^{-1}\). Substituting the real annular relation \(x=s t^\epsilon S T Y_1 T\), the cyclic word becomes
+\[
+                        w=(s\,t^\epsilon\,S\,T\,Y_1\,T\,Y_1)^N\,Y_1 .
+\]
+This is cyclically reduced for either \(\epsilon\): in particular no inverse pair arises at the block joins or across the final \(Y_1\) to the first \(s\). In the Whitehead graph use the convention that adjacent letters \(a,b\) give the unoriented edge \(a^{-1}\!-\!b\). The first two transitions in each block give \(S-t,S-T\), interchanged when \(\epsilon\) changes. The remaining internal transitions give \(s-T,t-Y_1,y-T,t-Y_1\). A block join, or the final cyclic closure, gives \(y-s\). The extra final \(Y_1\) after the last block gives \(y-Y_1\). Thus both actual signs have the spanning cycle
+\[
+                             S-t-Y_1-y-s-T-S .
+\]
+The Whitehead graph is connected and has no cut vertex. The [Stallings–Whitehead cutvertex criterion, as proved by Dicks, Theorem 5.1 and Lemma 5.2](https://arxiv.org/pdf/1704.05338#page=5) now shows that this conjugacy class is in no proper free factor: the spanning connected component in this basis is an atom for the singleton class. If an actual essential disk of \(H\) missed \(\gamma\), cutting it would put that rim in a true proper free factor, since restoring a separating disk gives a free product and restoring a nonseparating disk adds a true free generator. This is impossible. Hence the actual \(X\)-meridian is diskbusting in \(H\).
+
+Finally \(H[\gamma]\), obtained by attaching the genuine meridian \(2\)-handle along \(\gamma\), is the original \(W_A\cup Y\), up to a ball collar along a disk. Use the actual meridian disk of \(X\) with rim in \(L\). Its true product neighborhood is the \(2\)-handle in question. Cutting the remainder of \(X\) at that disk gives a real ball whose attaching side towards the new \(H[\gamma]\) is the once-holed torus \(L\) compressed at that disk, hence a genuine disk; its other boundary part is the actual \(D_0\). Absorb this ball as a boundary collar, leaving the true entire boundary facing the old \(W_B\). This proves the comparison for the actual prescribed slope. The boundary of \(H\) is compressible and its complement of \(\gamma\) is incompressible by diskbusting. The [Jaco handle addition theorem, stated and generalized by Wu, p. 1](https://homepage.divms.uiowa.edu/~wu/papers/p09.pdf#page=1) thus makes the real genus-two boundary of \(H[\gamma]\) incompressible. By the Loop Theorem it injects in the original \(W_A\cup Y\).
+
+This result excludes a weak pair using the **particular** genuine meridian of \(X\) in the reallocated splitting. It supplies an actual incompressible boundary on the new \(2\)-handle side, not a conclusion about every other \(W_B\cup_{D_0}X\) disk or the original manifold.

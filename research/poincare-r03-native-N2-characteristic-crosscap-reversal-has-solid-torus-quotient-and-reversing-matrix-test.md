@@ -1,0 +1,37 @@
+# A characteristic marked N2 half-bridge gives a bielliptic crosscap-side reversal
+
+Keep the [actual N2 crosscap half-cap](poincare-r03-native-N2-actual-crosscap-half-cap-and-primitive-complement.md), §§1–2, with the true Dyck orientation cover \(j:\Sigma\to\Sigma\), the two actual cap disks, and the actual vertical \(\sigma\) half-core in \(W^*\). Suppose an arc \(\delta\) between the two actual cap centres satisfies the simple **separating** alternative: \(\Gamma=\delta\cup j\delta\) is a simple separating circle with the actual single cap-disk passages. This statement only uses that boundary marking; it does not assume that \(\delta\) is an actual outside bridge. There is an actual orientation-preserving involution of the \(W^*\) side that preserves this particular \(\delta\), reverses its endpoints and the true vertical half-core, and exchanges the two once-punctured torus sides of \(\Gamma\). The actual drilled crosscap side has solid-torus quotient. If the opposite \(X\) is an **actual product relative to this same** \(\Gamma\), an extension of the same boundary action must satisfy the integral reversing-matrix condition in §2. No actual outside extension or recognition is claimed.
+
+## 1. The actual characteristic sides and their quotient
+
+As in the [marked bridge models](poincare-r03-native-N2-a-marked-nonseparating-bridge-matches-the-actual-crosscap-involution.md), the projection of \(\Gamma\) is an embedded one-sided Dyck circle. Its Möbius collar has orientable complement this time, a once-punctured torus (the orientation cover of the complement disconnects when the actual \(\Gamma\) is cut). This pointed circle with its actual transverse cap disk can be matched to any other of the same type by identifying the genuine Möbius collars and once-punctured torus complements, checking the common boundary map in a collar. Lift this base identification to the actual orientation-cover bundle. We use it only to describe an involution in those actual coordinates, not to replace the original filling mark.
+
+Use the symmetric two-loop and central bridge model of the [actual crosscap-half reversal](poincare-r03-native-N2-actual-crosscap-half-core-has-a-relative-hyperelliptic-reversal.md), with the long bridge on the \(x\)-axis, old planar graph in the plane \(z=0\), and \(j(x,y,z)=(-x,-y,-z)\) on its genus-two boundary \(L\). Its central transverse circle \(c\) in \(x=0\) separates the two once-punctured tori; \(j\) sends the two sides to each other and acts antipodally on \(c\). Use
+\[
+                         k_1(x,y,z)=(-x,y,-z),
+\]
+the actual half-turn about the \(y\)-axis. It commutes with \(j\), swaps the two sides of \(c\), and on \(c\) acts as reflection in the \(y\)-direction. Choose the marked point \(q\) on \(c\) with \(y=0,z>0\). Then \(k_1q=jq\), and \(k_1\) preserves and reverses each actual half of \(c\) between these two points. Match the real \(\Gamma,\delta\) and the two cap disks to these literal curve halves and small invariant disk pair. Their projected cap disk is centred at the fixed point of \(jk_1\) and invariant under its local reflection. In the true vertical half tube the resulting \([x,t]\mapsto[k_1x,t]\) has the same local form \((u,v,t)\mapsto(u,-v,-t)\) as before, because the \(j\) identification reverses the interval. It reverses the true half-core and actual \(\sigma\) annular direction, and exchanges the actual end disks. The whole cut bank \(\Sigma\setminus\Gamma\) is exchanged as specified, not held fixed.
+
+In the model, the \(y\)-axis meets the genus-two boundary twice, so \(L/k_1\) is a torus by Euler characteristic of the actual branched double. The reflection \(jk_1\) fixes the plane \(y=0\). The true model handlebody intersects that plane in three disjoint disks: the central disk contains the straight joining segment and the two inner circle intersections, and the two small outer disks contain the other respective circle intersections. Thus \(jk_1\) has three actual fixed circles on \(L\). On these, \(k_1\) exchanges the two outer circles and acts freely on the central one. The involution of \(j\) induced on \(L/k_1\) therefore has two fixed circles: the only additional way a point could be fixed there would be \(jx=x\), which never occurs. This orientation-reversing torus involution is the double of its annulus quotient (the quotient has two boundary curves and Euler characteristic zero), and in actual annulus-double coordinates is \((s,u)\mapsto(s,-u)\).
+
+Consequently the quotient of the actual \(W^*=(L\times I)/(j,-t)\) by the marked involution is
+\[
+       S^1_s\times\big((S^1_u\times[-1,1])/(u,t)\sim(-u,-t)\big).
+\]
+The second factor is a disk: the annulus involution is orientation preserving, exchanges its two boundaries, and has precisely two isolated fixed points \((0,0),(\tfrac12,0)\) in angle coordinate \(u\in\mathbb R/\mathbb Z\). Euler characteristic gives one for the orientable quotient with one boundary. Thus this quotient is an actual solid torus. The genuine invariant cap half tube quotients to a ball attached along a disk on its quotient boundary (the two actual cap end disks are exchanged), exactly as in the original half-core chart. Removing it leaves the actual drilled \(W^-\) with solid-torus quotient. The punctured sewn face has once-punctured torus quotient (one disk removed from \(L/k_1\)); the full genus-three boundary of the drilled piece has four fixed points (two on that face and two on its complementary half-tube annulus).
+
+## 2. Necessary actual reversibility on a product outside
+
+Make the separate additional hypothesis that \(X\) is an actual \(Q\times I\), with \(Q\) a once-punctured torus, the two old \(Q\) banks on the two sides of the same \(\Gamma\), and \(\Gamma\) the middle of its lateral annulus. Use both actual sides with the orientations inherited from the oriented \(\Sigma\). Let \(r_0:H_1(Q_+)\to H_1(Q_-)\) be the actual end identification through the product, after absorbing their respective half-annular collars. It reverses these surface orientations. Write \(j_+,k_+\) for the integral maps from the plus bank to the minus bank of the **actual** \(j\) and of the displayed marked boundary involution, respectively. The former reverses and the latter preserves the surface orientations. In a true oriented basis of \(H_1(Q_+)\), put
+\[
+                     A=r_0^{-1}j_+,\qquad R=r_0^{-1}k_+.
+\]
+Then \(A\) has determinant one and \(R\) determinant minus one. If this same boundary involution extends to an involution on the actual product \(X\), the two end-inclusions into \(H_1(X)\) identify the action on both ends with one and the same induced action, so \(R^2=I\). The maps on the minus bank of the two commuting boundary involutions are their respective inverses. Restricting their commutation at the plus bank therefore gives \(A^{-1}R=R^{-1}A\), and hence
+\[
+                            R A R=A^{-1}.
+\]
+For \(A=\left(\begin{smallmatrix}a&b\\c&d\end{smallmatrix}\right)\), any such \(R\) necessarily has the form \(\left(\begin{smallmatrix}u&v\\w&-u\end{smallmatrix}\right)\), with
+\[
+                         u^2+vw=1,\qquad (a-d)u+cv+bw=0 .
+\]
+These equations are the exact necessary homology condition for this actual product marking. They do not establish solvability for an unknown \(A\), sufficiency even if solved, a product structure on actual \(X\), or preservation of its actual outside half-core. The other bank and original filling are not recognized by this calculation.
