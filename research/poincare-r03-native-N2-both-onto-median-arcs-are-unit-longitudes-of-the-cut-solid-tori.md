@@ -1,0 +1,25 @@
+# The genuine median arcs are unit longitudes of the both-onto reference cut solid tori
+
+Keep the actual both-onto doubled reference of the [two real zero-phase wave construction](poincare-r03-native-N2-both-onto-matched-reference-turns-have-a-symmetric-original-fill.md), §1, including its absorbed inherited-cuff phases, its genuine separating reference disk \(D\), and its actual median third rim \(c\). Use the oriented median arc classes \(a,b\) in the common marked lid basis of the [total-turn determinant](poincare-r03-native-N2-both-onto-actual-sigma-homology-constrains-the-sum-of-turns.md), §§1–2. The two actual reference cut meridian slopes can be oriented so that they have the form
+\[
+                         \nu_+=p\,a+b,\qquad
+                         \nu_-=a+t\,b
+                         \quad(p,t\in\mathbb Z).
+\]
+Consequently the [genuine side-swap reflection](poincare-r03-native-N2-the-marked-side-swap-reflection-can-be-realized-on-the-actual-lids.md) matches the two actual cut meridians precisely when \(p=t\). The equality is not asserted in general.
+
+## 1. Cap the actual median arcs by the actual disk diameter
+
+Before making the simple characteristic rim isotopes, use the actual reference product \(X_{\rm ref}=P\times[-1,1]\) with the two banks on the same **middle** \(P\), and its dividing rectangle \(D=s\times[-1,1]\) for the true band co-core \(s\). The original three lateral annuli of this product contain their true middle cuff circles. In particular its actual median rim \(c\) is the third cuff of this middle \(P\), not a pushed turn frontier beyond either cap pocket. The reference changes on the two lids, including the absorbed inherited-cuff twists, are by charts agreeing on the real initial pants and the retained collar with these cap passages. Equivalently their inherited-cuff supports miss the median and the \(c\)-co-core end tracks. Thus in this very product \(c\) meets the real \(D\) exactly twice, at the endpoints \(p,q\) of the actual diameter \(s\times\{0\}\).
+
+The two pieces of \(P\) cut along \(s\) are the two actual annuli inherited from the two original annular banks. Each has one boundary equal to the appropriate median \(c\)-subarc joined to its actual copy of \(s\); its other boundary is the corresponding genuine inherited cuff. After taking products with \([-1,1]\), these two real annuli are cross sections of the two actual solid tori \(X_{\rm ref}\setminus D\). For each cut solid torus the stated closure of the median arc along the copied disk diameter is thus an actual boundary circle of its annulus section, with absolute winding one. This calculation is on the **capped lid boundary** of that same cut solid torus, not just an equality of old cuff homology on the reciprocal surface. The simple-bridge collar isotope carrying the two lifted reference arcs and the real \(D\) transports both such closures. It fixes the marked cap centres and carries the real half-core diameter, so the winding-one statement holds in precisely the lid charts used by the side-swap test.
+
+In the integral common lid coordinates \(a,b\), the first and second such closures are \(a\) and \(b\), respectively, since the copy of \(D\) caps the respective lid and the closing arc in that disk is homologically equivalent to closing along its rim. Therefore the first actual meridian meets \(a\) once in absolute value, and the second meets \(b\) once in absolute value. If their initial coordinates are \(p_1a+q_1b\) and \(p_2a+q_2b\), this is \(|q_1|=|p_2|=1\). Orient the two actual meridians independently to put \(q_1=p_2=1\), giving the displayed normal form. The reflection's actual integral action swaps \(a,b\), and in this normalization the negative comparison is impossible since the cross coefficients are both \(+1\). Hence it matches precisely when \(p=t\). This is a test of the two actual cut-solid-torus meridians, not of primitive slopes on an abstract genus-two surface.
+
+## 2. The normalized total-turn test and its special cases
+
+Let \(s_0=a\mathbin{\cdot}b=\pm1\) in the first lid's true surface orientation, and let \(N=n_++n_-\) be the signed total phase from the [same actual sigma calculation](poincare-r03-native-N2-both-onto-actual-sigma-homology-constrains-the-sum-of-turns.md). The genuine integral homology condition becomes
+\[
+                     |pt-1-s_0N(p+t-2)|=1.
+\]
+In particular the zero-coefficient case occurs only at the two ordered pairs \((p,t)=(0,2),(2,0)\): when \(p+t-2=0\), the constant determinant is \(-(p-1)^2\). Neither pair passes this particular side-swap meridian match. Conversely when \(p=t\) the equation factors as \(|(p-1)(p+1-2s_0N)|=1\), so the matched coordinates are \(p=t=0\) or \(p=t=2\). In the first case \(N\in\{0,s_0\}\), in the second \(N\in\{s_0,2s_0\}\). The genuine marked side-swap recognizes the original simply connected completion in these matched cases by its existing proof, without imposing equality of the individual turns. The determinant alone does not force equality of the normalized meridian coordinates, or give any original recognition when that test fails.

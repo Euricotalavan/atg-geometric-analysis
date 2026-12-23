@@ -33,3 +33,23 @@ The determinant expression, with its overall sign discarded only after the compl
 It gives \(\gcd(s,p)=\gcd(6,p)\). For even \(p\), \(\beta_p\) is odd and \(3+2\beta_3\) is odd, so \(p\equiv2\bmod4\) gives \(s\equiv0\bmod4\), whereas \(p\equiv0\bmod4\) gives \(s\equiv2\bmod4\). These congruences are unchanged by the exterior orientation sign.
 
 Independently the [genuine sector linking theorem](poincare-r03-marked-third-primitive-planar-rim-gives-annular-or-mobius-filling.md), §§4–5, gives \(s e_A^2\equiv\pm2\bmod5\) for the actual core projection coefficient \(e_A\in\{-1,3\}\) in the selected lens. Its square is \(1\) or \(-1\) mod five, so \(s\equiv\pm2\bmod5\). At \(p=8\), the bound and positive even parity require \(s=2\). At \(p=10\), \(0<s\le4\) and \(4\mid s\) force \(s=4\), impossible mod five. At \(p=12\), \(0<s\le6\) and \(\gcd(s,12)=6\) force \(s=6\), also impossible mod five. These are necessary conditions on a true marked filling, not an existence or recognition conclusion.
+
+
+## 3. Exact normalized foliation window for even \(p\)
+
+There is a sharper condition on the actual Seifert data, not just the homology order. For even \(p\) the actual \(\pi_1(N_B)\) must be left-orderable: otherwise the same ABDS criterion and true even reducing instanton L-space comparison in §1 directly contradict the actual original filling. Thus its actual fibration has a horizontal foliation by Boyer–Rolfsen–Wiest Theorem 1.3.
+
+Use the normalized Seifert invariants in [Boyer–Rolfsen–Wiest, Theorem 5.4, printed p. 21](https://arxiv.org/pdf/math/0211110#page=21), which explicitly includes three cone points. Write them as \(b;\,1/2,\beta_3/3,\beta_p/p\), with the same normalizations as §1. For three cones the middle range \(-(3-2)\le b\le-2\) is empty. The other alternatives are \(b=-1\), or \(b=-2\) with all three coefficients complemented. Reversing the orientation of the Seifert description, when necessary, replaces \(b\) by \(-3-b\) and the three fractions by their complements; it does not change the group, the homology order, or the already fixed original surgery coefficient used for the slope argument. Thus one may describe the actual opposite up to orientation with \(b=-1\) and use the exact strict condition: after matching the three fractions in some order with
+\[
+                         a/m,\quad (m-a)/m,\quad 1/m
+\]
+for coprime \(0<a<m\), each fraction must be strictly smaller than its threshold.
+
+The \(1/2\) cannot take \(1/m\), even for \(m=2\). If \(\beta_3/3=2/3\), neither of these first two fractions can take \(1/m\), but their sum exceeds the sum one of the complementary thresholds. Thus \(\beta_3=1\). The fraction \(1/3\) could take \(1/m\) only for \(m=2\), when the other two thresholds are both \(1/2\), still impossible for \(1/2\). It follows that \(1/2,1/3\) take the two complementary thresholds, and \(\beta_p/p\) takes \(1/m\). Those first two matches require \(m\ge5\): \(m=2\) already failed, \(m=3\) supplies one threshold only \(1/3\), and \(m=4\) supplies either a threshold \(1/4\) or two thresholds \(1/2\). Therefore \(\beta_p/p<1/m\le1/5\). Conversely \(m=5,a=3\) gives the required strict matches \(1/2<3/5,\ 1/3<2/5,\ \beta_p/p<1/5\), so this is the exact horizontal-foliation condition in the chosen orientation description. It is not a sufficiency condition for the original carrier.
+
+In particular, the genuine even-\(p\) opposite in the chart necessarily has a description
+\[
+       b=-1,\qquad \beta_3=1,\qquad
+       0<\beta_p<p/5,\quad \gcd(p,\beta_p)=1,\quad \beta_p\ne p/6 .
+\]
+The last exclusion records the actual finite \(H_1\), since otherwise the genuine Euler number would vanish. Independently its signed linking still requires \(s\equiv\pm2\bmod5\), while now the actual determinant becomes \(s=|6\beta_p-p|\). No restriction on an odd-\(p\) opposite is obtained by this argument.

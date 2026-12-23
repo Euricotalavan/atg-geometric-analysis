@@ -1,0 +1,59 @@
+# Ten-contact splitters give the pointed N2 cusp-link square converse
+
+Retain the genuine rank-two, root-free, at-least-five-contact \(N2\) chart of the [actual short cusp-cycle theorem](poincare-r03-native-N2-short-cusp-cycles-force-actual-low-contact-bank-disks.md), §§1–3. A true meridian off the two inherited cuffs and meeting \(c\) ten times will be called a ten-contact splitter. In a bank with such a splitter, for **either inherited label**, the two actual relative face accesses, selected and circular, are distance exactly two in the actual local cusp link. In particular, if **both** old banks have true ten-contact splitters, then over **every** actual old edge and every chosen selected face above it there is an actual global square with the circular face as the opposite vertex. Together with the [actual splitter construction](poincare-r03-native-N2-a-cusp-square-forces-ten-contact-separating-bank-disks.md), §1, this characterizes the existence of a square in this genuine high-contact chart. It is not an existence assertion for both splitters and gives no original filling or global gluing classification.
+
+## 1. The actual four-holed cut and its marked quotient
+
+In one old bank call the actual splitter rim \(\delta\). By the [same-label cut argument](poincare-r03-native-N2-four-holed-old-injection-gives-a-cusp-link-girth-gate.md), §1, it separates the two copies of the first inherited cuff from the two copies of the second in the actual four-holed \(R=P\cup_c Q\). Its actual disk separates the old handlebody into two genuine solid tori, and each inherited cuff has absolute winding one in its own cut solid torus. Hence the marked inclusion of \(\pi_1(R)\) into the old free handlebody group \(G\) is obtained by killing \(\delta\) and identifying the two primitive cyclic factors with those two actual solid tori. To see this on the surface, cut \(R\) along the two disjoint proper arcs joining the same-labelled holes in the two pants of \(R\setminus\delta\); the result is a genuine annulus with core parallel to \(\delta\). Cut-and-paste along the two arc pairs adds precisely the two stable edges to the annulus graph of spaces. After killing its core, the crossed-arc word is a free word on \(x,y\). In the actual old handlebody these two loops run once around the respective inherited cuff, using stems in the annulus and a path across the actual separating disk collar to reach the other cut solid torus. Thus the induced map is a free-basis identification, not just an abelianized marking.
+
+Use the ordinary [Hatcher–Thurston pillowcase model, §2, printed p. 232](https://pi.math.cornell.edu/~%20hatcher/Papers/2-bridgeKnots.pdf#page=8), with the four holes small disks at the images of \(\mathbb Z^2\) under the quotient of \(\mathbb R^2\) by the half-turns about the integer points. Opposite parallel back-to-back line lifts describe an essential circle, and here the \(\delta\) lift is horizontal. Use the hole labels given by even and odd second coordinate, with the two actual arcs just described horizontal unit segments at second coordinates 0 and 1. This marked description follows by cutting along \(\delta\), identifying each of the two pants with the indicated band of the pillowcase, and matching their common circle. A lift of \(c\) has primitive direction \((p,m)\), \(m>0\), and \(i(c,\delta)=2m\): in the two-fold torus cover each curve has two parallel lifts, each pair of different slopes has \(|\det((p,m),(1,0))|=m\) intersections, and division by the covering degree gives \(2m\). Straight representatives realize this count, while any representatives give the lower bound by the torus algebraic intersections of their individual lifts. Here \(m=5\). A true twist about the actual splitter disk is supported off the inherited annular collars. On this torus cover it twists about two parallel horizontal lifts, thus changes \(p\) by \(2m\) up to sign. We may therefore take
+\[
+p\in\{1,2,3,4,6,7,8,9\}.
+\]
+No two phase/gluing markings in different old banks are identified by this individual chart choice.
+
+Write plane coordinates \((X,Y)\). For the actual \(c\)-representative use the line \(mX-pY=1/2\), with the \(P\)-strip centred at \(mX-pY=0\) and the \(Q\)-strip at \(mX-pY=1\); an integer horizontal translation if necessary exchanges even and odd strips while retaining the two inherited labels. Choose \(q\) on this line at \(Y=-1/10\). In each strip the holes are the images of the integer solutions of \(mX-pY=\ell\), for \(\ell=0,1\). There is exactly one solution of each \(Y\)-parity with \(0\le Y<2m\). Choose the straight segment from \(q\) towards each solution, truncated in its tiny hole collar. Within either strip these are embedded seams: equal height \(mX-pY\) on a segment fixes its parameter, and a deck translation in the strip shifts \(Y\) by \(2m\); the two endpoint \(Y\)-values differ by less than \(2m\). A half-turn preserving a strip sends the chosen half-strip to its other half, so cannot identify interior points. The two chosen seams in the same pants are thus disjoint except at \(q\). These are honest representatives for the actual \(P\) and \(Q\) seams with endpoints free on the indicated cuffs. In a pair of pants any simple seam between those distinct specified cuffs is isotopic when endpoints slide, as is seen by cutting on the seam to an annulus. Changing the endpoint tracks back to the actual ones contributes only powers in the endpoint cuffs. In particular a shift along \(c\) at \(q\) is in \(K=\pi_1(Q)\). The labelled \(K\)-double coset and the properly based comparison of the two accesses below are unaffected by those changes.
+
+## 2. Pointed words for the two actual accesses
+
+Use \(x,y\) for crossings of the horizontal cuts of even and odd \(Y\), positive northward on the segment \(0<X<1\). On the lifted horizontal segment \(n<X<n+1\) the sign of a northward crossing is \((-1)^n\), since the half-turn at the adjoining integer vertex reverses both the horizontal tangent and the normal. Let \(u_j\) be the crossed-arc word of the \(P\)-stem to its hole of label \(j\), and \(v_j\) that of the \(Q\)-stem. A small half-turn lift around a hole reads one unit letter of its label, in either chosen orientation. The return stem is the old inverse word by deck invariance of the signed cuts. With \(z_0=x,z_1=y\) the selected generators and the actual \(Q\)-group are consequently read as
+\[
+a_j=u_jz_ju_j^{-1},
+\qquad
+K=\langle v_0xv_0^{-1},\,v_1yv_1^{-1}\rangle .
+\]
+The signs here are these model orientations, not a comparison of the two old bank orientations.
+
+The true circular access at the same old edge is \(t_j^{-1}K\) in this local model. Its path follows the actual \(P\)-stem, continues through the real inherited annulus from the selected to the untouched cuff, and returns by the true \(Q\)-stem. In a **single** cut solid torus for this label, compare this annular span with the actual same-label cut arc, pushed into a narrow collar. The two genuine paths join the same two rim points (add the short endpoint tracks on the actual cuff). Their difference is a loop in that cut solid torus, hence an integral power of the very same unit-winding generator. In the straight model a pushed same-label arc and its two endpoint collar tracks are in a tiny neighborhood of its horizontal segment at one integer \(Y\); their only possible crossings of the two cuts have **that label**. Thus the concatenated old word is \(u_jz_j^r v_j^{-1}\) for some integer \(r\). All of this ambiguity lies in the actual right \(K\) factor, since \(v_jz_jv_j^{-1}\in K\). In particular the required **pointed coset**, independent of the unchosen meridional winding of the physical annular span, is
+\[
+ t_j^{-1}K=u_jv_j^{-1}K.
+\]
+If one replaces a genuine seam by another representative and the initial \(P\)-stem on \(c\) winds by \(c^d\), both \(a_j\) and the left factor of \(t_j^{-1}\) are changed by that same based stem: conjugate \(a_j\) by \(c^d\) and multiply \(t_j^{-1}K\) on the left by \(c^d\). Since \(c\in K\), membership in each signed product \(Ka_j^\eta Ka_j^{\eta'}K\) is unchanged. A change on the other seam only alters the right \(K\)-representative. This verifies the actual marked local link, not a free-group calculation with unrelated stems.
+
+## 3. Exact finite check and genuine square
+
+For the truncated segment to \((X_*,Y_*)\) in the \(\ell\)-strip the strictly intermediate integer rows are \(k=0,\ldots,Y_*-1\), with horizontal coordinate
+\[
+ X_k=\frac{2pk(10Y_*+1)+10(Y_*-k)+2\ell(10k+1)}
+             {2m(10Y_*+1)}.
+\]
+Use \((-1)^{\lfloor X_k\rfloor}\) for the sign of the letter of parity \(k\). Thus the two marked stem words in each pants are obtained by integer arithmetic alone. The [replay script](poincare-r03-native-N2-ten-contact-splitters-give-pointed-pillowcase-square-converse-check.js) checks membership of \(u_jv_j^{-1}\) in the two one-step products \(Ka_j^\pm K\) and the four two-step products \(Ka_j^\eta Ka_j^{\eta'}K\). Its alphabet \(x,y,X,Y\) writes upper case for inverse.
+
+For clarity, the group-language check does not truncate a search in \(K\). For a test product, concatenate directed paths spelling the fixed \(a_j\) factors and at each junction attach a private subdivided bouquet spelling the two \(K\)-generators, each edge reversible with inverse label. The accepted raw path words have exactly the given product as their freely reduced image. To recognize this image, saturate the finite automaton by empty transitions: compose existing empty transitions, and match a letter with its inverse across any empty transition. Induction on freely cancelling pairs shows that the resulting empty relation is **exactly** the raw paths freely reducing to empty. A path reducing to the given word has its surviving letters in order, and all intervals between the survivors reduce to empty; conversely those empty paths can be inserted around the surviving letters to recover a raw path. This justifies the exact finite membership test.
+
+Every one-step answer is negative. There is precisely one positive signed two-step test in each row and column, as follows.
+ 
+| \(p\) | label 0 (\(x\)) | label 1 (\(y\)) |
+|---:|:---:|:---:|
+| 1 | \(--\) | \(++\) |
+| 2 | \(+-\) | \(+-\) |
+| 3 | \(-+\) | \(+-\) |
+| 4 | \(++\) | \(++\) |
+| 6 | \(--\) | \(--\) |
+| 7 | \(+-\) | \(-+\) |
+| 8 | \(-+\) | \(-+\) |
+| 9 | \(++\) | \(--\) |
+
+The selected and circular vertices are distinct by the actual marked two-access theorem. The exact local link model therefore gives distance two for both labels. Its no-local-square result implies there is only one middle face for each fixed choice of these two ends.
+
+Finally take a genuine old edge \(e\) and normalize any chosen selected face \(U\) above it to the source face. The unique circular face \(V\) is the same actual face at the two endpoints of \(e\). At each endpoint, use the bank's actual splitter to obtain the two-edge path from \(U\) to \(V\). Its middle face cannot contain \(e\): such a face would either equal the already named circular face, or be a selected translate \(a_j^dU\). In the latter case the actual action of \(a_j^{-d}\) sends it to \(U\) and fixes \(V\) by the genuine circular stabilizer. Its adjacency to \(V\) would give the forbidden one-edge \(U,V\) pair. The two genuine middle faces at the opposite old endpoints are therefore distinct by convexity of the actual face subtrees (a face containing both endpoints contains \(e\)). The two local paths give the asserted actual simple square. No conclusion about the original filled manifold follows from these local reciprocal words alone.

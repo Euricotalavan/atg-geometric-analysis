@@ -6,7 +6,7 @@ Which metric spaces admit one compatible system of tensor spectral prices? This 
 
 [English manuscripts, PDFs and verification programs](#manuscripts)
 
-**Latest topology research update (R456):** [Actual planar cap instanton/definite obstructions and native winding three](research/R456-planar-cap-instanton-definite-and-native-winding-obstructions.md). The genuine selected connected-planar lens chart excludes the spherical opposite, all both-lens caps, and the marked finite noncyclic opposite at selected order ≥7; residual order-five noncyclic and other carriers remain. In the named high-contact N2 chart, the winding bound improves to q≤3; genuine reference-disk and matched-turn branches also yield conditional recognition. General carrier forcing remains open; no general Poincaré proof. [R455](research/R455-marked-linking-and-native-bridge-alternatives.md) · [R454](research/R454-planar-zero-unit-obstruction-and-native-toroidal-core.md).
+**Latest topology research update (R457):** [Finite planar opposite exclusion and native winding two](research/R457-finite-planar-opposite-exclusion-and-native-winding-two.md). All finite opposite caps are excluded in the selected connected-planar rank-three lens chart; only the actual infinite order-five Seifert opposite remains. For the named both-high-contact N2 chart a trivial original filling requires aligned q=2, and stronger genuine seven-contact or two four-holed injection hypotheses exclude the whole named subchart. General carrier forcing remains open; no general Poincaré proof. [R456](research/R456-planar-cap-instanton-definite-and-native-winding-obstructions.md) · [R455](research/R455-marked-linking-and-native-bridge-alternatives.md).
 
 ### Topology: common-kernel systoles
 
