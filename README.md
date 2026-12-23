@@ -6,7 +6,7 @@ Which metric spaces admit one compatible system of tensor spectral prices? This 
 
 [English manuscripts, PDFs and verification programs](#manuscripts)
 
-**Latest topology research update (R470):** [Exact small-contact destabilization, minimal marked atlases, and fixed-parent finiteness](research/R470-exact-small-contact-destabilization-minimal-marked-atlases-and-fixed-parent-finiteness.md) — actual five- and six-crossing genus-two chart classifications, effective minimal marked compressionbody atlas, unique simply connected filling on a fixed coherent two-cusp family, and at most 24 genuine residual pairs per fixed double-coherent parent; all 33 named second theta restorations certified hyperbolic. No general Poincaré proof.
+**Latest topology research update (R471):** [Four systoles, exact small-contact charts, and marked seam rigidity](research/R471-four-systoles-exact-seven-contact-classes-and-marked-seam-rigidity.md) — genus-two kernel-systole ratio >4 smooth / ≥4 locally CAT(0) under distance ≥3, exact supplied seven-contact marked classes and small-contact reduction, 919/1123 genuine theta third prefixes excluded (204 remain), fixed-parent seam rigidity and bounded-position families. No general Poincaré proof.
 
 ### Topology: common-kernel systoles
 
