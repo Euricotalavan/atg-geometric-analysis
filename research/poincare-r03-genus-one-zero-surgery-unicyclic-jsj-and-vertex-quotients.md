@@ -40,3 +40,27 @@ For a Seifert vertex of the refined actual decomposition, the base is orientable
 Any Seifert twisting in the original relations disappears on killing the regular fibre. If \(k\ge3\), kill all but any first three cone elements; the quotient is the corresponding nontrivial triangle group. Its nontriviality is immediate by using the finite angle triangle in spherical, Euclidean or hyperbolic geometry as determined by the sum of the angles \(\pi/m_i\): the products of successive adjacent reflections give rotations of exact indicated orders whose product is the identity. For \(k=2\), the displayed group is \(\mathbb Z/\gcd(m_1,m_2)\); for \(k\le1\) it is trivial. This proves the claimed actual bound and coprimality, with no estimate for a meridian filling of either vertex.
 
 Cutting \(N\) at the genuine \(T\) consequently leaves a genuine two-boundary **tree** of these same pieces, with the two named \(T\)-banks retained. The remaining graph and labels are attached to the actual longitude surgery; no claim that all vertices are Seifert, all carry unit fibres, or that any particular common slope gives a standard closed filling of that tree is made.
+
+## 4. Signed fibre-kill obstruction on the genuine Seifert subgraph
+
+Keep the marked refined graph of §§1–3. Choose any collection of its actual Seifert vertices; in the all-Seifert case one may choose them all. At every chosen vertex, orient the regular fibre coherently over its actual orientable planar base and choose each true boundary coordinate \(b_{v,e}\) projecting once to the boundary circle with the induced base orientation. The fibre together with \(b_{v,e}\) is an integral basis on the actual boundary torus. Choices of section slopes may change \(b_{v,e}\) by fibre turns, which are deliberately killed below.
+
+Fix a prime \(p\), and consider homomorphisms from the genuine graph presentation to \((\mathbb F_p,+)\) which vanish on the true regular fibres, the unchosen vertex groups and the graph stable letters. At an edge between two chosen vertices first specify an orientation and write its actual gluing in the named \((f,b)\) coordinates:
+\[
+ f_-\longmapsto a f_+ + b\, b_+,\qquad
+ b_-\longmapsto c f_+ + d\, b_+,\qquad ad-bc=\pm1 .
+\]
+The actual geometric distance of the two fibre slopes is \(\Delta_e=|b|\), allowing \(0\). If \(x_\pm\) are the corresponding base-boundary values, the two exact edge conditions are \(b\,x_+=0\) and \(x_-=d\,x_+\) in \(\mathbb F_p\). Thus if \(p\nmid\Delta_e\), both actual endpoint values are zero. If \(p\mid\Delta_e\), including \(\Delta_e=0\), the coefficient \(d\) is a unit mod \(p\) and there is precisely one edge variable, \(x_+\), with the signed comparison \(x_-=d\,x_+\). This also applies to both incidences of a genuine loop edge. An edge to an unchosen vertex has both boundary values zero because that other entire vertex group is sent to zero.
+
+At a chosen vertex each true exceptional cone of order \(m_j\) has a base-generator value \(y_j\) with \(m_jy_j=0\); this is one variable if \(p\mid m_j\) and zero otherwise. After killing the fibre, the actual orientable planar Seifert relation is exactly
+\[
+ \sum_{\text{actual incident half-edges}} x_{v,e}+\sum_j y_j=0
+\]
+using the consistently oriented actual base circles (choose the cone loop orientations compatibly in the genuine punctured base). The fibre twisting coefficients of the boundary and cone relations vanish. There are no handle generators in this planar base. Thus these are the full conditions on this particular linear assignment problem: the signed edge comparisons and vertex sums. Any solution extends to the genuine graph presentation with all chosen graph letters actually zero. But \(H_1(N;\mathbb Z)\to H_1(\mathcal G^\dagger;\mathbb Z)\) is an isomorphism, by the same graph epimorphism and rank-one computation as §1. Hence the vertex-generated part has zero image under any such homomorphism, so the only solution is zero. This does not assert injection or any particular nonabelian presentation after quotienting by the fibres.
+
+Call an edge between chosen vertices active for \(p\) if \(p\mid\Delta_e\). Include isolated chosen vertices in this subgraph. An active tree component with \(v\) vertices has \(v-1\) actual edge variables and one per \(p\)-divisible actual cone in it. There are only \(v\) vertex equations, so it contains at most one such cone. An active unicyclic component has \(v\) edge variables and therefore contains none. In the latter case the leaf equations away from the unique cycle successively force their incident active variables zero, since each actual endpoint coefficient is a unit. Orient the remaining real cycle coherently, including a loop if present. In its order, write \(d_i\) for the actual comparison coefficient from the outgoing edge at vertex \(i\) in the displayed convention, and \(x_i\) for the value on that edge at its target. The real boundary sum at vertex \(i\) now reads \(x_{i-1}+d_i x_i=0\). Consequently
+\[
+ \prod_{i\ \mathrm{on\ cycle}}(-d_i^{-1})\ne1
+ \quad\hbox{in }\mathbb F_p^\times;
+\]
+otherwise a nonzero starting value propagates consistently around the cycle and yields a forbidden nonzero assignment. For \(p=2\) each unit and sign becomes one. Therefore any actual cycle entirely among chosen Seifert vertices has at least one genuine edge of **odd** fibre distance. These are marking-dependent linear exclusions, not a statement that a unit distance occurs or that any actual diagonal filling is a standard sphere.

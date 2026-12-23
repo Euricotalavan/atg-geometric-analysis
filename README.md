@@ -6,7 +6,7 @@ Which metric spaces admit one compatible system of tensor spectral prices? This 
 
 [English manuscripts, PDFs and verification programs](#manuscripts)
 
-**Latest topology research update (R452):** [Cyclic cap gates and marked zero surgeries](research/R452-cyclic-cap-gates-and-marked-zero-surgeries.md). The genuine genus-one torus-bundle zero-surgery branch now gives original-manifold recognition via double surgery and Property P; scoped, not a general Poincaré proof. [R451](research/R451-higher-mode-laminations-and-genuine-carrier-controls.md) · [R450](research/R450-normalized-eight-hit-floor-and-rank-first-carriers.md).
+**Latest topology research update (R453):** [Rank-three distance two and limits of diagonal surgery](research/R453-rank-three-distance-two-and-diagonal-surgery-limits.md). Actual least-genus-three rank-three distance-two and specified N2 failed-pants recognition branches are closed; genuine standard-sphere controls limit the diagonal approach. No general Poincaré proof. [R452](research/R452-cyclic-cap-gates-and-marked-zero-surgeries.md) · [R451](research/R451-higher-mode-laminations-and-genuine-carrier-controls.md).
 
 ### Topology: common-kernel systoles
 
