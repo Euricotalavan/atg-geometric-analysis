@@ -6,7 +6,7 @@ Which metric spaces admit one compatible system of tensor spectral prices? This 
 
 [English manuscripts, PDFs and verification programs](#manuscripts)
 
-**Latest topology research update (R476):** [General two-contact branch obstructions, genus-two crossing bounds and marked cusp geometry](research/R476-general-two-contact-branch-obstructions-and-marked-cusp-geometry.md) — genus-two kernel curves require at least thirteen crossings; two-contact cuffs force exact distance three and an infinite non-Seifert branched double in the specified simply connected locus; actual marked hyperbolic JSJ short slopes, primitive fibred cuff and instanton constraints, and repaired marked cusp and covering gates. No general Poincaré proof.
+**Latest topology research update (R477):** [Actual two-contact cuff geometry, cyclic covers, and a strict fibre-winding obstruction](research/R477-actual-cuff-branched-cover-classification-and-strict-fibre-winding.md) — the supplied primitive fibred simply connected genus-two branch now requires q≥7 and G≥q+2; actual hyperbolic/cable exterior and cyclic cover classification, one-far arbitrary near-bank and characteristic-window estimates, marked branch-cover recognition and obstructions, and Casson twist-grid bounds. No general Poincaré proof.
 
 ### Topology: common-kernel systoles
 

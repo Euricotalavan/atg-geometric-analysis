@@ -1,0 +1,35 @@
+# An actual one-acyl diskbusting cuff has a two-sided normalized annular filling estimate
+
+Let \(A\cup_\Sigma B\) be an actual oriented genus-\(g\ge2\) Heegaard splitting and \(b\) an actual nonseparating cuff diskbusting in both halves. Suppose only the genuinely marked \(B\)-bank has the pared geodesic-boundary model at \(b\); distance at least three from its actual disk set suffices. Let \(X\) be the actual hyperbolic drill, \(T\) a standard small embedded horotorus at the true cusp, \(\lambda\) the old level longitude and \(\mu\) the true restoring meridian. Let \(w=\operatorname{area}(T)/\ell_T(\lambda)\), and let \(d_b\) be the minimum distance between the two actual disk projections in the compactified annular arc graph. There are positive constants depending only on \(g\) such that
+\[
+ \ell_T(\mu)\asymp_g w+d_b+1,\qquad
+ L(\mu)^2=\frac{\ell_T(\mu)^2}{\operatorname{area}(T)}
+                 \asymp_g w+\frac{(d_b+1)^2}{w}.
+\]
+In particular a sufficiently large actual annular distance alone forces the original closed restoration to be hyperbolic, with the true core isotopic to a geodesic of length \(O_g((d_b+1)^{-1})\). Conversely a simply connected original restoration has uniformly bounded \(d_b\) and \(w\). No form of whole interval-bundle topology or nonannular disk-projection bound in \(A\) is assumed or concluded.
+
+## 1. The arbitrary near bank supplies the same *intrinsic* marked cusp machine
+
+Use [the one-acyl no-accidental-parabolic theorem](poincare-r03-an-actual-one-acyl-diskbusting-drill-has-no-accidental-cut-surface-parabolics.md), §§1–2. The actual \(W=\operatorname{cl}(\Sigma\setminus N(b))\)-cover is type-preserving quasifuchsian, with the two literal old rim punctures. Every nonzero \(\mu\)-shift carries a nonperipheral group element out of the marked surface group. These are exactly the two inputs for the [marked finite based-loop cusp packing](poincare-r03-a-marked-compact-core-cusp-band-is-bounded-by-finite-based-loop-packing.md) at each actual cusp, yielding \(w_r\le C_g w\). Choose one standard small horotorus for the fixed genus, as in the cusp calibration of [Feller–Sisto–Viaggi §6.3.1, PDF pp. 37–38](https://pagine.dm.unipi.it/~a058753/EffHypLenBnd-FellerSistoViaggi.pdf#page=37). It has shortest flat period equal to the fixed positive Margulis displacement converted to Euclidean horosphere length. In particular \(\ell_T(\lambda)\ge c_g>0\). The type-preserving thin pullback and intrinsic horocyclic length of a pleated cusp give \(\ell_T(\lambda)\le C_g\) (take one actual rim). Also \(\operatorname{area}(T)\) is at least the area of a flat disk of half the shortest period, by injectivity of its open interior, so \(w\ge c'_g>0\).
+
+Choose a true pair of opposite disk rims realizing \(d_b\) up to the at-most-two ambiguity from individual arc projection diameters. As in [the whole mixed annular proof, §§1–2](poincare-r03-a-whole-mixed-interval-bundle-cuff-also-controls-its-actual-annular-meridian-gap.md), pleat each true disk-cut arc system in the **same actual type-preserving \(W\)-cover**, and choose intrinsic Bers pants on these two pleated domains. Every ingredient of those sections after obtaining the marked quasifuchsian covers and band packing applies unchanged. More explicitly: intrinsic Bers cuffs are uniformly short also in the actual cover and make the two pleats good maps; the Brock–Bromberg–Canary–Minsky short-curve projection theorem and the marked puncture band model control their nonannular *pants* stars by \(O_g(1+w)\); the good homotopy sequence then gives both actual horospherical rim tracks of total length \(O_g(1+w)\) and \(O_g(1+w)\) bounded intrinsic relatedness steps. Section 2's skipped-support and endpoint-fixed horosphere retraction use only that actual \(W\)-cover and its actual rim lifts. The pushed annuli keep their original disk-null maps in \(X\). In particular these tracks carry the genuine meridian comparison, not a comparison with a longitude chosen anew. This does not use the separate moderate-A-arc theorem for a whole interval bundle, or any bound on the projection diameters of \(A\) to nonannular domains.
+
+## 2. Compare both directions in the one actual cusp lattice
+
+Use the actual transverse disk segments of [the mixed annular proof, §3](poincare-r03-a-whole-mixed-interval-bundle-cuff-also-controls-its-actual-annular-meridian-gap.md). The actual null ideal disk circuits give one short flat annular cut segment of length \(\le2.5\) on **each** bank by Feller–Sisto–Viaggi Lemma 7.7. Write \(t\) for the short segment chosen in \(A\)'s map and \(s\) for that in \(B\)'s map, as topological annulus arcs, and write \(\beta\) for the endpoint-fixed \(B\)-map straightening of \(t\) on the true torus. The true meridian is the signed sum of the four lifted displacement vectors: the \(B\) image of \(t\), the opposite \(A\) image of \(t\), and the two marked rim tracks. Consequently the triangle inequality **in both directions** gives
+\[
+              \bigl|\ell_T(\mu)-\ell_T(\beta)\bigr|\le C_g(1+w).
+\]
+This is not a choice of unmarked shortest path between points on \(T\). On matching \(t\)'s endpoints to \(s\)'s as in the same §3, their true difference is a power \(k\lambda\) after slides of uniformly bounded length. The other arc \(s\) is uniformly short. Hence
+\[
+    \bigl|\ell_T(\beta)-|k|\,\ell_T(\lambda)\bigr|\le C_g.
+\]
+The signed winding obeys \(\bigl||k|-i(t,s)\bigr|\le1\); the \(O_g(1+w)\) relatedness steps of their common marked \(W\) compare \(i(t,s)\) in both directions to \(d_b\), with total additive error \(C_g(1+w)\), by Feller–Sisto–Viaggi Lemma 7.3. A fixed pair of actual disks whose projected arcs realizes the minimum suffices, as selected in §1. Using the uniform bounds on \(\ell_T(\lambda)\) gives
+\[
+       \left|\ell_T(\mu)-\ell_T(\lambda)\,d_b\right|\le C_g(1+w).
+\tag{1}
+\]
+
+The perpendicular component of the true primitive \(\mu\) relative to \(\lambda\) has length exactly \(w\), giving the independent bound \(\ell_T(\mu)\ge w\). As \(w\ge c'_g\), inequality (1) gives both \(\ell_T(\mu)\le C_g(w+d_b+1)\) and \(d_b+w+1\le C_g\ell_T(\mu)\). Squaring, dividing by \(w\ell_T(\lambda)\), and using \(2(d_b+1)\le w+(d_b+1)^2/w\) gives the claimed normalized formula.
+
+In particular \(L(\mu)^2\ge c_g(d_b+1)\), so for large \(d_b\) the actual [Hodgson–Kerckhoff filling theorem in Futer–Purcell–Schleimer, Theorem 5.17 and Corollary 6.13](https://arxiv.org/pdf/1907.13502#page=30) gives the original hyperbolic restoration and the true filled-core isotopy and length bound. If the original restoration is simply connected, [Lackenby's Theorem 3.1](https://arxiv.org/pdf/math/9808120#page=12) instead gives \(\ell_T(\mu)\le6\), so the two stated quantities are bounded directly. Neither deduction assumes geometry of arbitrary closed simply connected outputs.

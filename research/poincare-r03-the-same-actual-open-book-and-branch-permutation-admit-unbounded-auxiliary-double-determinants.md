@@ -1,0 +1,51 @@
+# The same actual open book and branch permutation admit unbounded auxiliary-double determinants
+
+Fix any connected simple disk cover \(p:P\to D^2\) of degree \(d\ge3\) with \(n\) branch values \(Q\), a labelled actual boundary fiber, and a particular braid \(\beta\) in its boundary-fixed lifting subgroup \(L(p)\). Suppose the permutation of \(\beta\) is an \(n\)-cycle. There exist braids \(\beta_m\) preserving the same exact cover monodromy, inducing that same \(n\)-cycle, and with exactly the same relative page lift class on the given \(P\), such that
+\[
+ \big|H_1(\Sigma_2(\widehat{\beta_m});\mathbb Z)\big|\longrightarrow\infty.
+\]
+Here \(\widehat{\beta_m}\) is the actual closed branch knot in the original disk open book and \(\Sigma_2\) is its usual two-fold branched cover, not the fixed degree-\(d\) total. The strand count, the original upstairs relative page class, and the marked lifted binding degrees do not change. The sequence comes from multiplying \(\beta\) by powers of at most two pure braids in the actual relative lift kernel. In particular this applies to every fixed relative page monodromy, by [prescribed relative strand permutation](poincare-r03-an-actual-relative-page-lift-can-prescribe-any-branch-strand-permutation.md).
+
+## 1. Actual double page and its closed homology presentation
+
+Use the ordinary double cover \(J\to D^2\) branched at the same \(Q\). Its collar-compatible relative lifts of all braids suspend and fill to give the usual knot double, by [Montesinos-Amilibia–Morton, Theorem 4.3.2, printed pp. 188–189](https://citeseerx.ist.psu.edu/document?doi=854a8719bb4bdd7978a77411c6afbef58462aec2&repid=rep1&type=pdf#page=23). All homology below is integral unless tensoring with \(\mathbb R\) is indicated. The actual adjacent arc joining \(q_i\) to \(q_{i+1}\) lifts to a simple curve of class \(v_i\) on \(J\). The \(v_i\) form a basis of \(W=H_1(J)\): the preimage of a thin disk around the line of \(n\) branch values is \(n\) disks joined by two bands per adjacent pair; the outside only adds boundary collars. Its spine has \(n\) vertices and two edges between every adjacent pair. The two-edge cycles of this graph are precisely these classes. Adjacent classes intersect with absolute algebraic value one (the two old opposite rays at their shared branch point lift to transverse diameters); all other distinct pairs are disjoint. The right half twist in that arc lifts to a right Dehn twist about the simple curve. This follows on the actual two-point supporting disk, whose double cover is an annulus: the half exchange lifts rel both rims with one relative winding, as in [Montesinos-Amilibia–Morton, §3.2, printed pp. 177–179](https://citeseerx.ist.psu.edu/document?doi=854a8719bb4bdd7978a77411c6afbef58462aec2&repid=rep1&type=pdf#page=12).
+
+For odd \(n\), the double page has one boundary; take \(Z=W\), with its usual unimodular intersection pairing \(\omega\), and put \(\iota:W\to Z\) equal to the identity. For even \(n\), the page has two rims, and let \(r\) be the signed homology class of one. Attach an actual annulus between the two rims to form a closed orientable surface \(\widehat J\), extending the relative lift by the identity on the new annulus. Then \(W\) injects into \(V=H_1(\widehat J)\) as \(r^\perp\): a spanning arc between the old rims, closed across the new annulus, gives one new class pairing once with the primitive \(r\), and Mayer–Vietoris gives \(V=W+\mathbb Ze\) with that new class \(e\). Take \(Z=V/\mathbb Zr\) and let \(\iota:W\to Z\) be the restriction of the quotient. The pairing \(\omega:Z\times W\to\mathbb Z\) is perfect, since \(W\) is the integral symplectic annihilator of \(r\). In both cases write \(S\) for the action of the lifted \(\beta\) on \(W\) and, where applicable, on \(V\). Define \(D:Z\to W\) by \(D=I-S\) on absolute classes, and in the two-rim case by \(D([z])=(I-S)z\) on \(V\). The latter difference belongs to \(W\), since the signed intersection with the fixed \(r\) is unchanged. It factors through \(Z\) since \(S r=r\).
+
+There is an exact presentation \(H_1(\Sigma_2(\widehat\beta))=\operatorname{coker}D\). In the mapping torus, first divide the old page classes by \((I-S)W\); one time generator remains, killed by the first binding time meridian. With two bindings, the other time meridian differs from the first by the original spanning arc minus its image under the lift; the boundary of its swept rectangle proves that equality up to simultaneous orientation convention. This difference is exactly \((I-S)e\) after closing the old arc across the annulus that the lift fixes. The actual two time fillings impose precisely these relations. As \(\widehat\beta\) is a knot, its double has \(H_1(-;\mathbb F_2)=0\): in an adapted triangulation, projection of both sheets gives the short chain sequence from \(C_*(S^3,\widehat\beta;\mathbb F_2)\) (sum of the two cells off the knot) into the double chains and then onto \(C_*(S^3;\mathbb F_2)\); the two relevant degree-one groups downstairs vanish by connectedness of the knot. It follows that \(D\) is invertible over \(\mathbb Q\), and the order above is \(|\det D|\). This argument gives the same statement for any subsequent braid with the same permutation.
+
+## 2. A dense set of real double-page directions from the fixed lift kernel
+
+Let \(N=\ker\Lambda_p\cap\ker\pi\), a normal subgroup of \(L(p)\), where \(\Lambda_p\) is the given degree-\(d\) relative lift homomorphism. The actual unlike-cube proof in the prescribed-permutation theorem gives \(K_0\in N\) which is the sixth power of a half twist along an actual arc: for the star tuple use its adjacent unlike arc, and for the given tuple transport it back by the exact marked cover equivalence. Its ordinary double-page action is the sixth power of the Dehn twist along the true double of the arc, with class \(v_0\). The action on \(Z\) is \(I+6\iota v_0\,\ell_{v_0}\), and on \(W\) is its usual restriction, where \(\ell_v(z)=\omega(z,v)\) and the right twist sign is fixed by the sign convention for \(\omega\). In the two-rim case the formula before quotient is \(I+6 v_0\,\ell_{v_0}\) on \(V\). The class \(v_0\) is nonzero; if \(n\ge3\), it is not in the radical of \(W\)'s internal form because the corresponding adjacent standard curve has a neighbor of pairing \(\pm1\), and transport preserves pairing.
+
+Let \(\mathcal O\subset W\) be the orbit of \(v_0\) under the ordinary double-page actions of \(L(p)\). Each \(v\in\mathcal O\) is the twist direction of a genuine conjugate \(K_v\in N\). For \(n\ge3\), the real Zariski closure of \(\mathcal O\) equals \(W_\mathbb R\). Here is an elementary proof. \(L(p)\) has finite index in \(B(Q)\), since it is the stabilizer of an exact tuple in a finite set. Hence it contains a nonzero power of each standard adjacent half twist. Its ordinary double-page action contains the associated nonzero integer powers of \(T_i(t):x\mapsto x+t\,\omega(x,v_i)v_i\). The real Zariski closure of \(\mathcal O\) is invariant under \(T_i(t)\) for every real \(t\): for a polynomial vanishing on \(\mathcal O\), its value at \(T_i(t)x\) for \(x\in\mathcal O\) is a polynomial in \(t\) vanishing on all integer multiples of some nonzero integer, hence identically zero; for each fixed \(t\) now pass to the Zariski closure in \(x\).
+
+Starting from \(v_0\), at least one \(\omega(v_0,v_i)\ne0\). If this pairing is nonzero at index \(i\), varying \(T_i(t)\) makes it nonzero at every adjacent index at once, for all but finitely many \(t\), and avoids killing any of the already nonzero pairings by the same finite exclusion. The actual chain of \(v_i\)'s is connected, so in the closure we reach \(u\) with all \(\omega(u,v_i)\ne0\). The map
+\[
+ (t_1,\ldots,t_{n-1})\longmapsto T_1(t_1)\cdots T_{n-1}(t_{n-1})u
+\]
+has at zero the invertible derivative with columns \(\omega(u,v_i)v_i\). Its image lies in the closure and contains a real open set there, so every polynomial vanishing on \(\mathcal O\) is identically zero. This also works for the odd-dimensional \(W\) of the two-rim case, without assuming its internal pairing is nondegenerate.
+
+## 3. Varying the determinant, with actual pure kernel corrections
+
+Over \(\mathbb Q\), put \(B=D^{-1} S|_W:W\to Z\). Then \(B\) and \(\iota+B=D^{-1}\) are both isomorphisms; the second identity follows from \(D\iota=I-S|_W\). For an actual \(K_v\) as in §2, replacing \(\beta\) by \(\beta K_v^m\) changes \(D\) to \(D-6m\,S v\,\ell_v\). This formula uses the full action on the closed annulus-completed \(V\) in the two-rim case, so it also accounts for the spanning-arc column. The determinant divided by \(\det D\) is \(1-6m\,\ell_v(Bv)\). If \(\ell_v(Bv)\ne0\) for some \(v\), this proves the theorem. In particular if \(n=2\), the pairing \(Z\times W\) is perfect of rank one, so this holds for the nonzero \(v_0\), even though \(W\)'s internal pairing is then zero.
+
+In the remaining case \(n\ge3\), assume \(\ell_u(Bu)=0\) for every \(u\in\mathcal O\). Fix \(v=v_0\in\mathcal O\). The two linear functionals
+\[
+ w\longmapsto\ell_w(Bv),\qquad
+ w\longmapsto\ell_v((\iota+B)w)
+\]
+are nonzero on \(W_\mathbb R\) by the perfect paired spaces, \(v\ne0\), and the two isomorphisms just proved. The density in §2 supplies \(w\in\mathcal O\) where both are nonzero. Put \(t=6m\), and correct by the actual product \(K_v^mK_w^m\), using composition with the rightmost action first. If \(a=\ell_v(\iota w)\), the new relation map is
+\[
+ D'=D-t S v\,\ell_v-t S w\,\ell_w-t^2 a S v\,\ell_w .
+\]
+The identity \(\det(I-XY)=\det(I-YX)\), applied with columns \(Bv,Bw\) and rows \(t\ell_v+t^2a\ell_w,t\ell_w\), gives
+\[
+ \frac{\det D'}{\det D}
+ =\det\begin{pmatrix}
+ 1-t^2a\,\ell_w(Bv)&-t\ell_v(Bw)\\
+ -t\ell_w(Bv)&1
+ \end{pmatrix}
+ =1-t^2\ell_w(Bv)\,\ell_v((\iota+B)w).
+\]
+Both self-pairings were zero, and the quadratic coefficient is nonzero. Therefore the absolute determinant is unbounded and tends to infinity with \(m\to+\infty\). The braids used are pure with trivial lift on the original degree-\(d\) page. Thus the branch remains a knot on exactly the same strands, and the original open book and all actual binding markings are unchanged. No recognition of its fixed total from these auxiliary determinants is asserted.
