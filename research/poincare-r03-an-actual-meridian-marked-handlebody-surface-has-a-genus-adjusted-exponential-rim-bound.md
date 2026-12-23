@@ -1,0 +1,28 @@
+# A meridian-marked handlebody surface has a genus-adjusted exponential rim bound
+
+Let \(A\cup_\Sigma B\) be an actual orientable Heegaard splitting of genus at least two and distance \(d\). Let \(P\subset B\) be an actual connected orientable incompressible, non-boundary-parallel proper surface of genus \(h\), with boundary. Mark a nonempty collection of its actual rim circles that each bound an actual meridian disk in \(A\). If \(d\ge 2h+1\) and \(d\ge3\), then the number \(u\) of unmarked physical rim circles satisfies
+\[
+                              u\ \ge\ 2^{d-2h-1}.
+\]
+In particular, after marking every original \(A\)-meridian rim, this bounds the number of actual nonmeridian rims. The assertion is an obstruction for supplied surfaces, not a forcing statement.
+
+## 1. The terminal rule and physical compression
+
+For genus zero use the [actual mixed planar bootstrap](poincare-r03-an-actual-essential-planar-carrier-must-keep-exponentially-many-nonmeridian-rims.md). For genus \(h\ge1\) put \(L_h=2^{d-2h-1}\). In each fixed \(d\), proceed by induction on \(h\) in the stated range. Suppose that among counterexamples of genus \(h\) in these same fixed banks, with a nonempty marking and at most \(L_h-1\) unmarked rims, \(P\) minimizes its total physical rim count \(s\). If \(s=1\), the only rim has original \(B\)-distance at least \(d>2h=1-\chi(P)\), contradicting [Scharlemann Proposition 2.5, physical p. 4](https://web.math.ucsb.edu/~mgscharl/papers/bicomp.pdf#page=4).
+
+For \(s\ge 2\), every original \(B\)-meridian meets a marked rim, by the original distance. The outermost disk arc in that same proof gives a genuine essential boundary-compressing disk. Its outputs are incompressible and at least one component is not boundary-parallel by [Scharlemann Lemma 2.3, physical p. 3](https://web.math.ucsb.edu/~mgscharl/papers/bicomp.pdf#page=3). No output is a disk. A distinct-rim join keeps the positive genus; a nonseparating return has at least the two replacement rims; and a disk child of a separating return would make the actual arc boundary-parallel in \(P\).
+
+Every surviving old rim and every new rim can be realized disjoint from a precompression marked rim on the actual level. For the old rims this is the original disjoint family (including coincidence as curve classes). A genuinely new rim is an actual band surgery and can be pushed off all prior rims, as in the proof of Proposition 2.5. Thus all those output rim classes have \(B\)-distance at least \(d-1\), even if an output has no marks at all. For any connected essential output \(C\) of genus \(j\) with no marks, the [genus-weighted rim bound](poincare-r03-an-actual-essential-handlebody-surface-has-a-genus-weighted-rim-distance-bound.md) then gives
+\[
+               1\ \le\ 4^j\sum_{c\subset\partial C}2^{-d_B(c)}
+                     \ \le\ 4^j|\partial C|\,2^{1-d}.
+\]
+It needs at least \(L_j\) unmarked rims. An essential output of lower genus \(j<h\) with a nonempty marking likewise needs at least \(L_j\), by the induction hypothesis. These tests use actual new and old boundary circles, including multiplicities, and never replace an existing mark merely by a curve at distance one.
+
+## 2. Keep the genus or lower it
+
+If the band joins distinct rims, the output is connected, essential and still genus \(h\). For two marked rims use their disjoint actual \(A\)-disks and the level band to mark the new meridian. Otherwise treat the new rim as unmarked. The number of unmarked rims is at most \(u\), and the total number of rims strictly drops. A surviving mark contradicts minimality, and if the last mark is lost the terminal rule contradicts \(u<L_h\).
+
+If the band is a nonseparating return, the single essential output has genus \(h-1\), at most \(u+2\le L_h+1<4L_h=L_{h-1}\) unmarked rims after marking all untouched marked rims and neither new one. This contradicts the lower-genus conclusion, or the terminal rule if none remains marked.
+
+For a separating return, each child acquires just one new rim. Keep the untouched marks and provisionally leave both new rims unmarked. Any essential child of genus \(j<h\) would have at most \(u+1\le L_h< L_j\) unmarked rims, again impossible whether or not it retains a mark. In particular a split into two positive genera cannot occur here. Hence one child has genus \(h\) and is essential, and the other is a boundary-parallel planar surface. This planar child contains at least one untouched old rim because it is not a disk. If it has an untouched unmarked rim, the unmarked count of the genus-\(h\) child does not increase: that discarded rim pays for the one new retained rim. The count also does not increase if the incident old rim itself was unmarked, since it was removed. In the remaining case the incident old rim and every untouched old rim in the planar child are marked. The actual planar boundary-parallel product identifies the child's old rims and new rim with the corresponding level subsurface, whose based oriented boundary relation makes its new rim null in \(A\). The actual returning level band gives a pair of pants relating the old incident rim to the two replacements, up to the actual boundary paths and orientations. The old rim and the discarded new rim are null in \(A\), so the retained new rim is null in \(A\) as well. It is essential on the level (it is a boundary of the actual incompressible nondisk output) and hence is an original \(A\)-meridian by Dehn's Lemma. Mark it. In all cases the essential genus-\(h\) child now has at most \(u\) unmarked rims and strictly fewer total rims. The terminal rule or minimality gives the final contradiction.

@@ -6,7 +6,7 @@ Which metric spaces admit one compatible system of tensor spectral prices? This 
 
 [English manuscripts, PDFs and verification programs](#manuscripts)
 
-**Latest topology research update (R478):** [Actual marked cusp-star estimates, meridional complexity, and winding-seven structure](research/R478-actual-marked-cusp-star-meridional-complexity-and-winding-seven-structure.md) — whole restoring cusp-star bounds at a supplied one-acyl bilateral cuff; distance-three meridional planar bounds 28/54; supplied winding-seven primitive hyperbolic genus-two branch requires p=11, G=9, families 5/9 and has a marked two-binding open book and hyperbolic two-cusp parent; fixed-chart auxiliary cover controls and sharp genus-four Casson mixed square. No general Poincaré proof.
+**Latest topology research update (R479):** [Minimal collective cuff geometry, marked winding-seven and eight exclusions, and auxiliary homology](research/R479-minimal-collective-cuff-geometry-marked-winding-seven-and-eight-exclusions.md). In the supplied primitive hyperbolic branch, q≥9 and G≥q+3; not a general Poincaré proof. Includes reviewed marked topology, independent exact certificates, and fixed-parent/auxiliary controls.
 
 ### Topology: common-kernel systoles
 
