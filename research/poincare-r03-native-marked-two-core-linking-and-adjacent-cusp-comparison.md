@@ -1,0 +1,31 @@
+# Exact two-core link framings in the two adjacent native fillings
+
+Use the verified native Klein-side marked exteriors, with \(P_D,P_B\) the [genuine one-core-drilled two-cusp manifolds](poincare-r03-native-adjacent-first-compressions-share-a-hyperbolic-two-cusp-exterior.md) and \(P_{BD}\) the old manifold with both deep cores drilled. The actual filled ambient integral homology spheres are \(Y=E(\lambda)\) and \(M=E(\mu)\), where on the old cusp \(\mu=\lambda+\epsilon q\ell\). The knot having exterior \(E\) in \(Y\) is the actual accessory \(J\). Orient each old core \(k_i\) so its own \(J\)-half winds \(+2\); orient each tube meridian \(\xi_i\) by its positive linking with that core, and orient the old \(\lambda,\ell\) as the coherent meridian and homological longitude of \(J\).
+
+## 1. Exact oriented linking and the fixed change of zero longitudes
+
+In the [actual punctured-Klein ribbon and framing theorem](poincare-r03-six-hit-reciprocal-residual-has-zero-framed-punctured-klein-bottle.md), §§1–2, the oriented closed half-knots \(K_B,K_D\), formed using the true common dividing chord, have slopes \((2,p_i)\) in the real annular product framing. Here \(p_B=-p_D\in\{1,-1\}\). The two oppositely oriented old core curves are actual page parallels in \(Y\) with mutual linking \(-f\), and both annular product framings have self-link \(f\). Therefore in zero-longitude coordinates for the individual \(k_i\) the \(i\)-half knot is \(2\ell_i^\lambda+(p_i+2f)\xi_i\). The closure chords can be pushed to the opposite two sides of their common dividing disk, with the parallel-chord strip disjoint from both deep cores. Hence the \(J\) one-cycle is homologous, in the actual complement of the cores in \(Y\), to the sum of the two separately closed half-knots. Taking linking with \(k_i\) gives
+\[
+           L_i=\operatorname{lk}_{Y}(J,k_i)
+             =(p_i+2f)+2(-f)=p_i .
+\]
+In particular there is no norm-dependent factor in either absolute linking with the actual \(J\); both are one, with opposite signs. The meridional unit can also be seen in the old product chart: the \(i\)-half closed on the true dividing disk has exactly its own lid-changing cuff interval crossing the midheight core longitude, and its dividing chord misses that longitude.
+
+On the actual common three-cusp exterior the three meridians \(\lambda,\xi_B,\xi_D\) generate free \(H_1\) as for any link in an integral homology sphere, and the actual longitude equations are
+\[
+  [\ell]=p_B[\xi_B]+p_D[\xi_D],\qquad
+  [\ell_i^\lambda]=p_i[\lambda]- f[\xi_j] \quad(j\ne i).
+\]
+Here \(\ell_i^\lambda\) is the individual oriented zero longitude, even while both cores remain drilled. Filling \(\mu\) now sets \([\lambda]=-\epsilon q(p_B[\xi_B]+p_D[\xi_D])\). The **same actual new boundary torus** therefore has its new integral zero longitude
+\[
+            \ell_i^\mu=\ell_i^\lambda+\epsilon q\,\xi_i,
+\]
+not just a class modulo a smaller ambient group. Indeed the coefficient of \([\xi_i]\) in the old longitude is now \(-\epsilon q p_i^2\), and refilling the other core kills only its meridian. The oriented mutual linking in \(M\) is consequently \(-f-\epsilon q p_Bp_D=-f+\epsilon q\). The two actual product longitudes \(\eta_i=\ell_i^\lambda+f\,\xi_i\) (on the same preserved tubes) have new surgery coefficient \(f-\epsilon q\) on the original side. In the one-core-drilled version \([\ell]=p_i[\xi_i]\) and the longitude difference is identical.
+
+These are surgery markings. They do not claim that the two cores are still parallel as embedded knots in \(M\); in fact the [double-drilling theorem](poincare-r03-native-double-core-drilling-forces-hyperbolic-original-link-exterior-from-winding-four.md) tests actual hyperbolicity of their original link exterior, not its homological linking matrix.
+
+## 2. Classical exceptional comparison of the individual first compressions
+
+For either fixed drilled core the first-compression exteriors \(Z_\lambda,Z_\mu\) are the two ordinary fillings of the verified parent \(P_i\), which has precisely two cusps. If both were nonhyperbolic they contain one of the classical essential spheres, disks, annuli or tori, since one true torus remains after the filling. This equivalence is explicitly the compact Haken statement in [Gordon–Wu, *Toroidal and annular Dehn fillings*, introduction](https://arxiv.org/pdf/math/9705221#page=1); a non-hyperbolic incompressible Seifert case with an unfilled torus has an essential vertical annulus. All pairs of these types except toroidal-toroidal have distance at most five by [Gordon–Wu, Table 1](https://arxiv.org/pdf/math/9810126#page=2). In the toroidal-toroidal pair, the only parents at distance at least six in Gordon's theorem are the four specified **one**-cusped manifolds. See the exact statement and cusp count in [Goda–Teragaito, pp. 463–464](https://msp.org/agt/2005/5-2/agt-v5-n2-p02-p.pdf#page=1), quoting Gordon's original classification. Hence \(q\ge6\) forces at least one of \(Z_\lambda,Z_\mu\) to be hyperbolic. More generally all exceptional adjacent integers \(\lambda+n\ell\) for this fixed parent lie in an integer interval of diameter at most five, since the distance of two such slopes is the absolute difference of their integers. This does not decide which individual first compression is hyperbolic, and makes no closed recognition inference.
+
+For comparison the genuine \(Z_\lambda\) is always irreducible and boundary-incompressible in this branch. The real remaining core is nontrivial in the genuine hyperbolic IHS \(Y\): it is parallel to the lower-page primitive \(x_-\), and killing \(x_-\) forces \(a=x_-^2=1\) by the actual first disk; what remains is a quotient of the cyclic group obtained by killing a page basis element. Since \(Y\) has trivial abelianization this quotient is trivial, so the core cannot itself have been trivial in the nontrivial hyperbolic group. The true exterior of a nontrivial loop in irreducible \(Y\) is irreducible (the ball side of any sphere misses the loop). A compressible boundary torus of that irreducible exterior would make it a solid torus, giving a cyclic ambient group after the genuine meridian refill. The conclusion uses irreducibility of the true standard hyperbolic \(\pm1/(4q)\) figure-eight filling, not any recognition theorem for the original side.
