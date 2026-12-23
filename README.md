@@ -6,7 +6,7 @@ Which metric spaces admit one compatible system of tensor spectral prices? This 
 
 [English manuscripts, PDFs and verification programs](#manuscripts)
 
-**Latest topology research update (R477):** [Actual two-contact cuff geometry, cyclic covers, and a strict fibre-winding obstruction](research/R477-actual-cuff-branched-cover-classification-and-strict-fibre-winding.md) — the supplied primitive fibred simply connected genus-two branch now requires q≥7 and G≥q+2; actual hyperbolic/cable exterior and cyclic cover classification, one-far arbitrary near-bank and characteristic-window estimates, marked branch-cover recognition and obstructions, and Casson twist-grid bounds. No general Poincaré proof.
+**Latest topology research update (R478):** [Actual marked cusp-star estimates, meridional complexity, and winding-seven structure](research/R478-actual-marked-cusp-star-meridional-complexity-and-winding-seven-structure.md) — whole restoring cusp-star bounds at a supplied one-acyl bilateral cuff; distance-three meridional planar bounds 28/54; supplied winding-seven primitive hyperbolic genus-two branch requires p=11, G=9, families 5/9 and has a marked two-binding open book and hyperbolic two-cusp parent; fixed-chart auxiliary cover controls and sharp genus-four Casson mixed square. No general Poincaré proof.
 
 ### Topology: common-kernel systoles
 

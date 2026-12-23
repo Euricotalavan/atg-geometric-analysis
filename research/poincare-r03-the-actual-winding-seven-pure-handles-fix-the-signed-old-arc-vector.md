@@ -1,0 +1,13 @@
+# The actual winding-seven pure handles fix the signed old arc vector
+
+In the supplied actual winding-seven primitive cuff branch, label the true negative family sizes by \(m=5,n=9\). The original pure-rim charge coefficient \(w\) has absolute value two. With the coherent sign normalized so the first true oriented lift difference has signed intersection \(\zeta=+11\) with the original \(\delta\), the four signed old arc intersections are exactly
+\[
+                   (a_+,a_-,b_+,b_-)=(1,-10,-3,8).
+\]
+This is an equality of algebraic counts on named actual proper arcs of the original horizontal cover, not an equality assertion for their geometric intersections.
+
+## 1. The actual pure cap and the old boundary signs
+
+Keep the [actual original \(B\)-charge lattice](poincare-r03-the-actual-two-klein-families-are-the-old-opposite-charge-coordinates.md), with the pure \(u_A\) mapping in \(H_1(B)\) to \(w(f_1-f_2)\). The actual \(f_i\) form an integral basis on the \(B\) side. The [real winding-seven pure-handle theorem](poincare-r03-the-actual-winding-seven-pure-rim-handles-give-seifert-pieces-and-one-flat-torus-bundle.md) gives \(H_1(B[u_A])=\mathbb Z\oplus\mathbb Z/2\) for that specific original handle addition, since its true punctured-torus monodromy is a quarter-turn on homology. As a 2-handle kills exactly its attaching homology class, the same group is \(\mathbb Z[f_1]\oplus(\mathbb Z[f_1-f_2]/\langle w(f_1-f_2)\rangle)\). Thus \(|w|=2\).
+
+Use the [actual weighted old arcs](poincare-r03-the-actual-winding-seven-disk-has-large-marked-contacts-with-the-ribbon-rims.md), with their specified two orientation-cover directions from \(T_0\) to \(T_1\). Reverse the ambient level orientation for the algebraic pairing if necessary so that the actual signed difference \(\zeta=a_+-a_-\) is \(+11\). This negates all four intersection signs at once, and negates the coefficient \(w\) in the corresponding symplectic dual lattice; the chosen orientation \(d=n e_1-m e_2\) of the actual old disk can be left unchanged. The true pure-rim weights then give \(5a_-+2\zeta=14w\) and \(9b_--4\zeta=-14w\), hence \(w\equiv-2\bmod45\). Together with \(|w|=2\) this gives \(w=-2\), eliminating all other translates in the older signed contact calculation. Substituting yields \(a_-=-10,\ a_+=1,\ b_-=8,\ b_+=-3\) as asserted. Geometric intersections may still include cancelling pairs, so the earlier bounds \(32,52,70\) remain lower bounds only.

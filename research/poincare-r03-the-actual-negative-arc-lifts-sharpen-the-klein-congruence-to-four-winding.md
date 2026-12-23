@@ -1,0 +1,21 @@
+# The actual negative arc lifts sharpen the Klein congruence to four winding
+
+In the actual primitive genus-two cuff branch and the same two real negative family sizes \(m,n\), write \(q=(m+n)/2\) and \(p=|s|\) for the determinant of the actual double. Then the same marked Klein-cap congruence holds in the larger modulus:
+\[
+                          p\equiv \pm mn \pmod{4q}.
+\]
+Equivalently \(2q\mp p\) has the specifically marked square root \(m\) (and also \(n\)) modulo \(4q\), using the corresponding sign. It is the true reflected arc geometry that fixes the even off-diagonal term, not an arbitrary choice of a square root. No surviving winding is asserted to be excluded here.
+
+## 1. Close the two real negative arcs in disjoint vertical subannuli
+
+Use the original orientation-double horizontal \(T\subset\Sigma\) and actual vertical annulus of the twisted \(A\), with its genuine product coordinates \((\theta,t)\in\partial P\times[-1,1]\). The true fibre flip \(R\) sends \((\theta,t)\) to \((\theta,-t)\) and fixes the old cuff at \(t=0\). The actual two different negative family blocks have disjoint ordered \(\theta\)-intervals on the original rim. Choose one real intersection arc from each family. It is negative, so either horizontal lift of it goes from one actual boundary component of \(T\) to the other. After choosing one lift, close its two literal endpoints by a spanning arc of the vertical annulus whose \(\theta\) coordinate is strictly monotone across the interval between the two endpoint longitudes **within its own family block**, parametrized linearly against \(t\). The resulting two actual simple closed curves \(\gamma_x,\gamma_y\subset\Sigma\) project into \(H_1(A)\) as the given \(x,y\) (up to harmless individual orientation signs): the projection is the chosen actual family arc and its return through that same block, so the only retained wrap gap is not traversed in the [actual polygon calculation](poincare-r03-the-actual-mixed-klein-ribbon-rim-is-primitive-in-the-original-twisted-bank.md).
+
+The two actual horizontal family reps are disjoint on \(P\), hence any of their true horizontal lifts are disjoint on \(T\). The two closing intervals on \(\partial P\) lie in disjoint actual blocks, a property unchanged by \(R\), which keeps \(\theta\) fixed. Consequently \(\gamma_x\) is disjoint both from \(\gamma_y\) and from \(R\gamma_y\). For either closed curve alone, its horizontal lift and its reflected mate are disjoint, including their four distinct horizontal/vertical corner points: the two lifts use opposite sheets at each of two distinct \(\theta\)-endpoints. Their vertical arcs meet exactly once, at \(t=0\), because their two \(\theta\) functions are \(\theta(t)\) and \(\theta(-t)\) with strict monotonicity and with ranges in a single genuine interval. With the chosen linear interpolation the intersection is transverse. Corners can be rounded in disjoint actual neighbourhoods, retaining these contacts. Thus each \(\gamma_j\) has algebraic pairing \(1\) modulo two with its real reflected mate.
+
+In the [actual shear marking](poincare-r03-the-actual-klein-reflection-ties-the-cap-determinant-to-the-two-family-sizes.md), consider on \(H_1(A;\mathbb F_2)\) the bilinear pairing
+\[
+ B_R(a,b)=\omega(\widehat a,(R-I)\widehat b)\pmod 2
+\]
+for any original lifts \(\widehat a,\widehat b\) to \(H_1(\Sigma)\). This is independent of the lifts: \((R-I)\) takes values in the isotropic \(L_A\), and on \(L_A\) it is \(-2I\). Integral lifts modulo two may of course also differ by twice a homology class, which makes no difference. In the actual dual bases of the shear note its matrix is exactly \(C\bmod2\), since \(\omega(e_i,(R-I)e_j)=C_{ij}\). By the genuine \(\gamma_x,\gamma_y\) above, its off-diagonal pairing vanishes and both diagonal pairings are one. We have therefore proved \(C\equiv I\bmod2\) in this marked basis.
+
+In particular the actual off-diagonal \(c\) is even. The exact earlier pairing \(|\eta mn-2q c|=p\) now implies \(p\equiv\pm mn\bmod4q\). Finally \(mn=m(2q-m)\equiv2q-m^2\bmod4q\) because \(m\) is odd; the same identity holds with \(n\). This gives the claimed marked square roots.

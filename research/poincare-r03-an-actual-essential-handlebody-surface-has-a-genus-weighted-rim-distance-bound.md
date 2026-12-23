@@ -1,0 +1,21 @@
+# An actual essential handlebody surface has a genus-weighted rim distance bound
+
+Let \(H\) be an actual orientable handlebody of genus at least two, and let \(P\subset H\) be a connected orientable properly embedded incompressible surface that is neither a disk nor boundary-parallel. Let its genus be \(h\) and its positive number of physical rims \(s\). With \(\mathcal D_H\) the genuine meridian disk set on the actual boundary, put
+\[
+ W(P)=\sum_{\gamma\subset\partial P} 2^{-d(\mathcal D_H,\gamma)}.
+\]
+Then \(4^h W(P)\ge1\). In particular if the least distance of any rim to the original disk set is \(D\), then \(D\le 2h+\log_2 s\). This bounds the least distance, not necessarily the distance of every rim. For \(h=0\) it is the [actual planar rim-weight bound](poincare-r03-the-actual-rims-of-an-essential-planar-handlebody-surface-obey-a-disk-distance-weight-bound.md).
+
+## 1. Weight passes through every actual boundary-compression type
+
+Every rim of a connected incompressible nondisk surface is essential on the actual boundary: if it were null on that boundary it would be null in the handlebody, contrary to its essentiality in the surface and the Loop-Theorem injection. Use [Scharlemann's Lemma 2.3 and Proposition 2.5 with proof, physical pp. 3–4](https://web.math.ucsb.edu/~mgscharl/papers/bicomp.pdf#page=4). An essential annulus has both distances at most one and already has \(W\ge1\). Otherwise choose a genuine meridian disk minimizing intersection with \(P\) as in the proposition. If it misses \(P\), all rim distances are at most one, so \(W\ge s/2\): this is at least one when \(s\ge2\), and when \(s=1\) the nondisk orientable surface has \(h\ge1\), so \(4^hW\ge1\) as well. In the remaining case take a boundary compression across the essential outermost arc of that proof.
+
+The genuine compression output is incompressible and has some component not boundary-parallel by Lemma 2.3; retain one such \(P_1\). Each new rim can be represented disjoint from all previous rims by the actual boundary band and parallel copies, and untouched rims keep their old isotopy classes. None of the output components is a disk: a separating return cutting off a disk would use an inessential arc, and an arc connecting different rims leaves a connected disk only when the original was an annulus, which was the base case. A nonseparating return increases the number of rims by one and hence cannot produce a connected disk. In particular the retained new rims are essential on the actual boundary.
+
+Write \(w_*=\min_{\gamma\subset\partial P}2^{-d(\mathcal D_H,\gamma)}\). Each new retained rim has weight at most \(2w_*\) by the actual disjointness. There are three actual types of cuts.
+
+* **Joining distinct rims.** The proper arc is nonseparating, since going around just one of its two distinct endpoint boundary circles connects its two cut sides. The compression removes two rims, makes one new rim, and preserves genus. Hence \(W(P_1)\le W(P)\).
+* **Separating return to one rim.** Each output gets one new rim from the cut rim. If the discarded component retains an untouched old rim, at least two old weights are lost and \(W(P_1)\le W(P)\), while genus cannot increase. If it retains no untouched old rim, it has just the one new rim and is not a disk, so has positive genus. The genus of \(P_1\) is then at most \(h-1\); losing the incident old rim and adding the one new rim gives \(W(P_1)\le W(P)+w_*\le 2W(P)\).
+* **Nonseparating return to one rim.** The compression keeps one connected component, replaces the incident rim by two, and reduces genus by one, as seen from the one-unit increase of Euler characteristic. So \(W(P_1)\le W(P)+3w_*\le4W(P)\).
+
+In every case \(4^{g(P_1)}W(P_1)\le4^hW(P)\). Euler characteristic of the compressed collection increases by one, and if a component is discarded it has nonpositive Euler characteristic, so \(\chi(P_1)>\chi(P)\). The actual induction therefore terminates at the annulus or disjoint-disk alternatives with potential at least one. Finally \(W(P)\le s\,2^{-D}\), giving the stated bound.

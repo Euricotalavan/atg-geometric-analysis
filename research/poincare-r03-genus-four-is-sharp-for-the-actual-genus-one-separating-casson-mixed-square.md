@@ -1,0 +1,30 @@
+# Genus four is sharp for the actual genus-one separating Casson mixed square
+
+Consider three pairwise disjoint actual cuffs on a genus-\(g\) Heegaard level of an oriented integral homology sphere. The distinguished \(K\) separates off an actual once-holed torus; the other two cuffs \(J_1,J_2\) are nonseparating on the original level. Suppose their full actual surface-framed linking matrix is zero. Then a nonzero coefficient of \(n_K m_1 m_2\) in the actual Casson twist polynomial forces \(g\ge4\). At \(g=4\) its value \(1\) is realized on one actual standard genus-four level of \(S^3\). This is sharpness for these supplied physical marked hypotheses, not a strong or minimum-genus original splitting and not a general recognition result.
+
+## 1. The actual surface linking pairing and the low-genus obstruction
+
+Write \(H_1(\Sigma;\mathbb Z)=L_A\oplus L_B\) for the actual two complementary meridian Lagrangians and \(\omega\) for the level intersection form. This is an integral splitting by the homology sphere Mayer–Vietoris sequence, and the cross pairing is perfect by unimodularity of \(\omega\). Let \(p_A,p_B\) be its projections. For level classes \(s,t\) the linking pairing \(f(s,t)\) pushes the first cycle into the \(B\)-collar. It vanishes if \(s\in L_B\) (its push bounds in \(B\) interior) or \(t\in L_A\) (it bounds in \(A\), disjoint from the pushed cycle). The difference \(f(s,t)-f(t,s)\) is the signed intersection \(\pm\omega(s,t)\), by moving a push-off across the level and counting its genuine crossings. It follows that
+\[
+                        f(s,t)=\pm\omega(p_A s,p_B t)
+\]
+with one common sign from the choice of level orientation and normal. For disjoint actual level cuffs this computes their true linking; \(f(s,s)\) computes the actual surface framing, since rotating the normal at the parallel by one constant quadrant does not change it. It also computes the linking covectors of the [actual pushed Seifert surface](poincare-r03-actual-separating-cuff-twists-have-a-casson-affine-law-and-a-marked-mixed-square.md) when the cycles are pushed into the same \(B\)-collar and the other knots remain on the level.
+
+Let \(U\) be the rank-two lattice of classes of the actual once-holed torus bounded by \(K\), and put \(x_j=[J_j]\). It is a unimodular symplectic summand, with orthogonal complement the homology of the original remaining surface. The two covectors on \(U\) are \(v_j(s)=f(s,x_j)\). If one \(J_j\) lies inside the once-holed torus, its class is a nonzero vector in \(U\) because the curve is genuinely nonseparating on the original level. Both covectors vanish on that vector: their values are either pairwise linking or the actual diagonal framing, all zero. Thus the covectors are rationally dependent and the marked mixed square is zero.
+
+Otherwise both \(x_1,x_2\) are in \(U^\perp\). For \(s\in U\), \(\omega(s,x_j)=0\), so \(\omega(p_A s,p_B x_j)\) and \(-\omega(p_B s,p_A x_j)\) express the same covector. Independence of \(v_1,v_2\) therefore forces both pairs \((p_Ax_1,p_Ax_2)\) and \((p_Bx_1,p_Bx_2)\) to have rank two. The zero framing and linking entries say that these two spans are orthogonal in the perfect cross pairing \(L_A\times L_B\). Hence \(2+2\le g\). When \(g<4\) the covectors cannot have a nonzero alternating pairing on the rank-two \(U\), so the actual square vanishes.
+
+## 2. A genuine genus-four marking realizes the value one
+
+Use the standard genus-four Heegaard level in \(S^3\), for instance the connected sum of four standard genus-one levels. Choose its standard symplectic basis \(a_i,b_i\) with the \(a_i\)'s meridians in \(A\), the \(b_i\)'s meridians in \(B\), and \(\omega(a_i,b_j)=\delta_{ij}\). Take the following integral vectors:
+\[
+ \begin{aligned}
+ u&=a_3+b_1,&\qquad v&=a_4+b_2+b_3,\\
+ x&=a_1+b_3,& y&=a_2+b_4 .
+ \end{aligned}
+\]
+Then \(\omega(u,v)=1\), all four pairings between \(u,v\) and \(x,y\) are zero, and \(\omega(x,y)=0\). The span of \(u,v\) is consequently a unimodular symplectic plane \(U\). The isotropic pair \(x,y\) spans a primitive integral subgroup of \(U^\perp\): their coefficients in the \(a_1,a_2\) positions already give a retraction on their span. They extend to a symplectic basis of \(U^\perp\). Indeed primitivity and unimodularity give a vector dual to \(x\) and orthogonal to \(y\); split off this symplectic plane, extend the still-primitive \(y\) in its orthogonal complement, and complete the last symplectic plane.
+
+Take an original standard punctured-torus cuff surrounding the first handle of this level, together with the two disjoint actual outside meridians \(a_2,a_3\). The integral symplectic map sending the first handle basis to \(u,v\) and those two outside first vectors to \(x,y\) is realized by an orientation-preserving homeomorphism of this same closed level, by [Farb–Margalit, Theorem 6.4, printed p. 177, PDF p. 187](https://pagine.dm.unipi.it/~a019210/Farb%20Magalit_Primer%20on%20Teichmuller%20theory.pdf#page=187). Apply it to the **curves and subsurface only**, not to the original Heegaard gluing. This gives a genuine separating punctured-torus cuff \(K\) and two genuine disjoint nonseparating cuffs \(J_1,J_2\) in its exterior on a fixed actual \(S^3\) level, with the stated classes. The classes \(p_Ax,p_Ay\) are \(a_1,a_2\), while \(p_Bx,p_By\) are \(b_3,b_4\), so the entire true two-by-two framed linking block is zero. The separating cuff has zero class on the level, hence the whole three-by-three actual block is zero.
+
+On \((u,v)\), the two marked linking covectors are the coordinate covectors \(\pm(1,0)\) and \(\pm(0,1)\) with the same overall sign, by §1. Hence their alternating pairing in the real punctured-torus Seifert basis has absolute value one. By [the marked Casson affine/square calculation](poincare-r03-actual-separating-cuff-twists-have-a-casson-affine-law-and-a-marked-mixed-square.md), or the same classical square of [Lescop, Proposition 6.1](https://msp.org/agt/2009/9-2/agt-v9-n2-p12-p.pdf#page=15), the literal \(n_K m_1 m_2\) coefficient is \(+1\).
