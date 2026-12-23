@@ -6,7 +6,7 @@ Which metric spaces admit one compatible system of tensor spectral prices? This 
 
 [English manuscripts, PDFs and verification programs](#manuscripts)
 
-**Latest topology research update (R479):** [Minimal collective cuff geometry, marked winding-seven and eight exclusions, and auxiliary homology](research/R479-minimal-collective-cuff-geometry-marked-winding-seven-and-eight-exclusions.md). In the supplied primitive hyperbolic branch, q≥9 and G≥q+3; not a general Poincaré proof. Includes reviewed marked topology, independent exact certificates, and fixed-parent/auxiliary controls.
+**Latest topology research update (R480):** [Original common-kernel coinvariant rank, integral whiskers, and marked projection criteria](research/R480-original-common-kernel-coinvariant-rank-and-marked-compressible-hole-criteria.md). Original rank g²−1 detects simple connectivity in every genus ≥2; integral whisker quotient and conditional simultaneous bilateral-hole selection, not a general Poincaré proof. Includes marked winding, actual symmetry, and fixed-chart controls.
 
 ### Topology: common-kernel systoles
 
