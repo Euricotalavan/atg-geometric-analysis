@@ -6,7 +6,7 @@ Which metric spaces admit one compatible system of tensor spectral prices? This 
 
 [English manuscripts, PDFs and verification programs](#manuscripts)
 
-**Latest topology research update (R489):** [Actual cap classification and native genus descent](research/R489-actual-cap-classification-and-native-genus-descent.md). For supplied odd equivariant parents the sphere-cap classification is exact, and actual compressible opposite-lid caps admit a noncircular sphere-recognition test. The update also proves conditional genuine genus descent, exact marked zero-surgery and odd-holonomy constraints, and uniform deep-drill controls. These results do not supply a universal forcing theorem or a new general Poincaré proof; no new Lean certification is asserted.
+**Latest topology research update (R490):** [Native zero-surgery, actual probes and finite-cap classification](research/R490-native-zero-surgery-and-finite-cap-classification.md). An all-degree obstruction holds for integral-homology-sphere cyclic branched covers of hyperbolic knots. For the specified actual high-distance splittings, new marked probe and zero-surgery theorems give conditional all-genus descent, exact cap and cycle transfer constraints, and a finite three-waist projective-frame test; generic supplied odd-equivariant finite-cap classification is complete except the stated reciprocal slope residue. No universal forcing theorem, general Poincaré proof, or new Lean certification is asserted.
 
 ### Topology: common-kernel systoles
 

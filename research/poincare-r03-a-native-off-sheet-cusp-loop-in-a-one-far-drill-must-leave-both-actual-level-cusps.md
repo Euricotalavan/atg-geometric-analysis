@@ -1,0 +1,26 @@
+# A native off-sheet cusp loop in a one-far drill must leave both actual level cusps
+
+Keep the actual one-far diskbusting nonseparating drill and its native \(W\)-cover of [the drilling theorem](poincare-r03-one-actual-far-bank-suffices-to-hyperbolize-a-nonseparating-diskbusting-level-drill.md) and [the two-cusp type-preservation theorem](poincare-r03-the-actual-level-complement-cover-of-a-one-far-drill-has-no-accidental-parabolics.md). Take a point \(x\) on **one of the two actual native cusp lifts** in the \(W\)-cover and let \(c\) be a nonperipheral based loop of that cover at \(x\). If its projection is lifted again from any different point \(z\) of the same cusp component above the same original cusp point, its endpoint lies on **neither native cusp component**. This statement is about both possible endpoints, not just absence of a closed lift. The near bank is not assumed acylindrical.
+
+## 1. The actual two-cusp double-coset register
+
+Use the actual marking of the cut-and-glue tree. The old edge stabilizer is \(K=\pi_1(W)\). The cusp group is \(P=\langle a,\nu\rangle\), with \(\nu\) translating two edges on the actual peripheral line \(L_0\) and \(a\) fixing it. Here \(a,b\) read the two actual rims of \(W\) oriented with the same old \(\gamma\), and the transverse track \(y_A\) in the actual \(A\)-paring annulus obeys \(y_Aby_A^{-1}=a\). In particular \(y_AE_0\) is an adjacent edge of \(L_0\). Because \(P\) preserves the two vertex types, the \(PE_0\) edges are every even-position edge of \(L_0\), counted from the midpoint of the old edge, and the \(P y_A E_0\) edges have odd positions. The paring annulus tracks actually identify the two different registered native cusp components with
+\[
+                              KP,\qquad K y_A^{-1} P
+                         \quad\text{in }K\backslash G/P.
+\]
+Indeed the first carries the \(a\) loop at the original \(W\) boundary, and the second comes from the access through \(y_A^{-1}\) from the \(b\) loop; \(y_A^{-1} a y_A=b\). These really are the two native rank-one components by the actual type-preservation theorem. At a point on the first native component, transport the old based mark using a path on that component in the cover; the same actual tracks and double cosets then compute the new based loops. The other choice of initial component uses the identical argument switching \(a,b\) and reversing that connecting track. Thus take the initial component to have coset \(KP\).
+
+Sheets over the actual cusp basepoint within this one component are \(K\kappa\), \(\kappa\in P\), with the distinguished sheet \(K\) at \(x\). A different sheet \(K\kappa\) has nonzero exponent of \(\nu\): \(P\cap K=\langle a\rangle\) since every nonzero transverse power translates in the tree. Upon lifting the projected word \(c\in K\) from that different sheet the final sheet is \(K\kappa c\).
+
+## 2. The two actual endpoint exclusions
+
+If the endpoint were on the first native component, some \(p\in P\) would give \(\kappa c p\in K\). Thus
+\[
+                            c(pE_0)=\kappa^{-1}E_0.
+\]
+Both edges on the two sides of this equation have even positions in \(L_0\), and the second is not the base edge. Since \(c\) fixes the base edge pointwise, these positions must have the same distance from its midpoint and be on the same side of it: an isometry fixing both endpoints cannot exchange the two components cut at the open base edge. So they are the same non-base edge of \(L_0\), at least two edge steps from \(E_0\). As \(c\) fixes that edge and the base edge, it fixes their connecting path. That path has at least two consecutive turns, including one true far-bank vertex. The far-turn criterion there forces \(c\) peripheral on both adjacent edges. In fact the fixed path from the base edge to the first such far turn has at most one earlier near turn. If the far turn is first this makes \(c\) peripheral on \(E_0\), a direct contradiction; if it is second one must separately rule out a nonperipheral-to-peripheral near turn. This last case cannot be eliminated by pared condition (2) for an arbitrary nonsimple \(c\) without an additional observation. In the present marked cover it is eliminated by type preservation: being peripheral in *any* edge stabilizer gives \(c\) conjugate to a nonzero power of an actual cusp loop in \(G\), and hence parabolic. Since the \(K\)-cover has only its two native rank-one cusp classes, the original \(c\in K\) was peripheral already. Thus the endpoint is not on the first native cusp.
+
+If it were on the second native component, some \(p\in P\) would give \(\kappa c p y_A\in K\). Now \(c\) would take the odd-position edge \(p y_AE_0\) to the non-base even-position edge \(\kappa^{-1}E_0\). This is impossible even without the far-turn criterion, since it would change distance from the fixed midpoint of \(E_0\). Therefore the endpoint is not on the second native cusp either.
+
+In particular this supplies the strengthened endpoint test for the cusp-crossing step of [Feller–Sisto–Viaggi, Proposition 4.7 and Lemma 4.10, physical PDF pp. 21–22](https://pagine.dm.unipi.it/~a058753/merged%28v10-revision%29.pdf#page=21) in this one-far setting. It does not grant a bound on the lengths of any old near-disk projections by itself.

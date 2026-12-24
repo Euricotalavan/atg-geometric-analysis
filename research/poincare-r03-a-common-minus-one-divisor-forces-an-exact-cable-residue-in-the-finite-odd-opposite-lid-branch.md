@@ -1,0 +1,43 @@
+# A common minus-one divisor forces an exact cable residue in the finite odd opposite-lid branch
+
+Keep the supplied actual generic odd opposite-lid parent \(P(p,q)\), odd \(p\ge7\), \(2\le q\le p-2\), with \(q,q-1\) units modulo \(p\), its specified genuine odd action \(r\), and a true \(r\)-equivariant genus-two cap giving an integral homology sphere of opposite charge \(n>1\). Put \(D=\gcd(p,q+1)\). If \(D>1\) and the original group is finite, then
+\[
+                   D=3,\qquad n=5,\qquad p\ge51 .
+\]
+The critical comparator is necessarily a cable of a nontrivial torus knot with coprime positive parameters \(a,b\ge2\); writing \(\epsilon=p-5ab\), it must satisfy
+\[
+ \epsilon=\pm1,\qquad
+ q\equiv 5a^2\ \text{or}\ 5b^2\pmod p,\qquad
+                  25(a+\epsilon b)^2\equiv1\pmod p.
+\]
+All are necessary, not sufficient. The order-three restriction below does not assume the cyclic two-slope quotient is faithful on the original group.
+
+## 1. The genuine odd symmetry supplies one opposite sector generator
+
+The [actual two-lens theorem](poincare-r03-a-finite-generic-odd-equivariant-daughter-has-an-actual-two-lens-auxiliary-filling.md) identifies the actual original as the Poincaré sphere and the actual opposite auxiliary as a lens of odd order \(n\) coprime to \(p\). Let \(b_1,b_2\) be the original directed crossing spans in its actual two filled-plate sectors, based on the true capped \(S\) sphere at an old fixed point. The genuine signed two-slope word is \(x b_1 x^s b_2\), with \(s=-q^{-1}\) modulo \(p\), as in that theorem.
+
+The exact sector motion from the [order-five signed odd-action proof, §1](poincare-r03-the-actual-odd-order-five-action-inverts-the-two-opposite-sectors-and-excludes-finite-original-groups-in-the-noncyclic-finite-branch.md#1-follow-the-original-two-spans-through-the-actual-plates) holds in this general supplied chart too. In the [actual generic \(W\) coordinates and involution](poincare-r03-every-actual-odd-opposite-lid-product-parent-has-a-single-arc-solid-torus-quotient.md#1-actual-primitive-annuli-and-the-two-selectable-fixed-arc-pairings), it is \((u,X,Y)\mapsto(-u+\phi(X),X,-Y)\) with \(u\) the longitudinal circle. On the transverse square perimeter, the reflection switches the two genuine \(H\) strips \(Y=\pm1\) and preserves the transverse \(X\)-direction. The original restoring meridian goes around that square, traversing these strips in opposite \(X\)-directions, regardless of its possible longitudinal shear. In the actual longitudinal \(\sigma\) cap the action is \((z,t)\mapsto(e^{2\pi i\phi(X(t))}\bar z,-t)\), where the perimeter parameter \(t\) has \(X(-t)=X(t)\). It exchanges the two real \(H\)-plate spans in reverse directed order. Their true access paths on the capped sphere are unique up to its based homotopies, so the induced automorphism takes \(b_1\) to \(b_2^{-1}\) and \(b_2\) to \(b_1^{-1}\). The residue \(p\) only affects the opposite-lid slopes; it enters none of these physical \(H\)-strip or cap maps.
+
+In the actual cyclic opposite group the sum \(b_1+b_2=\mu_H\) generates, by the actual integral-surgery splitting of homology. The automorphism sends \(\mu_H\) to \(-\mu_H\), hence acts by inversion on the whole group. Thus \(b_1=b_2=b_0\), and \(b_0\) has order \(n\) (its double is the generator and \(n\) is odd). The actual tested quotient after both slopes is therefore
+\[
+       \langle x,b_0\mid x^p=b_0^n=1,\quad xb_0x^s b_0=1\rangle .
+\]
+Because \(D=\gcd(p,s-1)\), imposing \(x^D=1\) on this very quotient yields exactly the triangle presentation
+\[
+             \langle x,b_0\mid x^D=b_0^n=(xb_0)^2=1\rangle .
+\]
+For \(D,n>1\) odd and coprime, the only spherical possibilities are \((D,n)=(3,5),(5,3)\). Indeed, if the smaller order is \(3\), the larger is \(5\) or at least \(7\), and \(\frac12+\frac13+\frac17<1\); if both are at least \(5\), their sum with \(\frac12\) is at most \(\frac12+\frac25<1\). In these strict negative-Euler cases the three indicated rotations in the compact hyperbolic reflection triangle satisfy the relations and generate its infinite orientation-preserving triangle group; see [Scott, §1, printed p. 420 / physical PDF p. 20](https://www.maths.gla.ac.uk/~mpowell/Scott%20-%20Geometries_of_three-manifolds.pdf#page=20). Such an infinite quotient of a quotient of the actual original group is impossible. No primality of \(D\) was assumed.
+
+## 2. The exact classical comparison eliminates the other triangle possibilities
+
+Apply the [critical actual comparison and signed slope gate](poincare-r03-a-finite-generic-odd-equivariant-daughter-satisfies-an-exact-critical-charge-and-alexander-gate.md). In its torus-comparator branch a positive square residue gives \(q=2\) or \(q^{-1}=2\) modulo \(p\). Either gives \(D=\gcd(p,3)=3\), so the triangle forces \(n=5\). But the genuine linking equality \(n(q-1)^2\equiv\pm q\) then yields \(n\equiv\pm2\) modulo \(p\). This is impossible: \(p\ge9\) is divisible by three and cannot divide \(5-2\) or \(5+2\). A negative square residue instead gives \((q-1)^2=-1\) or \((q^{-1}-1)^2=-1\) modulo \(p\). Since \(q,q^{-1}\equiv-1\pmod D\), either implies \(D\mid5\). Hence \(D=5,n=3\), but the actual torus lens-parameter comparison gives \(n\equiv\pm q^{\pm1}\equiv\pm1\pmod5\), impossible at \(n=3\).
+
+Consequently the comparator is a genuine cable of a nontrivial torus knot. As established in the critical gate, its companion lens is \(T(a,b)(p/n)\), the actual order-\(p\) summand. The relation \(|p-nab|=1\) makes \(ab>0\), so take both parameters positive. In [Moser, Proposition 3.2, printed pp. 741–743 / physical PDF pp. 6–8](https://msp.org/pjm/1971/38-3/pjm-v38-n3-p17-s.pdf#page=6), the true slope is \(nL-(-p)M\), as its own numerator convention uses \(nL-q_{\rm Moser}M\). The resulting lens parameter is \(nb^2\) up to sign/inversion in the unoriented comparison. It can be replaced by \(na^2\) after inversion, since \(n^2a^2b^2\equiv1\pmod p\). This is an actual lens homeomorphism comparison, not an inference from a pairing. If \(D=5,n=3\), \(ab\) is prime to five because \(5\mid p\) and \(|p-3ab|=1\). The possible residues of \(\pm(3a^2)^{\pm1}\) modulo five are \(2,3\), never the required \(q\equiv-1\equiv4\). Thus this case is impossible even for a cable.
+
+In the only surviving \((D,n)=(3,5)\), neither \(a\) nor \(b\) is divisible by three. The smallest product of coprime integers at least two with this property is \(10=2\cdot5\), giving \(p\ge49\); the first odd multiple of three is \(51\). Both \(5a^2\) and \(5b^2\) are \(2\) modulo three, so the actual \(q\equiv-1\pmod3\) selects their positive signs. Also the sign in \(5(q-1)^2\equiv\pm q\) is positive, by reducing modulo three. Swap \(a,b\) if needed to write \(q\equiv5a^2\). Cancel \(5\), then divide by \(a^2\), both genuine units modulo \(p\), to obtain \((5a-a^{-1})^2\equiv1\). From \(5ab\equiv-\epsilon\) we have \(a^{-1}\equiv-5\epsilon b\), giving the asserted congruence. The equation is unchanged on swapping \(a,b\).
+
+## 3. Consequences with the unit branch checked separately
+
+For every admissible generic \(q\) with \(3\mid p\), \(q\equiv2\pmod3\), so \(3\mid D\). Thus no higher-charge finite original occurs at \(p=9,15,21,27,33,39,45\). The unit-charge synthesis in [the small-order roster, §2](poincare-r03-seven-eleven-and-thirteen-have-exact-finite-cap-rosters-at-the-listed-odd-opposite-lid-residues.md#2-exact-unit-branch-not-merely-an-arithmetic-screen) applies uniformly to the genuine generic charts. Its figure-eight polynomial is never zero modulo three here. Its trefoil polynomial \(q^2-q+1\) equals \(3\) modulo nine when \(q\equiv2\pmod3\); it has no root modulo \(5\) or \(11\). The elementary Chinese remainder intersections are \(q=5,17\) for \(p=21\) and \(q=17,23\) for \(p=39\); each of those actual parents has exactly a sphere cap and its signed central Poincaré cap. All the other admissible generic residues in those seven orders have an empty finite-group roster.
+
+For every odd multiple \(p\) of fifteen, the only possible higher charge \(5\) is not coprime to \(p\), and the two actual unit polynomials are ruled out modulo \(5\) and \(3\), respectively. This gives an empty roster for all its admissible generic \(q\), with no bound on such \(p\). When \(5\mid p\) and \(q\equiv-1\pmod5\), \(5\mid D\), so the higher-charge branch is impossible at any such order. At \(p=25\) this last assertion applies to \(q=4,9,14,19\): the trefoil polynomial has no root modulo \(5\), and the figure-eight polynomial is \(5\) modulo \(25\) for \(q\equiv4\pmod5\), so those four actual finite rosters are empty. This does not address the other \(p=25\) residues or the nonequivariant branch.

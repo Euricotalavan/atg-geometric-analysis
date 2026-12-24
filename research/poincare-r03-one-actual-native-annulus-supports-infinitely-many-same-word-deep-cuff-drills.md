@@ -1,0 +1,30 @@
+# One actual native annulus supports infinitely many same-word deep cuff drills
+
+Fix one actual genus-two splitting \(M=A\cup_\Sigma H\) and [one genuine nonparallel annulus chart](poincare-r03-an-actual-nonparallel-genus-two-annulus-has-one-longitudinal-and-one-winding-scar-side.md) in \(H\), with old annular rims \(r_1,r_2\), actual four-holed complement \(S\), and true boundary-compression disk \(E\). Write \(e=\partial E\) and suppose
+\[
+                       L=d_\Sigma(\mathcal D(A),e)\ge3 .
+\]
+Choose in this very \(S\) an actual essential nonperipheral \(\gamma\), not of class \(e\), whose original curve on \(\Sigma\) is **nonseparating**. For \(j\in\mathbb Z\) set \(\gamma_j=T_e^j\gamma\) using the actual disk twist in the near bank. All these real old level classes are different, have the same marked unoriented near bank word, and have actual near distance two. Their annular distance from the entire fixed far disk set tends to infinity as \(|j|\to\infty\). Nevertheless their actual full far distances are **eventually constant**, with the exact common expression
+\[
+ D_\infty=
+ \min_{\substack{v\in\mathcal C^0(\Sigma)\\ i_\Sigma(v,e)=0}}
+       \bigl(d_\Sigma(\mathcal D(A),v)+d_\Sigma(v,\gamma)\bigr),
+ \qquad L\le D_\infty\le L+2 .
+\]
+The index set includes \(v=e\). Every sufficiently late actual drill at one of these nonseparating level curves is therefore hyperbolic. If the fixed original group is finite, each of these hyperbolic drills has its own actual restoring meridian of maximal-cusp length at most six. This is an infinite **marked** family on one old level with one near conjugacy class; there is no assertion of distinct unmarked drilled exteriors, common cusp metrics, or existence of a finite original meeting the hypotheses.
+
+## 1. The true fixed annulus and the entire opposite disk projection
+
+In the actual atlas \(\gamma\) crosses \(e\), and the Dehn twist fixes the two named annular cuffs. Its orbit remains inside the real \(S\) and preserves the original nonseparating topological type. The usual annular cover of the actual \(e\) detects that orbit: a lift of the annular twist shifts the spanning arcs by one deck turn per iterate, so their signed twists differ by \(j\). In the annular arc graph disjoint arcs have displacements differing by at most one, and the projected arcs of any single curve have bounded diameter. Thus the annular projections of these level classes escape any bounded set, for both signs of \(j\), and the twist orbit is infinite. Alternatively the standard Dehn-twist intersection formula with a crossing curve gives strict distinction of every two old classes. The filled disk twist acts trivially on the actual based near bank group, by inserting only the true filled meridian. The same marked near word and exact near distance two therefore follow from [the actual root-free atlas](poincare-r03-every-actual-nonmeridional-interior-rim-of-a-nonparallel-annulus-chart-is-root-free-at-distance-two.md) or directly by transporting the atlas through this self-homeomorphism on the near bank alone. The opposite bank \(A\) is not moved.
+
+Every disk rim of \(A\) has nonempty projection to the actual \(e\)-annulus, since \(L\ge3\). This annulus is a hole for the entire disk set of the actual spotless \(A\)-bank with its closed positive boundary. [Masur–Schleimer, published Theorem 10.1, physical PDF p. 19](https://sschleimer.warwick.ac.uk/Maths/2012geom_disk_complex.pdf#page=19) bounds its **whole** projected diameter by eleven. Consequently the minimum annular distance of \(\pi_e(\gamma_j)\) from \(\pi_e(\mathcal D(A))\) tends to infinity. Once it exceeds the [Masur–Minsky bounded-geodesic-image constant, Theorem 3.1, physical PDF p. 19](https://arxiv.org/pdf/math/9807150#page=19), every actual shortest path from \(\mathcal D(A)\) to \(\gamma_j\) contains a curve vertex \(v\) missing this annulus. Such a vertex has \(i_\Sigma(v,e)=0\), including \(e\) itself, and it cannot be the endpoint \(\gamma_j\).
+
+## 2. Exact eventual constancy and the true meridian
+
+A curve class disjoint from \(e\) is fixed by \(T_e\). Thus for every such \(v\),
+\[
+                           d_\Sigma(v,\gamma_j)=d_\Sigma(v,\gamma).
+\]
+In any of the forced geodesics just found, the legs have lengths at least \(d_\Sigma(\mathcal D(A),v)\) and \(d_\Sigma(v,\gamma)\). Conversely the triangle inequality along any such \(v\) supplies an upper bound by their sum. The minimum of these nonnegative integers exists since \(e\) is allowed, establishing the exact expression for all sufficiently large \(|j|\). The first leg is at least \(L-1\), since \(v\) equals or is adjacent to \(e\); the other leg is at least one, since \(\gamma\) cuts \(e\) while \(v\) does not. This proves the lower bound \(L\). Taking \(v=e\) gives the upper bound \(L+2\): \(e\) meets \(\gamma\), but the true \(r_1\) is disjoint from both and gives the length-two path. There is no comparison of disk sets from an unmarked regluing.
+
+Thus each late \(\gamma_j\) diskbusts both actual banks and has far distance at least three, and is nonseparating on the original level. Apply [the genuine one-far hyperbolic drill theorem](poincare-r03-one-actual-far-bank-suffices-to-hyperbolize-a-nonseparating-diskbusting-level-drill.md) to that same original embedded curve. Its true meridian restores the unchanged \(M\). When that fixed group is finite, Lackenby's six-theorem gives length at most six on the maximal cusp of that individual actual exterior, exactly as in the cited theorem. No transplantation of a slope length from another member is involved. In the [finite-original large complement-gap setup](poincare-r03-a-large-actual-complement-gap-in-a-finite-original-forces-a-native-near-annulus.md), if the resulting true annulus is nonparallel, choose its actual \(E\) and original nonseparating middle \(\gamma\): the genuine shortest path there shows \(L\) is the original distance \(D\ge5\), so this same conditional marked family applies.
