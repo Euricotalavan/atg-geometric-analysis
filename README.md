@@ -6,7 +6,7 @@ Which metric spaces admit one compatible system of tensor spectral prices? This 
 
 [English manuscripts, PDFs and verification programs](#manuscripts)
 
-**Latest topology research update (R502):** [An actual hyperbolic two-cuff parent with no finite filling](research/R502-hyperbolic-two-cuff-parent-and-signed-casson-obstructions.md). The fully evaluated standard opposite two-cuff exterior is a finite-volume hyperbolic two-cusp manifold, and every marked simultaneous filling has infinite fundamental group. Its corrected standard reciprocal line has signed Casson −2. A sufficient two-hit hyperbolicity criterion, marked scar and exact finite image registers, and real lower-cap transfers are included with their explicit scopes. No arbitrary chart recognition or general Poincaré proof is asserted.
+**Latest topology research update (R503):** [Order-three rank obstructions, local-knot free products and geodesic theta blocks](research/R503-order-three-rank-and-local-knot-free-product-obstructions.md). The supplied genus-three exceptional unit chart with finite original requires opposite reduced rank at least three; a marked trefoil or figure-eight local inverse rules out all windings. A cuff contained in a genuine ball after first-zero gives infinite groups for all both-nonunit restorations, and real theta cusp widths give uniform filling bounds. No arbitrary chart recognition or general Poincaré proof is asserted.
 
 ### Topology: common-kernel systoles
 
