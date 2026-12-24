@@ -6,7 +6,7 @@ Which metric spaces admit one compatible system of tensor spectral prices? This 
 
 [English manuscripts, PDFs and verification programs](#manuscripts)
 
-**Latest topology research update (R497):** [Finite-group higher-contact threshold and actual marked phase grids](research/R497-finite-group-contact-threshold-and-actual-marked-phase-grids.md). Every actual strong genus-three integral homology-sphere diagram with finite original group has at least 28 physical contacts, and the prior SU(2)-cyclic bound remains 29. Genuine local separating cables, exact marked phase grids, degree-one maps, and one-bank Whitehead minima give new structural constraints. No general Poincaré proof or new Lean certification is asserted.
+**Latest topology research update (R498):** [Finite-group contact bound 29, marked Casson grids, and arbitrary cable cycles](research/R498-finite-group-contact-bound-and-general-cable-cycles.md). Every actual strong genus-three integral homology-sphere diagram with finite original group has at least 29 contacts: all four exact N28 terminal records admit genuine PSL₂(F₇) and PSL₂(F₁₇) quotients. Both actual marked lanes have the figure-eight Alexander module and their Casson increments agree; arbitrary cable cycles have an exact ordinary odd instanton rank formula. No general Poincaré proof or new Lean certification is asserted.
 
 ### Topology: common-kernel systoles
 
