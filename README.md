@@ -6,7 +6,7 @@ Which metric spaces admit one compatible system of tensor spectral prices? This 
 
 [English manuscripts, PDFs and verification programs](#manuscripts)
 
-**Latest topology research update (R500):** [Marked opposite grids, Seifert graphs, and order-three caps](research/R500-marked-opposite-grids-seifert-graphs-and-order-three-caps.md). A selected genuine distance-three figure-eight grid has infinite original groups throughout its zero-charge plane; marked order-three caps are restricted by exact binary homology and actual opposite-auxiliary geometry. Homology-circle Seifert graph structures, marked branch return transfers, and genus-two cap twists are established under their explicit hypotheses. No general Poincaré proof or arbitrary-chart recognition is claimed.
+**Latest topology research update (R501):** [Icosahedral silent branches and binary phase obstructions](research/R501-icosahedral-branches-and-binary-phase-obstructions.md). In a supplied actual or effective silent D²(2,3,5) branch, companion distance n>1 forces infinite original group for every actual primitive inverse core, by a compact Lie-group degree argument and a Golod–Shafarevich bound. Binary genus-two Torelli transitivity, fixed-lattice phase realizations, and additional cable tests hold under their exact marked hypotheses. Distance one and global counterexample forcing remain open.
 
 ### Topology: common-kernel systoles
 
