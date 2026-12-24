@@ -1,0 +1,498 @@
+% Standalone manuscript. Compile with pdfLaTeX until references stabilize.
+\documentclass[11pt,a4paper,reqno]{amsart}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,amssymb,amsthm}
+\usepackage[width=154mm,height=236mm,headheight=14pt,headsep=6mm]{geometry}
+\usepackage{microtype,tikz}
+\usetikzlibrary{arrows.meta}
+\definecolor{ink}{HTML}{183754}
+\definecolor{accent}{HTML}{006A67}
+\definecolor{rust}{HTML}{B0472B}
+\usepackage[colorlinks=true,linkcolor=ink,citecolor=accent,urlcolor=ink,
+  pdfauthor={},pdftitle={Meridian intersection and the common-kernel systolic ratio}]{hyperref}
+\usepackage{bookmark}
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{corollary}[theorem]{Corollary}
+\newtheorem{lemma}[theorem]{Lemma}
+\numberwithin{equation}{section}
+\newcommand{\Z}{\mathbb Z}
+\newcommand{\R}{\mathbb R}
+\newcommand{\fl}[1]{\lfloor #1\rfloor}
+\newcommand{\sys}{\operatorname{sys}}
+\newcommand{\D}{\mathcal D}
+\begin{document}
+\title{Meridian intersection and the\\common-kernel systolic ratio}
+\subjclass[2020]{Primary 57K30. Secondary 53C22, 57K20}
+\keywords{Heegaard distance, systole, meridian, intersection number, square complex}
+\begin{abstract}
+On a Heegaard surface let $I_K$ be the infimum, over smooth metrics of
+strictly negative curvature, of the length of a shortest essential loop
+contracting in both handlebodies divided by the ordinary systole.
+If the disk sets have distance at least three and $P$ is the least
+geometric intersection number of opposite meridians, we prove
+$P\le\lfloor I_K\lfloor 2I_K\rfloor\rfloor$ and $I_K\le4(P-1)$.
+For the first inequality we count disjoint squares in a torus of
+arclength parameters. For the second we construct a square metric
+from two meridians and shorten their commutator by moving its four
+strands. As an application, divergence of the ratio has a description
+in terms of the two kernels under simultaneous changes of marking.
+\end{abstract}
+\maketitle
+\markboth{Meridian intersection and the common-kernel systolic ratio}{Meridian intersection and the common-kernel systolic ratio}
+
+\section{Two measurements of a splitting}
+
+Let $M=A\cup_\Sigma B$ be a Heegaard splitting of a closed connected
+orientable three-manifold, with $\Sigma$ of genus $g\ge2$.
+Write $\Pi=\pi_1(\Sigma)$ and let $N_A,N_B$ be the kernels of the
+two inclusion maps on fundamental groups. Put $K=N_A\cap N_B$.
+The disk set $\D_A$ consists of essential simple closed curve classes
+bounding disks in $A$, and similarly for $B$. We use the distance $d$
+between these sets in the curve graph, with edges for disjointness
+\cite{Hempel}. Our first invariant is the integer
+\[
+ P=\min\{i(a,b)\mid a\in\D_A,\ b\in\D_B\},
+\]
+where $i$ denotes geometric intersection number. In particular $P$
+measures one pair of disk boundaries. Neither boundary is required
+to belong to a previously chosen system of disks.
+
+For a smooth negatively curved metric $m$ on the marked surface let
+$\ell_m(w)$ be the geodesic length of the free class represented by
+$w\in\Pi$. Define
+\[
+ \sigma_m=\sys(\Sigma,m),\qquad
+ L_K(m)=\min_{1\ne w\in K}\ell_m(w),\qquad
+ I_K=\inf_m\frac{L_K(m)}{\sigma_m}.
+\]
+Thus $L_K$ is the systole of the regular cover corresponding to $K$.
+Both lengths use the same metric. The marking matters because only
+the numerator singles out a subgroup.
+Two noncommuting meridians give a nontrivial element of $K$ by
+taking their commutator. Such a pair can always be obtained by
+changing a basing path, since the centralizer of a nonidentity
+element is cyclic and a nontrivial normal subgroup of a closed
+surface group of genus at least two cannot be cyclic.
+Each length minimum exists by discreteness of the length spectrum
+with finite multiplicities.
+
+\begin{theorem}\label{t:main}
+If $d\ge3$, then
+\begin{equation}\label{eq:main}
+ P\ \le\ \big\lfloor I_K\fl{2I_K}\big\rfloor
+ \quad\text{and}\quad
+ I_K\ \le\ 4(P-1).
+\end{equation}
+The same infimum is obtained by allowing smooth nonpositively curved
+metrics. Neither inequality requires a hypothesis on $\pi_1(M)$.
+\end{theorem}
+
+The first comparison follows from a one-sided shortest-loop argument
+of Lackenby~\cite[Claim~7]{Lackenby} and a refinement of the
+parameter-torus method of Torkaman~\cite[Proposition~2.4]{Torkaman}.
+Torkaman bounds the intersection number of two closed hyperbolic
+geodesics by four times the product of their lengths divided by the
+squared systole. We use the sum of the two arclength distances.
+This gives the constant two, and slicing the resulting squares gives
+the integer improvement in~\eqref{eq:main}. In the other direction
+we exhibit metrics with a short common-kernel curve. The construction
+uses the freedom to vary curvature.
+
+\begin{corollary}\label{c:dist}
+For $d\ge3$ we have
+\[
+  \sqrt{P/2}\le I_K,\qquad d\le4+4\log_2 I_K .
+\]
+In any family of such splittings, boundedness of one of $P,I_K$
+is equivalent to boundedness of the other.
+\end{corollary}
+
+\begin{proof}
+We have $P\le2I_K^2$. Apply Hempel's intersection inequality
+\cite[Lemma~2.1]{Hempel} to a minimizing pair to get
+$d\le2+2\log_2 P$. The reverse comparison of boundedness follows
+from the second inequality of Theorem~\ref{t:main}.
+\end{proof}
+
+For a fixed genus we will characterize escape from every bounded
+interval by a condition on subgroups of $\Pi$ in
+Section~\ref{s:escape}. The two kernels must be re-marked by the
+same surface homeomorphism. Re-marking them independently would
+discard the gluing information.
+
+\section{Packing on two arclength circles}
+
+\begin{lemma}[{\cite[Claim~7]{Lackenby}}]\label{l:short}
+For a smooth negatively curved metric on $\partial A$ a shortest
+essential closed curve contracting in $A$ is a simple meridian.
+\end{lemma}
+
+\begin{proof}
+We recall the argument to make explicit that variable curvature
+is allowed. The cover $Y$ of $\partial A$ defined by $N_A$ is
+the boundary of the universal cover of $A$. It is planar. Indeed,
+cutting along a complete disk system gives a ball, and copies of
+this ball assemble along a tree. Every compact subset of the
+boundary lies in a sphere with holes coming from a finite subtree.
+
+A shortest curve as in the lemma lifts to a systole $z$ in $Y$.
+It is embedded since a repeated visit would give a shorter essential
+loop. Its stabilizer is trivial by compactness, properness of the
+deck action and torsion-freeness of $\pi_1(A)$. Distinct translates
+can only meet transversely, and they meet at most once. Otherwise
+join two intersections by the shorter subarc on each translate.
+This loop is essential by uniqueness of geodesic segments upstairs,
+and rounding a corner makes it shorter than $z$. A single transverse
+intersection would contradict planarity. Thus $z$ projects simply,
+and Dehn's lemma~\cite{Papa} gives a disk.
+\end{proof}
+
+\begin{lemma}\label{l:packing}
+Let $a,b$ be distinct simple closed geodesics of lengths $L_a,L_b$
+on a smooth negatively curved closed surface of systole $\sigma$.
+For $L\ge\max(L_a,L_b)$ put $x=L/\sigma$. Then
+\[
+ i(a,b)\le
+ \min\left\{\left\lfloor\frac{2L_aL_b}{\sigma^2}\right\rfloor,
+             \big\lfloor x\fl{2x}\big\rfloor\right\}.
+\]
+\end{lemma}
+
+\begin{proof}
+Write $S_T=\R/T\Z$ with its shorter-arc distance. Each intersection
+gives one point $(s,t)$ of $S_{L_a}\times S_{L_b}$ via arclength
+parameters. Two distinct points are separated by at least $\sigma$
+in the sum metric. In fact, joining the two crossings by the two
+shorter arcs gives a loop. If it were contractible, the arcs would
+lift to geodesic segments with the same endpoints, contrary to
+transversality. Open balls of radius $\sigma/2$ in the sum metric
+are therefore disjoint. Each is a diamond of area $\sigma^2/2$,
+since both periods are at least $\sigma$. This proves the first bound.
+
+Now stretch both parameter circles linearly to length $L$, which
+cannot decrease either distance. In the coordinates
+\[
+ u=s-t,\qquad v=s+t
+\]
+on the covering plane the sum norm becomes the maximum norm and
+the period lattice is generated by $(L,L)$ and $(-L,L)$.
+The new diamonds are open squares of side $\sigma$. Projection
+to $u\bmod L$ has fibers with $v$-period $2L$. Every square
+projects to a set of length $\sigma$ and on each fiber that it
+meets occupies a single open interval of length $\sigma$.
+This remains true when $\sigma=L$ since the squares are open.
+At most $\fl{2L/\sigma}$ such intervals fit in a fiber.
+Integrating their number over the base circle yields
+$i(a,b)\sigma\le L\fl{2L/\sigma}$.
+\end{proof}
+
+\begin{proof}[Proof of the first inequality in Theorem~\ref{t:main}]
+In the same metric $m$ take the two shortest one-sided curves from
+Lemma~\ref{l:short}. Since $K$ is contained in both one-sided
+kernels, each curve has length at most $L_K(m)$. They are distinct
+because $d\ge3$. Apply Lemma~\ref{l:packing} with $L=L_K(m)$.
+For a sequence of ratios tending to $I_K$ from above the inner
+floor eventually equals $\fl{2I_K}$. Pass to the limit and use
+integrality of $P$.
+\end{proof}
+
+\subsection*{An individual curve}
+For one closed geodesic the same coordinates have a distinguished
+diagonal. The following estimate counts parameter pairs even at
+points with more than two visits.
+
+\begin{proposition}\label{p:self}
+For a primitive closed geodesic of length $L$ in a smooth negatively
+curved metric let $q$ be the number of unordered pairs of distinct
+parameters with the same image. With $x=L/\sigma$ one has
+\[
+ q\le x(x-1),\qquad
+ 2q\le \fl{x-1}\fl{2x}.
+\]
+\end{proposition}
+
+\begin{proof}
+We may suppose $q>0$. Different visits have distinct tangent lines.
+Equal directed tangents would shorten the period, and opposite
+tangents would force zero velocity at the midpoint by time reversal.
+The contacts are isolated and finite by compactness and local
+injectivity. Use all $2q$ ordered pairs in $S_L\times S_L$.
+The previous separation argument applies when the physical points
+differ. For pairs at the same point, at least one parameter arc
+makes a nonconstant geodesic return and hence has length at least
+$\sigma$. Each pair itself lies at distance at least $\sigma$ from
+the diagonal for the same reason, and $L\ge2\sigma$.
+
+The diamonds thus miss a diagonal band of area $L\sigma$ in the
+original coordinates, giving $q\sigma^2\le L^2-L\sigma$. In the
+new coordinates the squares fit in the cylinder
+$\sigma/2\le u\le L-\sigma/2$, with $v$ taken modulo $2L$.
+Place $\fl{x-1}$ equally spaced interior fibers so that the two
+boundary gaps equal all the others. Each gap has width strictly
+less than $\sigma$, so every open square meets a fiber. The same
+capacity bound on each fiber proves the second inequality.
+\end{proof}
+
+For example, if $d\ge3$ then every nontrivial common-kernel class
+fills. Otherwise a compact core of a component cut off by a disjoint
+essential simple curve carries the class. The core is
+$\pi_1$-injective in the surface. The Loop Theorem~\cite{Loop}
+on the two sides gives opposite meridians in the core, so $d\le2$.
+A shortest common-kernel curve is primitive because the two free
+targets are torsion-free. At a vertex with $m$ visits the excess
+of edges over vertices contributed to its trace graph is $m-1$,
+at most $\binom m2$. Euler's formula with at least one disk face
+therefore gives $q\ge2g-1$. In particular
+\[
+ 4g-2\le \fl{I_K-1}\fl{2I_K}.
+\]
+This last application only uses the filling property.
+
+\section{A short commutator in the dual squares}\label{s:squares}
+
+Choose opposite meridians $a,b$ in minimal position realizing $P$.
+We take them geodesic in an auxiliary hyperbolic metric.
+Their union fills, since any essential curve missing both would give
+$d\le2$. Thus the complementary regions are disks. Each has
+alternating sides, with at least four corners by the absence of bigons.
+Regions and their sides are counted with incidence multiplicity.
+In particular $P\ge 2g-1$ by Euler's formula.
+
+Place a unit Euclidean square at each crossing in the dual cell
+structure. Across each successive arc of $a$ or $b$ glue the
+corresponding sides by the isometry prescribed by the oriented surface.
+The old curves become the two midline circuits, both of length $P$.
+At the vertex for a region with $k$ corners the angle is $k\pi/2$.
+This gives a marked Euclidean cone metric $m_0$ with angles at least
+$2\pi$. The two midline directions are distinguished by the names of
+the curves, even if the gluings reverse some coordinate directions.
+
+\begin{lemma}\label{l:unit}
+The ordinary systole of $m_0$ is at least one. If both $a$ and $b$
+are separating, it is at least two.
+\end{lemma}
+
+\begin{proof}
+Take a shortest essential loop, parametrized as a local geodesic.
+Such a loop exists by compactness and uniform local contractibility,
+using uniform convergence of a minimizing sequence at constant speed.
+Between consecutive visits to vertices a geodesic develops to a
+straight segment between lattice points in the unit grid.
+This includes a segment returning to its starting vertex. Each such
+segment has positive length at least one. The visits are isolated
+by the local cone model. A vertex-free closed geodesic develops to
+a straight segment whose terminal frame differs by an orientation
+preserving square-grid isometry fixing its tangent direction. The
+linear part is therefore the identity. The displacement is a
+nonzero integral vector, again of norm at least one.
+
+If the loop has length less than two it consequently develops in
+one piece, either between vertices or with translational holonomy.
+In the grid the vertical and horizontal half-integer lines are
+the preimages along the development of the two midline systems.
+For an integral displacement $(p,q)$, the two transverse crossing
+counts are $|p|,|q|$, up to order. For a closed regular loop start
+away from these lines. A loop lying along a midline would traverse
+a whole original curve and have length at least $P\ge3$.
+If both curves separate, the counts must both be even, which excludes
+every nonzero integral displacement of norm less than two.
+\end{proof}
+
+Base the curves at one crossing and choose directions so that the
+positive $a$ and $b$ tangents point east and north there. Their
+commutator $aba^{-1}b^{-1}$ represents a nontrivial element of $K$.
+It contracts on each side, and in the auxiliary hyperbolic metric
+the two based axes intersect transversely, ruling out commutation.
+The midline representative has length $4P$.
+
+\begin{lemma}\label{l:move}
+For $0<r<1/2$ the same free class has a representative of length
+$4(P-2r)$ avoiding the square vertices.
+\end{lemma}
+\begin{proof}
+Each directed circuit has a flat strip parametrized by
+$(\R/P\Z)\times(-1/2,1/2)$, with the second coordinate increasing
+to the left. Indeed the consecutive unit squares glue across the
+successive sides, and orientability returns the chosen side to itself.
+Only the strip parametrizations are needed. Their images may overlap.
+
+In each of the four directed circuits move to the parallel at
+distance $r$ to the left and keep the interval $[r,P-r]$ of its
+arclength coordinate. In the base square centered at the origin
+these four paths have endpoints, in order,
+\[
+ (r,r)\longrightarrow(-r,r)\longrightarrow(-r,-r)
+       \longrightarrow(r,-r)\longrightarrow(r,r).
+\]
+Each arrow travels around its circuit outside the central part of
+the square, as in Figure~\ref{fig:move}. Thus the paths concatenate.
+Decreasing $r$ continuously to zero recovers the original word.
+\end{proof}
+
+\begin{figure}[ht]
+\centering
+\begin{tikzpicture}[scale=.91,>=Stealth,font=\small]
+\begin{scope}
+\draw[ink,thick] (-1.7,-1.7) rectangle (1.7,1.7);
+\draw[black!40,densely dashed] (-1.7,0)--(1.7,0) (0,-1.7)--(0,1.7);
+\fill[accent!7] (-.82,-.82) rectangle (.82,.82);
+\draw[accent!45,densely dotted] (-.82,-.82) rectangle (.82,.82);
+\foreach \k/\clr in {0/accent,90/rust,180/accent,270/rust}{
+  \begin{scope}[rotate=\k]
+   \draw[\clr,very thick,->] (.82,.82)--(1.67,.82);
+   \draw[\clr,very thick,->] (-1.68,.82)--(-.82,.82);
+  \end{scope}
+}
+\foreach \x in {-.82,.82}\foreach \y in {-.82,.82}
+  \fill[ink] (\x,\y) circle(1.6pt);
+\node[ink] at (0,0) {$O$};
+\node[accent,right] at (1.7,.82) {$a$};
+\node[rust,above] at (-.82,1.7) {$b$};
+\node[accent,left] at (-1.7,-.82) {$a^{-1}$};
+\node[rust,below] at (.82,-1.7) {$b^{-1}$};
+\end{scope}
+\begin{scope}[xshift=4cm]
+\fill[accent!8] (0,.0) rectangle (5.5,.6);
+\draw[ink,thick] (0,-1.1) rectangle (5.5,1.1);
+\draw[black!55,densely dashed] (0,0)--(5.5,0);
+\draw[accent,very thick,->] (.6,.6)--(4.9,.6);
+\draw[ink,|<->|] (0,-.48)--(.6,-.48) node[midway,below] {$r$};
+\draw[ink,|<->|] (4.9,-.48)--(5.5,-.48) node[midway,below] {$r$};
+\draw[ink,<->] (.63,-.48)--(4.87,-.48) node[midway,below] {$P-2r$};
+\node[ink,above] at (2.75,1.17) {One circuit cut at $O$};
+\end{scope}
+\end{tikzpicture}
+\caption{Left, the four turns in the base square. Arrows leaving the
+square return at the opposite edge. Right, the retained interval on
+one of the four parallel paths. The strip length is schematic.}
+\label{fig:move}
+\end{figure}
+
+\subsection*{Smoothing without losing the systolic lower bound}
+Near a cone of angle $2\pi\lambda>2\pi$ use coordinates
+$ds^2+\lambda^2s^2\,d\theta^2$ with $\theta$ of period $2\pi$.
+Take a smooth function $f$ with $f(0)=0$ and $f'$ nondecreasing,
+equal to one near zero and to $\lambda$ beyond a small radius.
+Replace the cone tip by
+\[
+ dt^2+f(t)^2\,d\theta^2 .
+\]
+Via $s=f(t)/\lambda$ the two metrics agree on the outer collar.
+The new metric is smooth at the center and has curvature
+$-f''/f\le0$ off it. The radial identification to the original cone
+is $1$-Lipschitz, because the angular lengths agree and
+$f'/\lambda\le1$. The disks can be arbitrarily small by rescaling
+$f$. Make these changes disjointly and away from the path of
+Lemma~\ref{l:move} for the chosen $r$. Thus its length stays fixed
+and the systole cannot decrease.
+
+Finally, for any smooth nonpositively curved metric $m$ on $\Sigma$,
+let $\kappa$ be its curvature and $\bar\kappa<0$ its average.
+Solve $\Delta_m u=\kappa-\bar\kappa$ with the divergence-of-gradient
+sign convention. Solvability follows from the zero integral of the
+right hand side. For $0<t<1$ the metric $e^{2tu}m$ has curvature
+\[
+ e^{-2tu}\big((1-t)\kappa+t\bar\kappa\big)<0 .
+\]
+The bilipschitz constants tend to one, uniformly controlling the
+lengths of all classes and both systoles. This proves equality of
+the two smooth infima. Applying it after the local replacements
+and then letting $r$ tend to $1/2$ proves the second inequality of
+Theorem~\ref{t:main}.
+
+\begin{corollary}
+If two separating opposite meridians fill and their geometric
+intersection is $p$, then $I_K\le 2(p-1)$.
+\end{corollary}
+\begin{proof}
+Use those meridians in minimal position in the construction, with
+$p$ squares. The second bound of Lemma~\ref{l:unit} divides the
+estimate by two.
+\end{proof}
+
+\section{Limits under common changes of marking}\label{s:escape}
+
+Fix a surface $\Sigma$ and a sequence of splittings marked by it.
+Write $N_{A,j},N_{B,j}$ for the two normal subgroups, $K_j$ for
+their intersection and $P_j$ for their minimum intersection number.
+Convergence of subgroups of $\Pi$ means eventual agreement on each
+finite subset of $\Pi$. Equivalently their characteristic functions
+converge pointwise. The space of subgroups is sequentially compact,
+by diagonal extraction and the subgroup axioms. A homeomorphism
+induces an unambiguous action on normal subgroups, since any two
+choices of basepoint path differ by an inner automorphism.
+
+\begin{theorem}\label{t:escape}
+Suppose every splitting has distance at least three. The following
+conditions are equivalent.
+\begin{enumerate}
+\item $I_{K_j}\to\infty$.
+\item $P_j\to\infty$.
+\item For every subsequence and every choice of homeomorphisms $h_j$
+along it, if the pairs
+\[
+  \big((h_j)_*N_{A,j},(h_j)_*N_{B,j}\big)
+\]
+converge, then at least one limiting subgroup is trivial.
+\end{enumerate}
+\end{theorem}
+
+\begin{proof}
+The first two conditions are equivalent by Theorem~\ref{t:main}.
+If the second fails, pass to a subsequence with bounded $P_j$.
+There are only finitely many simultaneous homeomorphism types of
+ordered filling pairs of simple curves with at most that many
+intersections. To see this, record their finite four-valent graph,
+including the cyclic orders at vertices and the two marked circuits.
+These determine an oriented regular neighborhood with both curves.
+Its complementary disks extend any such identification to the whole
+surface. As $d\ge3$, minimizing pairs fill. We can thus pass to a
+further subsequence and use common re-markings to make both curves
+fixed. A convergent subsequence of the subgroup pairs now has a
+nontrivial element in each limit, represented by the corresponding
+fixed meridian.
+
+Conversely, suppose that some simultaneous re-marking has two
+nontrivial limits. The limits are normal. Choose noncommuting
+elements $u,v$, one from each limit, conjugating one if necessary.
+Eventually the fixed nontrivial word $[u,v]$ belongs to both
+re-marked kernels. In a single reference metric $m$ the ratios
+along this subsequence are therefore at most
+$\ell_m([u,v])/\sigma_m$, by pulling the metric back. This
+contradicts the first condition.
+\end{proof}
+
+In particular a diverging sequence must lose all short simultaneous
+witnesses in every marking. This formulation uses the whole
+surface groups. A bound on an unmarked abstract free quotient alone
+does not specify the pair of curves needed for the square construction.
+
+\begin{thebibliography}{9}
+\bibitem{Hempel}
+J. Hempel,
+\href{https://arxiv.org/abs/math/9712220}{3-manifolds as viewed from the curve complex},
+\emph{Topology} \textbf{40} (2001), 631--657.
+
+\bibitem{Lackenby}
+M. Lackenby,
+\href{https://doi.org/10.2140/gt.2002.6.889}{Attaching handlebodies to 3-manifolds},
+\emph{Geom. Topol.} \textbf{6} (2002), 889--904.
+
+\bibitem{Papa}
+C.~D. Papakyriakopoulos,
+\href{https://doi.org/10.2307/1970113}{On Dehn's lemma and the asphericity of knots},
+\emph{Ann. of Math.} (2) \textbf{66} (1957), 1--26.
+
+\bibitem{Loop}
+J. Stallings,
+\href{https://doi.org/10.2307/1970146}{On the loop theorem},
+\emph{Ann. of Math.} (2) \textbf{72} (1960), 12--19.
+
+\bibitem{Torkaman}
+T. Torkaman,
+\href{https://doi.org/10.1007/s10711-025-01041-2}{Intersection number, length, and systole on compact hyperbolic surfaces},
+\emph{Geom. Dedicata} \textbf{219} (2025), article 80.
+See also \href{https://arxiv.org/abs/2306.09249}{arXiv:2306.09249}, Proposition~2.4.
+\end{thebibliography}
+\end{document}

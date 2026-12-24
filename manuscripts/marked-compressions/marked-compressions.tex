@@ -1,0 +1,704 @@
+% Standalone manuscript. Compile with pdfLaTeX until references stabilize.
+\documentclass[11pt,a4paper,reqno]{amsart}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,amssymb,amsthm}
+\usepackage[width=154mm,height=236mm,headheight=14pt,headsep=6mm]{geometry}
+\usepackage{microtype,tikz}
+\definecolor{ink}{HTML}{183754}
+\definecolor{accent}{HTML}{006A67}
+\usepackage[colorlinks=true,linkcolor=ink,citecolor=accent,urlcolor=ink,
+  pdfauthor={},pdftitle={Minimal marked compression bodies for finite families of surface loops}]{hyperref}
+\usepackage{bookmark}
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{corollary}[theorem]{Corollary}
+\newtheorem{lemma}[theorem]{Lemma}
+\numberwithin{equation}{section}
+\newcommand{\Z}{\mathbb Z}
+\newcommand{\supp}{\operatorname{supp}}
+\setcounter{tocdepth}{1}
+\raggedbottom
+\clubpenalty=10000
+\widowpenalty=10000
+\displaywidowpenalty=10000
+
+\begin{document}
+\newcommand{\N}{\mathcal N}
+\newcommand{\Pset}{\mathcal P}
+\newcommand{\Wset}{\mathcal W}
+\newcommand{\A}{\mathcal A}
+\newcommand{\im}{\operatorname{im}}
+\title{Minimal marked compression bodies\\for finite families of surface loops}
+\subjclass[2020]{Primary 57K30. Secondary 57K20, 20F10}
+\keywords{Compression body, handlebody, meridian, surface group, free quotient}
+\begin{abstract}
+Given finitely many closed curves on a marked closed orientable surface,
+we compute all minimal marked compression bodies in which they are
+null-homotopic. They form a finite antichain, even when the curves
+have self-intersections. The proof bounds the intersection of a
+first meridian with a fixed filling graph by twice its number of
+unordered pairs of coincident visits. A recursion over compressed
+surfaces then describes all handlebody solutions. We decide whether
+there are none, finitely many, or infinitely many, and in the last
+case construct solutions with pairwise distinct integral meridian
+lattices. We also allow finitely many prescribed loops to remain
+nontrivial simultaneously.
+\end{abstract}
+\maketitle
+\markboth{Minimal marked compression bodies}{Minimal marked compression bodies}
+
+\section{The finite description}
+
+Let $S$ be a closed connected oriented surface of genus $g\ge1$.
+A handlebody with boundary identified with $S$ determines which
+loops on $S$ are null-homotopic in the handlebody. Consider the inverse problem.
+If a finite family of loops is required to contract, how much of the
+handlebody is determined? A single nonseparating simple curve in
+genus two already permits infinitely many choices. Compressing along
+that curve leaves a torus on which the meridian slope is still free.
+For an immersed curve there is no prescribed first compression.
+
+We use marked compression bodies in the sense of
+Biringer and Vlamis~\cite{BV}, allowing the product. Start with
+$S\times[0,1]$, attach $2$-handles along disjoint essential circles
+on $S\times\{0\}$, and cap off the resulting sphere components
+by balls. The identified copy of $S$ at the other end is
+$\partial_+ C$. The remaining boundary is $\partial_- C$.
+We identify two such manifolds if there is a homeomorphism between
+them respecting their positive boundary markings. Isotoping a
+marking has no effect, by extension over a collar.
+Write $C\le D$ if the positive marking extends to an embedding of
+$C$ in $D$. With base paths understood, put
+\[
+  \Pi=\pi_1(S), \qquad
+  \N(C)=\ker\bigl(\Pi\longrightarrow\pi_1(C)\bigr).
+\]
+By the marked embedding criterion of Biringer, Johnson and
+Minsky~\cite[preprint, Lemma~4.2]{BJM},
+\begin{equation}\label{eq:order}
+ C\le D\quad\Longleftrightarrow\quad \N(C)\subseteq\N(D),
+\end{equation}
+and equality of kernels is equivalent to marked homeomorphism.
+In genus one this follows directly from the classification by
+primitive meridian slopes and the product.
+
+A compression body \emph{kills} a family $\Pset$ of free homotopy
+classes if representatives of all its members lie in $\N(C)$.
+All input curves may be given as closed edge paths in a finite
+triangulation. We impose no primitivity or simplicity requirement.
+
+\begin{theorem}\label{thm:main}
+There is an algorithm that, given $S$ and a finite family $\Pset$,
+outputs a finite list $\A$ of marked compression bodies such that
+\[
+ D\text{ kills }\Pset
+ \quad\Longleftrightarrow\quad
+ C\le D\text{ for some }C\in\A .
+\]
+The entries are pairwise incomparable and comprise exactly the
+minimal marked compression bodies killing $\Pset$.
+The list is unique up to order and marked homeomorphism.
+\end{theorem}
+
+The algorithm records successive compressions, including the
+identifications of their lower surfaces. A \emph{handlebody filling}
+of $C$ attaches one handlebody to each component of $\partial_-C$
+using any boundary identification. The result is a handlebody,
+as is seen by turning the construction upside down and attaching
+$1$-handles to the filled components.
+
+\begin{theorem}\label{thm:applications}
+For the same input, one can decide whether the set of marked
+handlebodies killing $\Pset$ is empty, finite and nonempty, or
+infinite. In the finite case one can list all of them. In the
+infinite case one can construct an integer family with pairwise
+distinct kernels on integral first homology.
+Given a further finite family $\Wset$, one can also decide whether
+some marked handlebody kills $\Pset$ and keeps every member of
+$\Wset$ nontrivial, and construct one whenever it exists.
+\end{theorem}
+
+A handlebody kernel on $S$ is precisely the kernel of an epimorphism
+$\Pi\twoheadrightarrow F_g$, where $F_g$ is free of rank $g$.
+The realization direction is classical, see Jaco~\cite{Jaco} and
+Leininger--Reid~\cite[Lemmas~2.1--2.2]{LR}.
+Thus mere existence with $\Wset$ empty reduces to testing whether
+$\Pi/\langle\!\langle\Pset\rangle\!\rangle$ has corank $g$.
+For algorithms for corank see Razborov~\cite{Raz} and
+Ferry~\cite{Ferry}. Our objective is to describe the solution
+kernels on the given surface, including when there are infinitely
+many. All statements keep the marking fixed throughout.
+
+We first construct a finite list covering the handlebody solutions.
+A meridian with controlled intersection supplies the finite branching
+at the first step. Normal forms in free products specify exactly
+which constraints pass to lower surfaces. Finally we show that
+handlebody fillings can simultaneously detect any finitely many
+nontrivial elements of a compression body. This last step promotes
+the list to the full assertion of Theorem~\ref{thm:main}.
+
+\section{An intersection bound for a first meridian}
+
+Give $S$ of genus at least two a hyperbolic metric. Take a finite
+family of closed geodesics, retaining a single primitive period
+of each distinct unoriented trace. Here a primitive period excludes
+proper powers. Denote their union by $G$. At a point $z$ with
+$m_z$ visits count all branches of all the retained periods, and put
+\[
+ Q(G)=\sum_{z:\,m_z\ge2}\binom{m_z}{2}.
+\]
+Different visits have distinct tangent lines. Coincident directions
+would identify the periods or give a smaller period, and a reversed
+self-coincidence would give a parametrization invariant under a
+reflection, impossible at its fixed points. Local embeddedness and
+compactness then give finitely many multiple points.
+
+\begin{proposition}\label{prop:meridian}
+Let $H$ be a handlebody marked by $S$. If one member $c$ of the
+retained family is null-homotopic in $H$, there is an essential
+properly embedded disk in $H$ whose boundary meets $G$ transversely
+away from the multiple points in at most $2Q(G)$ points.
+If $G$ consists of $c$ alone and $q=Q(G)>0$, the bound is $2q-2$.
+\end{proposition}
+
+\begin{proof}
+For simple $c$, Dehn's lemma~\cite{Papa} gives a disk with this
+boundary. A sufficiently close parallel misses $c$ and crosses
+each of the other local branches at a point of $c$ just once.
+These crossings number at most $Q(G)$.
+
+Suppose $c$ is nonsimple. Call the boundary of a disk its rim.
+Among systems of $g$ disjoint disks
+cutting $H$ to a ball, choose one minimizing the sum of geometric
+intersections of its rims with all retained periods. The integer
+minimum exists. Straighten the rims to disjoint simple geodesics.
+They realize the geometric intersection numbers, since each
+transverse crossing of lifts has alternating ends at infinity and
+two lifted lines meet at most once. An isotopy keeps the ends of
+each lifted rim unchanged. Different orbits of crossing pairs of
+lifts thus require distinct parameter contacts. If a rim coincides
+with a simple trace, move it to a close parallel. The remaining
+crossings persist by transversality. Small perturbations now move
+the rims off all multiple points without changing any counts.
+All rim isotopies extend through a collar of $H$.
+
+Cut on the disks. On the boundary sphere of the ball, each disk
+$D_i$ has two copies $D_i^+,D_i^-$, called spots. The complement
+of the open spots is the cut surface. We use the following
+observation. If a simple circle in the interior of this surface
+separates the spots into two nonempty sets, pushing either of its
+sphere disks into the ball gives an essential disk in $H$. Indeed,
+if a pair of spots is separated, regluing makes the circle
+nonseparating. Otherwise each side contains a whole pair and
+acquires positive genus.
+
+First suppose $c$ misses the system. Take a small closed regular
+neighborhood of its entire image in the cut surface. Its complement
+in the sphere consists of disks, since the neighborhood is connected.
+Call a complementary disk occupied if it contains a spot. At least
+two are occupied, for otherwise filling the empty disks would
+put $c$ in a disk missing the spots, contrary to essentiality on $S$.
+Any occupied disk gives an essential disk by the observation.
+At a multiple point $z$ on $c$, the neighborhood contains at least
+two of the $2m_z$ local half-branches along their bands. Each
+remaining half-branch crosses the frontier at most once. Indeed,
+use a small radial chart at each multiple point and narrow bands
+on the intervening edges, disjoint from the other branches.
+The total over all frontier circles is at most
+$\sum_{z\in c,\ m_z\ge2}2(m_z-1)\le2Q(G)$.
+In the single-curve case an original system disk already misses $c$.
+
+Now suppose $c$ crosses the system. Reading signed crossings gives
+a nonempty trivial word in the free generators dual to the disks.
+An adjacent inverse pair cuts out a subarc $J$ returning to the same
+spot, say $D_i^+$, with distinct endpoints and interior avoiding
+the spots. This arc cannot be homotoped rel endpoints into the
+spot boundary in the cut surface. Otherwise, after regluing and
+undoing the small perturbations at the endpoints, the original
+geodesic segment would be homotopic rel endpoints into the old
+geodesic rim. The endpoint motions here lie in small disk charts
+around the transverse branches, including the case of a parallel
+displacement. On lifting the homotopy, the positive segment would
+lie on the lifted rim line by uniqueness, contrary to transversality.
+Coincident lifted endpoints would already contradict positivity of
+the geodesic segment.
+
+Take a closed regular neighborhood $N$ of the full union
+$D_i^+\cup\im J$ in the sphere, disjoint from all other spots.
+Again at least two complementary disks are occupied. With only
+one, adjoining the empty disks to $N$ and deleting the interior of
+$D_i^+$ would give an annulus containing $J$, contradicting the
+preceding paragraph. Each occupied disk gives an essential disk.
+The one containing $D_i^-$ gives a replacement for $D_i$ in the
+complete system. Cutting on this new disk separates the two spots
+of $D_i$ into different balls, so reattaching just the $i$th handle
+gives a ball.
+
+Let $n_i$ be the old total number of graph crossings on the $i$th
+rim. On the plus spot these give $n_i$ endpoints, two already
+incorporated in $J$. At a multiple point visited $j_z$ times by
+$J$, its bands account for $2j_z$ half-branches. The same radial
+charts as above therefore give
+\begin{equation}\label{eq:budget}
+ \#(\partial N\cap G)\ \le\
+ n_i-2+\sum_{z\in J,\ m_z\ge2}2(m_z-j_z)
+ \ \le\ n_i-2+2Q(G).
+\end{equation}
+Here $G$ denotes its cut pieces and the frontier misses all spots.
+The replacement rim accounts for at least $n_i$ crossings by the
+choice of system. Subtracting it in~\eqref{eq:budget} leaves at most
+$2Q(G)-2$ crossings for any other occupied disk.
+\end{proof}
+
+\section{Computing the possible first compressions}
+
+\begin{lemma}\label{lem:first}
+Suppose $g\ge2$ and $\Pset$ contains an essential class.
+There is a computable finite collection of essential simple curves
+on $S$ such that every marked handlebody killing $\Pset$ has a
+meridian in this collection, up to isotopy on $S$.
+\end{lemma}
+
+\begin{proof}
+Take the geodesic traces of the essential input classes together
+with a finite filling family of geodesics. Such a family is obtained
+from a pants decomposition by adding a simple closed curve crossing
+each given cuff essentially. Indeed an essential simple curve
+disjoint from the pants curves is isotopic to a cuff. The reference
+graph is connected with disk faces. To see this, every boundary
+curve of its small regular neighborhood must be inessential by
+the filling condition. Each connected component carries an essential
+closed curve, so the disk bounded by each of its boundary curves
+must lie outside that component. Capping a component by these
+disks gives the whole surface and leaves no room for a second
+component carrying an essential curve. Adding other essential traces
+preserves connectedness and the disk-face property.
+
+Use the combined graph $G$ with repetitions removed as in
+Proposition~\ref{prop:meridian}. If a class is killed, so is its
+primitive root, since a handlebody group is torsion-free.
+Enumerate the distributions of at most $2Q(G)$ crossings among
+the open graph edges. For each edge put the prescribed number of
+points in order along it. Cut the surface along the graph and,
+within each of the resulting disks, enumerate the noncrossing
+pairings of the boundary points. Keep separate the two boundary
+copies of an edge even if they occur in the same disk. Reglue at
+the prescribed points and retain only connected essential curves.
+A curve in the proposition occurs in this enumeration up to isotopy.
+Its crossings can be slid in order along the edges. In a disk a
+disjoint system of proper arcs with prescribed endpoints is
+determined up to isotopy by its matching, as is seen by removing
+outermost arcs successively.
+
+We give the effective details to ensure that this argument produces
+curves on the input surface. One may work in the regular hyperbolic
+$4g$-gon with interior angles $2\pi/(4g)$ and side identifications
+given by the standard product of commutators. The corners form
+one smooth point. A piecewise linear identification of the input
+with a triangulated topological model of this polygon quotient
+can be found by the constructive classification of triangulated
+surfaces. Alternatively enumerate pairs of isomorphic subdivisions.
+This terminates by the piecewise linear classification of surfaces.
+Rational barycentric vertices suffice, since the new vertices of a
+finite subdivision may be perturbed within their original faces
+while preserving edge orders and the signs of all small triangle
+areas. Retain the chosen identification in both directions. For a
+geometric side pairing it suffices to mark corresponding points of
+the paired sides in order and extend the boundary identification
+over the polygon.
+
+In the Klein disk the polygon and its side pairings have real
+algebraic data. For instance its circumradius $\rho$ satisfies
+$\cosh\rho=\cot^2(\pi/(4g))$ by the right triangle with vertices
+the center, a corner and a side midpoint. The Klein radius is
+$\tanh\rho$, and matching the endpoint frames of paired sides in
+the hyperboloid model gives algebraic Lorentz matrices. The
+universal development gives the tiling by the deck group. The
+matrix of a word is obtained by its side crossings, so equality
+to the identity is decidable. A nonidentity matrix has an axis
+with algebraic ideal endpoints. If $x$ is their Euclidean midpoint,
+the segment from $x$ to its image represents one period of the
+given word, possibly a power.
+
+Enumerate tiles until one containing $x$ is found, then explore
+edge-adjacent closed tiles meeting the segment, suppressing
+duplicates by matrix equality. At a tiling vertex all incident
+closed tiles meet the segment and their adjacency is cyclic.
+Thus this search reaches every required tile. It terminates by
+local finiteness. Pull the clipped segments back to the polygon
+and overlay them, subdividing at intersections and overlap
+endpoints. Identify coincident pieces, including those on paired
+sides. At a side or vertex, transport all germs to one covering
+chart before comparing them. These are algebraic line and
+incidence tests. Following straight continuation to the first
+return of a directed edge recovers a primitive period. In
+particular an artificial cut or a repeated traversal contributes
+no spurious contact to $Q(G)$. Subdivision now gives a finite
+cellular model with the original side identifications. Pairing
+the boundary points in its cut faces and testing essentiality by
+the matrix word test completes the calculation.
+\end{proof}
+
+\section{Passing equations through a compression}
+
+For an essential simple curve $a$ on $S$, write $C(a)$ for the
+compression body obtained with one attaching circle $a$.
+The lower boundary is obtained by cutting along $a$ and capping
+the two new circles. In the following lemma $g\ge2$, so all its
+components $S_1,\ldots,S_k$ have positive genus.
+
+\begin{lemma}\label{lem:recurse}
+From $a$ and $\Pset$ one can compute finitely many tuples
+$(\Pset_1,\ldots,\Pset_k)$ of finite families of loops on the
+respective $S_j$. For any compression bodies $B_j$ marked by $S_j$,
+the union of $C(a)$ with these $B_j$ kills $\Pset$ if and only if
+some tuple has every $\Pset_j$ killed by $B_j$.
+\end{lemma}
+
+\begin{proof}
+View $C(a)$ from below as the lower products joined by one
+$1$-handle. With base paths fixed, the map on attaching the
+$B_j$ is
+\[
+ \left(\mathop{\ast}_{j=1}^k\pi_1(S_j)\right)*F
+ \ \longrightarrow\
+ \left(\mathop{\ast}_{j=1}^k\pi_1(B_j)\right)*F ,
+ \qquad
+ F=\begin{cases}
+       1 &\text{if $a$ separates},\\
+       \langle t\rangle &\text{otherwise}.
+    \end{cases}
+\]
+It acts by the individual boundary maps and fixes $F$.
+Indeed, shrink the connecting handle to an edge, with the same
+access paths in the lower surfaces before and after gluing.
+For a nonseparating compression the path over that edge and back
+via the chosen accesses gives $t$. For a separating compression
+the edge belongs to a spanning tree. These choices can be made
+in a triangulation. Cut each input path transverse to $a$ into
+arcs. Join each arc endpoint to the center of its cap disk and
+then to the component basepoint. This expresses the path as
+surface words interspersed with traversals of the connecting edge.
+A path missing $a$ gives a surface word directly.
+
+For each resulting list of syllables, enumerate all sequences
+of the following operations ending with the empty list.
+\begin{enumerate}
+\item Multiply two adjacent syllables in the same factor, retaining
+their product as a single word in that factor.
+\item Delete a syllable. In $F$ this is allowed only for exponent
+zero. In a surface factor record its current word as an equation
+on that particular $S_j$.
+\end{enumerate}
+The length of the list decreases at every step. Take simultaneous
+choices of sequences for the finitely many input words and collect
+their recorded equations by component. Any successful tuple
+renders every deletion valid after gluing. Conversely a trivial
+word in the target free product reduces to the empty list using
+adjacent multiplication and deletion of identity syllables. All
+its steps occur in the enumeration and all its deletion equations
+hold. Nullity is invariant under the initial choices of conjugates.
+\end{proof}
+
+For example, in the nonseparating case consider the word
+$tut^{-1}vtwt^{-1}z$ with $u,v,w,z$ in the lower surface group.
+It becomes trivial precisely if one of the two systems
+\[
+  \{u=1,\ w=1,\ vz=1\},
+  \qquad
+  \{v=1,\ uw=1,\ z=1\}
+\]
+holds after filling. Indeed, a first cancellation of $t$ against
+$t^{-1}$ occurs through $u$, $w$, or $v$. Requiring all four
+surface words to vanish separately would lose solutions.
+
+\begin{proposition}\label{prop:list}
+One can compute a finite list $\mathcal L$ of marked compression
+bodies killing $\Pset$ whose handlebody fillings are exactly the
+marked handlebodies killing $\Pset$.
+\end{proposition}
+
+\begin{proof}
+Proceed by induction on the genus. For a family of trivial
+classes output the product. On a torus a nonzero family of
+vectors in $\Z^2$ can be killed exactly when its nonzero vectors
+lie on one rational line. In that case output the solid torus
+with the corresponding primitive meridian slope. Otherwise
+output the empty list.
+
+In higher genus with an essential input, take the curves of
+Lemma~\ref{lem:first}. For each $a$ and each tuple supplied by
+Lemma~\ref{lem:recurse}, compute the lists for the lower components.
+Append to $C(a)$ one choice from each lower list, gluing along
+the full identified closed surfaces. Each composite is a
+compression body, as one sees by concatenating the constructions
+by $1$-handles from below. Its positive marking is unchanged.
+All lower genera are smaller, including both genera in the
+separating case, so the finite recursion terminates.
+Lemma~\ref{lem:recurse} shows that the composite already kills
+the input. This remains true under every subsequent filling.
+
+Conversely, let $H$ be a marked handlebody killing the input.
+One candidate $a$ bounds an essential disk in $H$. Isotope its
+rim by a collar to the chosen representative. A neighborhood of
+the boundary and disk realizes the marked $C(a)$, with lower
+handlebodies given by cutting $H$ along the disk. These are
+handlebodies by the usual disk-cut property of a handlebody.
+The lower pieces satisfy one of the computed tuples, so induction
+expresses each as a filling of a lower entry. Their boundary
+identifications are carried along the entire closed compressed
+surfaces. In particular no independent choice of a lift through
+a punctured surface is needed to recover $H$.
+\end{proof}
+
+\section{Detecting elements by handlebody fillings}
+
+We need a simultaneous separation property. For a finite set of
+nonidentity elements, the same filling must preserve every member.
+We give the construction to specify the boundary markings of the
+free quotients used below.
+
+\begin{lemma}\label{lem:detect}
+Let $F$ be a closed connected oriented surface of positive genus
+and $W$ a finite subset of $\pi_1(F)\setminus\{1\}$. There is a
+marked handlebody with boundary $F$ in which no element of $W$
+becomes trivial. Such a marking can be found effectively.
+\end{lemma}
+
+\begin{proof}
+On a torus choose a primitive meridian slope outside the finitely
+many rational lines determined by $W$. For genus $h\ge2$,
+identify $F$ with the boundary of $P\times[0,1]$, where $P$ is
+a sphere with $h+1$ holes. This product is a genus-$h$ handlebody.
+Its boundary has two copies of $P$ joined by $h+1$ annuli.
+Choose a basepoint and stems to the boundary circles in $P$,
+and use the same choices in both copies. Write
+$G_0=\pi_1(P)\cong F_h$ and denote the based peripheral elements
+by $p_0,\ldots,p_h$. A path between the two basepoints along
+a stem, across the corresponding annulus and back along the
+copied stem projects trivially to $P$.
+
+Apply $n$ Dehn twists in each annulus, with the sign chosen so
+that this path from the first copy to the second now projects
+to $p_i^n$ for annulus $i$. For a reverse crossing it projects
+to $p_i^{-n}$. The copies of $P$ are fixed. For a word in $W$
+choose a reduced path in this graph of spaces. Concretely,
+when two successive crossings use the same annulus and the
+intervening path represents a power of its peripheral element,
+homotope that path across the annulus and remove the two
+crossings. Iterate until this move is impossible.
+
+If no crossing remains, projection to $P$ is nontrivial for every
+$n$, since an inessential loop on a copy of $P$ was already
+trivial on $F$. Otherwise the image in $G_0$ has the form
+\[
+ w_n=b_0p_{i_1}^{\epsilon_1 n}b_1\cdots
+       b_{m-1}p_{i_m}^{\epsilon_m n}b_m ,
+ \qquad m\ge1,\quad \epsilon_j\in\{1,-1\}.
+\]
+The intervening $b_j$ are fixed elements of $G_0$. If
+$i_j=i_{j+1}$, then $b_j\notin\langle p_{i_j}\rangle$ by
+the reduction, since crossings alternate direction.
+
+For completeness, consider the boundary of the Cayley tree of
+$G_0$ in a free basis. Every $p_i$ is indivisible and no two
+have proportional homology classes. Indeed the oriented
+peripheral vectors in a suitable basis are the coordinate
+vectors and the negative of their sum, with $h\ge2$.
+If two axes of translations share an endpoint, they share a ray.
+Their commutator fixes a vertex sufficiently far along that
+ray and hence is trivial. The axes then coincide. The stabilizer
+of a line acts on it by translations, since reflections would
+fix a vertex or invert an edge. It is cyclic, so the stabilizer of
+the axis of $p_i$ is exactly $\langle p_i\rangle$.
+It follows that the attracting end of $p_{i_{j+1}}^{\epsilon_{j+1}}$,
+translated by $b_j$, differs from the repelling end of
+$p_{i_j}^{\epsilon_j}$. For distinct indices this follows from
+the homology classes, and for equal indices from the reduction.
+
+A translation raised to the $n$th power sends the complement of
+any neighborhood of its repelling end uniformly towards its
+attracting end as $n\to\infty$. In reduced infinite words this
+follows by conjugating the translation to a cyclically reduced
+word and bounding cancellation outside a neighborhood of its
+inverse periodic ray. Choose an end $\xi$ such that $b_m\xi$
+avoids the last repelling end and $\xi$ differs from the first
+attracting end translated by $b_0$. These conditions exclude
+at most two ends. Applying the factors from right to left shows
+that $w_n\xi$ converges to the latter translated attracting end.
+Hence $w_n$ is nontrivial for every sufficiently large $n$.
+One integer works for the finite set $W$. Successive integer
+twists and free reduction find such an integer.
+\end{proof}
+
+\begin{corollary}\label{cor:detect}
+Given a marked compression body $C$, any finite collection of
+nonidentity elements of $\pi_1(C)$ survives simultaneously in
+some handlebody filling of $C$, which can be computed.
+\end{corollary}
+
+\begin{proof}
+For $\partial_-C=\varnothing$ take $C$ itself. Otherwise use
+the construction by $1$-handles from below. After contracting
+a maximal tree in the connecting graph, $\pi_1(C)$ is the free
+product of the closed lower surface groups and a free group.
+In each lower factor collect all nontrivial syllables appearing
+in the reduced words of the given elements. Use
+Lemma~\ref{lem:detect} on each lower surface with its finite set.
+Gluing replaces each factor by the corresponding handlebody
+group, preserving the free factor coming from the connecting
+graph. Each nonempty reduced word remains reduced and nonempty.
+\end{proof}
+
+\section{Minimality and the solution set}
+
+\begin{proof}[Proof of Theorem~\ref{thm:main}]
+Take the finite list $\mathcal L$ of Proposition~\ref{prop:list}.
+Each entry kills $\Pset$. If $D$ kills $\Pset$ but contains no
+entry, choose for every $C_i\in\mathcal L$ an element
+\[
+ u_i\in\N(C_i)\setminus\N(D)
+\]
+using~\eqref{eq:order}. Corollary~\ref{cor:detect} supplies one
+handlebody filling of $D$ preserving all the $u_i$. This
+handlebody kills $\Pset$ and hence fills some $C_i$, contradicting
+survival of $u_i$. If $\mathcal L$ is empty, filling $D$ arbitrarily
+already gives the contradiction. Conversely any $D$ containing
+an entry kills $\Pset$ by inclusion.
+
+The order test in~\eqref{eq:order} is effective. Each kernel is
+normally generated by finitely many attaching words. To record an
+attachment on a later lower component, express its based word in
+the group before attachment and lift it to $\Pi$. The lift exists
+because attaching $2$-handles only takes quotients and sphere caps
+do not change fundamental groups. One can enumerate surface words
+and test their images in that intermediate group until finding
+a lift. Throughout, the word problem is solved by free product
+normal form and the surface word tests of Lemma~\ref{lem:first},
+using integral coordinates for tori. The factor maps are obtained
+by the chosen access paths as in Lemma~\ref{lem:recurse}.
+To test inclusion, evaluate one list of normal generators in the
+other compression body. Equality is mutual inclusion.
+
+Discard duplicate entries and every entry strictly above another.
+If a smaller solution lay below one of the remaining entries,
+it too would contain a listed entry, contradicting the deletion
+rule. Every minimal solution must contain and hence equal one
+of the remaining entries. This gives the desired antichain.
+\end{proof}
+
+\begin{proof}[Proof of Theorem~\ref{thm:applications}]
+An empty list means there are no solutions. If every entry is
+a handlebody, each is already a complete solution and the list
+is exhaustive. Indeed a marked embedding of a handlebody into
+a connected compression body with the same positive boundary
+is onto, by invariance of domain on the interior and a collar
+at the boundary.
+
+Suppose some entry $C$ has nonempty lower boundary
+$F_1\sqcup\cdots\sqcup F_s$. Abelianizing the connecting graph
+description gives
+\[
+ H_1(C;\Z)=
+ \left(\bigoplus_{i=1}^{s}H_1(F_i;\Z)\right)\oplus\Z^b ,
+\]
+where $b$ is the cycle rank of the graph. The displayed surface
+summands are induced by inclusion. Fix all lower handlebody
+fillings except on $F_1$. On $F_1$ choose a standard meridian
+system with homology basis $a_1,\ldots,a_h$ for its meridian
+lattice and a simple dual $b_1$ to $a_1$ disjoint from the others.
+Twist the filling by $n$ turns about $b_1$, with sign chosen so
+that the meridian lattice becomes
+\[
+ L_1(n)=\langle a_1+nb_1,a_2,\ldots,a_h\rangle,
+ \qquad n\in\Z .
+\]
+These subgroups are distinct by projection to the first
+symplectic coordinate plane. On filling, the kernel in $H_1(C;\Z)$
+is the direct sum of the lower meridian lattices, since the free
+graph term is unchanged. The map $H_1(S;\Z)\to H_1(C;\Z)$
+is onto, so the inverse images of these kernels on $S$ are
+pairwise distinct as well.
+
+For the final assertion, check the images of $\Wset$ in each
+entry. If a single entry keeps all these words nontrivial, apply
+Corollary~\ref{cor:detect} to that entry and those images.
+If every entry kills at least one of the words, so does every
+handlebody solution by Theorem~\ref{thm:main}.
+\end{proof}
+
+\begin{corollary}
+The set of words killed by every marked handlebody solution
+is the computable intersection $\bigcap_{C\in\A}\N(C)$, with
+the empty intersection interpreted as $\Pi$.
+\end{corollary}
+\begin{proof}
+A word outside the intersection can be kept nontrivial by the
+last part of Theorem~\ref{thm:applications}. The reverse inclusion
+follows from~\eqref{eq:order}.
+\end{proof}
+
+\subsection*{Three outcomes on one surface}
+Fix a standard cut system $a_1,\dots,a_g$ on $S$ with $g\ge2$.
+Prescribing all its curves gives a single marked handlebody.
+Indeed, compressing along them gives a handlebody, and the
+kernel of that handlebody is normally generated by the $a_i$.
+Thus every solution contains it by~\eqref{eq:order} and equals it.
+Omitting $a_g$ leaves a compression body with a lower torus.
+Twisting the lower marking as above gives infinitely many
+solutions. Conversely, prescribing the full system and also a
+simple curve meeting $a_g$ once gives no solution. Two disk
+boundaries in a handlebody have zero algebraic intersection on
+its boundary, as follows by orienting the intersection arcs of
+transverse disks.
+
+\subsection*{Further questions}
+The construction allows arbitrary lower fillings of one marked
+surface. For two prescribed handlebodies on the same surface, a
+different question is whether a single change of marking can
+place the given family in both kernels. The finite list reduces
+this to seeking a common change of marking putting two specified
+finite systems of attaching curves into the respective disk sets,
+for at least one ordered pair of entries. The two individual
+inclusion tests do not provide such a simultaneous search bound.
+
+\begin{thebibliography}{99}
+
+\bibitem{BJM}
+I. Biringer, J. Johnson and Y. Minsky,
+\href{https://doi.org/10.1112/jtopol/jtt021}{Extending pseudo-Anosov maps into compression bodies},
+\emph{J. Topol.} \textbf{6} (2013), 1019--1042.
+Preprint \href{https://arxiv.org/abs/1011.0021}{arXiv:1011.0021}.
+
+\bibitem{BV}
+I. Biringer and N.~G. Vlamis,
+\href{https://doi.org/10.1112/jlms.12011}{Automorphisms of the compression body graph},
+\emph{J. Lond. Math. Soc.} (2) \textbf{95} (2017), 94--114.
+
+\bibitem{Ferry}
+K. Ferry,
+\href{https://arxiv.org/abs/2612.09599}{Computing the corank for finitely presented groups in polynomial space},
+preprint (2026), \href{https://arxiv.org/abs/2612.09599}{arXiv:2612.09599}.
+
+\bibitem{Jaco}
+W. Jaco,
+\href{https://doi.org/10.1090/S0002-9947-1969-0253340-0}{Heegaard splittings and splitting homomorphisms},
+\emph{Trans. Amer. Math. Soc.} \textbf{144} (1969), 365--379.
+
+\bibitem{LR}
+C.~J. Leininger and A.~W. Reid,
+\href{https://doi.org/10.2140/agt.2002.2.37}{The co-rank conjecture for $3$-manifold groups},
+\emph{Algebr. Geom. Topol.} \textbf{2} (2002), 37--50.
+
+\bibitem{Papa}
+C.~D. Papakyriakopoulos,
+\href{https://doi.org/10.2307/1970113}{On Dehn's lemma and the asphericity of knots},
+\emph{Ann. of Math.} (2) \textbf{66} (1957), 1--26.
+
+\bibitem{Raz}
+A.~A. Razborov,
+\href{https://doi.org/10.1070/IM1985v025n01ABEH001272}{On systems of equations in a free group},
+\emph{Math. USSR-Izv.} \textbf{25} (1985), 115--162.
+
+\end{thebibliography}
+\end{document}

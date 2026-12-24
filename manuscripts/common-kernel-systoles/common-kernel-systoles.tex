@@ -40,8 +40,10 @@ force a rank-two abelian group of labels at three pairs. We construct
 disk boundaries in a regular neighborhood of the projected curve.
 For the converse we shrink a pants decomposition and use a uniform
 trace estimate for null-homologous geodesics on a pair of pants.
-At four pairs we classify the signed supports allowed by the
-intersection identities.
+A second threshold detects distance at most two by a nonfilling
+projection. At distance at least three every projection has at least
+$\max\{2g+2,2g+\rho,4\rho\}$ pairs, where $g$ is the genus and
+$\rho$ is the rank of the fundamental group of the three-manifold.
 \end{abstract}
 \maketitle
 \markboth{Common-kernel systoles and weak reduction}{Common-kernel systoles and weak reduction}
@@ -154,6 +156,31 @@ This argument uses no identification of $M$ with a standard manifold.
 The metric construction in Theorem~\ref{thm:iff} starts from
 compressing disks. It does not supply such disks from simple
 connectivity alone.
+
+For a second characterization use the curve graph of $\Sigma$,
+with essential simple closed curves up to isotopy as vertices and
+disjointness as adjacency. Write $d$ for the distance between the
+two sets of meridians~\cite{Hempel}. A closed curve \emph{fills}
+if it has positive geometric intersection with every essential
+simple closed curve.
+
+\begin{theorem}\label{thm:distance}
+The inequality $d\le2$ holds exactly when some hyperbolic metric
+admits a systole of $X$ with nonfilling projection. In this case
+one can choose a metric for which every systole projects to a
+nonfilling curve. If $d\ge3$, then for every metric and every
+systole,
+\[
+ N(c)\ \ge\ \max\{2g+2,\ 2g+\rho,\ 4\rho\},
+ \qquad \rho=\operatorname{rank}\pi_1(M).
+\]
+\end{theorem}
+
+For example, on a strongly irreducible splitting a systole with
+four projected pairs detects distance exactly two. The proof in
+Sections~\ref{sec:distance} and~\ref{sec:lower} uses generation by
+the signed support when the projection fills. At the last borderline
+value $2g+1$, two polygonal faces supply opposite disks.
 
 \section{Signed intersections in the common cover}
 
@@ -753,6 +780,233 @@ In particular, the converse in Proposition~\ref{prop:eight} concerns
 signed matrices alone. Geometric realization of such a matrix and
 weak reduction at four pairs require further arguments.
 
+\section{A disjoint curve and distance two}\label{sec:distance}
+
+A closed geodesic fills precisely when its complementary regions are
+disks. Indeed, a nondisk region gives an essential rim of a narrow
+regular neighborhood of its trace. If all rims were inessential,
+their disks would have to lie outside the connected essential trace,
+exhausting its complement. Conversely, geodesic representatives
+realize disjointness, with a parallel copy allowed for a simple trace.
+
+\begin{proof}[Proof of Theorem~\ref{thm:distance}, first assertion]
+Suppose a nonidentity class of $K$ can be represented off an essential
+simple curve $\delta$. Take a compact core $S$ of the component of
+$\Sigma\setminus\delta$ carrying it. This core embeds and is
+$\pi_1$-injective in $\Sigma$, as one sees by using geodesic boundary.
+For a nonseparating cut, keep the two boundary copies apart by
+removing an open collar. Both maps from $\pi_1(S)$ to the handlebody
+groups have nontrivial kernel. The boundary-subsurface form of the
+Loop Theorem~\cite{Loop} gives a disk on each side with boundary
+essential in $S$, hence in $\Sigma$. Both miss $\delta$, so $d\le2$.
+
+If $d\le1$, the construction in Section~\ref{sec:converse} gives a
+metric for which all projections are simple or contained in pairs
+of pants. In the reducible case one may take a common meridian as
+the unique shortest simple class up to orientation. All these
+projections are nonfilling.
+
+Let $d=2$. Choose opposite meridians $a,b$ disjoint from a common
+neighbor $\delta$ in the curve graph. They intersect and can be
+realized as geodesics in one component $S$ of the cut surface.
+Based at an intersection they do not commute, since their axes cross.
+Consequently $[a,b]$ is a nontrivial element of $K$ carried by $S$.
+No nonzero power of $\delta$ belongs to $K$, since $G$ is torsion-free
+and a common meridian would give $d=0$. No other component can
+carry a nontrivial class of $K$, since a disk there supplied by the
+Loop Theorem would be disjoint from an opposite disk in $S$.
+
+Extend $\delta$ to a pants decomposition. Shrink just $\delta$ to
+length $\epsilon$, holding the remaining Fenchel--Nielsen data fixed.
+A fixed interior representative of the commutator has uniformly
+bounded length after identification with a compact part of the
+limiting cusped surface. This follows from convergence on truncated
+pairs of pants as a boundary tends to a cusp~\cite{Buser}.
+The collar width tends to infinity. For small $\epsilon$ no projected
+systole crosses $\delta$, and the preceding paragraph puts them all
+in the interior of $S$.
+\end{proof}
+
+\section{How many pairs does a filling projection require?}
+\label{sec:lower}
+
+Assume $d\ge3$ and put $n=N(c)$. By Section~\ref{sec:distance},
+$\gamma$ fills. We retain its actual vertices, including multiple
+points, until we know their multiplicities.
+
+\begin{lemma}\label{lem:gen}
+The support of $I$ generates $G$. If $n\le 2g+1$, its graph is
+a union of disjoint alternating cycles. On either side one representative
+from each pair of nonidentity inverse vertices forms a free basis of
+the corresponding factor.
+\end{lemma}
+
+\begin{proof}
+At each vertex choose a reference visit and its lift on $c$. All
+other visits differ from it by support elements by
+Proposition~\ref{prop:matrix}. An oriented edge with endpoint offsets
+$u,v$ has transport $u^{-1}v$, as in Section~\ref{sec:ribbon} but
+without commutativity. Closed walks in the graph give all of $G$
+by such products, since attaching the face disks gives $\Sigma$.
+
+Let $r$ count the inverse pairs of nonidentity row vertices.
+Their representatives generate $F_A$, so $r\ge g$. Each of the
+$2r$ rows has positive even degree. Thus $2n\ge4r$. If $n\le2g+1$,
+then $r=g$, and the representatives are a free basis by Hopficity
+of finitely generated free groups. A degree above two in a nonidentity
+row would cost at least four additional edges counting its inverse.
+Thus all these degrees are two. The identity row is absent for $n=2g$
+and has degree two for $n=2g+1$. The column count is identical.
+\end{proof}
+
+\begin{proposition}\label{prop:rank}
+Write $\rho$ for the minimum number of generators of $\pi_1(M)$.
+Then $n\ge4\rho$ and $n\ge 2g+\rho$.
+\end{proposition}
+
+\begin{proof}
+Put $Q=\pi_1(M)$. A finite presentation of $Q$ with $b$ generators
+and $l$ relators satisfies $b\le l$. Indeed, $M$ is irreducible
+by Haken's theorem and $d\ge3$, so $\pi_2(M)=0$ by the Sphere
+Theorem~\cite[Theorem~3.8]{Hatcher}. A classifying space for $Q$
+can be built from $M$ by attaching cells of dimensions at least
+four. Thus, with rational coefficients,
+$b_2(Q)=b_2(M)=b_1(M)=b_1(Q)$ by duality. The presentation
+complex can be made a classifying space by attaching cells of
+dimensions at least three, so its second Betti number
+$l-b+b_1(Q)$ is at least $b_2(Q)$. This proves the assertion.
+
+In the pushout $F_A*F_B\to Q$, identifying the two letters of each
+edge suffices, since the edges generate $G$. Each connected component
+of the support graph therefore supplies at most one generator,
+and its inverse component supplies the inverse generator. A component
+containing an identity vertex supplies none. Write $m$ for the
+number of component orbits avoiding the identities, and $k$ for
+the number among them consisting of one invariant component.
+Thus $\rho\le m$.
+
+Each exchanged pair uses at least eight edges. An invariant component
+without an identity cannot be a single cycle. A rotation preserving
+the two parts preserves alternating signs, and a reflection preserving
+the parts fixes two vertices. Hence it has a vertex of degree at
+least four. Its distinct inverse has the same degree. This component
+uses at least eight edges as well, giving $2n\ge8m$.
+
+Let $r,s$ count nonidentity inverse pairs of rows and columns.
+The sum of $\deg(v)-2$ over all vertices is at most
+$4n-4(r+s)$, and each of the $k$ invariant components just considered
+contributes at least four. Thus $r+s+k\le n$.
+Present $Q$ using the $2g$ original basis letters and $m$ extra
+letters, one per orbit avoiding the identities. For each nonidentity
+inverse pair of vertices impose one relation expressing its chosen
+representative as the component letter, its inverse, or $1$.
+On an invariant component avoiding the identities impose also that
+the letter squares to $1$. These $r+s+k$ relations implement exactly
+the edge identifications. In fact each extra letter equals the word
+of any vertex in its chosen component, the other component uses the
+inverse, and a component fixed by inversion has self-inverse word.
+Components containing an identity are fixed by inversion and their
+words are trivial. Consequently
+$2g+\rho\le 2g+m\le r+s+k\le n$.
+\end{proof}
+
+\begin{lemma}\label{lem:cyc}
+If $n\le 2g+1$, then $n=2g+1$, the graph is a single cycle and
+$\pi_1(M)=1$.
+\end{lemma}
+
+\begin{proof}
+Inversion exchanges cycles or acts on one cycle by a reflection
+fixing two vertices. A rotation preserving the two parts preserves
+the alternating signs, whereas inversion reverses them. A reflection
+preserving the parts fixes two opposite vertices.
+Only the row and column identities can be fixed. If present, these
+two vertices thus belong to a single invariant cycle.
+
+The pushout presentation for $\pi_1(M)$ identifies the two letters
+of every support edge in $F_A*F_B$. These identifications suffice,
+since they give equality on all of $G$ by Lemma~\ref{lem:gen}.
+For each exchanged pair choose the basis representatives in one
+of its cycles. The relations identify all vertices there to one
+generator, and the relations on its mate are redundant. On the
+invariant cycle every vertex is identified to the identity.
+Hence $\pi_1(M)$ is free of rank the number of exchanged pairs.
+
+A free group of positive rank has a presentation with generators
+and no relators, contrary to the first paragraph of the proof of
+Proposition~\ref{prop:rank}. There is at least one
+cycle, so only the invariant cycle remains, forcing $n=2g+1$.
+\end{proof}
+
+\begin{proof}[Proof of Theorem~\ref{thm:distance}, crossing bound]
+Suppose $n\le2g+1$. By Lemma~\ref{lem:cyc} the splitting map is onto,
+so on integral first homology it is an isomorphism between free
+abelian groups of rank $2g$. Hence $\gamma$ is null-homologous.
+The oriented trace is the cellular boundary of an integral combination
+of faces. Regard the coefficients as heights, rising by one from
+right to left across each oriented edge.
+
+Write $m_z$ for the number of visits at a crossing $z$. Euler's
+formula gives the number of faces as
+\[
+ F=2-2g+\sum_z(m_z-1)
+   =3-\sum_z\left(\binom{m_z}{2}-(m_z-1)\right).
+\]
+There are at least two heights. If any $m_z>2$, it follows that
+there is just one triple point and all other crossings are doubles.
+Since $n=2g+1\ge5$, a double point occurs, forcing three heights
+around it, a contradiction. Thus all crossings are double and there
+are exactly three faces, of heights $0,1,2$ after translation.
+
+At each crossing the sector heights are $0,1,1,2$ in some order,
+with the extreme sectors opposite. Hence each extreme face is a
+disk whose boundary visits every vertex exactly once. Write $H,L$
+for their closures. They meet exactly in the set $V$ of vertices.
+Any loop formed from an arc in $H$ between distinct vertices and
+a return arc in $L$ is homologically essential. In fact
+$H_1(H\cup L;\Z)\cong\widetilde H_0(V;\Z)$ takes it to the
+difference of its ends. Attaching the middle disk induces a
+surjection on first homology between free abelian groups of the same
+rank $n-1=2g$.
+
+At vertex $i$ write $g_i$ for the positive label and take the lift
+of $-i$ as reference, as in~\eqref{eq:rays}. Follow both polygon
+boundaries in the direction of $\gamma$. With the positive tangent
+pointing east and the negative one north, the high sector is
+northwest and the low sector southeast. Thus a high edge runs
+from $-i$ to $+j$ and has transport $g_j$, while a low edge from
+$+i$ to $-k$ has transport $g_i^{-1}$.
+
+In either factor the list of positive labels projects to one identity
+and each basis letter once in each orientation, since every row
+and every column has just one positive edge. Around each polygon
+the projected boundary word is trivial. In such a word the subword
+strictly between two mutually inverse letters is trivial. Indeed
+the two letters must cancel with one another in free reduction,
+so the intervening letters cancel first. The same argument applies
+after any cyclic shift.
+
+Choose $i$ with neither coordinate trivial, possible since only two
+of the $n$ labels have a trivial coordinate. Let $j$ be its inverse
+partner in the first factor, and $k$ its inverse partner in the
+second. They are distinct, since $g_i^{-1}$ is negative.
+An arc from $i$ to $j$ in $H$ has first-coordinate transport
+$\alpha_j$, the first coordinate of $g_j$. To see this, follow the
+high boundary from $i$ to $j$, omitting the starting letter but
+including the final one. A return arc in $L$ has transport
+$\alpha_j^{-1}$ in that factor, since now the initial letter is
+included and the final one omitted. Thus the mixed loop through
+$i,j$ contracts in $A$. The loop through $i,k$ contracts in $B$.
+
+Draw the two arcs in each disk disjoint except at $i$. Smoothing
+near $j,k$ and joining the paired ends by chords in a small disk
+at $i$ gives essential simple curves meeting at most once.
+They are opposite meridians by Dehn's lemma. If disjoint they give
+a weak reduction. If they meet once, the boundary of their one-holed
+torus neighborhood is essential since $g\ge2$ and is a commutator
+trivial on both sides. Both conclusions contradict $d\ge3$.
+\end{proof}
+
 \begin{thebibliography}{99}
 
 \bibitem{Buser}
@@ -772,6 +1026,15 @@ F. Fanoni and H. Parlier,
 \bibitem{Haken}
 W. Haken, Some results on surfaces in $3$-manifolds,
 in \emph{Studies in Modern Topology}, Math. Assoc. Amer., 1968, 39--98.
+
+\bibitem{Hatcher}
+A. Hatcher, \href{https://pi.math.cornell.edu/~hatcher/3M/3Mfds.pdf}{\emph{Notes on Basic 3-Manifold Topology}},
+Chapter~3, Theorem~3.8.
+
+\bibitem{Hempel}
+J. Hempel,
+\href{https://arxiv.org/abs/math/9712220}{3-manifolds as viewed from the curve complex},
+\emph{Topology} \textbf{40} (2001), 631--657.
 
 \bibitem{Jaco}
 W. Jaco,
