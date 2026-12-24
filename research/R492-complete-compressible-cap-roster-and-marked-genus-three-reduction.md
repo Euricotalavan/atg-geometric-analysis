@@ -1,0 +1,100 @@
+# R492 — Exact marked cap classifications and original-group forcing constraints
+
+Continuing [R491](R491-complete-marked-finite-cap-roster-and-global-meridian-geometry.md). These are scoped, independently reviewed results, not a general new Poincaré proof or new Lean verification.
+
+## Main advances
+
+**A genuine reduction of the remaining supplied injected candidate to marked strongly irreducible genus three, distance two.** Every already-recognized standard-sphere cap in the supplied parent must compress at S, and if its actual W-core drill is Seifert and H¹(Y;F2)=0 then S compresses without assuming the filled Y standard or finite. For the unknown supplied simply connected S-injected candidate, the actual box handle decomposition gives a genuine genus-three splitting, which is strongly irreducible (distance exactly two) by noncircular genus≤2 recognition, Strong Haken and Casson–Gordon. The four true common middles retain their original marks. This is a constrained outstanding case, not its elimination.
+- [Every actual standard-sphere opposite-lid cap forces the old four-holed interface to compress](poincare-r03-every-actual-standard-sphere-opposite-lid-cap-forces-the-old-four-holed-interface-to-compress.md)
+- [An actual injected opposite-lid sphere candidate has a marked strong genus-three two-box splitting](poincare-r03-an-actual-injected-opposite-lid-sphere-candidate-has-a-marked-strong-genus-three-two-box-splitting.md)
+- [A Seifert-fibred actual opposite-lid drill forces the four-holed interface to compress](poincare-r03-a-seifert-fibred-actual-opposite-lid-drill-forces-the-four-holed-interface-to-compress.md)
+
+**Complete finite-group classification in every supplied odd coprime opposite-lid chart with genuine S-compression, without imposing native action.** The S³ and Poincaré rows, true rim and ordered parent-extending twist orbits are now complete. For proper arms there are 14 directed Poincaré one-arm labels plus one both-proper label (nine types after reciprocal and arm naming), all realized; S³ proper-arm families and two-unit orbits are explicitly classified. The order-27 cable realization uses the actual centralizer/peripheral basis. This is strictly a supplied S-compressible classification, not forcing S-compression or solving S-injected cases. 
+- [The actual order-twenty-seven proper-arm cap realizes the remaining Poincaré cable row](poincare-r03-the-actual-order-twenty-seven-proper-arm-cap-realizes-the-remaining-poincare-cable-row.md)
+- [Actual odd opposite-lid caps with a compressible interface have a complete finite-group roster](poincare-r03-actual-odd-opposite-lid-caps-with-a-compressible-interface-have-a-complete-finite-group-roster.md)
+
+**A genuine conditional hyperbolic forcing gate, with no finite opposite-cap assumption.** For the actual supplied genus-two near annulus and one-far diskbusting level curve, the true two-cusp drill has a primitive rim of length ≤2 and original near filling slope length ≥√3 m/4. At m≥14 finite original forces the other restoring slope ≤6. Marked partial fillings to winding one and one-far electric comparison give a uniform lower bound for that latter meridian from the whole level-complement projection gap. Consequently large winding and large whole gap together exclude finite original, not just finite opposite cap. No control of all arbitrary diagrams or nested projection coefficients is inferred.
+- [A genuine near-annulus two-cusp drill forces the other meridian short at large winding](poincare-r03-a-genuine-near-annulus-two-cusp-drill-forces-the-other-meridian-short-at-large-winding.md)
+- [Filling away the actual near-root cusp restores a long-meridian test for the whole level complement](poincare-r03-filling-away-the-actual-near-root-cusp-restores-a-long-meridian-test-for-the-whole-level-complement.md)
+
+**Complete native order-five finite-cap roster.** The supplied exceptional odd-equivariant P(5,4) chart now has exactly one actual finite-original marked cap, the known standard S³ cap. All other such caps have infinite original group. The independently reviewed cases cover both satellite winding parities, both intrinsic Seifert fibre signs, finite opposite auxiliaries and hyperbolic opposite auxiliaries; higher charge is eliminated by the genuine triangle and signed-linking gate. R491 already covers native P(5,2/3), where all actual original groups are infinite. The complete native order-five classification is not a universal chart or action forcing theorem. The final vertical arithmetic has both an elementary quadratic 2-adic proof and an exact rational-enclosure certificate, independently replayed by the controller.
+- [A vertical Seifert opposite auxiliary always forces infinite original group at order five](poincare-r03-a-vertical-seifert-opposite-auxiliary-always-forces-infinite-original-group-at-order-five.md)
+- [Exact rational-angle certificate (JavaScript)](poincare-r03-vertical-order-five-salems-angle-exact-rational-certificate.js)
+- [Two-adic norms exclude every vertical order-five marked triangle residue](poincare-r03-two-adic-norms-exclude-every-vertical-order-five-marked-triangle-residue.md)
+- [A genuine even-winding satellite opposite branch forces infinite original group at order five](poincare-r03-a-genuine-even-winding-satellite-opposite-branch-forces-infinite-original-group-at-order-five.md)
+- [A genuine odd-winding satellite opposite branch forces infinite original group at order five](poincare-r03-a-genuine-odd-winding-satellite-opposite-branch-forces-infinite-original-group-at-order-five.md)
+- [The actual exceptional odd order-five parent has only its one standard-sphere finite cap](poincare-r03-the-actual-exceptional-odd-order-five-parent-has-only-its-one-standard-sphere-finite-cap.md)
+
+
+**A single actual marked parent, independent of return parity.** A genuine nonparallel near annulus in the supplied genus-two bank yields the same actual one-torus parent for the original and opposite cap. The ordinary two-slope quotient transfers exactly a marked cap core-power quotient; hyperbolic conditional filling distance gates and the explicit even two-page geometric register add constraints. The opposite group is not shown finite by simple connectivity of the original.
+- [An actual nonparallel near annulus gives one marked parent for the original and the opposite cap](poincare-r03-an-actual-nonparallel-near-annulus-gives-one-marked-parent-for-the-original-and-the-opposite-cap.md)
+- [An actual even near annulus transfers one marked cap-core power quotient to the original group](poincare-r03-an-actual-even-near-annulus-transfers-one-marked-cap-core-power-quotient-to-the-original-group.md)
+- [A genuine nonparallel near annulus gives parity pages and a marked two-bridge zero-surgery block](poincare-r03-a-genuine-nonparallel-near-annulus-gives-parity-pages-and-a-marked-two-bridge-zero-surgery-block.md)
+
+**Actual marked cycle transfer.** For one-hit actual cores a genuine direct perfect-product quotient transfers; for many-hit cores the compact connected Lie-factor choices give containing images, not necessarily an abstract quotient. In the true Δ=1 cover setting complementary primitive integral Lagrangians and a finite Laurent bandwidth give a product quotient for sufficiently long genuine cyclic branch covers, not for the unbranched original.
+- [All actual marked surface-cycle caps transfer their perfect images independently](poincare-r03-all-actual-marked-surface-cycle-caps-transfer-their-perfect-images-independently.md)
+- [Trivial Alexander module gives actual integral cap Lagrangians and bounded-band cycle transfer](poincare-r03-trivial-alexander-module-gives-actual-integral-cap-lagrangians-and-bounded-band-cycle-transfer.md)
+
+**True trace-pole residue obstruction.** The strongest result removes the need for extra collar centrality or an a priori noncentral block: for a genuine trace pole with all old based meridians reducing to I and the actual relative cut tree, the nearest-block and semisimplification argument either produces an irreducible original binary complex representation or forces a nontrivial projective unipotent on an irreducible real block's port/root. It excludes the all-reducible nearest-block exception without a second-planar or cap-depth hypothesis, but does not establish trace-pole existence or eliminate the irreducible obstruction. The finite collar roster is a separate conditional diagnostic.
+- [Compatible actual lattice residues glue across the capped surface tree](poincare-r03-compatible-actual-lattice-residues-glue-across-the-capped-surface-tree.md)
+- [Two actual elliptic planar halves give a finite relative cap roster](poincare-r03-two-actual-elliptic-planar-halves-give-a-finite-relative-cap-roster.md)
+- [Actual two-planar residues transfer unless a real port has unipotent holonomy](poincare-r03-actual-two-planar-residues-transfer-unless-a-real-port-has-unipotent-holonomy.md)
+- [Only linearly many actual meridian traces control an all-genus relative cap roster](poincare-r03-only-linearly-many-actual-meridian-traces-control-an-all-genus-relative-cap-roster.md)
+- [A true relative trace pole forces a noncentral nearest block residue](poincare-r03-a-true-relative-trace-pole-forces-a-noncentral-nearest-block-residue.md)
+- [A genuine relative trace pole forces an irreducible block obstruction unless the original group is represented](poincare-r03-semisimplified-actual-block-residues-force-an-irreducible-obstruction-at-a-negative-trace.md)
+
+**Order-five exceptional unit cap, geometric and group gates.** Four separate exact proofs treat supplied finite auxiliary, loxodromic/hyperbolic, fibre reversing, and fibre preserving with the preliminary remaining marked arithmetic residue. Root replay of the 398 eligible finite rows through 1200 succeeds; this preliminary finite scan alone is not the full theorem. The next exact arithmetic closure is separate.
+- [A finite opposite auxiliary cannot hide an injected unit order-five exceptional cap](poincare-r03-a-finite-opposite-auxiliary-cannot-hide-an-injected-unit-order-five-exceptional-cap.md)
+- [A hyperbolic opposite auxiliary rules out finite actual unit order-five exceptional caps](poincare-r03-a-hyperbolic-opposite-auxiliary-rules-out-finite-actual-unit-order-five-exceptional-caps.md)
+- [A fibre-reversing Seifert opposite auxiliary rules out finite actual order-five exceptional caps](poincare-r03-a-fibre-reversing-seifert-opposite-auxiliary-rules-out-finite-actual-order-five-exceptional-caps.md)
+- [A fibre-preserving Seifert auxiliary leaves only an effective marked triangle residue at order five](poincare-r03-a-fibre-preserving-seifert-auxiliary-leaves-only-an-effective-marked-triangle-residue-at-order-five.md)
+
+**Genuine non-equivariant compressible caps, initial exact arithmetic roster.** Native action is not necessary for the supplied S-compressible analysis; in particular all nonsquare p5 q2/3 charges occur as standard spheres without extending the odd strip exchange. For the proper-arm nontrivial finite group roster there are initially 20 directed one-arm and 2 two-arm necessary labels from actual lens and companion slope arithmetic, not all realizations. The following refinement is distinct.
+- [A finite actual compressible order-five cap is a standard sphere with a marked torus-knot core](poincare-r03-a-finite-actual-compressible-order-five-cap-is-a-standard-sphere-with-a-marked-torus-knot-core.md)
+- [Actual nonequivariant order-five caps realize standard spheres at every nonsquare opposite charge](poincare-r03-actual-nonequivariant-order-five-caps-realize-standard-spheres-at-every-nonsquare-opposite-charge.md)
+- [Actual proper-arm compressible odd opposite-lid caps have a finite arithmetic roster](poincare-r03-actual-compressible-odd-opposite-lid-caps-have-a-finite-arithmetic-roster-for-proper-arm-finite-groups.md)
+
+**Exact proper-arm refinement and sphere alternatives.** The genuine Alexander/lifted pillowcase test leaves 15 of the 22 directed candidates and fixes the actual compressing rim D; every surviving uncabled candidate is geometrically realized. The separate genuine proper-arm S³ roster gives q2/reciprocal nonsquare windings and one exceptional reciprocal p11 case. Both require an actual supplied compressible S. A remaining cable realization is separate.
+- [The actual proper-arm finite roster fixes the compressing rim and loses seven marked candidates](poincare-r03-the-actual-proper-arm-finite-roster-fixes-the-compressing-rim-and-loses-seven-marked-candidates.md)
+- [The actual uncabled proper-arm roster is realized by genuine Poincaré caps](poincare-r03-the-actual-uncabled-proper-arm-roster-is-realized-by-genuine-poincare-caps.md)
+- [Actual compressible odd opposite-lid sphere caps have an exact proper-arm roster](poincare-r03-actual-compressible-odd-opposite-lid-sphere-caps-have-an-exact-proper-arm-roster.md)
+
+**Order three residuals.** True two-unit S-compressible P3 has one genuine Poincaré marked twist orbit and the known standard-sphere orbit, with actual rim recognized from the Alexander/Floer calculation. In the specified S-injected native finite group branch, charge must be one or five and the true opposite group infinite; finite opposite auxiliary is excluded by independent marked lens and L-space surgery arguments. Infinite opposite remains open.
+- [An actual order-three two-unit compressible parent has exactly one Poincaré cap orbit](poincare-r03-an-actual-order-three-two-unit-compressible-parent-has-exactly-one-poincare-cap-orbit.md)
+- [A finite native order-three charge-five cap requires an infinite opposite auxiliary](poincare-r03-a-finite-native-order-three-charge-five-cap-requires-an-infinite-opposite-auxiliary.md)
+- [A finite injected native order-three unit cap requires an infinite opposite auxiliary](poincare-r03-a-finite-injected-native-order-three-unit-cap-requires-an-infinite-opposite-auxiliary.md)
+
+**The exact individual co-core gate.** In the supplied two-box split D_H is distance two from the entire opposite disk set; D_R has the same exact distance iff genuine S-injection. This does not establish full Heegaard distance two for arbitrary caps, or force a weak pair.
+- [The actual two-box co-cores have an exact opposite-bank disk-distance test](poincare-r03-the-actual-two-box-co-cores-have-an-exact-opposite-bank-disk-distance-test.md)
+
+**Marked symmetry veto.** No genus-three hyperelliptic mapping class preserves the actual unordered opposite co-core pair; this does not rule out a class moving that pair.
+- [No actual genus-three hyperelliptic class preserves the two opposite-lid box co-cores](poincare-r03-no-actual-genus-three-hyperelliptic-class-preserves-the-two-opposite-lid-box-co-cores.md)
+
+**Native order-three charge-five residual.** If this supplied equivariant native cap has finite original, the true core is central and the common two-slope quotient is A5; one actual 60-sheeted exterior cover has restoring fill RP³ and reducing fill with 29 free homology generators and 12 copies of the cyclic five-cover. The latter has at most two torsion generators, primes ±1 mod 5 only; a Seifert opposite must have homologically visible, inverted fibre and IHS five-cover. These are necessary restrictions, not an existence theorem or total exclusion.
+- [A finite native order-three charge-five cap has a central core and an exact sixty-sheeted reducing cover](poincare-r03-a-finite-native-order-three-charge-five-cap-has-a-central-core-and-an-exact-sixty-sheeted-reducing-cover.md)
+- [The actual order-three charge-five reducing cover has exactly twenty-nine free homology generators](poincare-r03-the-actual-order-three-charge-five-reducing-cover-has-exactly-twenty-nine-free-homology-generators.md)
+- [The actual sixty-cusp order-three cover forces a two-generator prime restriction on opposite torsion](poincare-r03-the-actual-sixty-cusp-order-three-cover-forces-a-two-generator-prime-restriction-on-opposite-torsion.md)
+- [A finite order-three charge-five residue needs a homologically visible Seifert fibre](poincare-r03-a-finite-order-three-charge-five-residue-needs-a-homologically-visible-seifert-fibre.md)
+
+**Actual binary meridian register.** An invariant foreign odd-degree component forces an original nontrivial SU(2) representation; compact two-sided real arcs pair ideal places, with a genuine standard-sphere hyperbolic handlebody-exterior example exhibiting both escapes. Neither generic component existence nor an unpaired obstruction is forced.
+- [An odd foreign component of the actual meridian register forces an original binary representation](poincare-r03-an-odd-foreign-component-of-the-actual-meridian-register-forces-an-original-binary-representation.md)
+- [Actual meridian escape places pair over every compact real register arc](poincare-r03-actual-meridian-escape-places-pair-over-every-compact-real-register-arc.md)
+- [A standard-sphere handlebody exterior has paired real-meridian trace escapes](poincare-r03-a-standard-sphere-handlebody-exterior-has-paired-real-meridian-trace-escapes.md)
+
+**Full path, not just endpoints.** Proper winding m≥2 bounds the whole actual near disk shadow by 56 in the supplied chart; at m≥14 finite original also bounds every projected vertex of its supplied shortest route through the genuine one-far cuff.
+- [Proper-winding near annuli bound the whole actual disk shadow and cut off large path excursions](poincare-r03-proper-winding-near-annuli-bound-the-whole-actual-disk-shadow-and-cut-off-large-path-excursions.md)
+
+**Native order-three charge-five satellite residue.** An actual satellite opposite must have odd winding and companion with both torus orders odd or T(2,5); either surviving type remains open. The fibre framing is used explicitly, not a false zero-frame determinant.
+- [A finite native order-three charge-five satellite cap has only two allowed companion types](poincare-r03-a-finite-native-order-three-charge-five-satellite-cap-has-only-two-allowed-companion-types.md)
+
+**Fixed augmented multiprobe control.** The genuine weighted graph, nonabelian sign cover and geodesic bank results support true odd simultaneous geometry even on a standard sphere level at original distance zero. One crossing-circle parent carries all marked fillings and bounded-volume covers. The nonabelian compact limit is in the added free factor and kills the original factor, so cannot prove original nontriviality.
+- [A genuine residual tree realizes every connected weighted odd multiprobe graph](poincare-r03-a-genuine-residual-tree-realizes-every-connected-weighted-odd-multiprobe-graph.md)
+- [A genuine geodesic-boundary bank hyperbolizes every diskbusting level drill in its handlebody cap](poincare-r03-a-genuine-geodesic-boundary-bank-hyperbolizes-every-diskbusting-level-drill-in-its-handlebody-cap.md)
+- [The actual mixed probe tree gives a nonabelian odd sign cover](poincare-r03-the-actual-mixed-probe-tree-gives-a-nonabelian-odd-sign-cover.md)
+- [The full odd multiprobe geometry occurs on a fixed standard sphere level](poincare-r03-the-full-odd-multiprobe-geometry-occurs-on-a-fixed-standard-sphere-level.md)
+- [One actual crossing-circle parent carries the full odd multiprobe family and its marked covers](poincare-r03-one-actual-crossing-circle-parent-carries-the-full-odd-multiprobe-family-and-its-marked-covers.md)
+- [The actual odd multiprobe limit lives in the augmentation free factor, not the original group](poincare-r03-the-actual-odd-multiprobe-limit-lives-in-the-augmentation-free-factor-not-the-original-group.md)
+
+## Unresolved scope
+
+The general task remains to force suitable marked geometry or an actual weak reduction in arbitrary strongly irreducible homology-sphere splittings. These finite-cap classifications and necessary marked conditions do not identify an arbitrary homotopy sphere, force the supplied chart, or prove Poincaré independently. All new computational certificates have their stated finite scope; no new Lean formalization or manuscript revision is asserted.

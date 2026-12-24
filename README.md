@@ -6,7 +6,7 @@ Which metric spaces admit one compatible system of tensor spectral prices? This 
 
 [English manuscripts, PDFs and verification programs](#manuscripts)
 
-**Latest topology research update (R491):** [Complete marked finite-cap roster and global meridian geometry](research/R491-complete-marked-finite-cap-roster-and-global-meridian-geometry.md). The supplied generic odd-equivariant cap families with odd order at least seven now have a complete finite-original roster, including exclusion of the exceptional residue; the native order-five q=2,3 families have infinite original group. Actual degree-one meridian maps, sharp approximate-frame gaps, fixed-level probe families, branch covers, and conditional relative-surface residue transfer supply new constraints. No universal chart forcing, general Poincaré proof, or new Lean certification is asserted.
+**Latest topology research update (R492):** [Complete compressible-cap roster and marked genus-three reduction](research/R492-complete-compressible-cap-roster-and-marked-genus-three-reduction.md). The supplied odd coprime opposite-lid charts with genuine interface compression have a complete finite-original roster without a cap-equivariance assumption; the supplied injected simply connected candidate reduces to a genuine strongly irreducible genus-three distance-two chart. Native order-five finite caps are classified, the order-three charge-five sixty-cover imposes exact homology and fibre restrictions, and genuine large-winding path/meridian gates and fixed-standard-sphere multiprobe controls clarify the remaining obstruction. No universal chart forcing, general Poincaré proof, or new Lean certification is asserted.
 
 ### Topology: common-kernel systoles
 
