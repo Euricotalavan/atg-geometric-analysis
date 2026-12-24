@@ -6,7 +6,7 @@ Which metric spaces admit one compatible system of tensor spectral prices? This 
 
 [English manuscripts, PDFs and verification programs](#manuscripts)
 
-**Latest topology research update (R484):** [Actual middle-state trees, annular cap hierarchy and marked filling criteria](research/R484-marked-middle-trees-and-actual-filling-criteria.md). The atoroidal sole-genus-two-boundary cap question reduces to resolved finite-roster classes or a precise both-injected four-holed-sphere residue; a hypothetical simply connected residue forces an actual minimal genus-three distance-two chart and one cyclic auxiliary factor. At zero charge the other factor is standard sphere; the original closed type remains unrecognized. Exact middle reconfiguration and marked disk metrics, native q4/q6 criteria, and new group/representation gates. No general Poincaré proof or universal width bound is claimed.
+**Latest topology research update (R485):** [Marked four-sector order-five parent, actual filling obstructions, and compressed native topology](research/R485-marked-four-sector-order-five-parent-and-compressed-topology.md). A simply connected supplied both-injected residue forces a distinct-side primitive lens bank; with noncyclic opposite auxiliary it is the fixed P5 parent, whose essential annulus and full mapping-class group are explicit. New actual opposite-cap group/charge criteria, genuine infinite-group nonvacuity, exact prescribed finite quotient screens, all-genus deep-anchor contact asymptotics and a compressed marked diskbusting decision. Neither arbitrary chart forcing nor a general Poincaré proof is claimed.
 
 ### Topology: common-kernel systoles
 

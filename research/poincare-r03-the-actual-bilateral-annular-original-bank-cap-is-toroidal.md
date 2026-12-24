@@ -1,0 +1,25 @@
+# The actual bilateral annular original bank cap is toroidal
+
+Keep the supplied genus-three sole-joining separating-cap chart with the true original nonparallel bounding pair \(c_1,c_2\) and both full return ribbons annular as in [the native annular criterion](poincare-r03-a-native-nonseparating-annular-return-gives-a-physical-disk-and-a-four-contact-congruence.md). Suppose at least one ribbon annulus has nonseparating core. Then the genuine original handle addition \(A[c_2]\) contains two disjoint essential tori coming from the two named cusps of the actual central link exterior. Together with the [earlier two-peripheral-annulus result](poincare-r03-the-actual-rank-zero-genus-three-original-bank-cap-is-toroidal-and-can-contain-a-klein-bottle.md), this gives toroidality in the entire supplied bilateral annular lane. The cap here is the original \(A[c_2]\), **not** the mixed \(X_A[z_A]\), and no statement about the final original closed gluing is made.
+
+## 1. The full annular feet attach to the real old residual
+
+Use the actual two annuli \(R_i\subset L_i\) from [the marked 2-bridge construction](poincare-r03-two-actual-annular-return-ribbons-give-a-marked-link-cap-with-exact-end-compressions.md), with the whole returns and true \(a\)-spots in their respective top footprints. Their real products with \(I\) and the sole old joining handle make \(N_0\); adding the same \(c_2\)-handle at its genuine upper corridor gives the marked link exterior \(W_0\). Its two cusps are those of the same-pairing genuine two-component nonsplit link, and \(C_i\) is the true meridional annulus on cusp \(i\), made from \(R_i\times\{0\}\) and the two old vertical rim annuli \((\partial R_i)\times I\). The actual annular attachments used here are these **full** \(C_i\)'s, not only the separate one- or two-foot complementary page strips used in \(X_A[z_A]\).
+
+In the original \(A\), the products of the two \(L_i\)'s and the physical annular product at the actual capped \(c_1\) assemble the collar on the whole old \(\partial V_A\), before adding the one true old handle. Let \(E\) be the actual closure of \(\partial V_A\setminus(R_+\cup R_-)\). Its product in that genuine collar comprises the actual complementary page products and the genuine capped \(c_1\)-annular product. Place this \(E\times I\) with \(V_A\) by adding it along its true bottom face. The result \(V_A'\) is just the original \(V_A\) with a boundary collar on the specified subsurface: shrink that product in the actual collar coordinate, treating its two-sided frontier by rounding corners. In particular this absorption is valid whether a complementary page is a pair of pants with two feet or a separate annulus and once-holed torus.
+
+The interfaces between \(V_A'\) and \(N_0\) are now precisely the two full real annuli
+\[
+              C_i=(R_i\times\{0\})\cup((\partial R_i)\times I).
+\]
+Their bottom portions are the original lower annuli on the real residual and their two vertical portions are the frontiers of the added collar of \(E\). The old \(c_2\)-handle has its actual attaching strip entirely in the retained upper corridor off these interfaces. Consequently the same actual original \(A[c_2]\) is
+\[
+                          W_0\cup_{C_+\sqcup C_-} V_A'.
+\]
+This is the physical gluing on the old bank: the unused opposite collar was present only in the mixed description and is not part of this original assembly.
+
+## 2. Both genuine cusp groups persist in the original cap
+
+Each \(C_i\) injects into \(W_0\): its core is the actual meridian of its own true cusp, and both cusp tori inject by the nonsplit-link argument of the cited marked construction. Its core also injects into \(V_A'\). Shrinking the \(E\)-collar carries that core to the genuine core of \(R_i\subset L_i\); this is essential in its actual page and \(L_i\to V_A\) injects by the actual minimal diskbusting capped \(c_1\) and the relative Loop Theorem, as in [the true near-quotient proof, §1](poincare-r03-the-actual-original-near-disk-set-is-the-marked-relative-compression-quotient.md#1-the-true-relative-piece-is-a-vertex-group-of-the-original-bank). This reasoning keeps the actual core classes, with no assertion that either must be primitive or rootfree in \(V_A\).
+
+The two named annuli give the real graph of spaces with two vertex manifolds and two injective edges. The graph-of-groups normal form therefore embeds the entire \(W_0\)-group in the genuine \(A[c_2]\). Push the two actual cusp tori just inside their original \(W_0\) collars, off the two feet. Both remain embedded and injective in \(A[c_2]\). They cannot be boundary-parallel: \(c_2\) is nonseparating **on the original genus-three level**, so its original 2-handle addition has one genuine closed genus-two boundary component and no torus boundary. This proves toroidality of the actual original bank cap in the S-containing lane. In the two-peripheral lane the older marked proof also covers the case of a single cusp and its possible one-sided Klein bottle; the present argument makes no new Klein-bottle assertion.

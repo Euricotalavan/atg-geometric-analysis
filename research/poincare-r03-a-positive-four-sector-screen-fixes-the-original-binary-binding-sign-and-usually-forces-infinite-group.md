@@ -1,0 +1,31 @@
+# A positive four-sector screen fixes the original binary binding sign and usually forces infinite group
+
+Keep the actual four-sector restoration of an original integral homology sphere \(Y=Z(\mu)\). The actual slope \(\sigma\) is longitudinal on the original binding solid torus, so in \(Y\) it gives the actual binding-core class up to inversion and conjugacy. Let \(A,B\) be the actual auxiliary groups and suppose their abelianizations are finite cyclic, of orders \(m,n>1\) (the groups themselves need not be cyclic). After imposing the true two slopes and abelianizing the two auxiliary factors separately, use the genuine quotient
+\[
+ \overline G=\langle x,y\mid x^m,\ y^n,\ x^r y^s x^t y^u\rangle
+\]
+of \(\pi_1(Y)\). This is the same ordered sector word as in the [actual compact parity screen](poincare-r03-the-actual-both-cyclic-four-sector-screen-has-an-exact-even-order-unitary-lift.md), with its genuine exponent residues in the two abelianizations. Set \(d_x=\gcd(m,r-t)\), \(d_y=\gcd(n,s-u)\), and assume \(d_x,d_y>1\).
+
+Then the **original** \(Y\) admits a noncyclic \(\mathrm{SU}(2)\) representation, even if both \(m,n\) are odd and the common cyclic quotient itself has no nontrivial linear lift. For every nontrivial \(\mathrm{SO}(3)\) representation of \(\overline G\), the unique binary lift on the original group has the marked value
+\[
+           \widetilde\rho(\sigma)=
+                \begin{cases}
+                   -I,&m,n\ \text{both odd},\\
+                    I,&mn\ \text{even}.
+                \end{cases}
+\]
+Moreover the original group is infinite unless \(\{d_x,d_y\}=\{3,5\}\); in this last case if the original group is finite it is the binary icosahedral group. These are necessary exclusions for the original marked chart, not a test for standardness or a sufficiency assertion when either divisor is one.
+
+## 1. Lift on the original integral homology sphere, not on the two-slope quotient
+
+Use any actual Heegaard diagram for the original \(Y\), with its genuine balanced presentation on \(g\) generators and \(g\) meridian relators. Its integer exponent matrix \(E\) has determinant \(\pm1\), since its cokernel is \(H_1(Y;\mathbb Z)=0\). Given any original \(\mathrm{SO}(3)\) representation, lift the images of the \(g\) actual generators arbitrarily to \(\mathrm{SU}(2)\). Each actual relator then evaluates to \(\pm I\). Replacing the generator lifts by their negatives at the coordinates of \(\epsilon\in\mathbb F_2^g\) changes the vector of central relator signs by \(E\epsilon\), with rows indexed by relators. There is exactly one \(\epsilon\) killing those signs. Thus the original lift exists and is unique, as also in the [actual binary arm sign construction](poincare-r03-actual-a5-middle-representations-have-a-unique-binary-lift-and-a-marked-arm-parity-register.md); the target projective image need not be \(A_5\) for this sign calculation.
+
+The positive compact test produces a nontrivial \(\mathrm{SO}(3)\) representation on the actual \(\overline G\), hence on \(\pi_1(Y)\); the binary lift of that pullback is nontrivial. Its image cannot be cyclic since \(\pi_1(Y)\) is perfect. We are not lifting the representation on an unrelated group, and need not assert it lifts through \(\overline G\).
+
+## 2. The actual binding sign and the whole triangle quotient
+
+Let \(\rho\) be any nontrivial projective representation of \(\overline G\) into \(\mathrm{SO}(3)\). The [entry comparison and even-order lift proof](poincare-r03-the-actual-both-cyclic-four-sector-screen-has-an-exact-even-order-unitary-lift.md#2-the-exact-central-sign-of-a-linear-lift) works for this **prescribed** projective pair: its exact projective generator orders \(p,q\) are odd, divide \(d_x,d_y\), and the product of the repeated projective sector powers has exact order two. If \(mn\) is even, choose the generator lift of order \(2p\) or \(2q\) on the even-order side and the odd lift on the other. The actual odd exponent-difference quotient makes the central sign cancel. Hence \(\rho\) itself lifts on \(\overline G\). Pulling back this lift sends the genuine \(\sigma\) to \(I\), so the unique original lift has that value. If \(m,n\) are both odd, the same actual parity calculation forbids a lift of this nontrivial \(\rho\) on \(\overline G\).
+
+In the odd case suppose nonetheless the original lift sent \(\sigma\) to \(I\). It would factor through the true common two-slope quotient, since \(\mu\) is already killed in \(\pi_1(Y)\). Then the binary image of each actual auxiliary factor would lie in the \(\mathrm{SU}(2)\) preimage of its cyclic projective image. That preimage is cyclic: a finite rotation subgroup of \(\mathrm{SO}(3)\) lies in a circle of rotations about one axis and its inverse image is the corresponding finite subgroup of the double circle. Thus both auxiliary commutator subgroups would be killed and the binary lift would descend all the way to \(\overline G\), already impossible. This establishes \(\widetilde\rho(\sigma)=-I\), since its projective image is the identity. It also explains why the measured sign remains exact for abelianized auxiliary factors and not merely for cyclic auxiliary groups.
+
+Finally use the **full** divisors \(p=d_x,q=d_y\), not just selected primes. The actual unit sums and congruences give \(p,q\) odd, coprime and \(r,s\) units modulo \(p,q\). Imposing \(x^p=y^q=1\) on the actual \(\overline G\) turns its single sector relator into \((x^r y^s)^2\), and changing these two quotient cyclic bases identifies the resulting quotient with the triangle group \(\Delta(2,p,q)\). For odd coprime \(p,q>1\) there is no Euclidean case; the only spherical case is \(\{p,q\}=\{3,5\}\), with the icosahedral group \(A_5\). Otherwise the genuine hyperbolic triangle reflection construction gives an infinite triangle group. Thus the original group itself surjects an infinite group in every nonexceptional case. In the exceptional case its actual \(A_5\) quotient and the [pre-geometrization finite integral-homology-sphere group dichotomy](poincare-r03-the-actual-finite-group-of-an-integral-homology-three-sphere-is-trivial-or-binary-icosahedral.md) allow only the binary icosahedral group if the original group is finite. No spherical identification of an unknown original manifold is invoked.

@@ -1,0 +1,41 @@
+# The true two-twist stretch factor is the optimal contact growth rate of an actual deep-anchor family
+
+Use the [prescribed-Casson actual deep-anchor family](poincare-r03-actual-deep-anchor-torelli-motions-have-an-exact-casson-lattice-at-arbitrarily-large-full-cut-gap.md): the second bank is \(f^n h(B)\), where the final escape map \(f=T_\alpha T_\beta^{-1}\) twists about two actual curves filling the genuine full cut \(K_c\). Here \(\alpha,\beta\) denote the post-conjugation true rims. Let \(N=i_{K_c}(\alpha,\beta)>0\) and
+\[
+                  \Lambda=\frac{N^2+2+\sqrt{(N^2+2)^2-4}}2.
+\]
+For some fixed \(0<C_-\le C_+\), for all sufficiently large \(|n|\) the minimum geometric intersection \(I_n\) over **all** opposite actual disk boundaries satisfies
+\[
+                       C_-\,\Lambda^{|n|}\le I_n\le C_+\,\Lambda^{|n|}.
+\]
+The same holds for the minimum total crossings of actual complete disk diagrams. The old exact Hempel distance, prescribed Casson value, transported closest-path graph, and actual outgoing surface-framed surgery are the stationary data of the given family. This compares whole opposite banks on the old marked level, not unmarked closed manifolds.
+
+## 1. A measured-lamination lower bound uniform over the actual disk sets
+
+Replace the two boundary circles of \(K_c\) by punctures just for the measured foliation space; the actual curves and their geometric intersections are unchanged. We use the standard compact projective space and continuous homogeneous intersection, as in [Klarreich, §2 and Proposition 2.1, physical PDF pp. 4–6](https://arxiv.org/pdf/1803.10339#page=4). Write \(\lambda_+,\lambda_-\) for the two nonzero invariant measures of \(f\), with \(f\lambda_\pm=\Lambda^{\pm1}\lambda_\pm\). They are filling and uniquely ergodic, by [Fathi–Laudenbach–Poénaru, Exposé 12, Théorème I](https://www.jstor.org/stable/j.ctv1n35fh9), also [Farb–Margalit, Theorem 14.16, physical PDF pp. 430–431](https://euclid.nmu.edu/~joshthom/teaching/ma589/farbmarg.pdf#page=430). Thus a nonzero measured class having zero intersection with either is projectively that very class.
+
+Let \(P,Q\) be the actual complete \(K_c\)-projection sets for the stationary \(A\) and the intermediate \(h(B)\). Both **projective measured closures** avoid both \([\lambda_\pm]\). For verification use the two actual alternatives of the [deep-anchor theorem, §§1–2](poincare-r03-every-deep-actual-nonseparating-anchor-admits-an-isolating-torelli-bank-motion-in-any-genus.md). In a bounded projected set, connect any supposed sequence converging to \([\lambda_\pm]\) to a fixed curve by bounded-length chains of disjoint curves. In an unbounded projected set, connect each term to its image under the corresponding actual involution \(\tau\) by bounded-length chains of disjoint curves, using the invariant multicurve component estimate there. Pad with repetitions, pass to one simultaneous subsequence in compact projective space for all chain entries, and use continuity of intersection. Starting at the limit \([\lambda_\pm]\), consecutive limits have zero intersection, and by unique ergodicity each limit must be the same projective class. This is the bounded-chain argument in [Klarreich, Proposition 6.1 proof, physical PDF p. 14](https://arxiv.org/pdf/1803.10339#page=14). In the bounded case the far endpoint is a fixed simple curve, impossible; in the other the endpoint is \(\tau[\lambda_\pm]\), impossible by the actual positive-intersection choice of the deep-anchor motion. Thus the measured conclusion does not require a converse to a one-way boundary convergence statement.
+
+Use the homogeneous norm \(\|\nu\|=i(\nu,\alpha)+i(\nu,\beta)\). It is positive on every nonzero measured class since the actual pair fills (geodesic complementary components are disks or once-punctured disks), and it gives a compact unit slice of projective space. It is at least one on every genuine curve vertex. Intersection \(i(-,\lambda_\pm)\) has a finite upper bound on the whole unit slice and a positive lower bound on either normalized projection closure. For \(y\in Q\), the exact identities
+\[
+           i(f^ny,\lambda_-)=\Lambda^n i(y,\lambda_-),\qquad
+           i(f^ny,\lambda_+)=\Lambda^{-n}i(y,\lambda_+)
+\]
+now imply \(\|f^ny\|\ge C\Lambda^n\|y\|\) for \(n\ge0\). They also imply that the intersection of \(f^ny/\|f^ny\|\) with \(\lambda_+\) tends uniformly to zero. By compactness and unique ergodicity, these normalized classes therefore converge uniformly to the normalized \(\lambda_+\). The normalized \(P\)-closure has its intersection with that class bounded away from zero. By compactness and continuity the same positive lower bound, halved if necessary, applies for all sufficiently large \(n\) against every normalized \(f^ny\). Thus
+\[
+                      i_{K_c}(x,f^ny)\ge C'\Lambda^n
+                        \qquad(x\in P,\ y\in Q).
+\]
+Negative \(n\) exchanges \(\lambda_-,\lambda_+\). The actual projection is equivariant under this supported map. The [true collar contact budget](poincare-r03-a-large-actual-full-cut-gap-forces-exponential-opposite-disk-contacts-at-fixed-distance-and-casson-invariant.md#1-project-actual-curves-with-an-explicit-collar-budget) gives \(i_{K_c}(x,f^ny)\le 4I+8\) for the actual projecting choices of any given original opposite disk pair of intersection \(I\). This gives the first claimed bound universally, with no optimization restricted to an initially chosen diagram.
+
+## 2. The matching true upper bound with fixed complete systems
+
+The actual geometric intersection \(N\) of \(\alpha,\beta\) is the same on \(\Sigma\) as in \(K_c\): place them in minimum in the cut. Any ambient bigon surviving that minimum would have to meet the old \(c\)-collar, but its boundary misses \(c\), and the essential \(c\) cannot lie in a disk. Equivalently shrink the \(c\)-collar off the bigon, which does not change the marked cut. The stretch factor of the genuine \(f\) on the punctured cut is \(\Lambda\) by [Thurston, Theorem 7](https://doi.org/10.1090/S0273-0979-1988-15685-6), with the exact single-curve matrices in [Farb–Margalit, Theorem 14.1, physical PDF p. 409](https://euclid.nmu.edu/~joshthom/teaching/ma589/farbmarg.pdf#page=409): the two twists of opposite sign give a determinant-one matrix of trace \(2+N^2\).
+
+On the actual closed level put \(z=(i(b,\alpha),i(b,\beta))^{\mathsf T}\) for any fixed true rim \(b\) of the intermediate \(h(B)\). The [single-twist intersection inequality, Farb–Margalit Prop. 3.4, physical p. 88](https://euclid.nmu.edu/~joshthom/teaching/ma589/farbmarg.pdf#page=88) bounds the vector for \(fb\) coordinatewise by
+\[
+                          \begin{pmatrix}1&N\\N&1+N^2\end{pmatrix}z.
+\]
+Indeed the first twist \(T_\beta^{-1}\) leaves the \(\beta\)-intersection fixed and adds at most \(N\) times it to the first coordinate, and \(T_\alpha\) then does the reverse update. For \(f^{-1}\) the order is reversed and the same matrix with swapped coordinates applies. Both matrices have nonnegative entries, determinant one, and eigenvalues \(\Lambda,\Lambda^{-1}\), so the two actual intersections of \(f^j b\) with the twist rims are \(O_b(\Lambda^{|j|})\).
+
+For any fixed actual opposite rim \(a\), apply the same single-twist bound in each of the two stages of a period to \(i(a,f^j b)\). Its increase in the relevant direction is at most the sum of the two intermediate twist-rim intersections with the moving rim, multiplied by the respective fixed \(i(a,\alpha),i(a,\beta)\), hence \(O_{a,b}(\Lambda^{|j|})\). Summing the geometric series from \(0\) to \(n\) (or using the opposite update for \(n<0\)) gives \(i(a,f^n b)=O_{a,b}(\Lambda^{|n|})\). Apply this to the finitely many pairs in one fixed actual complete system of each intermediate bank, and transport the entire second system. Their pairwise geometric minima are simultaneous using closed hyperbolic geodesics and, if needed, a tiny perturbation of triple points. This proves both upper bounds. The lower bound for every opposite pair already bounds every complete diagram from below. It follows that the logarithmic growth rate divided by \(|n|\) is exactly \(\log\Lambda\) in both minima, even though those systems can vary freely with \(n\).

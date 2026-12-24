@@ -1,0 +1,30 @@
+# Centralizing the actual middle kernel gives the universal central extension of its marked quotient
+
+Let \(M=A\cup_\Sigma B\) be an actual closed oriented integral homology three-sphere with a genuine named Heegaard splitting of genus \(g\), and write \(G=\pi_1(M)\). For **any** genuine auxiliary handlebody \(C\) marked on the same old level, let \(K_C=\ker(\pi_1\Sigma\to\pi_1 C)\), \(N=\operatorname{im}(K_C\to G)\), and \(Q=G/N\). The image \(N\) is normal because the original level surjects onto \(G\). Then
+\[
+                G/[G,N]\longrightarrow Q
+\]
+is the **universal central extension of \(Q\)**. Its kernel identifies with the integral Schur multiplier \(H_2(Q;\mathbb Z)\), and the true \(C\)-meridian lattice surjects onto that kernel. Thus this multiplier has at most \(g\) generators, given by the images of an actual complete middle disk pair or system. The universal-extension assertion itself holds for any normal subgroup \(N\) of this original \(G\); the identification of its marked generators uses the actual \(C\).
+
+In particular every epimorphism from \(Q\) onto a perfect group with a supplied universal central extension gives an epimorphism from the original \(G\) onto that full central extension. This neither identifies \(G\) with \(Q\) nor assumes original simple connectivity or a distance-three chart.
+
+## 1. Correct arbitrary central lift errors using the true original diagram
+
+The actual original handlebody \(A\) has a marked free basis \(x_1,\ldots,x_g\). A complete genuine disk system of the opposite original \(B\) gives actual attaching words \(r_1,\ldots,r_g\) in that basis. Let \(D_{ij}\) be the exponent sum of \(x_j\) in \(r_i\). The square integer matrix \(D\) is unimodular: the original diagram presentation has abelianization \(\operatorname{coker}(D^\mathsf T)=H_1(M;\mathbb Z)=0\). In particular \(G\), and hence \(Q\), is perfect.
+
+Now take any central extension \(1\to Z\to P\overset{p}{\longrightarrow}Q\to1\); \(Z\) is an abelian group, not necessarily cyclic, finite or torsion free. Choose arbitrary lifts in \(P\) of the prescribed images of the genuine \(x_i\) in \(Q\). Evaluation of \(r_i\) gives an element \(e_i\in Z\). Replacing the \(j\)-th lift by its product with \(z_j\in Z\) changes the vector \(e\) by \(Dz\), in additive notation on \(Z^g\), since all corrections commute with every lifted letter. The inverse integer matrix \(D^{-1}\) acts on \(Z^g\) for every abelian \(Z\); the unique correction is \(z=-D^{-1}e\). Thus there is exactly one group map \(G\to P\) over the prescribed map \(G\to Q\).
+
+That map sends \(N\) into \(Z\), so it kills \([G,N]\). Conversely every map from \(G/[G,N]\) over \(Q\) supplies a lift from \(G\), and uniqueness just proved makes the induced map unique. Since the kernel \(N/[G,N]\) of the displayed extension is central, this is exactly its universal property. If \(Q\twoheadrightarrow T\) and \(\widetilde T\to T\) is a supplied universal central extension of a perfect group, pull that extension back to \(Q\) and use the lift. The image of \(G\) in \(\widetilde T\) surjects onto \(T\). It is all of \(\widetilde T\): any subgroup projecting onto \(T\), together with the central kernel, generates \(\widetilde T\), so it contains \([\widetilde T,\widetilde T]=\widetilde T\). Here perfection of a universal central extension follows from uniqueness, using the two lifts into its direct product with its abelianization.
+
+## 2. Exact integral multiplier and genuine marked images
+
+Put \(F=\pi_1 A\), \(R=\langle\!\langle r_1,\ldots,r_g\rangle\!\rangle_F\), and let \(S\) be the inverse image of \(N\) in \(F\), so \(G=F/R\) and \(Q=F/S\). Abelianization identifies \(R/[F,R]\) with \(F_{\rm ab}\): it is generated as an abelian group by the actual \(r_i\), since conjugating a relator has no effect in this group; their exponent vectors are an integral basis, so there is no relation and the indicated map is an isomorphism. In particular \(R\cap[F,F]=[F,R]\), and the original group is superperfect also by Hopf's formula.
+
+The natural map from \(S\cap[F,F]\) to \(S/(R[F,S])=N/[G,N]\) is onto: subtract from an element \(s\in S\) an actual relator product \(r\in R\) with its same abelianization, leaving \(sr^{-1}\in S\cap[F,F]\). Its kernel is \([F,S]\), since a representative in \(R[F,S]\cap[F,F]\) has its \(R\)-factor in \(R\cap[F,F]=[F,R]\subset[F,S]\). Therefore [Hopf's formula, as stated in Brown's author lecture notes, §0, p. 2](https://pi.math.cornell.edu/~kbrown/papers/cohomology_hangzhou.pdf#page=2) gives the identification
+\[
+      H_2(Q;\mathbb Z)
+          = (S\cap[F,F])/[F,S]\ \cong\ N/[G,N].
+\]
+For a particular true \(C\) meridian, read its actual word \(s_i\) in \(A\) and correct its abelianization by the original \(r_j\)'s using \(D\). The class of the resulting zero-exponent word is exactly the corresponding multiplier class under this identification. The class is independent of the relator product with the prescribed exponent vector, since any difference lies in \([F,R]\). The proof also covers \(g=0\) with the empty matrix and trivial \(G\).
+
+For the intrinsic marked version, write \(\Gamma=\pi_1(\Sigma)\) and \(L_C=\ker(H_1(\Sigma;\mathbb Z)\to H_1(C;\mathbb Z))\). The genuine adapted symplectic presentation of the old surface has \(g\) actual meridian generators \(u_i\) for \(C\) and their \(g\) duals. The normal closure of the \(u_i\) is exactly \(K_C\). When this normal closure is made central, the product-of-commutators surface relation vanishes, and the quotient is a direct product of the free group on the duals and free abelian group on the actual \(u_i\). Thus \(K_C/[\Gamma,K_C]\cong L_C\) by old surface abelianization. The surjections \(\Gamma\to G\) and \(K_C\to N\) carry \([\Gamma,K_C]\) to \([G,N]\), yielding the marked surjection \(L_C\twoheadrightarrow H_2(Q;\mathbb Z)\). This is a quotient lattice in the sense of an abelian-group quotient; its target can have torsion. No assertion is made that the true \(C\) rims inject into \(G\) or that every central extension of the original manifold produces a new actual splitting.
