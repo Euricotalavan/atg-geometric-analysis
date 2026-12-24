@@ -1,0 +1,29 @@
+# Algebraically split actual level-complete zeros are exactly the torsion-free capped targets
+
+Fix an actual genus-\(g\ge2\) level \(S=\partial A\) of a supplied oriented integral homology sphere \(X=A\cup_S B\). Consider \(g\) actual disjoint ordered cuffs on \(S\) whose joint cut is connected and planar, so they are the complete rim system of a genuine marked handlebody \(C\). Require the link to be algebraically split and each genuine level parallel to be its **preferred** longitude. Then their true simultaneous preferred zero has the visible marked sphere decomposition
+\[
+                     X_{\boldsymbol c}(\boldsymbol 0)=M_C\# Z_C ,
+\]
+where \(M_C\) and \(Z_C\) are the actual \(A\)- and \(B\)-side caps. Both have torsion-free first integral homology and their first Betti numbers add to \(g\). Conversely any supplied closed oriented target \(M\) of Heegaard genus at most \(g\) and with torsion-free integral \(H_1(M)\) can be realized as this actual oriented \(A\)-side cap on the same fixed level. This is an exact criterion for these **complete level systems with the stated framing and linking conditions**, not for arbitrary links or abstract reductions.
+
+## 1. What the actual zero-link conditions force
+
+Use the actual complementary integral Lagrangians \(E=\ker(H_1(S)\to H_1(A))\) and \(F=\ker(H_1(S)\to H_1(B))\) in \(H=H_1(S;\mathbb Z)\), with oriented intersection \(\omega\). Let \(L\) be the true lattice spanned by the complete actual cuff system; it is the primitive Lagrangian kernel of the surface map to its actual cap-bank \(C\). If \(P_F\) projects to \(F\) along \(E\), the physical signed level linking form, using the far push, is \(-\omega(P_Fu,v)\) on cuff classes. This is the actual two-bank chain calculation in the [marked complete-cuff zero proof, §1](poincare-r03-the-actual-old-far-disk-link-exposes-the-original-as-a-preferred-zero-summand.md#1-all-level-longitudes-are-the-true-preferred-ones), not an abstract integer framing picked after capping. Pairwise linking zero and the genuine preferred self parallels are exactly its vanishing on all pairs of this actual basis, hence on \(L\times L\).
+
+Since \(L=L^{\perp_\omega}\) integrally (maximal isotropic and primitive), this is equivalent to \(P_F(L)\subset L\). The two complementary projections are integral, so it is equivalent to the actual lattice split
+\[
+                     L=(L\cap E)\oplus(L\cap F).
+\]
+Both summands are primitive in their respective lattices: if a nonzero multiple of an element of \(E\) or \(F\) belongs to \(L\), then the element belongs to \(L\) by primitivity in \(H\). With the true pair of meridian discs in each incoming preferred-zero solid torus, the completed level compresses to one actual sphere as in the [marked two-sided cap proof, §2](poincare-r03-the-actual-old-far-disk-link-exposes-the-original-as-a-preferred-zero-summand.md#2-the-genuine-zero-divides-each-incoming-torus-into-its-two-true-cap-handles). In the actual \(A\)-cap the cuff relations kill \(P_F(L)=L\cap F\) in \(H_1(A)\cong F\); in the actual \(B\)-cap they kill \(P_E(L)=L\cap E\) in \(H_1(B)\cong E\). These are actual primitive relations, so both quotients are free, and the ranks add to \(2g-\operatorname{rank}(L)=g\).
+
+## 2. Install any supplied torsion-free target by a genuine near disk shear
+
+Genuinely stabilize the supplied target splitting to genus \(g\) as needed and identify its near bank with the fixed actual \(A\) by an orientation-preserving homeomorphism. Its true far bank \(C\) now has a genuine complete cuff marking on \(S\) spanning a primitive Lagrangian \(L\). Write \(P=P_F(L)\subset F\); the actual \(A\)-cap target has \(H_1(M)=F/P\) by its marked 2-handle attachments. Thus \(P\) is primitive in \(F\) by hypothesis. Put \(r=\operatorname{rank}P\), choose a true integral frame \(f_1,\ldots,f_g\) of \(F\) with its first \(r\) entries spanning \(P\), and let \(e_1,\ldots,e_g\) be its integral symplectic-dual frame in \(E\). Real Nielsen disk slides on the old near bank realize this \(E\)-basis by actual oriented disk rims. This asks for a basis of the homology lattice \(F\), not for far disks with prescribed words.
+
+Let \(K=L\cap E\). Isotropy gives \(K\subset\operatorname{Ann}_E(P)\); both ranks equal \(g-r\), and \(K\) is primitive in \(E\), so \(K=\operatorname{Ann}_E(P)=\langle e_{r+1},\ldots,e_g\rangle\). For each \(i\le r\) choose an integral lift of \(f_i\) in \(L\); subtract its \(K\)-coordinates to write it
+\[
+                      f_i+\sum_{j\le r}C_{ji}e_j .
+\]
+These lifts with \(K\) span all of \(L\), since they give a basis of \(P\). Isotropy forces the \(r\times r\) block \(C\) to be symmetric. Extend \(-C\) by zero in the other rows and columns. This real integral shear is realized by twists on the actual \(A\)-disks with classes \(e_j\) and their genuine band sums with classes \(e_j+e_k\): the signed upper rank-one blocks span all integral symmetric matrices. Transport the **whole actual target cuff system** by that extending near map. Its new lattice is exactly \(K\oplus P\), and its true \(A\)-cap is still the supplied oriented \(M\) because the transport extends over \(A\). The old ambient \(X\) and its own two marked kernel lattices have not been changed.
+
+The transported cuffs are still genuine disjoint complete rims; the split lattice gives vanishing of the actual pairwise linking and self-level framing by §1, so the marked preferred-zero cap decomposition applies. The target cap has \(b_1=g-r\) and the other actual cap has \(b_1=r\). This argument gives no distance or geometry for either cap and no simply-connected recognition.

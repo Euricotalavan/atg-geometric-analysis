@@ -1,0 +1,25 @@
+# Every actual reciprocal surgery in the Alexander-unit family has a dense binary character if the original is SU(2)-cyclic
+
+Assume that the actual unchanged integral homology sphere \(M\) in the [genuine Alexander-unit finite-register family](poincare-r03-the-actual-alexander-unit-twist-family-retains-the-entire-finite-binary-surgery-register-of-its-disk-bounding-seed.md) is \(SU(2)\)-cyclic. Use the same actual sufficiently late times \(k\in120\mathbb Z\), true old exterior \(E_k\), original meridian \(\mu\) and preferred longitude \(\lambda\). For any primitive genuine slope \(p\mu+q\lambda\) with \(pq\ne0\), its actual filling has at least
+\[
+                  \max\left\{0,\ |q|-\left\lfloor\frac{|p|-1}{2}\right\rfloor\right\}
+\]
+distinct conjugacy classes of dense \(SU(2)\) representations. Thus \(|p|=1,\ q\ne0\) gives at least \(|q|\) dense classes on every true nonmeridional unit filling. No assertion is made about matching the actual core in the preferred-zero odd sector, or about a geometric metric on a unit filling.
+
+## 1. An essential actual pillowcase circle with neither meridional endpoint
+
+The preferred zero of each such \(E_k\) is connected, irreducible and has first homology \(\mathbb Z\), by the [actual Alexander-unit preferred-zero construction](poincare-r03-a-genuine-alexander-unit-preferred-zero-family-has-only-dense-odd-projective-characters.md). Here the levels and pages are the actual ones from the finite-register family, \(120\mathbb Z\subset60\mathbb Z\); the filling uses its genuine level longitude. [Lidman–Pinzón-Caicedo–Zentner, Proposition 2.1(2), physical p. 6](https://arxiv.org/pdf/2101.02621#page=6) gives nontrivial admissible instanton Floer homology on this actual preferred zero, using the nonzero \(w\) in its mod-two degree-two cohomology. Their [Theorem 3.5, physical p. 12](https://arxiv.org/pdf/2101.02621#page=12), with the supplied \(SU(2)\)-cyclic \(M\), supplies a topologically embedded essential circle \(\gamma\) of **actual boundary restriction values** in the cut-open cylinder
+\[
+                       C=[0,\pi]_{\alpha}\times(\mathbb R/2\pi\mathbb Z)_{\beta}.
+\]
+The actual meridian and longitude values simultaneously diagonalize to \(\exp(i\alpha),\exp(i\beta)\) in this convention. This is a loop in the real boundary image, not a claim that some single component or lift parametrizes the exterior representations above it.
+
+The loop misses the two boundary circles of \(C\). Indeed [LPZ Lemma 3.1 and the peripheral convention, physical pp. 9–10](https://arxiv.org/pdf/2101.02621#page=10) give neighborhoods of those circles avoiding the irreducible boundary image. In each such neighborhood the full actual restriction image is just \(\beta=0\), because the abelian characters of the actual homology-circle exterior all kill the preferred longitude. The endpoints \((0,0)\), \((\pi,0)\) cannot be on the embedded loop: in a sufficiently small neighborhood the full image at either endpoint is a half-interval and cannot contain an embedded open interval around the endpoint as its interior point. Thus \(0<\alpha<\pi\) throughout \(\gamma\), where the cylinder carries distinct simultaneous conjugacy classes of the actual peripheral pair.
+
+## 2. Count actual filling restrictions and apply the finite register
+
+On \(\gamma\) use the continuous phase map \((\alpha,\beta)\mapsto\exp(i(p\alpha+q\beta))\). It has degree \(q\) times the nonzero integral winding of \(\gamma\) in the cylinder, since the \(\alpha\) factor has a single-valued real lift. It therefore takes the value \(1\) at at least \(|q|\) distinct points: lift the phase on a once-around parameter interval, start off the target unless the phase is constant (nonzero degree excludes this), and use the intermediate-value theorem at each successive multiple of \(2\pi\) between its endpoint values. These distinct points are distinct actual peripheral characters. Each has an actual exterior representation killing the primitive filled slope and hence descending to the true filled group.
+
+An abelian exterior representation with the filled phase equal to \(1\) has \(\beta=0\) and \(p\alpha\in2\pi\mathbb Z\). There are exactly \(\lfloor(|p|-1)/2\rfloor\) such possible values in \(0<\alpha<\pi\); count at most this many of the phase intersections as potentially abelian. All other intersections necessarily yield nonabelian filling representations. Distinct peripheral characters give distinct filling conjugacy classes, since restriction of conjugate filled representations would give conjugate peripheral pairs.
+
+Finally \(SU(2)\)-cyclic \(M\) has no nontrivial original finite binary character: its homology-sphere group is perfect and any cyclic homomorphic image is trivial. The genuine exponent-\(120\) surgery register and perfect Alexander commutator exclude every finite or proper infinite nonabelian closure on these actual fills. Thus each counted class is dense. This uses cyclicity of the actual supplied meridional original but does not deduce it, and the statement excludes \(q=0\).
