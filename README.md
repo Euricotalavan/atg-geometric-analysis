@@ -6,7 +6,7 @@ Which metric spaces admit one compatible system of tensor spectral prices? This 
 
 [English manuscripts, PDFs and verification programs](#manuscripts)
 
-**Latest topology research update (R494):** [Actual unit-product drills, higher contact bounds and one-port filling obstructions](research/R494-unit-product-drills-higher-contact-bounds-and-one-port-obstructions.md). Every supplied actual strong genus-three finite-group integral homology-sphere complete diagram has at least 26 contacts, by genuine coherent and unit-product exclusions and exhaustive N25 certificates. The marked Mazur drill, native P3 unit-cap finite-core order restrictions, LPZ one-port consequences, and fixed-zero winding and Fox/Moise controls refine the remaining conditional topology. No general Poincaré proof or new Lean certification is asserted.
+**Latest topology research update (R495):** [Native order-three caps, higher contact bounds, and marked character obstructions](research/R495-native-order-three-caps-higher-contact-and-marked-character-obstructions.md). Every supplied actual strong genus-three finite-group integral homology-sphere complete diagram has at least 27 contacts; the SU(2)-cyclic subclass has at least 28. Exactly two actual finite native P(3,2) caps occur under the prescribed extending action; the figure-eight, two-cable, and actual separating-sphere analyses give further scoped obstructions. No general Poincaré proof or new Lean certification is asserted.
 
 ### Topology: common-kernel systoles
 
