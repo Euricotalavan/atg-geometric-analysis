@@ -6,7 +6,7 @@ Which metric spaces admit one compatible system of tensor spectral prices? This 
 
 [English manuscripts, PDFs and verification programs](#manuscripts)
 
-**Latest topology research update (R508):** [Marked core routers, degree-one regluings, and finite-phase obstructions](research/R508-marked-core-routers-degree-one-regluings-and-finite-phase-obstructions.md) — 51 independently reviewed notes: degree-one and fixed-level zero caps, all-degree branched finite registers, charge-zero 38-residue infinity screen, and marked switched-core longitude obstruction. No general Poincaré proof.
+**Latest topology research update (R509):** [Selected all-slope hyperbolicity and unique finite-slope obstructions](research/R509-selected-all-slope-hyperbolicity-and-unique-finite-slope-obstructions.md) — 53 independently reviewed notes: actual selected nullhomotopic cuffs with all nonmeridional hyperbolic fillings, all-degree marked covering quotients, seven-candidate charge-zero grid, and at most one finite slope in the supplied switched genus-one chart. No general Poincaré proof.
 
 ### Topology: common-kernel systoles
 
