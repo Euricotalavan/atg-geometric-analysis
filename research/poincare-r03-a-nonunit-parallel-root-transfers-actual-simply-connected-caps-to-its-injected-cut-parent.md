@@ -1,0 +1,29 @@
+# A nonunit parallel root transfers actual simply connected caps to its injected cut parent
+
+Let \(P\) be a fixed compact connected oriented manifold with sole actual genus-two boundary \(F\). Supply an actual proper annulus \(E\) cutting off a solid torus \(U\), with the other annulus \(J\subset F\) and absolute winding \(m\ge2\). Let \(R\) be the fixed remaining block, of sole actual rounded boundary \(F_E=(F\setminus\operatorname{int}J)\cup E\), and assume \(F_E\to R\) injects on fundamental groups. Every actual genus-two handlebody cap \(H\) on \(F\) which gives a simply connected closed output gives the **same oriented closed type** as a genuine genus-two handlebody cap of this fixed \(R\). In particular any finite simply connected cap roster for \(R\) transfers to \(P\), whether or not \(R\) is simple. The genus-two cap on \(R\) is a new auxiliary attachment, not an identification of the old cap or of its named original splitting.
+
+## 1. The real disk, one actual torus, and the original closed daughter
+
+Retain the actual reassembly
+\[
+P\cup_F H=R\cup_{F_E}H^+,\qquad H^+=H\cup_J U.
+\]
+By the [actual nonunit parallel-root boundary test](poincare-r03-a-nonunit-parallel-return-annulus-forces-an-actual-opposite-disk-off-its-cuff.md), in a simply connected output there is an actual \(H\)-disk off \(J\). The core \(\delta\) of \(J\) cannot itself be a meridian of \(H\). If it were, a real disk neighborhood (a ball meeting \(\partial H\) in \(J\), after a boundary collar adjustment) glued to \(U\) would be bounded by the sphere made of \(E\) and two actual disk faces. Its capped group is \(\mathbb Z/m\) by van Kampen, a nontrivial free factor after restoring the rest of the closed manifold. By Dehn's lemma \(\delta\) is therefore nontrivial in \(\pi_1(H)\).
+
+Cut on one genuine disk missing \(J\). The part of \(H\) at the true \(J\)-foot is a solid torus \(V\), possibly with another solid torus on the opposite side of a separating disk. The winding \(n\) of its true \(J\)-slope is nonzero since the actual disk cut factors inject in \(\pi_1(H)\). If \(|n|=1\), regard \(V\) as a longitudinal collar of its existing attaching annulus. The union \(V\cup_J U\) is a solid torus with the same exposed actual disk scars. Restoring the old \(1\)-handle, and the other solid torus if present, makes \(H^+\) itself a genuine genus-two handlebody attached to \(R\). This proves the claim in that case.
+
+If \(|n|\ge2\), the two genuine solid-torus fibrations with the marked slope as regular fibre glue along the actual annulus, with slope orientation adjusted on one side as necessary. One can first isotope the annulus identification to one preserving these circle fibres; any relative integer shear has such a fibre-preserving representative. The union \(N=V\cup_J U\) is the actual Seifert manifold over a disk with two cone orders \(|n|,m\). Its sole true boundary torus \(T\) injects: the actual fibre is infinite in the cyclic amalgam and the second peripheral generator projects to the product of the two cone generators, infinite by the free-product normal form. Retain an outer collar on this torus and restore the old \(1\)-handle at its real disk scars. If a second solid torus was present, regard it as a ball with one handle and absorb that ball with the connecting handle. This gives the identical relative arrangement described in the [simple-root predecessor, §1](poincare-r03-a-simple-genus-two-complement-behind-an-actual-root-return-has-finite-simply-connected-filling-types.md#1-actual-root-transfer-across-an-old-disk):
+\[
+H^+=C\cup_T N,
+\]
+where \(C\) is an actual compressionbody, one torus product plus a \(1\)-handle, with top \(F_E\) and lower \(T\). No change has been made on \(R\) or on its \(F_E\) identification.
+
+## 2. Replace the actual one-port remainder without changing the closed type
+
+Put \(Z=R\cup_{F_E}C\). Since \(\pi_1(T)\to\pi_1(N)\) is injective, simple connectivity of the original assembly forces \(\pi_1(T)\to\pi_1(Z)\) to have a kernel by amalgam normal form. The Loop Theorem gives a genuine disk in \(Z\) with primitive essential rim \(p\) on this very \(T\). A collar of \(T\) together with the disk neighborhood is a punctured solid torus, with its real remaining sphere boundary; this can be seen by compressing the torus on the disk and retaining the attaching handle on the resulting sphere. Its complement is connected and capped along that sphere gives a closed oriented \(Q\). The genuine decomposition is
+\[
+Y=Q\mathbin{\#}N(p).
+\]
+Both factors are simply connected by van Kampen. The slope \(p\) cannot be the fibre, since killing the fibre leaves the nontrivial quotient \(\mathbb Z/|n|*\mathbb Z/m\). At every other slope the real fibration extends through the cap; a simply connected such filling is the [elementary standard Seifert sphere](poincare-r03-every-fixed-actual-torus-boundary-parent-has-a-finite-simply-connected-filling-type-roster.md#1-the-two-local-filling-rules-including-actual-retained-torus-injection). In detail, three genuine cone orders would give a nontrivial triangle quotient, whereas with at most two cone orders the actual base splitting gives a genus-one splitting, and simple connectivity forces one geometric meridian contact. This recognizes only the supplied Seifert factor, not unknown \(Q\).
+
+Choose an actual solid torus with meridian \(q\) satisfying \(\Delta(q,p)=1\) on the marked \(T\). Gluing it in place of \(N\) gives the same oriented closed type \(Q\): its true capped neck is a genus-one standard sphere, by the same one-contact comparison. But the new side \(C(q)\) is a genuine genus-two handlebody on the original marked \(F_E\), by restoring the real \(1\)-handle to the auxiliary solid torus. Thus the closed output is the type of \(R\cup_{F_E}C(q)\), as claimed. This proof only assumes the actual indicated injection into \(R\), not simplicity, atoroidality, or recognition of \(R\)'s simply connected daughters.

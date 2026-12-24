@@ -6,7 +6,7 @@ Which metric spaces admit one compatible system of tensor spectral prices? This 
 
 [English manuscripts, PDFs and verification programs](#manuscripts)
 
-**Latest topology research update (R483):** [Two-torus finite types, marked distance-three rigidity, and the next boundary-filling gate](research/R483-two-torus-finite-types-and-marked-distance-three-rigidity.md). Unconditional lower-rank finite-sublevel theorem at $(g-1)^2$; global two-bank determinant invariance under one-vertex closest-path switches; fixed actual genus-three IHS projection-gap controls at exact distance three. The general width bound and Poincaré proof remain open in this program.
+**Latest topology research update (R484):** [Actual middle-state trees, annular cap hierarchy and marked filling criteria](research/R484-marked-middle-trees-and-actual-filling-criteria.md). The atoroidal sole-genus-two-boundary cap question reduces to resolved finite-roster classes or a precise both-injected four-holed-sphere residue; a hypothetical simply connected residue forces an actual minimal genus-three distance-two chart and one cyclic auxiliary factor. At zero charge the other factor is standard sphere; the original closed type remains unrecognized. Exact middle reconfiguration and marked disk metrics, native q4/q6 criteria, and new group/representation gates. No general Poincaré proof or universal width bound is claimed.
 
 ### Topology: common-kernel systoles
 

@@ -1,0 +1,29 @@
+# Actual A5 middle representations have a unique binary lift and a marked arm parity register
+
+Keep an original actual marked genus-two integral homology sphere \(M\) and its [two-lens middle quotient](poincare-r03-the-actual-middle-handlebody-gives-a-four-power-quotient-of-the-original-distance-three-group.md) \(Q\), with genuine complete middle \(C\)-meridians \(u,v\). For any epimorphism \(\rho:Q\twoheadrightarrow A_5\), the composite on the **original** group lifts uniquely to the binary icosahedral group \(2I\), and that lift is onto. The true \(C\)-meridian kernel gives one linear parity character \(\chi\) on the original marked \(C\) meridian lattice modulo two. The projective representation lifts through \(Q\) itself if and only if \(\chi=0\); in particular \(\chi\ne0\) if \(Q\cong A_5\).
+
+For each of the four actual genus-one arms let \(\mu\) be its true \(C\)-meridian and \(w\) the true absolute winding of the other bank's meridian relative to \(\mu\). Let \(r\) be the order of the image in \(A_5\) of a complementary core direction in that arm, read in the chosen projective representation. When \(w\) is even its exact marked constraint is
+\[
+ \chi(\mu)=
+ \begin{cases}
+ w/2\bmod 2,&r=2,\\
+ 0,&r\ \text{odd}.
+ \end{cases}
+\]
+Thus two independent actual \(C\)-meridian classes with parity zero detect a lift through the middle quotient, not just a lift from the original group. No recognition of the original group as finite or trivial is asserted.
+
+## 1. Unique binary lift and true linear meridian character
+
+Use the genuine original genus-two Heegaard presentation with two free generators from the first handlebody and two genuine attaching relators from a complete disk pair of the opposite bank. Its integral exponent-sum matrix is unimodular because its cokernel is \(H_1(M;\mathbb Z)=0\). Choose any lifts to \(2I\) of the two generator images of the projective representation. Each of the two genuine attaching words evaluates to a sign in the central kernel \(\{\pm1\}\) of \(2I\to A_5\). Changing the two lifts by signs changes these two relator signs by the original exponent-sum matrix modulo two. That matrix is invertible, so exactly one sign correction kills both, producing exactly one lift of the original homomorphism. Its image projects onto \(A_5\). If it were proper it would project isomorphically, giving a section of \(2I\to A_5\); this is impossible, since in the binary quaternion model every lift of a nontrivial projective involution has square \(-1\). The lift is therefore onto. This argument does not assume the original group is finite.
+
+Let \(\Gamma=\pi_1(\Sigma)\) of the old level, \(K_C=\ker(\Gamma\to\pi_1 C)\), and \(L_C=\ker(H_1(\Sigma;\mathbb Z)\to H_1(C;\mathbb Z))\). The actual projective representation kills \(K_C\); the binary lift on \(\Gamma\) maps it into \(\{\pm1\}\). This restriction factors through \(K_C/[\Gamma,K_C]\), which abelianization identifies with \(L_C\), as can be seen from the genuine symplectic surface presentation adapted to the complete \(C\)-disk system. Indeed \(K_C\) is the normal closure of its two true rim generators, and making that closure central in the surface group turns the usual product-of-two-commutators relation into the identity. The resulting group is a direct product of the free group on the two complementary generators and the free abelian group on the true meridians. Reduction modulo two gives the claimed \(\chi\). It vanishes exactly when the unique original lift kills the image of \(K_C\), which is precisely when that lift factors through \(Q\). Uniqueness from the original presentation also means a lift from \(Q\), if any, must give this one. For \(Q\cong A_5\) no lift from \(Q\) can exist, by the involution argument just given.
+
+## 2. The four true slopes determine their even-arm entries
+
+Use the four actual genus-one arms from the [marked auxiliary decomposition](poincare-r03-every-actual-distance-three-middle-handlebody-has-two-marked-genus-one-auxiliary-factors.md). The separating rim of each auxiliary split is a genuine disk rim of the other bank and of \(C\). After it is killed by the original homomorphism, the old once-holed torus arm has its oriented meridian \(\mu\) and a genuine dual direction \(\eta\) with commuting images. Choose \(\eta\) and orientations so the actual other-bank disk slope has primitive coordinates \(p\mu+w\eta\), \(w>0\), \(\gcd(p,w)=1\); allowing the opposite sign of either direction has no effect on the asserted parity. The original lift therefore satisfies
+\[
+          (-1)^{p\chi(\mu)}\, \widetilde{\eta}^{\,w}=1.
+\]
+Here the tilde is the image of the actual \(\eta\) under that lift, rather than an independently chosen lift in each arm. Projectively \(\rho(\eta)^w=1\). In particular \(r\mid w\). When \(w\) is even, \(p\) is odd. If \(r=2\), every lift of \(\rho(\eta)\) has square \(-1\); if \(r\) is odd, \(\widetilde\eta^r\) is a sign and \(w/r\) is even. This gives the two formulas independently of the choice of complementary \(\eta\). The true four meridian classes to which these equations apply are \(u,z_A,v,z_B\), with \([z_A]=[v]-j[u]\), \([z_B]=[u]-k[v]\) in the same actual Lagrangian, and with respective positive orders \(w_A,d_A,w_B,d_B\).
+
+For a transparent arithmetic control, the abstract tuple \((a,b,m,n;j,k)=(3,5,4,6;1,1)\) has relation minors of gcd one. Its marked quotient is the \((3,5,2)\) triangle group \(A_5\), and its two initial arm core directions both have projective order two. The parity test gives \(\chi(u)=0,\chi(v)=1\) in any actual realization with this data; it detects the nonfactorization of the original binary lift through the projective middle quotient. This arithmetic control does not assert existence of an actual chart.

@@ -1,0 +1,21 @@
+# The two actual four-rim pairings obstruct a common hyperelliptic boundary restriction
+
+Take the same marked four-holed sphere \(S\) from the [actual nonparallel nonseparating annular cut](poincare-r03-an-actual-nonparallel-nonseparating-annulus-transfers-simply-connected-caps-to-its-fixed-cut-parent.md), with the two genuine cut-side annuli and the two genuine old cap-side annuli. In the terminal chart the filled-out surfaces \(F_R=\partial R\) and \(F_H=\partial H\) are actual genus-two boundaries. Supply genuine hyperelliptic involutions of these two closed surfaces, each preserving its actual copy of \(S\) as a subsurface. Their restrictions cannot be the same map of the actual common \(S\). In particular the standard genus-two hyperelliptic models on both whole handlebodies do not give an equivariant gluing of this marked middle sphere by preserving it in place. This is a marked obstruction to that prescribed symmetry construction, not a statement that the original knot exterior or closed daughter has no other involution.
+
+## 1. Each hyperelliptic involution must exchange the two rims of each of its own actual annuli
+
+Let \(F\) be either of the above true genus-two surfaces, formed from the connected \(S\) by adding its two actual disjoint annuli. Their core classes in \(H_1(F;\mathbb Z)\) are independent. Indeed for each one take a genuine spanning arc across its own annulus and close that arc by a path in the connected \(S\); after rounding, its algebraic intersection with that core is one and with the other core is zero. No class from the other compressing presentation is substituted here.
+
+The genuine hyperelliptic double-cover involution \(\tau\) acts by \(-I\) on \(H_1(F;\mathbb Z)\). This follows, for example, from the rational transfer to its sphere quotient: the invariant rational first homology is zero, and an involution without a \(+1\) eigenspace on \(H_1(F;\mathbb Q)\) is \(-I\), also on the torsion-free integral lattice. For this transfer one may use cells with the six actual branch points as vertices and lifted interiors free on all higher-dimensional cells. Summing both sheet lifts (twice a fixed vertex) gives the same rational invariant cellular chains as the quotient, including the boundary at a branch point.
+
+If \(\tau\) preserves \(S\), it preserves the complementary annuli as a set. It cannot exchange the two annuli, since that would send one independent integral core to the other up to orientation, contrary to \(-I\). Thus it preserves each actual annulus. It reverses its core orientation, since each core class is nonzero in the closed surface, but it preserves the orientation of the annulus as part of the closed surface. It must therefore exchange its two boundary circles: fixing either boundary setwise would preserve its induced boundary orientation and hence the corresponding core class. Consequently the action of \(\tau\) on the set of four actual seams of \(S\) is the product of the two transpositions dictated by that bank's native annular pairing.
+
+## 2. The two physical pairings differ on the common \(S\)
+
+Label the four actual rim circles \(a_1,a_2,b_1,b_2\) by the two ends of the old \(a\)- and \(b\)-annuli on \(H\). The \(H\)-side involution induces the permutation
+\[
+(a_1\,a_2)(b_1\,b_2).
+\]
+On the cut side, each of the two true faces of \(E\times I\) joins one of the \(a\)-rims to one of the \(b\)-rims. Thus the actual \(R\)-side involution induces either \((a_1\,b_1)(a_2\,b_2)\) or \((a_1\,b_2)(a_2\,b_1)\), according to which real ends are paired. Neither is the \(H\)-side permutation. This incompatibility persists under any simultaneous relabeling on the same old interface: it conjugates both permutations by the same bijection and cannot make them equal. A separate change on only one side that changes the actual correspondence of the marked \(S\)-rims is a different attaching chart, not a compatibility in this one.
+
+The argument does not require simple connectivity, any determinant condition, or assumptions about fillings on the drilled torus. It does not exclude an involution that moves \(S\), changes the chart geometrically, or is not hyperelliptic on one of the two supplied boundaries.
