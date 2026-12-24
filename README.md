@@ -6,7 +6,7 @@ Which metric spaces admit one compatible system of tensor spectral prices? This 
 
 [English manuscripts, PDFs and verification programs](#manuscripts)
 
-**Latest topology research update (R492):** [Complete compressible-cap roster and marked genus-three reduction](research/R492-complete-compressible-cap-roster-and-marked-genus-three-reduction.md). The supplied odd coprime opposite-lid charts with genuine interface compression have a complete finite-original roster without a cap-equivariance assumption; the supplied injected simply connected candidate reduces to a genuine strongly irreducible genus-three distance-two chart. Native order-five finite caps are classified, the order-three charge-five sixty-cover imposes exact homology and fibre restrictions, and genuine large-winding path/meridian gates and fixed-standard-sphere multiprobe controls clarify the remaining obstruction. No universal chart forcing, general Poincaré proof, or new Lean certification is asserted.
+**Latest topology research update (R493):** [Four-sector covering parity and contact bounds for actual strong diagrams](research/R493-four-sector-covering-parity-and-sharp-strong-contact-bounds.md). The supplied native P(3,2) charge-five finite-original branch is excluded by genuine covering parity; actual strong genus-three SU(2)-cyclic integral homology-sphere diagrams require at least 23 contacts, and the known genus-two sharp contact example is verified. The actual geometric corridor, marked odd auxiliary, Alexander-register and reverse-core tests refine conditional obstructions; the high-distance cutoff is an independent rederivation of a known stronger result. No general Poincaré proof or new Lean certification is asserted.
 
 ### Topology: common-kernel systoles
 

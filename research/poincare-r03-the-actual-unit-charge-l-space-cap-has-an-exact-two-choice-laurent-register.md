@@ -1,0 +1,35 @@
+# The actual unit-charge L-space cap has an exact two-choice Laurent register
+
+Keep a supplied actual generic odd opposite-lid parent \(P(p,q)\), with odd \(p\ge7\), \(2\le q\le p-2\), and \(q,q-1\) units modulo \(p\). Let the actual cap make an integral homology sphere \(Y\), and suppose the genuine opposite auxiliary \(X_H\) has abelian charge \(n=1\). Assume both actual integral homology spheres \(Y,X_H\) are Heegaard Floer L-spaces (integral coefficients). Keep the true based central and difference loops, and the product-bank polynomial \(B(t)\) and cap coefficients \(c(s),d(s)\) of the [non-equivariant marked integral MV, §1](poincare-r03-the-actual-generic-alexander-residue-and-two-reciprocal-critical-rims-need-no-cap-action.md). Set \(a=(p+1)/2\), and \(b=\min\operatorname{supp}B\); below \(b\ge3\). Then \(c(s)\) is a Laurent unit and there are exactly the following **necessary alternatives** for the actual restoring core \(K\), with symmetric Alexander polynomial normalized to value one:
+\[
+\begin{array}{c|c|c}
+d(s)/c(s)&\Delta_K(t)&g(K)\\ \hline
+0 & t^{-a}B(t)&a-b\ \le(p-5)/2\\
+s-1 & t^{-a}\bigl(B(t)+(1-t)(1-t^p)\bigr)&a=(p+1)/2.
+\end{array}
+\]
+In particular the true central stage \(H[C]\) has zero integral Alexander module and perfect commutator. This does not assert either alternative is realized at a given slope, that the true central stage is fibred, or that an arbitrary original is an L-space. No cap action or interface injection is assumed.
+
+## 1. The genuine opposite surgery gives the genus bound and isolated Laurent blocks
+
+The genuine alternate surgery is \(Z(\sigma)=L(p,q)\#X_H\), a rational homology L-space by the connected-sum formula, of homology order exactly \(p\). Its **actual dual core** is primitive: the true opposite slope meets its meridian once and fills its own unchanged exterior to the integral homology sphere \(Y\); equivalently this is the marked integral homology sphere surgery in [Rasmussen, Lemma 2.2, physical PDF p. 4](https://arxiv.org/pdf/0710.2531#page=4). The true reverse slope is therefore integer in Rasmussen's convention (a primitive slope intersecting that core meridian once), with no sign condition in [Rasmussen, Theorem 1, physical PDF p. 1](https://arxiv.org/pdf/0710.2531#page=1). Since its reverse filling really is an L-space, the dual genus is at most \((p+1)/2\). His [Definition 2.1, physical PDF p. 3](https://arxiv.org/pdf/0710.2531#page=3) minimizes genus of surfaces bounding the primitive boundary kernel slope in the unchanged exterior. For the original true null-homologous \(K\) this is exactly its ordinary Seifert genus, so \(g(K)\le a\). No fictitious knot in the \(L(p,q)\) summand is substituted for this actual dual knot in the connected sum. The actual forward surgery on \(K\subset Y\) is an L-space surgery too, so [Wu, Proposition 3.7 and Corollary 3.8, physical PDF p. 10](https://msp.org/gt/2011/15-2/gt-v15-n2-p15-s.pdf#page=10) give normalized Alexander coefficients \(0,\pm1\), with highest nonzero coefficient \(+1\), and rank one in each nonzero Alexander degree of knot Floer homology. In particular \(\operatorname{br}\Delta_K=2g(K)\) by [Ni's genus detection, Theorem 1.1, physical PDF p. 1](https://www.its.caltech.edu/~yini/Published/LinkGenus.pdf#page=1) for knots in integral homology spheres; there is no cancellation at the top Floer degree.
+
+At \(n=1\) the old torus polynomial factor is one: \(u=t,\ s=t^p\). In the literal **full** upper Fox word for \(D=x^{-1}b_{\rm foot}\), the exponents of the remaining \(x\)-prefixes are
+\[
+ E_i=(q-1)\left\lceil ip/q\right\rceil-p(i-1)
+     =p-\frac{ip}{q}+\frac{q-1}{q}d_i,\qquad
+ d_i=q\left\lceil ip/q\right\rceil-ip,\quad 1\le i<q .
+\]
+The initial \(x\) was removed in the actual marked word, and \(\gcd(p,q)=1\) implies \(1\le d_i\le q-1\). The full actual equality, not its cyclic reduction modulo \(t^p-1\), is \(J(t)B(t)=\sum_i t^{E_i}\) with \(J(t)=1+\cdots+t^{q-2}\). Every \(E_i\) is at least \(3\), since \(E_i\ge(p+q-1)/q>2\), and every \(E_i<p+q-2\), since \(i\ge1\). The nonzero lowest and highest coefficients of \(J\) are \(1\), so \(\operatorname{supp} B\subset[3,p-1]\). Also \(E_i+E_{q-i}=p+q-1\), using \(\lceil ip/q\rceil+\lceil(q-i)p/q\rceil=p+1\). As \(J(t)=t^{q-2}J(t^{-1})\), cancellation gives \(B(t)=t^{p+1}B(t^{-1})\). Thus its exact extremes are \(b,p+1-b\), with \(b\ge3\), and \(B(1)=1\).
+
+The actual \(\Delta_K\) is now represented up to a Laurent unit by
+\[
+                       (1-t)d(t^p)-B(t)c(t^p).
+\]
+For each nonzero coefficient of \(B\) its actual degree lies in a **different** residue modulo \(p\) from all other \(B\)-degrees and from both \(0,1\), the only possible residues of the other term. Such a residue block is precisely that nonzero integer coefficient times \(c(t^p)\) after a translation. The total breadth at most \(p+1\) implies \(\operatorname{br}_s c\le1\), since \(2p>p+1\). All nonzero coefficients of \(c\) have magnitude one by the isolated block and Wu's coefficient bound. As \(c(1)=\pm1\), two adjacent nonzero coefficients would sum to \(0\) or \(\pm2\); hence \(c\) is a unit.
+
+## 2. Symmetry and degree pin both actual marked possibilities
+
+Write \(D(s)=d(s)/c(s)\) in the literal cap basis and put \(P(t)=B(t)-(1-t)D(t^p)\), so \(P(1)=1\). This Laurent polynomial is \(\Delta_K\) up to translation, with no unknown sign by its value at one. It is symmetric about the midpoint of its extreme degrees, and that midpoint equals \(P'(1)=a+D(1)\) by symmetry and \(P(1)=1\). Every nonzero coefficient \(D_j\) contributes the two terms \(-D_jt^{pj}+D_jt^{pj+1}\). These never overlap \(B\) or the pair from another \(j\), so \(D_j=\pm1\) when nonzero. If \(j\le-1\) or \(j\ge2\), their span together with the true \(B\)-extremes \(b,p+1-b\) exceeds \(p+1\). Therefore \(\operatorname{supp} D\subset\{0,1\}\).
+
+If there is just one nonzero coefficient, the extreme midpoint of \(P\) is \(a-b/2\) at \(j=0\), or \(a+b/2\) at \(j=1\). Neither equals \(a+D(1)=a\pm1\) because \(b\ge3\). If both occur, the two extremes \(0,p+1\) require equal coefficients, so \(D(s)=A(1-s)\). The top coefficient of \(P\), and hence of its normalized symmetric translate, is \(-A\); Wu's positive top sign makes \(A=-1\). The two remaining alternatives are therefore precisely \(D=0\) and \(D=s-1\), with midpoint \(a\) in both cases and the stated normalized polynomials and genera. Finally the actual \(C\)-attachment in the connected \(s\)-cover kills the zero-weight edge by its true Laurent relator \(c(s)\); as in [the marked central-stage calculation, §2](poincare-r03-the-actual-unit-adjacent-finite-residue-forces-a-zero-alexander-module-in-its-central-cap.md#2-transfer-the-unit-to-the-genuine-central-2-handle-stage), its unit gives zero integral Alexander module and perfect commutator, independently of any fibering.
