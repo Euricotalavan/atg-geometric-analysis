@@ -1,0 +1,36 @@
+# A fixed actual genus-two page gives a finite Casson-drift selector for every opposite lattice
+
+Let \(R\) be an actual genus-two one-rim subsurface of the oriented level of an integral-homology-sphere Heegaard splitting. There is a roster of at most 20 genuine once-holed tori inside \(R\), fixed from \(R\) and its homology marking alone, such that for **every** supplied pair of opposite meridian lattices at least one roster boundary knot has nonzero \(\frac12\Delta''(1)\). In particular, for any fixed sufficiently distant integral-homology-sphere opposite attachment in either [extremal stationary hole model](poincare-r03-one-actual-full-image-hole-has-unbounded-opposite-projection-at-arbitrarily-large-fixed-hempel-distance.md), a supported separating-twist pseudo-Anosov can be chosen to give nonzero affine Casson drift without changing or preselecting that attachment or its lattice. The two tails have the same stationary Hempel distance, and Casson is unbounded in both signs. No assertion is made for every twist word, or of a simply connected member.
+
+## 1. A rank-four skew part forces a nonzero actual unit-plane determinant
+
+For \(V=H_1(R;\mathbb Z)\), let \(S\) be any integral bilinear form with \(S-S^{\mathsf T}=\epsilon\omega\), \(\epsilon\in\{1,-1\}\), where \(\omega\) is the genuine unimodular intersection form. Set
+\[
+ f(u,v)=S(u,u)S(v,v)-S(u,v)S(v,u).
+\]
+We first show \(f\) cannot be identically zero on \(V_{\mathbb Q}\). Put \(Q=(S+S^{\mathsf T})/2\). If \(Q=0\), any pair with nonzero skew pairing gives \(f(u,v)=S(u,v)^2\ne0\). Otherwise choose \(u\) with \(a=S(u,u)\ne0\), and suppose \(f\equiv0\). Then
+\[
+                  a\,Q(v,v)=S(u,v)S(v,u).
+\]
+The common kernel \(W\) of the two linear factors on the right has codimension at most two and lies in the radical of \(Q\), by polarization of this product identity. For each \(w\in W\), the identity \(f(w,v)=0\) gives \(S(w,v)S(v,w)=0\) identically as a polynomial in \(v\). Over \(\mathbb Q\) one of these linear forms is zero. Their sum is \(2Q(w,v)=0\), so both are zero. Hence \(W\) lies also in the radical of \(S-S^{\mathsf T}\), contradicting skew rank four.
+
+Here is a finite test only on integral pairs with \(\omega(u,v)=1\). Fix a genuine symplectic marking \(e_1,\ldots,e_4\) of \(R\). Test the ten primitive vectors \(u=e_i\) or \(e_i+e_k\) (\(i<k\)). For each choose a lattice vector \(v_0\) with \(\omega(u,v_0)=1\) and a basis \(w_1,w_2,w_3\) of the kernel lattice of \(\omega(u,\cdot)\). Test at
+\[
+                v=v_0+w,\qquad 
+                w\in\{0,w_i,2w_i,w_i+w_k:1\le i\le3,\ 1\le i<k\le3\},
+\]
+where \(w_i\) and \(2w_i\) run over all three \(i\), and the final sums run over the three pairs. There are ten such tests for each \(u\). If all vanish, the polynomial in the three coordinates of \(w\) vanishes identically: zero and the two tests along each axis kill constant, linear and square coefficients; the pair tests kill mixed terms. Thus \(f(u,v)=0\) on the whole rational affine hyperplane \(\omega(u,v)=1\). Homogeneity of degree two in \(v\) extends this to every \(v\) outside the zero plane by rescaling, and the polynomial then vanishes on that zero plane as well. Finally, for each \(v\), the ten tests \(u=e_i,e_i+e_k\) determine the homogeneous quadratic in \(u\). Hence all 100 zero tests would imply \(f\equiv0\), already ruled out.
+
+To thin the roster, form the 100 rational evaluation rows of the 21 ordinary homogeneous quadratic monomials on the six coordinates of \(u\wedge v\). All rows satisfy the nonzero Plücker relation \(z_{12}z_{34}-z_{13}z_{24}+z_{14}z_{23}=0\). Keep a maximal linearly independent row subset, of size at most 20, by ordinary rational elimination. Vanishing on it forces vanishing on all 100 tests, because \(f(u,v)=(\bigwedge^2 S)(u\wedge v,u\wedge v)\) is exactly evaluation of a quadratic on those six coordinates. This thinning, like the larger roster, is independent of \(S\).
+
+Each retained integral pair spans a unimodular symplectic plane: the map \(z\mapsto\omega(z,v)u-\omega(z,u)v\) is an integral projection with complementary symplectic orthogonal. Complete the pair to an integral symplectic basis. The surjectivity for the one-boundary mapping class group in [Farb–Margalit, Theorem 6.4 and the paragraph immediately following, printed p. 170](https://euclid.nmu.edu/~joshthom/teaching/ma589/farbmarg.pdf#page=187) realizes this basis by a homeomorphism of the actual \(R\) fixing its rim. Apply it to a fixed genuine once-holed torus and its oriented geometric pair in \(R\). The resulting embedded torus is wholly inside the old \(R\) and its basis has the retained homology classes. Do this once for each retained row. These choices need not be mutually disjoint.
+
+## 2. Fixed-lattice stationary Casson drift
+
+Use the [actual level Seifert form calculation](poincare-r03-an-actual-stationary-full-image-hole-orbit-can-have-nonzero-linear-casson-drift.md#1-the-actual-level-seifert-form-and-a-fixed-lattice-twist-increment) for the **supplied** opposite lattice and restrict it to the actual \(R\). Its skew part is the oriented intersection form up to one sign, and its actual genus-one Alexander derivative is the determinant from §1. Thus some roster rim \(x\) has \(d_x=\frac12\Delta_x''(1)\ne0\). This first conclusion works without any Hempel distance or hole assumption.
+
+For the orbit conclusion, take \(R\) inside the old genus-two measured page \(Y\) of either extremal model, with all actual boundary cuffs of \(Y\) in its planar complement. More generally the same argument works for any supplied proper connected essential \(Y\) of genus at least two which is a disk hole for \(A\), contains a genuine supported \(A\)-disk rim, and has bounded \(\pi_Y\mathcal D(A)\), provided the supplied initial opposite distance is greater than one plus the original disk-set quasiconvexity constant, as in the stationary proof. Such a page contains a genuine genus-two one-rim subsurface in its interior by an actual handle-and-planar decomposition. The chosen \(x\) bounds a once-holed torus and separates both the old \(Y\) and the original closed level; its complement in \(Y\) has positive genus. Choose an actual \(y=hx\) by the old boundary-fixing filling-pair construction and \(p\in\{1,2\}\) with \(p d_x-d_y\ne0\). Either choice of positive exponent permitted by this condition works in Penner's theorem. The actual motion \(T_x^pT_y^{-1}\) preserves the old complementary lattices. Section 1 of the drift calculation gives the nonzero signed increment at every step using the same actual two Seifert surfaces, so for every \(j\in\mathbb Z\),
+\[
+                         \lambda_C(M_j)=\lambda_C(M_0)+j\,\epsilon_1(p d_x-d_y).
+\]
+For both signs of \(j\) the minimum projected gap grows, since the same supported pseudo-Anosov moves either direction arbitrarily far, and the two old projected disk sets are bounded. The identical outside-fixed set of missed vertices in the stationary distance proof gives the same eventual exact original distance in both tails. Casson therefore tends to opposite infinities along these two actual tails. At most one member can be simply connected. The finite selector does not assert better control over the other original markings, nor does it bound the family of all simply connected Heegaard gluings.

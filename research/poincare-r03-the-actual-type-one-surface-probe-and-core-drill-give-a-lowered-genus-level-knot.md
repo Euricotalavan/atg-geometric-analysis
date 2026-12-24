@@ -1,0 +1,35 @@
+# The actual Type-I surface probe and core drill give a lowered-genus level knot
+
+Keep the supplied genuine genus-\(g\ge3\) one-sided toral Type-I \(A\)-end of the [marked annular-graft theorem](poincare-r03-the-actual-type-one-probe-cap-is-a-marked-annular-graft-at-the-new-middle.md). In addition, assume the **same old** \(c_2\) has an actual one-hit dual disk on the original \(B\)-side. For instance, a unit cap on a genuinely supplied toral opposite end gives such a dual by putting its actual lower meridian in one-hit position off the named disk spots. Let \(t\) be the actual old \(V_A\)-core, and let
+\[
+              \mathcal P=M\setminus\operatorname{int}\bigl(N(c_2)\cup N(t)\bigr)
+\]
+with its two real marked tori, the knot \(c_2\) pushed only into its true level collar. Let \(Q\) be the partial filling of \(\mathcal P\) on its \(c_2\)-torus by the genuine old surface-framed slope.
+
+Then \(Q\), with its remaining torus, is the exterior of an actual knot lying on a genus-\((g-1)\) Heegaard level of an actual unit filling of \(Q\). The two genuine lower banks are \(U=A\mid e\) and \(B'=B[c_2]\); the level knot is the same capped \(\gamma\) on the \(U\)-side, with its surface framing the actual graft slope \(f\). The old \(V_A\)-meridian has marked distance exactly \(n\) from \(f\) on this true remaining torus. Every slope of distance one from \(f\) gives such a genuine genus-\((g-1)\) splitting, with the two named lower banks and with changes only in the gluing of their indicated annular bands. The old \(M\) is recovered from \(\mathcal P\) by its two actual meridians, not from this family of lower-genus unit fillings in general.
+
+## 1. Keep the original cap and the same drilled core
+
+Use a product neighborhood of the old simple closed \(c_2\) on the actual positive level. Its true tubular neighborhood meets that level in an actual annular strip, and the strip cuts the tubular neighborhood into its two boundary-collar sides. The old surface slope on this torus is represented by each of the two real boundaries of the cut strip. In that specified filling solid torus take two parallel meridian disks at those two old levels. They cap the two actual rims of the compressed level. The regions between those disks are the two balls \(D^2\times I\) whose side annuli attach to the respective old bank sides. Thus the surface-framed surgery on the original level knot is exactly
+\[
+                 M_{\Sigma}(c_2)=A[c_2]\ \cup_{\Sigma_{c_2}}\ B[c_2],
+\]
+by actual two-handle attachments, with the inherited marking off the strip. This construction is supported off the old \(V_A\)-core. It is not a two-handle attached inside the old \(B\)-bank before surgery.
+
+Since the supplied true \(B\)-disk meets \(c_2\) once, it is nonseparating and the actual \(2\)-handle cancels its cut handle. Explicitly, cut at that disk, take the disk neighborhood in the cut boundary of its two real faces and the connecting \(c_2\)-arc, and restore the one handle and the genuine longitude \(2\)-handle just in this new ball neighborhood, as in the local product cancellation of the marked graft theorem. This is a ball extension of the true genus-\((g-1)\) cut, so \(B'\) is an actual handlebody. The orientation and boundary marking of \(B[c_2]\) are those supplied by the capped level; no auxiliary identification of that boundary is being chosen.
+
+By the genuine \(A\)-cap graft, the other piece is \(U\cup_{E_U}V_A\), with \(E_U\) the true collar of the specified \(\gamma\) on \(\partial U\). Use the actual transported pairing to the annulus \(E_V\subset\partial V_A\). Its complementary true annulus \(J_V=\overline{\partial V_A\setminus E_V}\) is an exposed part of the boundary of \(A[c_2]\) and so has its actual image \(J_B\) on \(\partial B'\). The rest of that capped gluing pairs
+\[
+            R_U=\overline{\partial U\setminus E_U}
+                \quad\text{with}\quad
+            R_B=\overline{\partial B'\setminus J_B}.
+\]
+The same description works if \(\gamma\) separates and \(R_U,R_B\) have two components. In particular the genuine annular seam in this description carries the original \(\partial V_A\) torus marks, by the full transported pairing in the marked graft theorem.
+
+## 2. The remaining torus is a level knot torus in the lower chart
+
+Drilling the true old core from \(V_A\) replaces just that solid torus by its genuine torus product; neither \(E_V\) nor \(J_V\) moves in this product. Thus \(Q\) consists, up to the true boundary collar, of \(U\) and \(B'\) glued along their old \(R_U,R_B\) regions, with the exposed two annuli \(E_U,J_B\) forming its one genuine torus. Its actual curve \(f\) is the common annular core slope on this torus. In these coordinates it is the same old marked slope represented by the \(E_V\)-core from \(V_A\), not a separately chosen longitude. Accordingly the actual original restoring slope on this remaining torus satisfies \(\Delta(\delta_A,f)=n\).
+
+Choose an extension of the actual \(R_U,R_B\) pairing across \(E_U,J_B\). The two rim identifications extend over these annuli: the actual \(E_U,E_V\) pairing and the complementary \(E_V,J_V\) shores register the same two directed rims, and the original capped gluing sends \(J_V\) to \(J_B\). Equivalently one can interpolate the two oriented circle identifications in a product of a circle with an interval, using the indicated boundary orientations. This gives a genuine genus-\((g-1)\) gluing of \(U\) to \(B'\), with the core of their common annulus the literal level knot \(\gamma\). Removing the actual rectangular normal neighborhood of that knot leaves the gluing along \(R_U,R_B\), with the exposed two annuli forming the same torus up to a common product collar. This is \(Q\) with its actual \(f\)-mark. The small meridian of this removed neighborhood meets \(f\) once, and \(f\) is precisely the longitude directed along the knot in its lowered Heegaard level. No claim here makes \(f\) a preferred longitude in an unrelated homology marking.
+
+Conversely on a true remaining filling solid torus whose meridian meets \(f\) once, its two marked annuli are longitudinal. The true pair of such complementary annuli on a solid torus is the boundary annular product: choose the longitude \(f\), use the actual meridian as transverse circle, and regard the meridian disk as a rectangle with its boundary divided between the two specified annular faces. Up to boundary collar extension this appends a boundary product to \(E_U\) and pairs its exposed annulus with \(J_B\), preserving the actual \(R_U,R_B\) gluing. Thus each unit slope gives the claimed same named lower-bank splitting. The difference between two such pairings comes only from their annular interpolation (a full twist adds one \(f\) to the meridian direction, after the common orientation is chosen). The original restoring slope has \(n\ge2\), so is not one of these unit restorations. This is a genus-lowering **auxiliary surgery chart**, not a genus reduction or a sphere recognition of \(M\), and it assumes no special hyperbolic geometry of \(\mathcal P\) or \(Q\).

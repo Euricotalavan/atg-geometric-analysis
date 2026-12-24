@@ -6,7 +6,7 @@ Which metric spaces admit one compatible system of tensor spectral prices? This 
 
 [English manuscripts, PDFs and verification programs](#manuscripts)
 
-**Latest topology research update (R482):** [Actual hole normalization, mixed-rank descent, and marked distance-three surgery](research/R482-actual-malnormal-closure-and-lower-mixed-rank-reduction.md). Geometric malnormal closure and effective no-fold carriers under a uniform original distance guard; exact spherical mixed rank and a lower-rank finite-type criterion; genuine distance-three chart and restoring-winding constraints. No general Poincaré proof.
+**Latest topology research update (R483):** [Two-torus finite types, marked distance-three rigidity, and the next boundary-filling gate](research/R483-two-torus-finite-types-and-marked-distance-three-rigidity.md). Unconditional lower-rank finite-sublevel theorem at $(g-1)^2$; global two-bank determinant invariance under one-vertex closest-path switches; fixed actual genus-three IHS projection-gap controls at exact distance three. The general width bound and Poincaré proof remain open in this program.
 
 ### Topology: common-kernel systoles
 
