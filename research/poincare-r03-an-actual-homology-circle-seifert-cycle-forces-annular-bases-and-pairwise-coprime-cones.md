@@ -1,0 +1,39 @@
+# An actual homology-circle Seifert cycle forces annular bases and pairwise coprime cones
+
+Let \(Q\) be a closed connected orientable 3-manifold with \(H_1(Q;\mathbb Z)\cong\mathbb Z\). Suppose a supplied collection of actual disjoint two-sided tori cuts \(Q\) into Seifert-fibered pieces and its connected dual graph is a cycle. A one-vertex self-edge and a two-vertex cycle with two edges are allowed. Use ordinary Seifert fibrations with rotation-type exceptional solid tori; orientability of their base surfaces is **not** assumed.
+
+Then the base of **each supplied fibration** is an annulus with cone points, and the cone orders of any one piece are pairwise relatively prime. If at least one cone point exists, cutting along genuine vertical tori and absorbing genuine product collars gives an actual marked cable cycle with one slot per cone point. In particular the [arbitrary-order odd-character and instanton-rank theorem](poincare-r03-an-actual-cable-cycle-of-arbitrary-orders-has-product-many-odd-characters-and-exact-instanton-rank.md) applies, with \(D\) the product of all the actual cone orders. If there are no cones, the supplied cycle consists entirely of torus products and \(Q\) is an actual torus bundle instead.
+
+## 1. Every coefficient field forces the same vertex budget
+
+Write \(V_i\) for the actual pieces and \(T_e\) for the actual edge tori. The graph-of-spaces Mayer–Vietoris sequence, obtained by inserting narrow genuine collars on the cut tori, contains
+\[
+ \bigoplus_eH_1(T_e;k)\xrightarrow{\delta_1}
+ \bigoplus_iH_1(V_i;k)\longrightarrow H_1(Q;k)\longrightarrow
+ \bigoplus_eH_0(T_e;k)\xrightarrow{\delta_0}\bigoplus_iH_0(V_i;k).
+\]
+The two endpoint maps enter with opposite signs; for a self-edge they enter the same vertex summand as their difference. The last map is exactly the actual graph incidence. Its kernel is one-dimensional, including the self-edge case. Since \(H_1(Q;k)\) is one-dimensional, the connecting map induces an isomorphism onto this kernel, and \(\delta_1\) is surjective. A cycle with \(n\) vertices has \(n\) edges and each piece has exactly two true boundary tori, counting both incidences of a self-edge. Thus
+\[
+                         \sum_i \dim_k H_1(V_i;k)\le 2n.                 \tag{1}
+\]
+
+Here is the local computation with the actual base and fibre. [Hatcher, §2.1, pp. 32–34](https://pi.math.cornell.edu/~hatcher/3M/3Mfds.pdf#page=33) describes the orientable total circle bundle after removing the actual exceptional solid tori, its section over the punctured base, and the primitive meridian of each restored solid torus. Write \(h\) for a regular fibre, \(d_0,d_1\) for the two actual boundary sections and \(c_j\) for the exceptional boundary section loops. In the orientable-base case there are \(2g\) surface generators, and the section relation after abelianization allows elimination of \(d_1\) with a unit coefficient. In the nonorientable-base case there are \(e\ge1\) crosscap generators: each conjugates \(h\) to \(h^{-1}\), adding exactly \(2h=0\) after abelianization, and the base boundary relation includes twice each crosscap generator but still eliminates \(d_1\) with a unit coefficient. One may choose local orientations of the cone boundary circles when writing that relation. There is no independent Euler relation: the actual punctured-base bundle has a section and a genuine boundary section remains when the exceptional model solid tori are restored. Each restored meridian imposes exactly \(q_j c_j+\beta_j h=0\) with \(\gcd(q_j,\beta_j)=1\), in signed choices of these actual section-fibre bases.
+
+For a prime \(p\), put \(s_p=\#\{j:p\mid q_j\}\). Over \(\mathbb F_p\) each relation with \(p\nmid q_j\) eliminates its own \(c_j\). If \(s_p>0\), the remaining relations all kill \(h\), and the \(s_p\) exceptional section variables survive independently; if \(s_p=0\), \(h\) survives for the orientable base. Thus
+\[
+ \dim_{\mathbb F_p}H_1(V_i;\mathbb F_p)=
+ \begin{cases}
+ 2+2g+\max(0,s_p-1),&\text{orientable base},\\
+ 2+e+\max(0,s_p-1),&\text{nonorientable base, }p=2,\\
+ 1+e+s_p,&\text{nonorientable base, }p\ne2.
+ \end{cases}
+\]
+The odd-characteristic third formula uses \(2h=0\) before eliminating the \(c_j\)'s. Modulo two, every term in (1) is at least two, so each is exactly two. This forces orientable genus zero at each vertex; with two boundary components the base is an annulus. Now use (1) over every \(\mathbb F_p\): each term is again at least two, hence each \(s_p\le1\). This is precisely the asserted pairwise coprimality **within** each original vertex; unrelated vertices may have equal or noncoprime cone orders. In particular the integral edge homology map is also an isomorphism: the orientable annular vertex groups have free rank two and no torsion (at every prime their \(\mathbb F_p\) dimension is two), and integral Mayer–Vietoris makes the square map between their free lattices onto.
+
+## 2. Subdivide the actual base annuli without replacing the closed manifold or its core
+
+In each annular base move the finite actual marked cone points to distinct levels by choosing an annular coordinate, i.e. by pulling standard nested circles back under a surface homeomorphism relative to the two old boundaries. Take the genuine preimages of intervening regular essential circles. They are embedded two-sided tori with actual fibre and section coordinates. The resulting subannuli, each with one cone, give exactly the cable blocks in the [marked cable model](poincare-r03-every-even-winding-list-occurs-in-an-actual-marked-cable-cycle-zero-surgery.md#1-the-actual-cable-block-and-its-two-oriented-port-bases), now with their supplied actual cone orders and coefficients, not the model's particular gluing matrix. The inserted maps are the actual shared torus identifications; no sign or mismatch is prescribed. A cone-free piece is the genuine product \(T^2\times I\), by the section in the annular bundle. It is absorbed by carrying the old gluing maps through that actual product and composing them. A cycle with one or two nonempty blocks produces the literal self-pair or two parallel pairings respectively. If everything is a product, composing all old maps instead gives the original manifold as the torus bundle, with no cone-bearing case inferred.
+
+In the cone-bearing case the result is exactly the actual presentation required by the linked arbitrary-order theorem. If no zero-surgery marking was initially supplied, it can be obtained by the [genuine auxiliary primitive-core construction](poincare-r03-the-actual-even-cable-zero-target-rank-does-not-require-a-once-through-original-core.md#1-an-actual-once-through-auxiliary-core), whose homology and exterior argument only uses the genuine cycle and \(H_1(Q)=\mathbb Z\), not even cone orders. Equivalently join genuine sections across each torus collar, obtaining an embedded circle \(J^*\) of graph degree one; filling its exterior along any primitive section slope with intersection one with its meridian gives an integral homology sphere, and \(Q\) is literally the preferred zero filling on its dual. For an already supplied inverse core \(J\) neither the subdivision nor the claimed rank changes \(J\), its framing, or the exterior from which \(Q\) came. The old graph map is the collapse of degree-one subdivisions and product edges. Hence any integral primitive core retains graph degree \(\pm1\). Having met each **old** torus geometrically once does **not** imply that it meets each new vertical cut once. Only conclusions independent of that geometric assertion transfer automatically.
+
+Thus this reduction applies to supplied graph-manifold homology circles with a Seifert cycle of any actual length, not merely pieces preidentified as cable spaces. It does not force an arbitrary zero target to admit a cycle decomposition.

@@ -1,0 +1,43 @@
+# Every actual rational figure-eight filling has an exact unitary endpoint register
+
+Let \(N\) be the actual figure-eight exterior in the known \(S^3\), with its meridian \(\mu\) and preferred longitude \(\lambda\). Every primitive nonmeridional \(p\mu+q\lambda\) filling, \(q>0\) after a sign choice, has at least \(2q\) distinct irreducible \(SU(2)\) characters. Such a filling has a **dense** character except at \(p/q=0,4,-4\), where its only irreducible characters are the two binary-dihedral ones described below. The only possible nondense characters at other slopes are the explicitly marked binary-dihedral and binary-tetrahedral endpoints. The meridional fill is the known \(S^3\). Bare existence is prior art in the greater generality of [Bowden–Howie, Theorem 1.1, physical PDF p. 2](https://arxiv.org/pdf/0706.0957#page=2) for nontorus two-bridge knots. The following is a direct calculation of the figure-eight register; no priority claim is made.
+
+## 1. Actual eigenlines, including the doubled longitude identity corner
+
+Use the actual two meridians and preferred longitude of the [Mathews twist-knot presentation, §2, physical pp. 2–3](https://www.danielmathews.info/wp-content/uploads/2014/03/Explicit_A-poly_twist_knots_JKTR.pdf#page=2), with the figure-eight parameter \(n=-1\) as in the [existing genuine longitude calculation](poincare-r03-every-irreducible-actual-homology-sphere-figure-eight-cap-has-infinite-order-longitude.md#1-verify-the-eigenvalue-relation-without-division-by-a-potentially-vanishing-term). On the unique eigenline of the first meridian with positive imaginary eigenvalue set \(M=e^{i\alpha}\), \(0<\alpha<\pi\), and \(L=e^{i\beta}\), \(\beta\bmod 2\pi\), for the actual longitude on the same line. An irreducible pair cannot have central meridian, since the actual meridian normally generates the knot group. In the genuine triangular form let \(u=M^2\), \(x=u+u^{-1}\), and \(Z=2-\operatorname{tr}(ab^{-1})\). The exact meridian relation and longitude equation are
+\[
+       Z^2+(x-3)Z+3-x=0,\qquad
+       (L+u)Z=(u-1)(1-L).
+\]
+Elimination by multiplication, including when \(L+u=0\), gives \(2\cos\beta=x^2-x-4\). A noncentral compact pair has \(-2\le x\le-1\) by this equation: \(x=2\) would be the forbidden central meridian. Hence define
+\[
+ v(\beta)=\sqrt{17+8\cos\beta},\quad
+ \theta(\beta)=\arccos((1-v(\beta))/4),\quad
+ \alpha_-(\beta)=\theta(\beta)/2,\quad
+ \alpha_+(\beta)=\pi-\theta(\beta)/2,\qquad -\pi\le\beta\le\pi .
+\]
+These are precisely the two possible meridian angles for that longitude value; they differ except at \(\beta=0\).
+
+Every displayed pair is genuinely realized. Away from \(\beta=0\), \(L+u\ne0\): otherwise the multiplied identity would force \((u-1)(1-L)=0\), possible here only for \(u=-1,L=1\). Choose \(Z=(u-1)(1-L)/(L+u)\); the multiplied identity gives that \(Z\) solves the monic meridian equation. Its two roots for \(C=3-x\in[4,5]\) are \((C\pm\sqrt{C(C-4)})/2\), both strictly between \(0\) and \(C-1=4\sin^2\alpha\). Choose two unit imaginary quaternion axes of dot product \(1-Z/(2\sin^2\alpha)\). The two unit meridians \(\cos\alpha+e_i\sin\alpha\) are noncommuting and have the prescribed trace \(2-Z\) of \(ab^{-1}\). The irreducible meridian pair has the actual Mathews triangular parameter \(Z\): use the \(M\)-line of \(a\) and the \(M^{-1}\)-line of \(b\) as coordinates, and normalize the nonzero upper off-diagonal entry. The true meridian relation is exactly the stated quadratic in those coordinates, and the actual longitude eigenvalue is determined by
+\[
+                    (u-1+Z)L=(u-1)-Zu .
+\]
+Its coefficient is nonzero since \(\operatorname{Im}(u)\ne0\) for \(\beta\ne0\) in this parameter range. In particular at \(\beta=\pi=-\pi\) one gets the genuine \(Z=2\) character for each \(\alpha=\pi/3,2\pi/3\); these are not deleted algebraic endpoints.
+
+At \(\beta=0\) the actual \(\alpha=\pi/2\) has **two** distinct \(Z=(5\pm\sqrt5)/2\), both yielding the true \(L=1\), because \(u=-1\) and \(Z-2\ne0\). The same quaternion construction gives both. Conversely \(M,Z\) determine the triangular conjugacy class; two irreducible unitary pairs conjugate over \(\mathbb C\) are unitary-conjugate by polar decomposition. Thus the displayed eigenpairs count one character each except for the doubled \(\beta=0\) point. The choice \(0<\alpha<\pi\) fixes the eigenline, so no extra Weyl duplication identifies different pairs.
+
+The actual filling relation is \(M^pL^q=1\) on this chosen line, and therefore on both commuting peripheral eigenlines. For each of the two continuous functions \(p\alpha_\pm(\beta)+q\beta\), the endpoint values differ by exactly \(2\pi q\). The half-open interval from its value at \(-\pi\) up to but excluding its value at \(+\pi\) contains exactly \(q\) different multiples of \(2\pi\). Each has a preimage by the intermediate value theorem, without reusing the representation at the opposite endpoint. The two branches can collide only at \(\beta=0\), where one assigns the two different \(Z\) values if both branches selected that point. Thus there are at least \(2q\) different irreducible characters factoring through the genuine filled group.
+
+## 2. The finite endpoint images and the exact dense-slope exception
+
+For \(p\ne0\), if \(L\) has finite order the real filling relation forces \(M\), hence \(u\), to have finite order. If \(u\) has order \(m\ge4\), choose an automorphism of its cyclotomic subfield sending \(u\) to \(e^{2\pi i/m}\) and extend it to the compositum with \(L\). Then \(x'=2\cos(2\pi/m)\in[0,2)\) and \(x'^2-x'-4<-2\), impossible for the corresponding conjugate of \(L+L^{-1}\). Order one is central and impossible. Orders two and three give exactly the \(\beta=0\) and \(\beta=\pi\) cases respectively. Every other irreducible character is dense: its longitude has infinite order, and any infinite proper closed subgroup of \(SU(2)\) has identity component a circle, hence lies in that circle's normalizer. In this normalizer if the meridian lies in the circle then its normal generation forces the entire image into the circle; otherwise the meridian has trace zero. The latter is already the \(\beta=0\) case.
+
+At \(\beta=0\) both quaternion meridians have square \(-I\), and their ratio \(r=ab^{-1}\) has one of the two traces \((-1\pm\sqrt5)/2\), so has exact order five. The first meridian inverts \(r\) and has exact order four, giving the binary dihedral group of order \(20\). These two classes survive exactly when \(4\mid p\). At \(\beta=\pi\), the actual axes have dot product \(-1/3\); align them with two vertices of a regular tetrahedron. The two projected rotations have order three, about different vertex axes of that tetrahedron. They generate \(A_4\): its only order-three subgroups cannot contain both, and it has no order-six subgroup, since its three-cycles generate it and cannot survive in an order-two quotient. Their binary image is the complete double cover, since every lift of a projective involution has order four and square \(-I\). The two possible meridian angles here give the genuine filling tests \(p+3q\equiv0\pmod6\) or \(2p+3q\equiv0\pmod6\), respectively. For primitive \((p,q)\) at most one test can hold: simultaneous tests force \(6\mid p\) and \(2\mid q\), which is impossible. In particular neither endpoint is present when \(4\mid p\) and \(p\ne0\).
+
+When \(p=0\), primitivity forces \(q=1\), and the surgery relation demands exactly \(\beta=0\), leaving the two dihedral characters. When \(p=\pm4,q=1\), each function in §1 is strictly increasing on the entire closed parameter interval. On each open half-interval,
+\[
+          |\theta'|^2=\frac{(v+5)(v-3)}{4v^2}\le\frac15,
+\]
+by direct differentiation, with the endpoint and \(\beta=0\) bound carried by continuity on each side. Consequently \(|p\,\alpha_\pm'|\le2/\sqrt5<1\); continuity across zero gives strict monotonicity globally. At each branch neither endpoint is a multiple of \(2\pi\), and \(\beta=0\) gives the unique multiple. Thus these fillings too have exactly the two dihedral characters and no dense ones.
+
+At all remaining nonmeridional slopes \(p\ne0\). If \(4\nmid p\) there is at most one finite endpoint character, so the bound \(2q\ge2\) gives a dense one. If \(4\mid p\) and \(q\ge2\), at least \(2q-2>0\) are dense. If \(4\mid p\), \(q=1\), and \(|p|\ge8\), the two intervals of endpoint values are centered at \(p\pi/3\) and \(2p\pi/3\), each of radius \(\pi\); neither includes the value \(p\pi/2\) at \(\beta=0\), since the distance is \(|p|\pi/6>\pi\). The two guaranteed characters from those intervals are therefore not dihedral, and there are no tetrahedral endpoints. This proves exactly the stated exceptions.

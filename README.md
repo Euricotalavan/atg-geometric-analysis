@@ -6,7 +6,7 @@ Which metric spaces admit one compatible system of tensor spectral prices? This 
 
 [English manuscripts, PDFs and verification programs](#manuscripts)
 
-**Latest topology research update (R499):** [Actual 29-contact interface restrictions and cable characters](research/R499-twenty-nine-contact-interface-restrictions-and-cable-characters.md). Every genuine finite-group strong genus-three 29-contact integral homology-sphere diagram has no light rim and every two-contact pair has opposite signs and connected complement. Actual disconnected cap residuals are excluded by scoped Casson calculations. In genuine arbitrary-order cable cycles the entire odd component is dense if an order is even, and exactly one finite A₄ character remains when all orders are odd. This does not exclude all N29 diagrams or establish a general Poincaré proof.
+**Latest topology research update (R500):** [Marked opposite grids, Seifert graphs, and order-three caps](research/R500-marked-opposite-grids-seifert-graphs-and-order-three-caps.md). A selected genuine distance-three figure-eight grid has infinite original groups throughout its zero-charge plane; marked order-three caps are restricted by exact binary homology and actual opposite-auxiliary geometry. Homology-circle Seifert graph structures, marked branch return transfers, and genus-two cap twists are established under their explicit hypotheses. No general Poincaré proof or arbitrary-chart recognition is claimed.
 
 ### Topology: common-kernel systoles
 
