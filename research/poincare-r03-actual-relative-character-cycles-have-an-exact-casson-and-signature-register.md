@@ -1,0 +1,62 @@
+# Actual relative character cycles have an exact Casson and signature register
+
+Let \(E\) be the actual exterior of a knot \(K\) in an oriented integral homology sphere \(M\), with true meridian \(\mu\), preferred longitude \(\lambda\), and normalized Alexander polynomial \(\Delta\). Use the genuine doubled angle torus \(T=(\mathbb R/2\pi\mathbb Z)^2\), with coordinates \((\alpha,\beta)\) for the actual \((\mu,\lambda)\) eigenangles. Let \(A\) be the closure of the exact irreducible binary angle image together with the finite set \(B=\{(\alpha,0):\Delta(e^{2i\alpha})=0\}\). Use the Tristram–Levine signature \(\sigma_K\) in Herald's Seifert convention and the ordinary Casson convention with \(+\Delta''(1)/2\) for actual \(+1\) surgery. Write
+\[
+        \rho_0(K)=\frac1{2\pi}\int_0^{2\pi}\sigma_K(e^{it})\,dt.
+\]
+No assumption on the unit roots or on the nonvanishing of either invariant is made.
+
+There is an integral class in \(H_1(A,B)\) whose image \(z\in H_1(T,B)\) has, for **every** \((\alpha_0,0)\notin B\), signed vertical crossing number
+\[
+        J_z(\alpha_0)=4\lambda_{\rm C}(M)+\tfrac12\sigma_K(e^{2i\alpha_0}).
+\]
+The sign of the class is chosen so that increasing meridian angle counts positively in this display. More precisely, positive crossing means positive derivative of \(\alpha\) in an oriented local arc, and this same convention is used for both coordinates. Its total longitude winding is \(2\Delta''(1)\), and its total meridian lift variation, divided by \(2\pi\), is \(4\lambda_{\rm C}(M)+\rho_0(K)/2\). These formulas determine its **ambient relative class**, not a canonical representative or a canonical preimage in \(H_1(A,B)\).
+
+Consequently there are constants \(c>0,C\ge0\) for this fixed marked exterior such that every true primitive \(p\mu+q\lambda\) has at least
+\[
+             c\,\big|p(4\lambda_{\rm C}(M)+\rho_0(K)/2)
+                         +2q\Delta''(1)\big|-C
+\]
+distinct dense \(SU(2)\) characters when the bound is positive. For even nonzero \(p\) it has the same lower bound for distinct dense nonliftable \(SO(3)\) characters. This is an actual oblique bound; it makes no claim in a direction where the displayed linear form vanishes.
+
+## 1. One actual compact perturbed curve computes all the relative vertical tests
+
+Keep the true fixed disjoint supports and genuine reducible-limit argument of [the relative longitude theorem, §§1–2](poincare-r03-an-actual-exterior-with-nonzero-casson-surgery-increment-carries-a-relative-longitude-cycle.md). Its construction of a compact oriented curve with ends near \(B\), its genuine torus retraction and endpoint pinning, and its signed comparison of actual \(\mu\) and \(\mu+\lambda\) tests do not use \(\Delta''(1)\ne0\); that hypothesis is used only for a positive near-zero bound. In particular, throughout any sufficiently small family the perturbed ends stay near \(B\), not near a central angle, and \(A\setminus B\) consists of exact irreducible angles.
+
+Choose one angle strictly between each consecutive root in \((0,\pi)\), including the two end intervals there, or one angle if there are no such roots. Use [Herald, *Flat Connections, the Alexander Matrix, and Casson's Invariant*, Theorems 3.1 and 8.1 and Lemma 5.1, physical pp. 10–11, 15, 26](https://intlpress.com/site/pub/files/_fulltext/journals/cag/1997/0005/0001/CAG-1997-0005-0001-a002.pdf#page=10). His proof of Theorem 3.1 chooses a small path from zero transverse to the degenerate locus and to the locus of nontransverse test restriction. It works for this finite list: take a path transverse to the same degenerate locus and to each of the finitely many test loci and shorten it at zero. The actual fixed meridian collar straightens the small abelian graph for the path; this shear preserves the \(\alpha\) coordinate. The omitted-condition check in Lemma 5.1 holds simultaneously: because the finite list stays a positive distance from the true \(B\)-columns, all tiny perturbed endpoints miss the chosen vertical lines throughout the path. Invertibility of the transverse twisted \(H^1\) at each chosen true abelian label follows from its nonroot hypothesis, as in the relative theorem. Thus the small family qualifies for Herald's comparison, including his actual abelian image condition, not just genericity of the final set.
+
+For the final one-dimensional oriented curve the signed intersection at every chosen vertical test is
+\[
+          -4\lambda_{\rm C}(M)-\tfrac12\sigma_K(e^{2i\alpha_0})
+\]
+in Herald's convention, by [Theorem 0.1, physical p. 3](https://intlpress.com/site/pub/files/_fulltext/journals/cag/1997/0005/0001/CAG-1997-0005-0001-a002.pdf#page=3). The Weyl inverse on the doubled torus is \((\alpha,\beta)\mapsto(-\alpha,-\beta)\). It preserves the torus orientation and reverses the oriented doubled curve (Herald §2, physical pp. 8–9); it takes the positively directed vertical test to the negatively directed one at the reflected angle. Both reversals cancel in the intersection count, so the same formula holds at reflected chosen angles, also using \(\sigma_K(\bar z)=\sigma_K(z)\). This is the orientation check also made in [Ruberman–Saveliev §7.8, physical p. 34](https://emis.de/ft/52141#page=34), without adopting their overall Casson sign.
+
+Make the two actual reciprocal tests transverse using the small genuine longitude collar shear of [the relative theorem, §2](poincare-r03-an-actual-exterior-with-nonzero-casson-surgery-increment-carries-a-relative-longitude-cycle.md#2-fix-the-relative-longitude-number-and-pin-the-genuine-endpoint-set). This is an isotopy fixing the abelian line pointwise. The vertical intersections already computed are preserved as relative algebraic intersections, whether or not the final curve remains transverse to a particular chosen test. Add a horizontal closing chain at \(\beta=0\) only for the purpose of comparing the two actual reciprocal test intersections. Its contributions to both are identical. The angular change \((\alpha,\beta)\mapsto(\alpha+\beta,\beta)\) in the second genuine meridian chart has determinant one, and \(\mu+\lambda\) has the same exterior homology generator as \(\mu\). Thus the coordinate-to-Herald sign is the **same** as for each vertical test. By [Herald Theorem 7.1, physical pp. 20–25](https://intlpress.com/site/pub/files/_fulltext/journals/cag/1997/0005/0001/CAG-1997-0005-0001-a002.pdf#page=20), the comparison, in the Herald orientation, is \(-4(\lambda_{\rm C}(E(\mu+\lambda))-\lambda_{\rm C}(M))=-2\Delta''(1)\). Geometrically the positively cooriented forms for the two tests are \(d\alpha\) and \(d\alpha+d\beta\), so their difference gives the relative longitude winding with exactly the same global sign as the vertical count. Multiply the entire curve by its one overall sign to obtain the stated positive formulas.
+
+Now actually retract the whole compact oriented image into \(A\) and pin its endpoints to \(B\) as in the relative theorem. Choose the pinning stars and the endpoint homotopy small also in meridian angle. They miss every chosen vertical line. Therefore each chosen vertical intersection passes unchanged to the genuine relative class; the total longitude winding passes unchanged because the endpoint homotopies lie in the small real longitude arcs about zero. A relative intersection with a vertical circle is constant as that circle moves within a component of the complement of the true root columns, so these computed values give the entire function off \(B\). The formula at \(0,\pi\) follows from the adjacent open intervals, not a fresh genericity assertion at a central point. No actual smooth curve in \(A\), or continuous selection of exact representation or axis, is asserted.
+
+## 2. Integrate the exact vertical counts and compare actual slope tests
+
+Represent the class by a finite integral relative simplicial cycle, arranged as oriented edge paths and circles with only the finitely many actual \(B\)-endpoints. Lift \(\alpha\) to a continuous real function on each parameter interval. For almost every fixed angle \(\alpha_0\), the signed vertical count of a path is the difference of the integer parts of \((\widetilde\alpha-\alpha_0)/(2\pi)\) at its two endpoints. This is the relative degree formula, valid also for nonsmooth paths: it holds after a homotopy of the real interval with fixed endpoints, or by taking the algebraic oriented count at a transverse representative. Integrating that integer difference over one full period and dividing by \(2\pi\) gives the real endpoint difference divided by \(2\pi\). Indeed for two real numbers the floor difference counts their oriented intervening translates, and averaging over a fundamental period counts their oriented interval length. Summing over the finitely many paths gives
+\[
+ \sum_{\rm paths}\frac{\widetilde\alpha(1)-\widetilde\alpha(0)}{2\pi}
+       =\frac1{2\pi}\int_0^{2\pi}J_z(\alpha)\,d\alpha
+       =4\lambda_{\rm C}(M)+\tfrac12\rho_0(K).
+\]
+The substitution \(t=2\alpha\) traverses the signature circle twice and preserves the normalized average. All quantities are therefore exact even when they are irrational.
+
+At a true root column the coefficient in \(\partial z\) is \(J_z(\alpha_0^-)-J_z(\alpha_0^+)\): for an oriented arc ending while moving to increasing \(\alpha\), the count drops by one and its boundary coefficient is \(+1\), with the other cases following from oriented additivity. Thus the ambient relative boundary is the negative half-signature jump. The exact sequence of \((T,B)\) then shows uniqueness of the ambient class from these data: two classes with the same boundary differ by an ordinary torus class, and the longitudinal winding and one vertical test force both coordinates of that difference to vanish. For empty \(B\) this is directly the ordinary torus argument.
+
+In fact for \(p>0\), if the marked phase level \(p\alpha+q\beta=\epsilon\bmod 2\pi\) misses \(B\), its algebraic count on \(z\) is exactly
+\[
+       4p\lambda_{\rm C}(M)+2q\Delta''(1)
+          +\frac12\sum_{k=0}^{p-1}
+             \sigma_K\!\left(e^{\,2i(\epsilon+2\pi k)/p}\right).
+\]
+For each oriented path, the floor difference for the phase changes from the \(q=0\) floor difference by \(q\) times its integral longitude winding, because the actual endpoint longitude lifts are integral \(2\pi\) multiples. The \(q=0\) difference sums the actual \(p\) vertical tests at the indicated columns. This yields the formula and requires no cyclic branched cover or nondegenerate exact curve. It does not assign an exact algebraic intersection to a phase level through \(B\).
+
+## 3. Convert exact phase ranges to dense characters in the true filled sectors
+
+For each oriented path lift both angles to real functions. Let their changes divided by \(2\pi\) be \(a_i,b_i\), so \(\sum a_i=4\lambda_{\rm C}(M)+\rho_0(K)/2\) and \(\sum b_i=2\Delta''(1)\). For either \(\epsilon=0\) or \(\epsilon=\pi\), at least \(|p a_i+q b_i|-1\) levels \(\epsilon+2\pi k\) are attained between the endpoint real phase values. By the triangle inequality the total is at least the absolute value of the displayed signed linear form minus the fixed number of paths. This argument continues to apply if a tested level hits an actual root endpoint. Remove \(B\), the central corners and the finite proper-closure angle values, with a bounded loss as proved in [the relative theorem, §3](poincare-r03-an-actual-exterior-with-nonzero-casson-surgery-increment-carries-a-relative-longitude-cycle.md#3-count-actual-crossings-in-both-marked-sectors). The relative cycle has a fixed finite edge traversal bound, so the surviving visits give the asserted count of distinct angles up to the same fixed multiplicity.
+
+At the true binary \(0\) level the actual filling relation holds. At the true binary \(\pi\) level the slope maps to \(-I\), so projectivization descends; even nonzero \(p\) ensures this slope sign cannot be changed by the unique nontrivial exterior meridional sign and hence the filled representation is nonliftable. The bounded Weyl and binary-lift multiplicities give the two character bounds. Individuals counted are exact representations with dense image, not perturbed solutions or a count of the formal signed register alone.

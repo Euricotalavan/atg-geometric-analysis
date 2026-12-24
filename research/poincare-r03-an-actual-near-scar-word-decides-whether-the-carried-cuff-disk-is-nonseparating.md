@@ -1,0 +1,35 @@
+# An actual near scar word decides whether the carried cuff disk is nonseparating
+
+Let \(A\) be an actual oriented handlebody with a complete marked disk system on its level. Let \(c_1,c_2\) be genuine disjoint level curves, with \(c_1\) nonseparating, nonmeridional, and zero in \(H_1(A;\mathbb Z)\). Suppose the actual compressed \(c_2\) is essential and separating on the true near cap boundary of \(Q=A[c_1]\). Choose a side \(F\) of that compressed \(c_2\), and keep the actual oriented dual arc \(J\) of the first 2-handle, from foot \(p_-\) to foot \(p_+\). There is a finite exact test from the genuine oriented scar words of \(c_1,c_2\) and the two real foot locations. It decides whether a carried disk exists; if it does, the test gives its signed intersection with \(J\) and whether it is nonseparating. These last two answers are the same for every actual disk with the specified rim and orientations. This recognizes a **supplied** marked pair, and neither finds such a pair in arbitrary splittings nor computes the least unsigned number of core contacts.
+
+## 1. Actual existence and the signed geometric relation count
+
+Use the marked old complete disk system to read words in \(F_A=\pi_1(A)\), a free group. Orient the actual attaching circle \(c_1\) as the boundary of its real 2-handle core, whose orientation is chosen to meet the oriented actual \(J\) positively. Call the resulting oriented old word \(r\). The compressed page \(F\) is oriented as part of the outward boundary of \(Q\); orient the true second rim by \(-\partial F\), and read that same oriented \(c_2\) in its unchanged old annulus as the word \(w\). Any chosen actual basing in \(A\) is allowed, with the orientation not changed. Let \(\eta=\mathbf 1_{p_+\in F}-\mathbf 1_{p_-\in F}\), using the labelled physical cap disks, not a homology replacement.
+
+The actual attached handle presents \(\pi_1(Q)=F_A/\langle\!\langle r\rangle\!\rangle\). Test \(w=1\) there by [Magnus's uniform one-relator word problem, original 1932 article, English edition physical pp. 50–58](https://arxiv.org/pdf/2501.18248#page=50); [Cannonito–Gatterdam's complexity proof, physical pp. 2–4](https://msp.org/pjm/1975/61-2/pjm-v61-n2-p05-s.pdf#page=2) is another algorithmic source. A genuine carried disk implies this membership. Conversely the word test says the **given embedded boundary rim** is nullhomotopic in the actual \(Q\); Dehn's lemma then gives an actual properly embedded disk with exactly that boundary, not only an algebraic van Kampen diagram or a new rim.
+
+Orient any such \(D\) by \(\partial D=-\partial F\), and make it transverse to the true \(J\). Take a sufficiently thin actual product neighborhood of \(J\) in the 2-handle. Its removal after retaining \(A\) leaves only the annulus-times-interval part of that handle, which retracts radially to the true attaching annulus in \(A\). The punctured disk \(D\) reads a genuine identity in \(\pi_1(A)\): its outer word \(w\) is the product of conjugates of the meridians of its punctures, with each puncture oriented as a small positive loop for the orientation of \(D\). Each such loop is the actual meridian around the handle dual arc, retracting to \(r\) or \(r^{-1}\) depending on the sign of the crossing. The sign convention can also be seen by giving the oriented 2-handle core \(D^2\times\{0\}\) its positive intersection with \(J=\{0\}\times[-1,1]\): its true outer rim is \(r\), and its single small positive puncture rim retracts to \(r\). A negative oriented crossing reverses that rim. So, for some actual based words \(g_j\),
+\[
+               w=\prod_j g_j r^{\epsilon_j} g_j^{-1}
+       \quad\text{in }F_A,\qquad
+               \sum_j\epsilon_j=D\cdot J.
+\]
+Equivalently this signed count is the coefficient of the real 2-handle generator in the relative class of \(D\) in \(H_2(Q,A)\), with its boundary in the actual unchanged portion of \(A\). No geometric surgery of a homology word, and no assumed minimum number of punctures, appears in this relation.
+
+## 2. Compute the exact sign count without constructing a disk
+
+Write the finite old free basis \(x_1,\ldots,x_g\) and use the noncommuting Magnus substitutions
+\[
+  x_i\longmapsto 1+X_i,\qquad
+  x_i^{-1}\longmapsto 1-X_i+X_i^2-X_i^3+\cdots .
+\]
+Let \(P\) be the first nonzero homogeneous term of the expansion of \(r-1\), of degree \(m\). It must exist and is computable by a bounded finite expansion: \(r\ne1\) by Dehn's lemma applied in the original \(A\). In the freely reduced syllable expression \(x_{i_1}^{e_1}\cdots x_{i_\ell}^{e_\ell}\), all \(e_j\ne0\) and neighboring labels differ. The coefficient of the monomial \(X_{i_1}\cdots X_{i_\ell}\) is \(\prod_j e_j\): no factor can contribute degree two or more to that monomial because it has no neighboring equal labels, and obtaining length \(\ell\) from the \(\ell\) factors then requires degree one from each. Thus \(m\le\ell\). This also works if the actual \(r\) is a proper power; no asphericity statement about a one-relator complex is used.
+
+Conjugating \(r^{\pm1}\) by a free word keeps its degree-\(m\) term exactly \(\pm P\), since every conjugator has constant term one, and leaves every smaller positive term zero. Multiplying such factors adds those first terms. Hence for any membership \(w\in\langle\!\langle r\rangle\!\rangle\), the lower-degree terms of \(w-1\) are zero and
+\[
+             [w-1]_m=\nu P,\qquad
+             \nu=\sum_j\epsilon_j .
+\]
+Here \([w-1]_m\) denotes the homogeneous degree-\(m\) expansion term. Because \(P\ne0\) over \(\mathbb Z\), any nonzero monomial coefficient of \(P\) determines the unique exact integer ratio \(\nu\). In particular signed exponent sums of *all* possible expressions must agree, and for actual carried disks \(\nu=D\cdot J\) by §1. Conjugating either of the originally read scar words preserves this ratio when membership holds. The ratio and all lower vanishing tests are only necessary conditions before the true word test: they do not assert membership and cannot themselves produce a disk.
+
+Finally the [actual near signed disk-core formula](poincare-r03-the-actual-near-disk-core-intersection-detects-separation-and-cap-feet.md) says that \(k=\nu+\eta\) is zero exactly in the separating case, and is \(+1\) or \(-1\) in the nonseparating case. The signs in this step use the actual oriented second boundary, the actual true \(J\), and the genuine foot page fixed above. Thus after the genuine membership test the indicated nonseparation decision is exact. Before it, nonvanishing in lower degree, failure of the integral multiple test, or \(k\notin\{0,\pm1\}\) already rules out the actual carried-disk branch. For a genuine bounding pair the two feet are opposite, and the nonseparating alternatives for the signed count are \(\nu=0\) and \(\nu=-2\eta\), while the separating alternative is \(\nu=-\eta\). No equality between this signed count and geometric contact number, and no universal existence of the required marked curves, is asserted.

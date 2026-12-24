@@ -6,7 +6,7 @@ Which metric spaces admit one compatible system of tensor spectral prices? This 
 
 [English manuscripts, PDFs and verification programs](#manuscripts)
 
-**Latest topology research update (R503):** [Order-three rank obstructions, local-knot free products and geodesic theta blocks](research/R503-order-three-rank-and-local-knot-free-product-obstructions.md). The supplied genus-three exceptional unit chart with finite original requires opposite reduced rank at least three; a marked trefoil or figure-eight local inverse rules out all windings. A cuff contained in a genuine ball after first-zero gives infinite groups for all both-nonunit restorations, and real theta cusp widths give uniform filling bounds. No arbitrary chart recognition or general Poincaré proof is asserted.
+**Latest topology research update (R504):** [Minimum-genus far cap obstruction and carried disk structure](research/R504-minimum-genus-far-cap-obstruction-and-carried-disk-structure.md) — 51 independently reviewed notes, including an arbitrary-genus necessary condition for minimal strongly irreducible SU(2)-cyclic splittings, with the actual separating-attachment forcing gap retained.
 
 ### Topology: common-kernel systoles
 
