@@ -6,7 +6,7 @@ Which metric spaces admit one compatible system of tensor spectral prices? This 
 
 [English manuscripts, PDFs and verification programs](#manuscripts)
 
-**Latest topology research update (R493):** [Four-sector covering parity and contact bounds for actual strong diagrams](research/R493-four-sector-covering-parity-and-sharp-strong-contact-bounds.md). The supplied native P(3,2) charge-five finite-original branch is excluded by genuine covering parity; actual strong genus-three SU(2)-cyclic integral homology-sphere diagrams require at least 23 contacts, and the known genus-two sharp contact example is verified. The actual geometric corridor, marked odd auxiliary, Alexander-register and reverse-core tests refine conditional obstructions; the high-distance cutoff is an independent rederivation of a known stronger result. No general Poincaré proof or new Lean certification is asserted.
+**Latest topology research update (R494):** [Actual unit-product drills, higher contact bounds and one-port filling obstructions](research/R494-unit-product-drills-higher-contact-bounds-and-one-port-obstructions.md). Every supplied actual strong genus-three finite-group integral homology-sphere complete diagram has at least 26 contacts, by genuine coherent and unit-product exclusions and exhaustive N25 certificates. The marked Mazur drill, native P3 unit-cap finite-core order restrictions, LPZ one-port consequences, and fixed-zero winding and Fox/Moise controls refine the remaining conditional topology. No general Poincaré proof or new Lean certification is asserted.
 
 ### Topology: common-kernel systoles
 

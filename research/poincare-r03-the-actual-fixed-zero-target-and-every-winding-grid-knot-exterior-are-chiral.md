@@ -1,0 +1,27 @@
+# The actual fixed zero target and every winding-grid knot exterior are chiral
+
+In the [actual two-contact winding family](poincare-r03-every-actual-two-contact-upper-winding-occurs-with-one-fixed-marked-zero-surgery.md) with its genuine hyperbolic lower longitude cap, the fixed preferred-zero target \(Y_0\) is chiral: it has no orientation-reversing self-homeomorphism. Every actual \(c_1\)-exterior realized over that target is chiral as well, including the two peripheral winding pairs. There is no assertion about chirality of the original closed meridional fillings, or about exterior behavior under unrelated marks.
+
+## 1. The genuine self-gluing of the connector has signed determinant minus one
+
+Use the [canonical fixed-target JSJ calculation, §1](poincare-r03-one-actual-marked-zero-surgery-has-infinitely-many-distinct-two-bigon-knot-exteriors.md#1-the-actual-fixed-zero-target-has-two-canonical-torus-walls). The canonical separating lower torus joins the sole actual hyperbolic piece \(N\) to the actual Seifert connector \(L=\Pi\times S^1\); the other canonical torus is the nonseparating upper self-gluing of \(L\), through the genuine near product \(U=T^2\times I\). A homeomorphism can be arranged to preserve this canonical collection, hence preserves these genuine pieces, preserves the single lower port, and either keeps each upper port or interchanges them.
+
+Orient \(L\) by the induced orientation of \(Y_0\), choose compatible orientations of its actual base \(\Pi\) and regular fibre \(h\), and orient the three base cuffs by that one oriented base. Write \(x_i\) for the two oriented upper cuffs on the true torus boundaries \(T_i\), so the actual lower base class is \(-x_1-x_2\) in the connector. The two ordered upper bases \((h,x_i)\) have the same orientation convention relative to the actual boundary orientations of \(L\): a base boundary circle is oriented by the outward-normal convention before taking the same oriented circle product in each case. The true transport \(J:T_1\to T_2\) through the actual \(U=T^2\times I\) reverses induced boundary orientations: the two ends of the oriented product have opposite boundary orientations relative to one fixed torus factor. The orientations supplied by \(L\) are simultaneously opposite to those supplied by \(U\) at each joining end, so this same reversal holds for the two \(L\)-orientations. Thus in the named bases the integral matrix
+\[
+                      J=\begin{pmatrix}a&c\\ b&d\end{pmatrix}
+\]
+has determinant \(-1\). Here \(b\ne0\), and in the supplied longitude completion \(|b|=1\), by the genuine \(H_1(Y_0)\) calculation in the cited canonical-target theorem. Equivalently the actual fibres on two sides of this self-gluing have nonzero geometric intersection. Simultaneous reversal of both base cuff conventions does not affect the determinant or this nonzero condition.
+
+## 2. The old upper port must preserve the orientation sign
+
+A self-homeomorphism of \(L\) induced from a self-homeomorphism of \(Y_0\) preserves the centre of \(\pi_1(L)\), the actual fibre cyclic, and hence takes \(h\) to \(\epsilon h\) in each true port, for one common \(\epsilon=\pm1\). In the projection of \(H_1(L)\) modulo the centre, the two genuine upper cuff classes are an integral basis, and the lower class is minus their sum. Permuting the upper ports and preserving the lower one, up to orientation of its primitive base generator, forces a **single common sign** \(\tau=\pm1\) for the two upper base classes. No premise about a fibre-preserving representative of the homeomorphism is needed. Thus the actual restrictions on the two upper torus homologies, with each target written in its own true oriented basis, take the form
+\[
+                       P_i=\begin{pmatrix}\epsilon&u_i\\0&\tau\end{pmatrix}.
+\]
+If the upper ports are not exchanged, the actual gluing compatibility gives \(P_2J=JP_1\). If they are exchanged it gives \(P_2J=J^{-1}P_1\). This follows by following the same genuine attached port curve before or after the map (or by transporting it across the actual product); the equalities are only needed in torus homology. Because \(\det J=-1\), the lower-left entry of \(J^{-1}\) is the **same** \(b\) as that of \(J\). Both alternatives therefore imply
+\[
+                           \tau b=\epsilon b .
+\]
+Nonzero genuine mismatch gives \(\tau=\epsilon\), so \(P_i\) has determinant \(+1\) in both coherent boundary orientations. The orientation sign of a homeomorphism of \(L\) agrees with its sign on an oriented boundary torus, since the inward collar side goes to the inward side. Hence the self-homeomorphism of the connected original zero target preserves orientation on \(L\), and therefore everywhere. This argument does not require that the upper-port swap is topologically realized, only that it cannot reverse orientation if it is realized.
+
+Finally in any of the actual \(c_1\)-exteriors the preferred longitude is the true primitive kernel slope of boundary homology into exterior homology. A hypothetical orientation-reversing self-homeomorphism of the exterior therefore extends over its genuine preferred-zero solid torus as a self-homeomorphism of \(Y_0\). Its orientation sign on the old exterior stays negative, contradicting what was just proved on \(Y_0\). This argument does not need the nonperipheral four-puncture classification of the surgery dual.

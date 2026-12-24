@@ -1,0 +1,29 @@
+# A fixed actual torus parent has a finite census of finite-group homology-sphere fills
+
+R494, seat 1. This strengthens the torus-port census without identifying arbitrary closed finite-group candidates.
+
+## 1. The only geometric terminal types needed
+
+A closed orientable Seifert fibred integral homology sphere \(Y\) with finite \(\pi_1(Y)\) belongs to at most three oriented types: \(S^3\) and the two oriented Seifert models of the Poincaré homology sphere. Here is the classification needed for this statement.
+
+By [Scott, Lemma 3.2, printed p. 432](https://courses.mai.liu.se/GU/TA1022/Scott.pdf#page=32), the base orbifold group is a quotient of \(\pi_1(Y)\); hence it is finite and has trivial abelianization. The latter condition excludes a nonorientable underlying base by its nontrivial orientation character. It also excludes a positive-genus orientable surface, since killing the cone generators gives the ordinary surface group. We use the ordinary Seifert fibrations with local fibred-solid-torus models, so there are cone points but no reflectors. The base is thus \(S^2\) with cone orders \(a_1,\ldots,a_j\geq2\). If \(j\leq2\), split the base into two disks with at most one cone each. The total space is two actual solid tori, and its integral homology condition makes their meridian intersection one. This is the standard \(S^3\).
+
+Suppose \(j\geq3\). By the [classification and geometrization of good 2-orbifolds in Scott, Theorems 2.3–2.4, physical PDF p. 25, and his Gauss–Bonnet computation, physical p. 28](https://courses.mai.liu.se/GU/TA1022/Scott.pdf#page=25), this is a good orbifold. Finiteness of its group and compactness of the base force a spherical universal cover: a finite quotient of the Euclidean or hyperbolic plane is not compact. Its orbifold Euler characteristic is positive, so
+\[
+                  2-j+\sum_{i=1}^j\frac1{a_i}>0.
+\]
+This forces \(j=3\). The abelianization of the base orbifold group is the quotient of \(\bigoplus_i C_{a_i}\) by the one vector \((1,\ldots,1)\). For it to vanish the orders must be pairwise coprime, since the order of that vector is the least common multiple whereas the direct sum has order \(a_1a_2a_3\). Sorting the orders, the positive Euler characteristic forces \(a_1=2\) and then \(a_2=3\); coprimality and \(\sum 1/a_i>1\) force \(a_3=5\).
+
+Use genuine normalized Seifert gluing data \(b\in\mathbb Z\), \(0<\beta_i<a_i\), \(\gcd(\beta_i,a_i)=1\), for the oriented total space over this oriented sphere. Our convention is that in the abelianized filling presentation the \(i\)th meridian has relation \(a_iq_i+\beta_i h=0\), and the section relation is \(\sum_i q_i-bh=0\), where \(h\) is the regular fibre. These relations follow by cutting out the actual model fibre tori and reading the oriented section on the complement; compare [Scott, §3, physical pp. 33–37](https://courses.mai.liu.se/GU/TA1022/Scott.pdf#page=33). Their determinant has absolute value
+\[
+              \left|30b+15\beta_1+10\beta_2+6\beta_3\right|.
+\]
+It must be one. Reducing the signed equation mod \(2,3,5\) yields \((b;\beta_1,\beta_2,\beta_3)=(-1;1,1,1)\) for the positive sign and \((-2;1,2,4)\) for the negative sign. These are the two opposite oriented standard Seifert models over \(S^2(2,3,5)\): reversal changes \((b;\beta_i)\) to \((-b-3;a_i-\beta_i)\), by reversing signs and renormalizing the three local coefficients. The normalized data specify the actual model by its solid-torus gluings. For the census it is enough just to retain these two displayed types; neither any general spherical space-form recognition nor the general Poincaré theorem is needed.
+
+## 2. The genuinely fixed finite census
+
+Let \(X\) be any fixed compact connected orientable 3-manifold all of whose boundary components are tori. Its actual closed fills that are integral homology spheres with finite fundamental group have finitely many oriented homeomorphism types.
+
+Use the direct nested procedure of the [simply connected torus-boundary census](poincare-r03-a-fixed-actual-torus-boundary-parent-has-a-finite-simply-connected-filling-census.md). Every reduction there is still valid with the new target class. A hyperbolic piece with all its filled slopes long keeps its remaining tori injective by the same pared lemma. If it is the whole closed result, the original six theorem gives infinite group. If every actual internal torus injects at both ends and there is at least one such torus, the actual graph of groups supplies an injected \(\mathbb Z^2\), excluding even finite group. A short external hyperbolic slope or an exterior Seifert fibre slope is still a finite marked choice on which to apply the smaller boundary-count induction. The physical solid-torus leaf deletion is purely topological and still decreases the same lexicographic pair \((k,v)\), with the meridian transferred to the actual newly exposed port. A whole solid-torus parent has only the standard \(S^3\) as an integral-homology-sphere filling type. The one changed terminal geometric case is a closed Seifert fill: use the three-entry list in §1 in place of the single \(S^3\) entry.
+
+For reducible parents, each closed factor of an actual filled connected sum has trivial first homology and finite fundamental group if the total has those properties: first homology is the direct sum and fundamental groups inject as free factors. Therefore each boundary-bearing irreducible factor uses the same induction, and the fixed closed factors are left literally as given. If the parent has no boundary, the singleton candidate is just that actual closed parent. No closed candidate is declared spherical merely from its finite group. The resulting finite list bounds topological possibilities for each fixed \(X\), not the number of actual slope tuples and not the list over varying \(X\).
