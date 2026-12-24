@@ -6,7 +6,7 @@ Which metric spaces admit one compatible system of tensor spectral prices? This 
 
 [English manuscripts, PDFs and verification programs](#manuscripts)
 
-**Latest topology research update (R505):** [Universal strong-splitting attachments and marked core equations](research/R505-universal-strong-splitting-attachments-and-marked-core-equations.md) — 33 independently reviewed notes, including the all-genus strong far-cap obstruction without minimum-genus assumption, chosen genus-three knots with only the original meridian possibly finite, and the true core matching equation.
+**Latest topology research update (R506):** [Geodesic far caps, marked hyperbolic surgery, and character routers](research/R506-geodesic-far-caps-marked-hyperbolic-surgery-and-character-routers.md) — 60 independently reviewed notes: universal distant-disk selection in genus ≥3, genuine word- and Seifert-form-preserving disk twists, hyperbolic nonunit-numerator fillings, and exact scoped character tests. No general Poincaré proof.
 
 ### Topology: common-kernel systoles
 
