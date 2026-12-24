@@ -6,7 +6,7 @@ Which metric spaces admit one compatible system of tensor spectral prices? This 
 
 [English manuscripts, PDFs and verification programs](#manuscripts)
 
-**Latest topology research update (R495):** [Native order-three caps, higher contact bounds, and marked character obstructions](research/R495-native-order-three-caps-higher-contact-and-marked-character-obstructions.md). Every supplied actual strong genus-three finite-group integral homology-sphere complete diagram has at least 27 contacts; the SU(2)-cyclic subclass has at least 28. Exactly two actual finite native P(3,2) caps occur under the prescribed extending action; the figure-eight, two-cable, and actual separating-sphere analyses give further scoped obstructions. No general Poincaré proof or new Lean certification is asserted.
+**Latest topology research update (R496):** [Actual higher-contact obstructions, odd cable cycles, and marked quotient families](research/R496-higher-contact-obstructions-odd-cable-cycles-and-marked-quotient-families.md). Every supplied actual strong genus-three SU(2)-cyclic integral homology-sphere complete diagram has at least 29 contacts, with exact four terminal nonabelian witnesses. The true cyclic-six separating-foot candidate branch is excluded for finite originals at every marked odd charge by constant Casson magnitude four. Genuine even cable-cycle zero targets have exact odd-character and ordinary instanton rank formulas; actual marked quotient and action-free lattice restrictions are also proved. No general Poincaré proof or new Lean certification is asserted.
 
 ### Topology: common-kernel systoles
 
