@@ -6,7 +6,7 @@ Which metric spaces admit one compatible system of tensor spectral prices? This 
 
 [English manuscripts, PDFs and verification programs](#manuscripts)
 
-**Latest topology research update (R506):** [Geodesic far caps, marked hyperbolic surgery, and character routers](research/R506-geodesic-far-caps-marked-hyperbolic-surgery-and-character-routers.md) — 60 independently reviewed notes: universal distant-disk selection in genus ≥3, genuine word- and Seifert-form-preserving disk twists, hyperbolic nonunit-numerator fillings, and exact scoped character tests. No general Poincaré proof.
+**Latest topology research update (R507):** [Cubical reciprocal screens and marked restoration obstructions](research/R507-cubical-reciprocal-screens-and-marked-restoration-obstructions.md) — 74 independently reviewed notes: a cubical 28-screen in every strong genus ≥3, actual late unit and nonunit filling obstructions, marked short restoration tree, finite-group and character routers. No general Poincaré proof.
 
 ### Topology: common-kernel systoles
 
