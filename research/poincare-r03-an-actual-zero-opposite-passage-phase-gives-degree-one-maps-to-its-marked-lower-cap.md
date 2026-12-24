@@ -1,0 +1,25 @@
+# An actual zero opposite-passage phase gives degree-one maps to its marked lower cap
+
+Supply the genuine opposite-passage geometry and signed marks of the [opposite transfer](poincare-r03-opposite-actual-lower-passages-give-direct-marked-hyperbolic-group-quotients-of-the-original.md). Thus the actual preferred-zero target is \(Y_0=N\cup_{T_0}D\), where \(D\) is the true pants connector \(\Pi\times S^1_h\) self-identified by its two upper ports. Its actual inverse core has based word, up to cyclic start,
+\[
+ J=U kF k^{-1}Vt^\zeta,\qquad U,F,V\in\pi_1(\Pi\times S^1_h),\quad \zeta=\pm1 .
+\]
+Use the genuine \(q_+\) slope and true fibre exponent \(\ell=\phi(F)\) in that transfer. If \(\ell=0\), then **every filling of the actual inverse-core exterior** admits an orientation-degree-one map onto the actual lower cap \(Q=N(q_+)\). The map agrees with the named lower inclusion everywhere on \(N\) outside the deleted true inverse-core tube, and can kill the new restoring core. The result does not require the actual inverse core to lie in the connector, nor claim that it can be isotoped into it. In the [actual opposite scar-push line](poincare-r03-a-single-actual-first-middle-scar-push-realizes-every-opposite-lower-passage-phase.md) the target of this map is the true hyperbolic figure-eight \(1/7\) filling. With the [independent actual lanes](poincare-r03-two-independent-actual-lane-twists-realize-every-opposite-phase-and-lower-figure-eight-fill.md), the same construction works at \(\ell=0\) for every supplied \(j\), with target the genuine \(1/j\) lower cap (meridian filling when \(j=0\)).
+
+## 1. Make the lower map prior to drilling the actual inverse core
+
+Write the true upper transport as \(\left(\begin{smallmatrix}a&c\\ b&d\end{smallmatrix}\right)\), with \(ad-bc=-1\), \(b=\pm1\), and keep the true basing \(q_0=(x_1x_2)^{-1}\). The actual plus character on the connector has \(\phi(h)=1,\ \phi(x_1)=(1+d)/b,\ \phi(x_2)=(1-a)/b\). Its value on \(q_0\) is \(-(d-a+2)/b\), so its restriction to the genuine lower torus is exactly the primitive homomorphism with kernel \(q_+=q_0+(d-a+2)h/b\). It extends to an integer character \(\chi:\pi_1(D)\to\mathbb Z\) with
+\[
+                      \zeta\chi(t)=-\phi(U)-\phi(V).
+\]
+Indeed, in the abelian target the real upper relations are \(1=a+b\phi(x_2)\) and \(\phi(x_1)=c+d\phi(x_2)\); the second uses \(bc=ad+1\), and the two relations do not constrain the stable value.
+
+Let \(S_+\) be the actual solid torus used to fill \(N\) in \(Q\); orient its core so the true lower \(h\) has value \(1\). Realize \(\chi\) by a map \(D\to S_+\), since \(S_+\simeq K(\mathbb Z,1)\). On the actual boundary, its restriction is homotopic to the supplied attaching identification \(T_0\to\partial S_+\), viewed as a map to \(S_+\): both have the same \(\pi_1\) map, with kernel \(q_+\) and the same oriented \(h\)-value. Use this homotopy in a boundary collar to make the restriction **equal** to the attaching identification. Gluing the resulting map to the identity on actual \(N\) produces \(f:Y_0\to Q\), with \(f(D)\subset S_+\).
+
+In the actual group of \(Q\), the two true \(k\)-passages cancel under \(f\) because \(F\) maps to \(h^\ell=1\), whether or not the lower element \(h\) is itself trivial. The connector end factors and the stable element cancel by the chosen value of \(\chi(t)\). Hence \(f(J)\) is nullhomotopic. This checks the physical core conjugacy class and does not infer an embedded representative from the word.
+
+## 2. Keep a unique local orientation point while making any true restoration
+
+Take the actual inverse-core tube small enough that a point \(p\in\operatorname{int}N\) lies outside the tube. Then \(f^{-1}(p)=\{p\}\), because the map is the identity on the whole actual lower piece and maps the other piece into \(S_+\). The map on that tube takes values in \(Q\setminus\{p\}\). Removing an interior point from a connected closed 3-manifold does not change its fundamental group: use a small ball about the point and apply van Kampen across its simply connected punctured collar. Thus \(f(J)\) also contracts in \(Q\setminus\{p\}\). Since the actual tube retracts to \(J\), its whole restriction and consequently its marked boundary restriction are nullhomotopic there.
+
+For any actual restoring solid torus, pull that boundary map back by its given attaching map. On a collar of its boundary use the nullhomotopy in \(Q\setminus\{p\}\), and send the remainder, including the new core, to the terminal constant value. On the genuine exterior retain \(f\) without change. This gives a continuous map on the actual restored closed manifold for **any** genuine filling slope, not only the reciprocals. The point \(p\) still has a unique preimage, and on an orientation-preserving neighborhood there the map is the identity. Excision in local top-dimensional homology gives degree \(+1\) with both filling orientations inherited from \(N\). This is a marked domination assertion, not a homeomorphism or a converse criterion for arbitrary diagrams.

@@ -6,7 +6,7 @@ Which metric spaces admit one compatible system of tensor spectral prices? This 
 
 [English manuscripts, PDFs and verification programs](#manuscripts)
 
-**Latest topology research update (R496):** [Actual higher-contact obstructions, odd cable cycles, and marked quotient families](research/R496-higher-contact-obstructions-odd-cable-cycles-and-marked-quotient-families.md). Every supplied actual strong genus-three SU(2)-cyclic integral homology-sphere complete diagram has at least 29 contacts, with exact four terminal nonabelian witnesses. The true cyclic-six separating-foot candidate branch is excluded for finite originals at every marked odd charge by constant Casson magnitude four. Genuine even cable-cycle zero targets have exact odd-character and ordinary instanton rank formulas; actual marked quotient and action-free lattice restrictions are also proved. No general Poincaré proof or new Lean certification is asserted.
+**Latest topology research update (R497):** [Finite-group higher-contact threshold and actual marked phase grids](research/R497-finite-group-contact-threshold-and-actual-marked-phase-grids.md). Every actual strong genus-three integral homology-sphere diagram with finite original group has at least 28 physical contacts, and the prior SU(2)-cyclic bound remains 29. Genuine local separating cables, exact marked phase grids, degree-one maps, and one-bank Whitehead minima give new structural constraints. No general Poincaré proof or new Lean certification is asserted.
 
 ### Topology: common-kernel systoles
 
