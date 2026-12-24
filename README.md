@@ -6,7 +6,7 @@ Which metric spaces admit one compatible system of tensor spectral prices? This 
 
 [English manuscripts, PDFs and verification programs](#manuscripts)
 
-**Latest topology research update (R501):** [Icosahedral silent branches and binary phase obstructions](research/R501-icosahedral-branches-and-binary-phase-obstructions.md). In a supplied actual or effective silent D²(2,3,5) branch, companion distance n>1 forces infinite original group for every actual primitive inverse core, by a compact Lie-group degree argument and a Golod–Shafarevich bound. Binary genus-two Torelli transitivity, fixed-lattice phase realizations, and additional cable tests hold under their exact marked hypotheses. Distance one and global counterexample forcing remain open.
+**Latest topology research update (R502):** [An actual hyperbolic two-cuff parent with no finite filling](research/R502-hyperbolic-two-cuff-parent-and-signed-casson-obstructions.md). The fully evaluated standard opposite two-cuff exterior is a finite-volume hyperbolic two-cusp manifold, and every marked simultaneous filling has infinite fundamental group. Its corrected standard reciprocal line has signed Casson −2. A sufficient two-hit hyperbolicity criterion, marked scar and exact finite image registers, and real lower-cap transfers are included with their explicit scopes. No arbitrary chart recognition or general Poincaré proof is asserted.
 
 ### Topology: common-kernel systoles
 
