@@ -6,7 +6,7 @@ Which metric spaces admit one compatible system of tensor spectral prices? This 
 
 [English manuscripts, PDFs and verification programs](#manuscripts)
 
-**Latest topology research update (R490):** [Native zero-surgery, actual probes and finite-cap classification](research/R490-native-zero-surgery-and-finite-cap-classification.md). An all-degree obstruction holds for integral-homology-sphere cyclic branched covers of hyperbolic knots. For the specified actual high-distance splittings, new marked probe and zero-surgery theorems give conditional all-genus descent, exact cap and cycle transfer constraints, and a finite three-waist projective-frame test; generic supplied odd-equivariant finite-cap classification is complete except the stated reciprocal slope residue. No universal forcing theorem, general Poincaré proof, or new Lean certification is asserted.
+**Latest topology research update (R491):** [Complete marked finite-cap roster and global meridian geometry](research/R491-complete-marked-finite-cap-roster-and-global-meridian-geometry.md). The supplied generic odd-equivariant cap families with odd order at least seven now have a complete finite-original roster, including exclusion of the exceptional residue; the native order-five q=2,3 families have infinite original group. Actual degree-one meridian maps, sharp approximate-frame gaps, fixed-level probe families, branch covers, and conditional relative-surface residue transfer supply new constraints. No universal chart forcing, general Poincaré proof, or new Lean certification is asserted.
 
 ### Topology: common-kernel systoles
 
