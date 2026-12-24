@@ -6,7 +6,7 @@ Which metric spaces admit one compatible system of tensor spectral prices? This 
 
 [English manuscripts, PDFs and verification programs](#manuscripts)
 
-**Latest topology research update (R512):** [Exact marked matching arithmetic, actual disconnected fibres and canonical collar obstructions](research/R512-marked-matching-arithmetic-disconnected-fibres-and-collar-obstructions.md) — 53 independently reviewed marked research notes; exact matching arithmetic, disconnected compatible fibres, and canonical bank-preserving reversal obstructions. Arbitrary splitting recognition remains open.
+**Latest topology research update (R513):** [A marked all-field common-quotient obstruction and genuine topological restrictions](research/R513-marked-all-field-common-quotient-obstruction-and-topological-restrictions.md) — 29 independently reviewed marked research notes; actual common double-slope quotient with all-field and all-commutative-ring two-by-two obstructions, exact old-book presentation, and named topological restrictions. Arbitrary splitting recognition remains open.
 
 ### Topology: common-kernel systoles
 
