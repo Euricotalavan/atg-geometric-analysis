@@ -6,7 +6,7 @@ Which metric spaces admit one compatible system of tensor spectral prices? This 
 
 [English manuscripts, PDFs and verification programs](#manuscripts)
 
-**Latest topology research update (R513):** [A marked all-field common-quotient obstruction and genuine topological restrictions](research/R513-marked-all-field-common-quotient-obstruction-and-topological-restrictions.md) — 29 independently reviewed marked research notes; actual common double-slope quotient with all-field and all-commutative-ring two-by-two obstructions, exact old-book presentation, and named topological restrictions. Arbitrary splitting recognition remains open.
+**Latest topology research update (R514):** [Exact marked Casson calibration, finite residuals, and structural representation constraints](research/R514-exact-marked-casson-calibration-and-structural-representation-constraints.md) — 42 independently reviewed marked research notes; exact Casson calibration and every phase in two actual charge-zero convention rows infinite, actual exceptional odd injected SU(2)-cyclic veto, and structural group constraints. Arbitrary splitting recognition remains open.
 
 ### Topology: common-kernel systoles
 
