@@ -1,0 +1,36 @@
+# Unequal actual peripheral-axis monodromy forces an honest original core match
+
+Keep the actual transferred genus-three chart and its marked preferred-zero decomposition \(Y_0=W\cup R\) along its two genuine tori \(T_+,T_-\), with the genuine old \((\mu,\lambda)\) and core \(J\) of the [honest true core-angle test](poincare-r03-the-actual-honest-two-torus-core-matching-is-one-signed-axis-equality.md). Form the space of pairs of honest \(SU(2)\) **block characters** with conjugate restrictions on each respective marked torus and with both torus images noncentral. For each actual seam it has a natural axis-orientation double cover. If a loop of such compatible block characters has different orientation monodromies at the two genuine seams, then some pair on that loop has an honest representation killing the **actual** \(J\), giving a nontrivial honest representation of the actual original. Equivalently, in a genuinely \(SU(2)\)-cyclic original the two associated real orientation line bundles have the same first Stiefel–Whitney class on this whole genuine compatible space. This is a criterion on a supplied loop or family, not existence of a compatible loop or a conclusion for odd projective zero characters.
+
+## 1. The two real peripheral pairs and a signed section on the compatible space
+
+Fix an ordered basis \((x_e,y_e)\) separately on each actual torus \(T_e\), \(e=+,-\), and use its two actual based inclusions arising from the true co-core accesses on the two blocks. The **same** ordered pair is used on both sides of each seam; no inverse, basis switch, or independent Weyl choice of one side is implicit. A noncentral commuting pair in \(SU(2)\) has its one common unoriented axis and exactly two choices of orientation of that axis. Once oriented, write the pair as
+\[
+  \bigl(\cos\alpha+\mathbf n\sin\alpha,\ \cos\beta+\mathbf n\sin\beta\bigr)
+\]
+in unit quaternions, where \((\alpha,\beta)\in(\mathbb R/2\pi\mathbb Z)^2\) in the ordered actual basis. This describes the noncentral torus character space as the torus of angles with its four central points deleted, modulo the free involution \((\alpha,\beta)\mapsto(-\alpha,-\beta)\). Indeed commuting matrices with one noncentral component have a unique common maximal torus, and simultaneous conjugacy in that circle is either identity or this one simultaneous inversion. The associated two-sheeted covering is exactly the axis-orientation cover. For example a small loop around any one of the four deleted pillowcase corners exchanges the sheets: locally the deleted corner was the quotient by a half-turn on the two angular coordinates.
+
+Let \(\mathcal B\) be the specified compatible subspace of the product of the two honest block character spaces, each with the quotient topology under conjugation. Pull back the angle double cover along the actual restriction to \(T_e\), and denote its real sign line by \(L_e\). On the double cover for **both** seams, a point gives one lifted angular pair per seam. Independently choose representatives of the two block characters. For each block \(D=W,R\), the oriented quaternion axis \(\mathbf n_{e,D}\) in that block frame is obtained by taking the imaginary part of the actual \(x_e\) matrix divided by \(\sin\alpha_e\) wherever that sine is nonzero, or the imaginary part of the actual \(y_e\) matrix divided by \(\sin\beta_e\) otherwise. At least one is nonzero, and the formulas agree on the overlap. Thus these are continuous in the actual matrix frames, including at a central value of one of the two marked generators. Conjugating one block conjugates both of its port axes together, so its within-block dot product is well defined and continuous on the lifted character space. For the topology, this uses an ordinary conjugation-invariant continuous formula on representation pairs and signed angles: the compact-group orbit quotient maps are open, hence remain quotient maps after taking products with the angle coordinates and restricting to the saturated compatible subspace.
+
+Define the real difference of the two signed port cosines
+\[
+  F=\langle \mathbf n_{-,W},\mathbf n_{+,W}\rangle
+         -\langle \mathbf n_{-,R},\mathbf n_{+,R}\rangle .
+\]
+Flipping the lift at just one torus reverses that torus axis in both block frames, so sends \(F\) to \(-F\); flipping both fixes \(F\). Therefore \(F\) is the local signed expression for a continuous section of \(L_+\otimes L_-\). There is no selection of a continuous family of intertwiners in this definition.
+
+## 2. A zero is exactly a true core match
+
+At any single pair choose arbitrary honest intertwiners \(U:W\to R\) across the real \(T_+\) and \(V:R\to W\) across the real \(T_-\), in the actual co-core frames of the [true two transports](poincare-r03-the-actual-honest-two-torus-core-matching-is-one-signed-axis-equality.md#1-the-two-actual-transports-and-every-allowed-core-value). Because the actual two ordered torus representations are matched and we use the same signed angles, these intertwiners carry the oriented axes themselves:
+\[
+ \mathbf n_{+,R}=\operatorname{Ad}_U\mathbf n_{+,W},\qquad
+ \mathbf n_{-,W}=\operatorname{Ad}_V\mathbf n_{-,R}.
+\]
+This remains true for a half-turn angle or when one marked generator is central, since there is still a noncentral matrix of the same ordered pair whose nonzero imaginary part determines the signed axis. Put \(Q=VU\), \(a=\operatorname{Ad}_{U^{-1}}\mathbf n_{-,R}\), \(b=\mathbf n_{+,W}\). The two terms in \(F\) are then exactly
+\[
+       \langle a,\operatorname{Ad}_{Q^{-1}}b\rangle,\qquad 
+       \langle a,b\rangle ,
+\]
+respectively, by invariance of the dot product. The actual core-angle criterion gives \(F=0\) if and only if the actual \(J\) can be sent to \(I\) by honest edge attachments keeping both block characters. This provides the same necessity and sufficiency in the signed-cosine description and explains why choosing a different permissible intertwiner has no effect on the zero test.
+
+Take a loop in \(\mathcal B\) and lift its two signed angles on a parametrizing interval. If exactly one peripheral orientation changes sign around the loop, \(F\) returns with the opposite sign. It vanishes somewhere by continuity (or already at the endpoints). The matching honest representation of \(Y_0\) kills the true \(\lambda\) on the exterior and sends the true \(\mu\), whose \(Y_0\) image is \(J\), to \(I\). It therefore factors through the actual original, as in the honest angle theorem. The preserved block representations have noncentral seam image, so the factored representation is nontrivial. Conversely in an \(SU(2)\)-cyclic original no point in \(\mathcal B\) can be a zero: here the original is an integral homology sphere and hence an abelian \(SU(2)\) image must be trivial. Thus \(L_+\otimes L_-\) has the exhibited nowhere-zero section and is trivial, giving \(w_1(L_+)=w_1(L_-)\) in \(H^1(\mathcal B;\mathbb F_2)\) and agreement of their monodromies on every loop. Central torus images are outside the two orientation covers and were already treated by the full-centralizer alternative of the honest core-angle theorem.

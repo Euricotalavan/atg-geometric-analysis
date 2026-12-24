@@ -6,7 +6,7 @@ Which metric spaces admit one compatible system of tensor spectral prices? This 
 
 [English manuscripts, PDFs and verification programs](#manuscripts)
 
-**Latest topology research update (R510):** [Uniform level fillings, one-arc genus-three obstructions and exact four-phase sieve](research/R510-uniform-level-fillings-one-arc-obstructions-and-four-phase-sieve.md) — 43 independently reviewed notes: genuine strong genus-three one-arc stabilization implies infinite group, uniform selected nonzero level-numerator hyperbolicity and pure-zero companion, and the exact charge-zero grid has at most four finite phases. No general Poincaré proof.
+**Latest topology research update (R511):** [Native irreducible characters, marked core compatibility and genuine two-arc restrictions](research/R511-native-irreducible-characters-marked-core-compatibility-and-two-arc-restrictions.md) — 43 independently reviewed marked research notes; native phase exclusion, core compatibility, and genuine two-arc restrictions. Arbitrary splitting recognition remains open.
 
 ### Topology: common-kernel systoles
 
