@@ -6,7 +6,7 @@ Which metric spaces admit one compatible system of tensor spectral prices? This 
 
 [English manuscripts, PDFs and verification programs](#manuscripts)
 
-**Latest topology research update (R509):** [Selected all-slope hyperbolicity and unique finite-slope obstructions](research/R509-selected-all-slope-hyperbolicity-and-unique-finite-slope-obstructions.md) — 53 independently reviewed notes: actual selected nullhomotopic cuffs with all nonmeridional hyperbolic fillings, all-degree marked covering quotients, seven-candidate charge-zero grid, and at most one finite slope in the supplied switched genus-one chart. No general Poincaré proof.
+**Latest topology research update (R510):** [Uniform level fillings, one-arc genus-three obstructions and exact four-phase sieve](research/R510-uniform-level-fillings-one-arc-obstructions-and-four-phase-sieve.md) — 43 independently reviewed notes: genuine strong genus-three one-arc stabilization implies infinite group, uniform selected nonzero level-numerator hyperbolicity and pure-zero companion, and the exact charge-zero grid has at most four finite phases. No general Poincaré proof.
 
 ### Topology: common-kernel systoles
 
