@@ -6,7 +6,7 @@ Which metric spaces admit one compatible system of tensor spectral prices? This 
 
 [English manuscripts, PDFs and verification programs](#manuscripts)
 
-**Latest topology research update (R487):** [Complete finite filling classification of the fixed flat parent, marked level-link geometry, and genus-two tests](research/R487-complete-flat-finite-fillings-and-marked-level-link-structure.md). For one fixed actual flat order-five two-cusp parent, every finite-group integral-homology-sphere filling is a known standard sphere on the exact slope curve; every other integral-homology-sphere filling has infinite group. The parent is chiral and its sufficiently long double fillings rigid; bounded-volume finite-target blind families, exact parity-dependent Thurston diamonds, a homological obstruction to simultaneous opposite charts, and genuine high-distance negative controls are included. These statements do not force the underlying charts or a general Poincaré reduction.
+**Latest topology research update (R488):** [Fibered cones, marked cap grids, and cover homology](research/R488-fibered-cones-marked-cap-grids-and-cover-homology.md). The supplied flat parent now has exact fibered-cone and braid-family descriptions, its marked odd equivariant cap grids have actual lattice realizations and Casson obstructions, and native link families have exact integral covering homology and high-distance controls. These are scoped theorems for actual marked configurations; no general Poincaré proof or Lean certification is asserted.
 
 ### Topology: common-kernel systoles
 
