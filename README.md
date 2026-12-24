@@ -6,7 +6,7 @@ Which metric spaces admit one compatible system of tensor spectral prices? This 
 
 [English manuscripts, PDFs and verification programs](#manuscripts)
 
-**Latest topology research update (R485):** [Marked four-sector order-five parent, actual filling obstructions, and compressed native topology](research/R485-marked-four-sector-order-five-parent-and-compressed-topology.md). A simply connected supplied both-injected residue forces a distinct-side primitive lens bank; with noncyclic opposite auxiliary it is the fixed P5 parent, whose essential annulus and full mapping-class group are explicit. New actual opposite-cap group/charge criteria, genuine infinite-group nonvacuity, exact prescribed finite quotient screens, all-genus deep-anchor contact asymptotics and a compressed marked diskbusting decision. Neither arbitrary chart forcing nor a general Poincaré proof is claimed.
+**Latest topology research update (R486):** [Forced pants, star bindings, and actual order-five terminal topology](research/R486-forced-pants-star-bindings-and-order-five-terminal-topology.md). Every actual distance-at-least-three splitting admits a marked bilateral diskbusting pants chart; each supplied actual bilateral collective drill has unit-leaf binding stars and a connected hyperbolic common outside, with exact weighted short-restoration and signed twist-grid gates. In the actual noncyclic order-five terminal, finite original groups require both opposite rims individually diskbusting and a hyperbolic exterior with singular alternative slope. Genuine mixed-side countercontrols and fixed-auxiliary hyperbolic families are recorded; the original distance-one terminal and the general Poincaré reduction remain open.
 
 ### Topology: common-kernel systoles
 

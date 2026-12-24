@@ -1,0 +1,41 @@
+# The actual odd order-five action inverts the opposite sectors and excludes finite original groups in the finite noncyclic branch
+
+Keep the genuine both-injected four-sector chart on the fixed order-five parent \(P_5=R\cup W\), and a true genus-two cap \(H\) over which the **literal** odd involution \(r=T_Ej\) extends. Suppose \(Y=P_5\cup H\) is an integral homology sphere. Let \(B=\pi_1(X_H)\) be the actual opposite \(\sigma\)-auxiliary group; \(b,d\) are its original directed sector generators in the physical quotient \((C_5*B)/\langle\!\langle xb x^2 d\rangle\!\rangle\). The involution induces the actual based group automorphism
+\[
+                         b\longmapsto d^{-1},\qquad d\longmapsto b^{-1}.
+\]
+Consequently the true opposite two charges are equal and each is \(1/2\) in the coordinate where their sum is the actual projected meridian generator. If \(B\) is finite noncyclic, the actual \(\pi_1(Y)\) is **infinite**. If \(B\) is cyclic, the particular two-slope quotient displayed above is trivial, which supplies no implication that \(Y\) is simply connected.
+
+## 1. Follow the original two spans through the actual plates
+
+In the [literal odd action on the real round handle](poincare-r03-an-actual-order-five-parent-homology-sphere-cap-has-at-most-one-odd-elliptic-disk-test.md#1-the-real-fixed-circle-survives-every-even-marked-cap) the actual \(W\)-coordinates are \((s,x_0,y_0)\in S^1\times[-1,1]^2\); write \(x_0\) for the real coordinate, not the cyclic group generator. The action on \(W\) is
+\[
+         (s,x_0,y_0)\longmapsto(-s+\phi(x_0),\,x_0,\,-y_0)
+\]
+with \(\phi\) the actual full twist angle. It restricts on \(Z=R\cup_S H\) and its rounded torus boundary. It exchanges the two genuine \(H\)-strips \(y_0=+1\) and \(y_0=-1\), preserving the transverse \(x_0\)-direction on their spans. The \(\sigma\)-slope is the \(s\)-circle. Use the physical \(\sigma\)-filling parametrized by its disk \(z\) with boundary longitude angle \(s\), and the transverse perimeter coordinate \(t\). Choose this perimeter coordinate so reflection of the rounded square is \(t\mapsto-t\), with \(x_0(-t)=x_0(t)\). The involution extends on this actual plate torus by
+\[
+                        (z,t)\longmapsto
+                   \big(e^{i\phi(x_0(t))}\overline z,\,-t\big).
+\]
+This squares to the identity and carries the actual four successive meridian disks to their corresponding disks. It preserves the resulting sphere \(\widehat S\) and the two capped sides. Choose a genuine fixed point on the old \(S\) as the common basepoint on \(\widehat S\), and extend across the cap balls of its two sides by an ordinary ball extension of the sphere action. The based comparison now takes place in the original physical auxiliary \(X_H\).
+
+By the [original four-sector reading](poincare-r03-the-actual-four-sector-meridian-gives-a-short-one-relator-obstruction-at-the-atoroidal-cap-residue.md#1-the-real-sigma-fill-and-the-four-actual-meridian-sectors), the two directed \(H\)-letters are the two real \(D^2\times I\) crossing spans with paths to this basepoint in the simply connected \(\widehat S\). The transverse original \(\mu\) goes around the square perimeter, so it runs the two \(H\)-spans in *opposite* \(x_0\)-directions, regardless of its allowed integral \(s\)-shear. In reflection, the first \(H\)-span goes to the reverse of the second directed one, and conversely. Changes of angular paths in the plate block and changes of access paths on the sphere do not change these based classes. This proves the asserted exact automorphism, not just an unordered permutation of homology classes.
+
+The \(r\)-equivariant integral homology-sphere cap has odd opposite order \(n\equiv2,3\bmod5\) by the [actual odd charge calculation](poincare-r03-every-odd-allowed-order-five-charge-has-infinitely-many-actual-equivariant-both-injected-caps.md#1-choose-the-true-charge-before-opening-the-cap). The sum \([b]+[d]=\mu_H\) generates \(C_n\). The automorphism sends it to \(-\mu_H\), hence acts as inversion on all of \(C_n\). Comparing its two actions on \([b]\) gives \([b]=[d]\), and inversion of the unit two gives their common charge \(1/2\).
+
+## 2. Two exact finite noncyclic rotation tests and the cyclic exception
+
+If \(B\) is finite noncyclic, its actual opposite genus-two auxiliary is irreducible independently of original simple connectivity. Its finite homology excludes a nonseparating sphere. If an essential separating sphere existed, [Strong Haken, Corollary 1.4, PDF p. 3](https://arxiv.org/pdf/2003.08523#page=3) would align it with the actual genus-two auxiliary level in one essential rim. Cutting and capping gives a genus-one splitting on each side, with both cyclic groups nontrivial: a trivial genus-one factor is the genuine standard sphere by its one-hit meridian pair and cannot arise on either side of an essential sphere. Their free product is infinite, contradicting finiteness of \(B\). The [actual finite-group genus-two recognition](poincare-r03-an-actual-common-involution-disk-test-gives-spherical-recognition-for-finite-group-splittings.md) now makes the **opposite auxiliary only** spherical. By [Scott, Theorems 4.10–4.11, PDF p. 55](https://courses.mai.liu.se/GU/TA1022/Scott.pdf#page=55), one actual rotation projection is cyclic and the other is noncyclic, since otherwise \(B\) would be abelian and hence cyclic. The latter cannot be dihedral or octahedral at odd abelian order, so is \(A_4\) or \(A_5\). It is the characteristic quotient \(B/Z(B)\): the kernel of the noncyclic projection consists of elements with scalar lift in that coordinate and cyclic-circle lift in the other, so is central; conversely the rotation image is centerless. Consequently the actual sector automorphism descends to this very quotient and the two projected sector orders are equal.
+
+For \(A_5\) the two retained trivial rows of the [exact seventeen-of-nineteen test](poincare-r03-the-actual-order-five-alternating-quotient-has-an-exact-seventeen-of-nineteen-a5-screen.md) have unequal orders \(2,3\), in one order or the other. They are impossible under this actual automorphism. Each of the other rows forces infinite original group by the [larger-image seventeen-row theorem](poincare-r03-every-actual-positive-order-five-a5-sector-type-forces-an-infinite-original-homology-sphere-group.md).
+
+For \(A_4\) neither a pair of involutions (which lies in its Klein four group) nor a pair involving the identity generates. Equal orders therefore make both sector images order three, and their sum generates its \(C_3\) abelianization, so they have the same abelianization sign. This is the actual same-sign ordered orbit in the [tetrahedral screen](poincare-r03-an-actual-tetrahedral-opposite-quotient-excludes-the-order-five-four-sector-residue.md). That screen supplies the old faithful matrices
+\[
+ b=\begin{pmatrix}0&1\\10&1\end{pmatrix},\qquad
+ d=\begin{pmatrix}1&5\\6&9\end{pmatrix},\qquad
+ x=\begin{pmatrix}5&3\\0&9\end{pmatrix}
+ \quad\text{in }\mathrm{PSL}_2(\mathbb F_{11}).
+\]
+The same witness is strictly larger even than the only possible nontrivial finite original integral homology-sphere group: direct multiplication gives \(b x^{-1}d=\begin{pmatrix}8&1\\6&5\end{pmatrix}\), a nonidentity determinant-one unipotent with trace two. Its projective order is eleven. The witness subgroup contains the old \(A_4\) of order twelve, \(x\) of order five and this element of order eleven, so its order is divisible by \(660=|\mathrm{PSL}_2(\mathbb F_{11})|\), and it is that whole group. The [finite IHS group dichotomy](poincare-r03-the-actual-finite-group-of-an-integral-homology-three-sphere-is-trivial-or-binary-icosahedral.md) allows orders only one or \(120\) for finite \(\pi_1(Y)\), neither of which surjects onto this actual tested group.
+
+Finally, if \(B=C_n\), equality of the actual two projected charges is equality \(b=d\) in \(B\). In the exact tested quotient put \(v=xbx\). The genuine word \(xbx^2b=1\) gives \(v^2=x\) and \(b=v^{-3}\). Thus the quotient is generated by \(v\) with \(v^{10}=v^{3n}=1\). Since \(n\) is odd and prime to five, it is trivial. This is only a calculation of the particular two-slope quotient, not a claim about the original group in that cyclic branch.
