@@ -6,7 +6,7 @@ Which metric spaces admit one compatible system of tensor spectral prices? This 
 
 [English manuscripts, PDFs and verification programs](#manuscripts)
 
-**Latest topology research update (R511):** [Native irreducible characters, marked core compatibility and genuine two-arc restrictions](research/R511-native-irreducible-characters-marked-core-compatibility-and-two-arc-restrictions.md) — 43 independently reviewed marked research notes; native phase exclusion, core compatibility, and genuine two-arc restrictions. Arbitrary splitting recognition remains open.
+**Latest topology research update (R512):** [Exact marked matching arithmetic, actual disconnected fibres and canonical collar obstructions](research/R512-marked-matching-arithmetic-disconnected-fibres-and-collar-obstructions.md) — 53 independently reviewed marked research notes; exact matching arithmetic, disconnected compatible fibres, and canonical bank-preserving reversal obstructions. Arbitrary splitting recognition remains open.
 
 ### Topology: common-kernel systoles
 

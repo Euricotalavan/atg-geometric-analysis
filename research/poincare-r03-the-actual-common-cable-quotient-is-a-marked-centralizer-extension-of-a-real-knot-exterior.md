@@ -1,0 +1,23 @@
+# The actual common cable quotient is a marked centralizer extension of a real knot exterior
+
+Keep the [actual parallel-core parent](poincare-r03-the-actual-common-cable-quotient-retains-two-intersecting-marked-peripheral-groups-at-nonzero-framing.md) and the real product collar and based paths of its [marked cancellation theorem](poincare-r03-the-actual-parallel-cable-root-cancellation-is-a-marked-centralizer-extension-of-the-original-group.md). Let \(U\) be the actual thickened parallel annulus (a solid torus), \(E_K=M\setminus\mathring U\) the genuine exterior of its core, and \(G_E=\pi_1(E_K)\). Denote the actual outer meridian of \(U\) by \(u\) and its annular parallel by \(d\) in this group, and denote by \(a\in G_E\) the actual first section pushed off the true annulus on the opposite fibre side. Then even **before** killing \(u\),
+\[
+ G_*=\pi_1(W_*)/\langle\!\langle f_1f_0^{-1}\rangle\!\rangle
+        \ \cong\ G_E*_{\langle d,a\rangle}
+                             \bigl(\langle d,a\rangle\times\mathbb Z\bigr).
+\]
+The new generator \(z\) is the actual near root meridian. The genuine near and far cusp maps in the common annular frame are respectively \((z,d)\) and \((uz^{-1},d)\). In particular the actual exterior group injects and is a retract of \(G_*\), so the annular fibre has exactly its old order in \(G_E\), with no homological framing restriction. This does not recognize the knot exterior or assume its boundary injective.
+
+## 1. Keep the outer meridian of the real product
+
+The true parallel-link exterior is \(E_K\cup_{\partial U}(P\times S^1)\) with the real angular fibre \(d\). In the product, take the actual genuine directed inner meridians \(\mu_f,z\), with common reference access as above, so \(u=\mu_f z\) on the actual outer torus. The product group has presentation
+\[
+      \langle \mu_f,z,d\mid[\mu_f,d]=[z,d]=1\rangle
+\]
+in these actual marks. The real outer torus identifies \(d\) and \(u\) with the two based loops of \(E_K\). Van Kampen therefore lets us eliminate \(\mu_f=uz^{-1}\) **without any filling**. Its commutation relation with \(d\) is redundant: \(u,d\) commute in \(G_E\) as the real outer torus images, and \([z,d]=1\). The true link exterior thus has the marked group \(\langle G_E,z\mid[z,d]=1\rangle\), with its indicated two real cusp maps. This pushout argument does not rely on either torus map being injective.
+
+## 2. Read the one remaining true level word
+
+In the same physical first punctured page used in the cancellation theorem, the genuine fibre \(h\) and section \(a\) have actual boundary word \(c_0=[h,a]\) up to a common access and inversion. The genuine section can be taken at the constant fibre coordinate on the other side of the chosen \(\xi\)-rails, outside the little removed cap disk; the fixed thin annulus neighborhood does not meet that section circle. Thus the actual based \(a\) belongs to \(E_K\) even before the outer meridional filling. Starting at its actual first-page basepoint, use the path through the cut product to the parallel annulus and along the true product approach to the negative near torus, as in the cancellation theorem. This compares the actual based page \(h\) with the near meridian \(z\): the approaches in the cut \(T^2\times I\) differ only by torus loops commuting with \(h,d\), and no independent section conjugation is introduced. This comparison used the actual product geography, not \(u=1\); consequently in the displayed **unfilled** exterior group the old \(c_0\) relation is precisely \([z,a]=1\).
+
+The genuine core-kill calculation identifies \(G_*\) with this real parallel-link exterior group modulo that old \(c_0\) word. We have just shown \(G_*=\langle G_E,z\mid[z,d]=[z,a]=1\rangle\) in the actual common frame. These relations are exactly commutation of \(z\) with the actual subgroup \(\langle d,a\rangle\) of \(G_E\); the standard amalgam with its direct product with \(\mathbb Z\) has this presentation. The two natural maps from that subgroup are inclusions, regardless of which group it is. Normal form embeds \(G_E\); \(z\mapsto1\) is also a retraction. In the resulting genuine cusp maps the common \(d\) therefore has exactly its order in \(G_E\). For example, if the actual exterior boundary injects then \(d\) has infinite order, and each actual cusp map here is injective: the homomorphism \(G_*\to\mathbb Z\) killing \(G_E\) and sending \(z\) to \(1\) detects the own meridian coefficient (with signs \(+1,-1\)), after which the infinite \(d\) detects the remaining coefficient. This last implication is conditional on the real exterior, not a claim that the boundary is incompressible in every original chart.
