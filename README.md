@@ -6,7 +6,7 @@ Which metric spaces admit one compatible system of tensor spectral prices? This 
 
 [English manuscripts, PDFs and verification programs](#manuscripts)
 
-**Latest topology research update (R504):** [Minimum-genus far cap obstruction and carried disk structure](research/R504-minimum-genus-far-cap-obstruction-and-carried-disk-structure.md) — 51 independently reviewed notes, including an arbitrary-genus necessary condition for minimal strongly irreducible SU(2)-cyclic splittings, with the actual separating-attachment forcing gap retained.
+**Latest topology research update (R505):** [Universal strong-splitting attachments and marked core equations](research/R505-universal-strong-splitting-attachments-and-marked-core-equations.md) — 33 independently reviewed notes, including the all-genus strong far-cap obstruction without minimum-genus assumption, chosen genus-three knots with only the original meridian possibly finite, and the true core matching equation.
 
 ### Topology: common-kernel systoles
 
