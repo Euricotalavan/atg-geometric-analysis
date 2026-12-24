@@ -6,7 +6,7 @@ Which metric spaces admit one compatible system of tensor spectral prices? This 
 
 [English manuscripts, PDFs and verification programs](#manuscripts)
 
-**Latest topology research update (R498):** [Finite-group contact bound 29, marked Casson grids, and arbitrary cable cycles](research/R498-finite-group-contact-bound-and-general-cable-cycles.md). Every actual strong genus-three integral homology-sphere diagram with finite original group has at least 29 contacts: all four exact N28 terminal records admit genuine PSL₂(F₇) and PSL₂(F₁₇) quotients. Both actual marked lanes have the figure-eight Alexander module and their Casson increments agree; arbitrary cable cycles have an exact ordinary odd instanton rank formula. No general Poincaré proof or new Lean certification is asserted.
+**Latest topology research update (R499):** [Actual 29-contact interface restrictions and cable characters](research/R499-twenty-nine-contact-interface-restrictions-and-cable-characters.md). Every genuine finite-group strong genus-three 29-contact integral homology-sphere diagram has no light rim and every two-contact pair has opposite signs and connected complement. Actual disconnected cap residuals are excluded by scoped Casson calculations. In genuine arbitrary-order cable cycles the entire odd component is dense if an order is even, and exactly one finite A₄ character remains when all orders are odd. This does not exclude all N29 diagrams or establish a general Poincaré proof.
 
 ### Topology: common-kernel systoles
 
