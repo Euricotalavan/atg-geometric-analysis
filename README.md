@@ -6,7 +6,7 @@ Which metric spaces admit one compatible system of tensor spectral prices? This 
 
 [English manuscripts, PDFs and verification programs](#manuscripts)
 
-**Latest topology research update (R488):** [Fibered cones, marked cap grids, and cover homology](research/R488-fibered-cones-marked-cap-grids-and-cover-homology.md). The supplied flat parent now has exact fibered-cone and braid-family descriptions, its marked odd equivariant cap grids have actual lattice realizations and Casson obstructions, and native link families have exact integral covering homology and high-distance controls. These are scoped theorems for actual marked configurations; no general Poincaré proof or Lean certification is asserted.
+**Latest topology research update (R489):** [Actual cap classification and native genus descent](research/R489-actual-cap-classification-and-native-genus-descent.md). For supplied odd equivariant parents the sphere-cap classification is exact, and actual compressible opposite-lid caps admit a noncircular sphere-recognition test. The update also proves conditional genuine genus descent, exact marked zero-surgery and odd-holonomy constraints, and uniform deep-drill controls. These results do not supply a universal forcing theorem or a new general Poincaré proof; no new Lean certification is asserted.
 
 ### Topology: common-kernel systoles
 
