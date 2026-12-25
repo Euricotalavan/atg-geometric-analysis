@@ -6,7 +6,7 @@ Which metric spaces admit one compatible system of tensor spectral prices? This 
 
 [English manuscripts, PDFs and verification programs](#manuscripts)
 
-**Latest topology research update (R514):** [Exact marked Casson calibration, finite residuals, and structural representation constraints](research/R514-exact-marked-casson-calibration-and-structural-representation-constraints.md) — 42 independently reviewed marked research notes; exact Casson calibration and every phase in two actual charge-zero convention rows infinite, actual exceptional odd injected SU(2)-cyclic veto, and structural group constraints. Arbitrary splitting recognition remains open.
+**Latest topology research update (R515):** [All marked charge-zero conventions and connected light theta constraints](research/R515-all-marked-charge-zero-conventions-and-connected-light-theta-constraints.md) — 31 individually reviewed marked research notes; all 32 compatible actual charge-zero convention rows have infinite group, and finite actual light mixed N29 named selections must be connected with a common marked octagon. Arbitrary splitting recognition remains open.
 
 ### Topology: common-kernel systoles
 
