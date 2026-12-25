@@ -1,0 +1,34 @@
+# The actual three-two-one cyclic cap has two signed unit-single-return words
+
+Keep the actual cyclic mixed-root book cap and contact multiplicities \(3,2,1\) in the [two order-two pocket residual](poincare-r03-an-actual-three-two-one-cyclic-mixed-root-cap-has-two-old-order-two-pockets.md). The actual winding orders at the triple-, double-, and single-hit cuffs are therefore \(2,2,r\), \(r>1\) odd. There is a genuine slit-and-collar marking as below in which the old pant word and the actual rim read
+\[
+ x^2 y^2 z^r,\qquad x^a y^b x^c y^b x^e z^f,\qquad
+ (a,c,e)=(c+2,c,c)\ \text{or}\ (c,c,c-2).
+\]
+Here \(b,c\) are odd, and \(\gcd(f,r)=1\). The full cyclic cap forces \(|r(a-c+e)-2f|=1\). If the actual single return has \(|f|=1\) in this marking, the complete possibilities are
+\[
+\begin{array}{c|rrrrr}
+r&a&c&e&b&f\\ \hline
+3&1&-1&-1&-1&1\\
+3&1&1&-1&1&-1
+\end{array}
+\]
+Both displayed word presentations give \(\mathbb Z\). The converse asserts neither realization by the exterior of the actual book nor a closed manifold.
+
+## 1. Actual parallel seams and the signed triple-collar shift
+
+Use the genuine product identification of the pages to put the two parallel \(x\)-to-\(y\) seams and the single \(x\)-to-\(z\) seam in common position, transferring actual endpoint motion and full turns to the complementary collars. The two parallel seams enclose a rectangle next to the same short intervals on the \(x\)- and \(y\)-cuffs. The rectangle, its two cuff intervals, the \(x\)-to-\(z\) seam, and the short \(x\)-interval joining it to the rectangle make a contractible page access. For the latter interval, use the positively ordered interval that encounters the two \(y\)-marks and then the \(z\)-mark on the \(x\)-cuff; place the cut in the remaining gap. That access is the same in both pages. Cutting the page on the two nonparallel seams based from this slit reads the oriented boundaries \(x,y,z\) in that cyclic order: starting before the \(y\)-marks, the oriented \(x\)-boundary first detours to the \(y\)-boundary, then to the \(z\)-boundary, before closing around \(x\). Orient actual pocket generators positively with respect to the three old cuff windings in this read. This gives the first displayed relator with no new conjugator.
+
+Orient the rim so its passages on the triple cuff go from the first page to the second; the other collars then run in reverse. Label the three \(x\)-marks by \(1,2,0\) in their positive cyclic order, with \(0\) the \(z\)-mark. Every family of disjoint spanning arcs in an actual annulus lifts to an order-preserving matching of the two ordered boundary lifts. Thus the \(x\)-matching induces a cyclic shift of its three labels. A return from the other side induces a permutation on the same three \(x\)-labels, fixing \(0\), and its action on the other two labels is exactly the \(y\)-collar permutation in the common parallel rectangle. Their composition must be a three-cycle because the rim is one component. A transposition at \(y\) would make the composition odd, so it preserves both labels. The \(x\)-shift is accordingly either one or two modulo three.
+
+For clarity, unwrap each actual annulus in the positive cuff direction and use endpoint lifts in the interval determined by the common access. A shift by \(k\) between \(3\) ordered endpoint lifts has a common whole-turn count and one extra positive whole turn exactly when the target index wraps around the end of the ordered interval. That extra turn adds \(2\) to the true \(x\)-exponent. Start the rim at label \(0\). For shift one it passes \(0\to1\to2\to0\); only \(0\to1\) wraps in the ordered interval \((1,2,0)\). For shift two it passes \(0\to2\to1\to0\); the first two wrap and the last does not. This yields exactly the two displayed signed triples with the middle exponent used as \(c\). On the \(y\)-collar the shift is zero, so its two real passages have the same winding \(b\) in the interval of the parallel rectangle. Each passage has the old unit residue by the solid-torus marking. The common page access otherwise contributes no letters to the rim word: the two parallel seam paths are homotopic across that rectangle with their short endpoint accesses, and the remaining seam uses the same tree. Thus these are full words, not just residues.
+
+## 2. The determinant and the unit-return proof
+
+Let \(L\) be the abelian group on \(X,Z\) with relations \(2X+rZ=0\) and \((a-c+e)X+fZ=0\). In \(L\rtimes C_2\), let the independent involution invert \(L\), and send \(x,z\) to \(X,Z\), \(y\) to that involution. Both full relators vanish, since \(b\) is odd. If \(L\ne0\) this quotient is not cyclic: it is nonabelian unless inversion on \(L\) is trivial, in which case it contains \(C_2\times C_2\). This proves the determinant condition.
+
+If \(|f|=1\), eliminate \(z\) by the real rim relator. If the remaining two-generator one-relator presentation is infinite cyclic, its relator is primitive by [Magnus's normal-closure theorem, stated in Bogopolski–Sviridov, Theorem 1.1, physical p. 1](https://www.math.uni-duesseldorf.de/~bogopolski/Artikel/2008_Magnus-Svir.pdf#page=1): the kernel of the cyclic map in a suitable Nielsen basis is normally generated by a single basis element. Use the [Cohen–Metzler–Zimmermann signed syllable condition, stated in Ciobanu–Logan, Lemma 6.1, physical p. 15](https://pure.hw.ac.uk/ws/portalfiles/portal/51654016/Fixed_points_for_F_2.pdf#page=15). If \(a+e\ne0\), an internal \(x\)-block joining successive substitutions has exponent \(-a-e\) for \(f=1\) and \(a+e\) for \(f=-1\); it has absolute length at least two. Such an internal block exists since \(r>1\). The \(x\)-blocks surrounding the \(y^2\)-block are \(2-a,-e\) for \(f=1\), and \(2+e,a\) for \(f=-1\). They are nonzero since they are odd. Both letters then have a block of length greater than one, contradicting primitivity.
+
+Thus \(e=-a\). The relator cyclically reads \(x^{2-a}y^2 x^a(y^{-b}x^{-c}y^{-b})^r\) for \(f=1\), and \(x^{2-a}y^2 x^a(y^b x^c y^b)^r\) for \(f=-1\). The \(y^2\)-block remains; the \(x\)-blocks must all have absolute length one with the same sign. The two having exponents \(2-a,a\) sum to two, hence \(a=1,e=-1,c=-f\). The \(y\)-blocks all have positive sign, and, besides length two, they have the lengths \(|b|\) and \(2|b|\), which must differ by at most one. Thus \(b=-1\) for \(f=1\) and \(b=1\) for \(f=-1\); the determinant gives \(r=3\). Both rows satisfy their respective actual collar-shift arithmetic.
+
+Conversely both indicated words give the same remaining relator \(x y^2 x(yxy)^3\), up to cyclic shift. In the basis \(A=xy,B=y\), it cyclically reads \(BA^2BABA^2\). In the basis \(D=BA,A\) this becomes \(DAD^2A\), cyclically \(AD^2AD\). With \(E=AD\) the latter reads \(EDE\), conjugate to the primitive \(E^2D\). This proves cyclicity of the two word presentations, with no inference of an outside disk.
