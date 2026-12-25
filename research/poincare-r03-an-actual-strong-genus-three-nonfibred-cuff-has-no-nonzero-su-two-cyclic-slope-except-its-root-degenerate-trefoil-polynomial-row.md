@@ -1,0 +1,25 @@
+# An actual strong genus-three nonfibred cuff has no nonzero SU(2)-cyclic slope except its root-degenerate trefoil-polynomial row
+
+**R557 — genuine strong one-cuff index-one chart in genus three.** In an actual oriented \(SU(2)\)-cyclic integral homology sphere \(Y\), take the actual cuff knot \(c\) given by the [genuine one-cuff theorem](poincare-r03-any-actual-one-cuff-index-one-seam-in-one-bank-supplies-a-marked-nonfibred-cuff-exterior.md) on a supplied strongly irreducible genus-three splitting. Keep its actual preferred meridian and longitude. For an integer \(a\) its genuine normalized Alexander polynomial is
+\[
+                       \Delta_c(t)=a(t+t^{-1})+1-2a.
+\]
+Every genuine nonzero reduced filling \(n/q\), \(q>0\), has an irreducible \(SU(2)\) representation unless **both** \(a=1\) and \(12\mid n\). These two conditions only specify the possible root-degenerate exception; no actual cyclic filling, trefoil topology, or preferred-zero claim is inferred there. This is about the genuine original cuff, not arbitrary occurrence of a one-cuff seam or recognition of the old \(Y\).
+
+## 1. Locate the actual torsion obstruction to the cyclic-cover test
+
+The actual one-cuff theorem gives a genuine genus-one Seifert surface here, and gives positive Seifert genus because the authentic cuff torus injects. Thus the true genus is one and the genuine normalized reciprocal integral polynomial has the stated form (including \(a=0\)). If a root of unity \(\xi\) is a root of \(\Delta_c\), then \(a\ne0\) and
+\[
+                         \xi+\xi^{-1}=2-\frac1a .
+\]
+The left side is an algebraic integer; the right side is rational, so it is an integer. Hence \(a=\pm1\). The case \(a=-1\) would require \(\xi+\xi^{-1}=3\), impossible on the unit circle. The case \(a=1\) has exactly the two primitive sixth roots as its polynomial roots. This is a polynomial condition, not knot recognition.
+
+For a genuine reduced nonzero slope with numerator \(n\), put \(N=|n|/\gcd(|n|,2)\). Then \(\Delta_c\) has no \(N\)-th root of unity zero unless \(a=1\) and \(6\mid N\). If \(n\) is odd, \(N\) is odd and this cannot occur. If \(n\) is even, \(6\mid N\) is exactly \(12\mid n\). This is why the actual exception uses divisibility by twelve, rather than six.
+
+## 2. Root-regular cyclicity would fibre the genuine nonfibred cuff
+
+Suppose one of the other nonzero actual \(n/q\)-fillings is \(SU(2)\)-cyclic. Its true first homology is \(C_{|n|}\); every actual \(SU(2)\) representation then factors through that cyclic group. The adjoint kernel cover attached to such a representation is cyclic of degree \(d\) dividing \(N\), because the adjoint action doubles the diagonal eigenangle and the representation has order dividing \(|n|\). Restrict the actual cover to the genuine cuff exterior: it is the connected meridional degree-\(d\) cyclic cover. Its actual torus preimage is connected, with basis projecting to \(d\mu,\lambda\). The real slope \(n\mu+q\lambda\) lifts in that basis to the primitive pair \(n/d,q\), by \(\gcd(n,q)=1\). Thus the connected cover in the genuine filled manifold is the corresponding actual single-torus filling of that exterior cover.
+
+On the degree-\(d\) exterior cover first rational homology has dimension one. Indeed the cyclic chain sequence for \(t^d-1\) has zero Alexander-module quotient in degree one: the true module order \(\Delta_c\) is coprime to \(t^d-1\) over \(\mathbb Q[t,t^{-1}]\), by §1 and \(d\mid N\). The term from the true connected infinite cyclic cover's \(H_0=\mathbb Q[t,t^{-1}]/(t-1)\) supplies precisely one remaining dimension. The genuine lifted filling slope kills that dimension, since its push-forward is \(n[\mu]\ne0\) in the original rational exterior homology. Hence each genuine adjoint-kernel cover is a rational homology sphere. This verifies cyclic finiteness in exactly the sense needed for [Baldwin--Sivek, Theorem 4.6 and its definition, physical p.35](https://arxiv.org/pdf/1611.05629#page=35). With no irreducible representation, their result and the Euler lower bound give actual framed rank exactly \(|n|\) on the genuine filled manifold. In the original integral homology sphere the same rank criterion gives rank one, since only the trivial representation is present and its genuine adjoint-kernel cover is the original homology sphere.
+
+We have therefore produced an actual nonzero rational instanton L-space filling over that genuine rank-one \(Y\). The [arbitrary-ambient rational L-space theorem, §3](poincare-r03-a-nonzero-rational-instanton-l-space-surgery-over-rank-one-determines-the-entire-signed-rank-ray-and-alexander-threshold.md#3-actual-fibred-exterior-under-the-stated-irreducibility-guard) applies to the actual irreducible positive-genus exterior and would make it fibred. But the genuine one-cuff exterior in this supplied chart is nonfibred, by its actual injected handle-addition cut. This proves the contradiction on every stated root-regular slope without treating the actual root-degenerate cover as acyclic.

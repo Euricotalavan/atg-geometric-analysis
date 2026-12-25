@@ -1,0 +1,15 @@
+# The actual equivariant bounding-pair regluings have an exact eventual distance-two middle-curve test
+
+Keep a genuine diskbusting pair \(c,d=\tau c\) and the literal regluing \(h_n\) in the [actual equivariant bounding-pair theorem](poincare-r03-an-actual-equivariant-diskbusting-bounding-pair-gives-strong-genus-three-torelli-regluings.md). Write \(\mathcal D_A,\mathcal D_B\) for its two original full disk sets in the curve graph of the actual level \(F\). For all sufficiently large \(|n|\), the actual reglued Hempel distance is exactly two if and only if there exists an essential simple closed curve \(\gamma\subset F\) such that
+\[
+  i(\gamma,c)=i(\gamma,d)=0,\qquad
+  d_F(\gamma,\mathcal D_A)\le1,\qquad
+  d_F(\gamma,\mathcal D_B)\le1 .
+\]
+If no such curve exists, the actual reglued distance is at least three. The condition is entirely on the two original banks and the actual marked pair. This does not assert that the condition is impossible, imply minimum genus from distance two or three, or give an arbitrary symmetry occurrence theorem.
+
+The actual annular argument gives \(d_c(a,b_n)\to\infty\) uniformly for all \(a\in\mathcal D_A,\ b_n\in h_n\mathcal D_B\). Because the two genuine banks are \(\tau\)-invariant and the actual regluing commutes with \(\tau\), the pair \((\tau a,\tau b_n)\) lies in the same two full disk sets. The annular projection equivariance of [Masur–Minsky §2.4](https://arxiv.org/pdf/math/9807150#page=16), also for an orientation-reversing map of the surface, gives \(d_d(a,b_n)=d_c(\tau a,\tau b_n)\): the annular covering arcs are just carried to the corresponding annular covering arcs, preserving their graph distances. Thus both distances are uniformly greater than two for sufficiently large \(|n|\).
+
+For such \(n\), strong irreducibility already rules out distances zero and one. If a distance-two path exists, its middle curve \(\gamma\) is disjoint from both endpoint meridians. It cannot cut the \(c\)-annulus: then all three vertices project nontrivially and the annular disjoint-projection bound is one per pair, giving \(d_c(a,b_n)\le2\). Likewise it cannot cut the \(d\)-annulus. Thus \(\gamma\) has zero geometric intersection with both curves. It is fixed up to isotopy by both actual collar twists, and hence by \(h_n\). Consequently \(h_n^{-1}b_n\) is an old \(B\)-meridian disjoint from \(\gamma\) up to isotopy; the first meridian is already an old \(A\)-meridian. This gives the real old-level condition.
+
+Conversely any old-level curve satisfying the stated condition is fixed by the actual pair of collar twists. A shortest path of length at most one from each old disk set therefore gives a path of length at most two between the first old disk set and the new translated second disk set, for every \(n\). Since \(c,d\) are each diskbusting, such a middle curve is not itself a meridian on either side. For all sufficiently large \(n\), strong irreducibility makes the distance exactly two. Thus the missing occurrence test for distance three really is an old marked problem on the complementary cut regions; it is not supplied by the bare diskbusting condition alone.
