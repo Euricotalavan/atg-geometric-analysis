@@ -1,0 +1,30 @@
+# A genuine null-marked support that changes a closed-fibre framing must cross the fixed disk at least twice its access height
+
+## 1. The actual crossing normal form has a marked height
+
+Use the [actual one-closed-fibre failed zero-sector comparison](poincare-r03-a-failed-actual-zero-sector-merger-leaves-one-primitive-closed-meridian-factor-and-a-marked-torus-slope.md), with retained **physical** matched disk \(D\), old exterior \(W\), connected cut \(Q\), genuine old free factor \(F_0\), and whole marked \(q\)-image \(H=F_0*\langle c\rangle\) on \(Q\), where \(c\) is the actual oriented closed meridian reading through one chosen true access. Let \(p\in F_0\) be the same-label proper reading through an actual outside access. Their ambient relator mark is primitive and nonzero in abelianization. Write \(c=v p v^{-1}\) in \(F_g=F_0*\langle x\rangle\), and \(d=e_x(v)\). The integer \(d\) is independent of the ambient conjugator and the allowable relative accesses: the ambient centralizer is \(\langle p\rangle\) and \(H\le\ker e_x\).
+
+Choose the stable generator by an actual loop \(z\) on a small interior push of the outer comparison boundary, crossing the true \(D\) once positively and otherwise read from the actual bank cut. In the first bank the corresponding loop crosses its true restored one-handle once. It gives a genuine free complement generator \(x=q(z)\) of the given \(F_0\), since it differs from any chosen first-bank one-handle generator by before and after paths in the actual \(F_0\). Thus \(e_x\) is the same marked character, zero on \(F_0\) and one on the actual stable crossing. The genuine [kernel surface](poincare-r03-the-actual-zero-sector-torus-has-one-nullhomologous-slope-with-a-marked-kernel-surface.md) has no outer boundary and has its one actual boundary on the retained torus. That slope is the genuine preferred longitude in the known cap sphere, because it is nullhomologous in \(Q\subset E(\zeta)\) and meets the actual meridian once. Join it to the actual closed fibre by a framed annulus inside the restored old tube. This makes an oriented spanning surface of the actual \(\zeta\) in the known sphere. Its intersection character on \(Q\) is the \(c\)-coordinate of \(H^{\rm ab}\), denoted \(\eta_c\); a narrow outer push of \(z\) misses the entire surface. Thus actual linking with \(\zeta\) is \(\eta_c q\) on loops in \(Q\) and is zero on \(z\).
+
+Take any genuine oriented \(q\)-null support loop \(\gamma\subset W\) transverse to \(D\), with \(m\) intersection points. Base it through \(Q\). Cutting the loop at the true crossing points reads it as
+\[
+                 a_0 z^{\epsilon_1}a_1\cdots z^{\epsilon_m}a_m,\qquad
+                 a_j\in\pi_1(Q),\quad \epsilon_j\in\{1,-1\}.
+\]
+Indeed restoring the two disk scars is the actual 1-handle, and an individual crossing can be led along its simply connected disk sides to the fixed crossing; the old portions between crossings, with genuine access paths, stay in \(Q\). This uses the actual count before group reduction. Write \(h_j=q(a_j)\), \(s_0=0,\ s_j=\sum_{i\le j}\epsilon_i\), and \(R=\max_j s_j-\min_j s_j\). Since the \(h_j\) have zero exponent and \(q(\gamma)=1\), \(s_m=0\). A closed walk of \(m\) unit steps visiting both extremes has \(m\ge2R\). The actual linking is
+\[
+                  \operatorname{lk}(\gamma,\zeta)=\sum_j\eta_c(h_j),
+\]
+because the stable passage \(z\) has linking zero and the group decomposition is an actual based factorization of the same loop.
+
+## 2. A nonzero change requires at least \(2|d|\) actual hits
+
+The actual free kernel \(\ker e_x\) is the free product of the conjugates \(x^jF_0x^{-j}\), by the Schreier normal form for \(F_0*\langle x\rangle\). Its abelianization is the direct sum of the corresponding \(H_1(F_0)\)'s at heights \(j\). In this direct sum an element \(h\in H\) has its old \(F_0\)-abelianization contribution at height zero and contributes \(\eta_c(h)[p]\) at height \(d\): write \(v=kx^d\) with \(k\in\ker e_x\), whose conjugation is invisible in that abelianization. The vector \([p]\) is nonzero.
+
+Now the actual \(q(\gamma)\) is \(\prod_j x^{s_j}h_jx^{-s_j}=1\). In the abelianization of the true kernel, the old contributions lie at heights \(s_j\), and the closed contributions \(\eta_c(h_j)[p]\) lie at \(s_j+d\). If \(R<|d|\), these two ranges are disjoint. Their sum is zero in each height separately, so \(\sum_j\eta_c(h_j)=0\), since \([p]\ne0\) in the free abelian \(H_1(F_0)\). Thus nonzero linking with \(\zeta\) requires \(R\ge|d|\), and therefore
+\[
+                     \#(\gamma\cap D)\ \ge\ 2|d| .
+\]
+For \(d=0\) this numerical bound is vacuous; a loop avoiding \(D\) altogether still has linking zero directly from the actual \(H\)-coordinate. No analogous statement for several possible closed-meridian height contributions is used here.
+
+In particular take \(\gamma\) to be a genuine \(q\)-null unknot support, disjoint from the real tubes, allowing an actual reciprocal slope \(\mu_\gamma+n\lambda_\gamma\) in the known capped sphere. Let \(l=\operatorname{lk}(\gamma,\zeta)\). In the genuine two-component exterior the old preferred longitudes have classes \([\lambda_\zeta]=l[\mu_\gamma]\), \([\lambda_\gamma]=l[\mu_\zeta]\). The fill imposes \([\mu_\gamma]=-nl[\mu_\zeta]\). Hence on the unchanged actual \(\zeta\)-torus its new preferred longitude is the genuine primitive \(\lambda_\zeta+nl^2\mu_\zeta\), because this class is nullhomologous in the actual new knot exterior and meets its meridian once. The ambient is an independently known sphere by unknot reciprocal filling. The pointwise unchanged torus map therefore changes the old zero exponent to \(nl^2\) in the true new preferred basis. In particular any one such move changing the exponent, or preparing the \(|k|=1\) slope condition for direct marked removal, must meet the original **actual** disk at least \(2|d|\) times. The calculation neither guarantees a support with those hits nor claims that the closed fibre is an unknot afterwards. The estimate belongs to this fixed marked comparison and does not apply to a different disk or a changed outside map.
