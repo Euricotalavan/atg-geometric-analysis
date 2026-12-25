@@ -6,7 +6,7 @@ Which metric spaces admit one compatible system of tensor spectral prices? This 
 
 [English manuscripts, PDFs and verification programs](#manuscripts)
 
-**Latest topology research update (R522):** [One-clean light theta closure and marked opposite-lid structure](research/R522-one-clean-theta-closure-and-marked-opposite-lid-structure.md) — 24 independently reviewed notes; each of the four supplied narrow-J01−/wide-clean light width-nine/ten short-chart traversal registers has 728/732 actual weak witnesses and the four remaining have actual bank-swapping finite-group vetoes. Additional actual opposite-lid and genus-three Goeritz restrictions; arbitrary strong-splitting forcing remains open.
+**Latest topology research update (R523):** [Opposite sole-square closure and mixed-root solid-torus reduction](research/R523-opposite-sole-square-closure-and-mixed-root-solid-torus-reduction.md) — 25 independently reviewed notes; each supplied narrow-clean/wide-sole-square short-chart traversal has 480/488 actual weak witnesses and the eight remaining have actual PSL(2,7)/PSL(2,13) quotient witnesses. Nonconjugate mixed-root finite branch reduces to a unique nonseparating solid-torus cap at minimum genus four; three explicit product references are fibred and have infinite group. General forcing remains open.
 
 ### Topology: common-kernel systoles
 
