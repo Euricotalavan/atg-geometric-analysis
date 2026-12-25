@@ -1,0 +1,16 @@
+# Every actual native compression in the nonstandard no-split annular chart has at least four face hits
+
+Supply the genuine strong no-split three-unit genus-three annular comparison, with a simply connected original \(Y\) that is not the standard sphere. On its actual \(\partial Q_0\), count the geometric intersections of the boundary of a genuine compression disk with the two real native annulus cores \(u_{\rm join},u_{\rm ret}\), keeping the original actual pieces and inverse-core intervals. A genuine compression exists, but every such disk has at least four total hits. This is only a native-cut lower bound in the stipulated chart, not a lower bound on arbitrary Heegaard diagrams or a claim that every simply connected original carries this chart.
+
+## 1. All true three-hit placements are closed
+
+The [actual zero-through-two native compression ledger](poincare-r03-every-actual-compression-of-the-nonstandard-no-split-annular-domain-cut-has-at-least-three-face-hits.md) supplies a genuine compression and excludes total zero, one and two in this same nonstandard residue. The actual \(u_{\rm join}\) separates the connected cut level, so an oriented rim has signed sum zero and even geometric count there. A total of three therefore leaves only two genuine distributions.
+
+* **Two joining and one returning.** Their joining signs are necessarily opposite, and the [actual two-joining one-return comparison](poincare-r03-an-actual-two-joining-one-return-compression-recognizes-the-original-by-a-marked-genus-two-comparison.md) recognizes the original. This uses actual coupled core intervals, including the marked genus-two comparison when the clean rim is essential.
+* **Zero joining and three returning.** If the three actual return signs agree, the [genuine coherent theta footprint](poincare-r03-three-coherent-actual-return-face-hits-are-excluded-by-the-true-theta-footprint.md) excludes the case in the original \(E'\). If they are mixed, the [true mixed-ribbon fork](poincare-r03-an-actual-mixed-three-return-face-compression-gives-a-product-recognition-or-a-marked-trefoil-residue.md) either gives the product recognition immediately or gives the actual essential trefoil-and-pants collar. In the latter case the [new actual once-each comparison](poincare-r03-the-actual-essential-mixed-three-return-residue-recognizes-the-original-by-a-new-marked-once-each-comparison.md) recognizes \(Y\) using the new native once-hit torus and the unchanged actual inverse core. No assumption of disjointness between that core and the trefoil side is needed.
+
+Every stated recognition contradicts the stipulated nonstandardness, and the coherent case is physically impossible. Together with the lower-contact ledger this proves the bound.
+
+## 2. The first available contact count is not an existence claim
+
+If an actual disk in this residue has exactly four hits, its (joining, returning) counts are among \((0,4),(2,2),(4,0)\), by the same separating joining-core parity. If its actual rim is separating, its signed intersection with the returning core is also zero, since its oriented class vanishes on the true cut level. These are necessary restrictions on a supplied four-hit disk. They assert neither existence, isotopy into such a placement, nor genus descent for any remaining four-hit mode.
