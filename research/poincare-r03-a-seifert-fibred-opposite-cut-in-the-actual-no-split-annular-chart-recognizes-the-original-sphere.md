@@ -1,0 +1,29 @@
+# A Seifert-fibred opposite cut in the actual no-split annular chart recognizes the original sphere
+
+Supply the genuine [no-split three-unit annular chart](poincare-r03-the-actual-three-unit-annular-chart-has-a-split-separating-four-hit-residue-or-two-nonseparating-tori.md#2-neither-genuinely-remaining-pair-splits) with a simply connected original \(Y\). Its real pieces and exact old meridian slopes are
+\[
+ Z=S^3_{\rm known,0}(K)=E'\cup_{T_j\sqcup T_k}B',
+ \qquad
+ Y=B'(\alpha_j,\alpha_k).
+\]
+Here the fillings of \(B'\) are the actual original two solid tori, not replacements with slopes chosen from homology. If the genuine \(B'\) admits a Seifert fibering, then \(Y\) is the standard sphere. In particular the nonstandard simply connected no-split residue must have **both** actual cut pieces non-Seifert, by the [actual domain-side obstruction](poincare-r03-the-actual-no-split-annular-domain-piece-is-not-seifert-fibred.md). This is not a claim about either piece being atoroidal or about arbitrary chart occurrence.
+
+The same recognition argument requires only that the actual \(Y\) have no nontrivial finite quotient, together with the displayed genuine two-edge homological data. Thus it also applies in the appropriate Seifert branch of the [weaker final-piece comparison](poincare-r03-two-actual-marked-no-split-torus-banks-force-the-opposite-filling-to-have-no-nontrivial-compact-images.md), without presuming a full old rose marking.
+
+## 1. The actual opposite meridians are an integral basis
+
+The [actual integral two-edge register](poincare-r03-the-actual-no-split-three-unit-annular-chart-has-trivial-integral-alexander-module.md#1-the-genuine-integral-two-edge-mayer-vietoris-register) gives
+\[
+ H_1(B';\mathbb Z)=\mathbb Z[\alpha_j]\oplus\mathbb Z[\alpha_k].
+\]
+For emphasis, \(H_1(T_j\sqcup T_k)\to H_1(E')\oplus H_1(B')\) is a true integral isomorphism; the two original \(\alpha\) columns are killed in \(E'\) by their actual oriented proper surfaces, and the other two columns give the primitive basis of \(H_1(E')\). The actual original \(H_1(Y)\) therefore vanishes integrally, whether using simple connectivity or only the weaker physical data.
+
+For a given Seifert fibering of \(B'\), its base has exactly two ordinary boundary circles. Let \(h\) be the class of a regular fibre. The same direct abelian presentation as in the domain-side note is obtained by removing the true exceptional tubes, choosing a section over the surface with boundary, imposing the actual meridian relations \(p_\ell x_\ell+q_\ell h=0\), and eliminating one true external boundary section generator by the base relation. With orientable base of genus \(g\), the fibre has nonzero rational class and the free rank is \(2g+2\). Therefore the orientable base here is an annulus. With nonorientable base, a crosscap lift reverses the fibre and \(2h=0\); here \(H_1(B')\) is torsion-free, so \(h=0\). These conclusions use the classical concrete [Seifert tube models and section description, Hatcher §2.1, printed pp. 32--33](https://pi.math.cornell.edu/~hatcher/3M/3Mfds.pdf#page=33), not uniqueness of fibration.
+
+## 2. The genuine slope cases
+
+**A meridian is a regular fibre slope.** Its actual class is then \(\pm h\). The nonorientable base case is impossible because that class would be zero, contrary to the genuine meridian basis. For the orientable annulus base the quotient of \(H_1(B')\) by \(\mathbb Zh\) is free of rank one, because \(h\) is a member of the actual meridian basis up to sign. But setting \(h=0\) in the displayed Seifert presentation, after eliminating one external boundary generator, leaves precisely one free boundary generator and a direct summand \(C_{p_\ell}\) for every actual exceptional fibre. Thus there are no such fibres. The oriented circle bundle over the annulus is the true \(T^2\times I\) (the base retracts onto a circle and the oriented bundle has a section). Filling its two real ends by the actual \(A_j,A_k\) makes a genuine genus-one closed splitting; its integral homology sphere condition gives determinant-one meridians, hence the standard sphere.
+
+**Neither true meridian is a regular fibre slope.** The actual given two torus fillings then extend this very Seifert fibration, by the model fibred solid tori: the core order is the positive distance of the true meridian to the boundary fibre slope and a distance-one core is regular. The base is the old base capped at its two real boundaries. If it is nonorientable, killing the actual regular fibre and all genuine cone loops gives the ordinary nonorientable closed-surface group, which has a nontrivial quotient \(C_2\). This contradicts the hypothesis. Otherwise the capped base is \(S^2\), because the old orientable base was the annulus. If there were at least three genuine cone points of orders greater than one, killing the fibre and the other cone loops gives the ordinary triangle orbifold group of any three retained orders. It is nontrivial and has a nontrivial finite quotient: use the spherical, Euclidean or hyperbolic triangle of those angles and its faithful geometric rotation group, and the standard residual finiteness of finitely generated linear groups in the latter two cases (the exact [triangle-group verification and finite-quotient use](poincare-r03-an-actual-two-cone-near-side-transfers-finite-quotients-of-its-outward-fibre-filled-branch.md#2-kill-only-the-specified-near-side-fibre-and-unchanged-other-ports)). This also contradicts the hypothesis. With at most two genuine cone points a true base separating circle puts at most one on each side; the preimages of the two actual disks are real fibred solid tori. This again exhibits a genus-one splitting of this actual \(Y\), and its determinant-one meridians give the standard sphere.
+
+No step identifies an unknown ball using trivial fundamental group; each positive recognition is through two explicitly supplied or constructed solid tori.
