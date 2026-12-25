@@ -1,0 +1,28 @@
+# Every actual cover of degree at most six by an SU(2)-cyclic integral homology sphere is regular and solvable
+
+Supply an actual finite connected unbranched cover \(p:Q\to L\) of closed connected oriented three-manifolds, where \(Q\) is an SU(2)-cyclic integral homology sphere. If the actual covering degree \(n\le6\), then this cover is regular with solvable deck group. Consequently, if the supplied \(L\) has an actual Heegaard splitting of genus at most two, the [actual fixed-lift theorem for solvable low-genus regular quotients](poincare-r03-an-actual-solvable-regular-low-genus-free-quotient-of-an-su2-cyclic-homology-sphere-lifts-a-nonfree-involution.md) applies without separately assuming regularity or solvability. In particular \(Q\) is standard when irreducible or of Heegaard genus at most five; a least-genus nonstandard simply connected counterexample cannot have this supplied cover. For covers of any finite degree, a solvable monodromy image alone also suffices for the regularity and solvable-deck conclusion. No covering map of either kind is inferred to exist.
+
+## 1. The actual homology-sphere group has no nontrivial alternating-five image
+
+Write \(P=\pi_1(Q)\). Its actual abelianization is trivial, so all its group images are perfect. Every homomorphism \(r:P\to A_5\) lifts to the binary icosahedral central extension
+\[
+                 1\longrightarrow C_2\longrightarrow 2I
+                 \longrightarrow A_5\longrightarrow1,
+                 \qquad 2I\subset SU(2).
+\]
+Here \(A_5\) is the true group of rotations of the regular icosahedron in \(SO(3)\), and \(2I\) is its inverse image under the ordinary \(SU(2)\to SO(3)\) quaternionic double cover; see for example the explicit rotation group and Schur-cover description in [Knibbeler–Lombardo–Sanders, *Higher-Dimensional Automorphic Lie Algebras*, Icosahedral Group Equation](https://pmc.ncbi.nlm.nih.gov/articles/PMC6979533/). The lift in this setting is justified by the actual integral homology sphere, not merely by its perfect group. Namely attach cells of dimensions at least three to a CW model of the true \(Q\) to kill higher homotopy successively, obtaining a \(K(P,1)\). This does not change \(\pi_1\) and its relative degree-two cochain group over \(\mathbb F_2\) is zero. The pair sequence gives the injection
+\[
+           H^2(P;C_2)=H^2(K(P,1);C_2)
+                      \hookrightarrow H^2(Q;C_2)=0.
+\]
+In the last equality use integral homology and universal coefficients. Pulling the central extension back along \(r\) gives a central extension of \(P\) by \(C_2\); its group cohomology class in the displayed zero group vanishes. Explicitly a set-theoretic section produces a two-cocycle, and a coboundary correction to the section makes it a homomorphism. The resulting lift \(P\to 2I\subset SU(2)\) must be trivial because \(Q\) is SU(2)-cyclic and \(P\) perfect. Consequently \(r\) is trivial. This argument does not recognize arbitrary finite groups as subgroups of \(SU(2)\).
+
+## 2. Read the true covering stabilizer in its monodromy group
+
+Choose an actual basepoint \(x\in L\), one lift \(\tilde x\), and the actual fibre of \(n\) points. Put \(G=\pi_1(L,x)\) and identify \(P\) with its actual covering injection into \(G\). The action of \(G\) by genuine path lifting on the fibre is transitive, since the cover is connected, and has finite image \(D\subset S_n\). Its point stabilizer at \(\tilde x\) is exactly the image of \(P\). This is a perfect subgroup of \(S_{n-1}\) by §1 and is thus trivial if the actual image \(D\) is solvable.
+
+For \(n\le6\), the stabilizer embeds into \(S_5\) by adjoining unused fixed letters when necessary. A perfect subgroup of \(S_5\) is contained in \(A_5\) by the sign homomorphism. We verify explicitly the only possible nontrivial one. If a subgroup of \(A_5\) is intransitive on the five letters, it embeds into a product of symmetric groups of orders of the proper orbits, each of degree at most four, hence is solvable. If it is transitive and proper, its order is a multiple of five dividing sixty. Orders fifteen, twenty, and thirty would give a proper subgroup of index four, three, or two in the simple \(A_5\); its action on the cosets would be faithful by simplicity but impossible by group orders. The remaining possibilities, five or ten, are solvable since their Sylow-five subgroup is normal and the quotient has order at most two. Thus every proper subgroup of \(A_5\) is solvable. A perfect nontrivial stabilizer must equal \(A_5\). But its actual surjection from \(P\) is impossible by §1. Therefore the point stabilizer is trivial in every stated low-degree case.
+
+The kernel of the monodromy action is contained in \(P\) by the actual chosen lift; triviality of the point stabilizer gives the opposite inclusion. So \(P\) is exactly that kernel, normal in \(G\), and the supplied covering is regular. Its deck group is \(G/P\), isomorphic up to the usual action convention to the transitive monodromy group \(D\), and has order \(n\). When \(n\le6\) every group of order \(n\) is solvable: the prime orders and order four are abelian, and order six has a normal Sylow-three subgroup with quotient of order two. In the arbitrary-degree solvable-monodromy case the same conclusion was already assumed for \(D\).
+
+These are the hypotheses of the cited actual fixed-lift theorem if \(L\) has the supplied genus-at-most-two splitting. It yields a genuine nonfree orientation-preserving involution on \(Q\) in positive genus, and thus the stated recognition or least-genus contradiction from an actual doubled summand. The proof concerns an actual finite cover and its genuine monodromy action, not arbitrary permutations or an assumed free symmetry.

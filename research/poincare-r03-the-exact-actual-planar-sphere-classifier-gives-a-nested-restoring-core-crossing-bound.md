@@ -1,0 +1,33 @@
+# The exact actual planar sphere classifier gives a nested restoring-core crossing bound
+
+Supply an actual closed oriented \(Z\) with \(H_1(Z;\mathbb Z)=\mathbb Z\), true primitive character \(\chi:H_1(Z)\to\mathbb Z\), and genuine oriented restoring core \(\mu\subset Z\) of character \(\chi([\mu])=1\) with its specified true reverse filling slope at distance one from the present meridian. Suppose the actual restored manifold \(Y\) is an \(SU(2)\)-cyclic integral homology sphere (in particular this applies to a simply connected restored \(Y\)).
+
+Supply finitely many actual nonprimitive coherent planar annular cuts \(N_i\subset Z\), each a genuine instance of the [complete marked arithmetic sphere classifier](poincare-r03-the-actual-nonprimitive-planar-cut-has-an-exact-arithmetic-su2-cyclic-filling-classifier.md). Assume that their actual single boundary tori \(T_i\) are distinct and pairwise disjoint, and that each actual \(Z=N_i\cup_{T_i}E_i\) has its genuine connected opposite side \(E_i\). The pieces themselves may be nested; no simultaneous disjoint-ball assertion about nested pieces is needed. Require \(\chi|_{H_1(N_i)}=0\) for every \(i\), not merely vanishing on the boundary.
+
+The actual original homology of \(E_i\) determines its unique primitive kernel slope \(\lambda_{E_i}\) on that very marked \(T_i\), by the [actual character-zero kernel theorem](poincare-r03-vanishing-of-the-actual-core-character-gives-a-canonical-off-core-compression-slope.md). For each real planar chart the complete classifier supplies either its unique actual sphere candidate slope \(\xi_i\) (at its smaller permitted distance \(V_i\) and satisfying its exact appropriate arithmetic test), or no sphere candidate at all. Declare an index obstructed if either no candidate exists or its \(\xi_i\ne\lambda_{E_i}\) as genuine unoriented slopes.
+
+Then for **every** actual isotopic representative \(\mu'\) of the restoring core, transverse to the named tori,
+\[
+                 \boxed{\qquad
+                 \sum_i|\mu'\cap T_i|\ \ge\
+                         2\,\#\{i:\text{obstructed index}\} .
+                 \qquad}
+\]
+In fact it meets each obstructed torus at least twice individually. This is an obstruction to the actual core placement, not a claim of chart occurrence or that a passing chart can be avoided. Distinct disjoint separating tori suffice, even where their marked interior pieces are nested. It does not apply to a finite non-\(SU(2)\)-cyclic restored manifold, e.g. a genuine Poincaré sphere.
+
+## Proof in each actual complement and then in the common contact count
+
+Fix an index and write its actual pieces as \(N,E,T\). The character-zero theorem applies with the supplied actual \(\chi_N=0\) and \(H_1(Z)=\mathbb Z\). In particular the true integral boundary map identifies
+\[
+                 H_1(T)\cong\ker(\chi_E)\oplus H_1(N),
+                 \qquad H_1(E)=\mathbb Z^2,\quad H_1(N)=\mathbb Z .
+\]
+It follows that the genuine \(E\)-homology kernel on \(T\) is exactly a primitive rank-one subgroup with its primitive slope \(\lambda_E\), and this slope has absolute degree one on \(N\). These assertions refer to the actual unchanged \(T\), independently of where the restoring core is placed.
+
+Suppose a genuine isotopic core \(\mu'\) is disjoint from \(T\). Since it is connected, it lies wholly in one of the two actual interiors. It cannot lie in \(N\): the true ambient character on every class from \(N\) is zero, whereas the oriented \(\mu'\) still has ambient character one. Thus it lies wholly in the actual complement \(E\). Shrink its true tube into \(E\), transport the original reverse slope along the genuine ambient core isotopy, and carry out the actual restoration there. This does not change \(N\) or \(T\), so the genuinely supplied \(N\) remains embedded in the resulting actual \(Y\) with opposite side \(E^\ast\). An ambient isotopy transports a genuine tubular neighborhood and its peripheral marks, so the restored manifold is the given \(Y\) up to the induced homeomorphism. The first part of the character-zero theorem independently identifies the full integral \(T\)-kernel in \(E^\ast\) with the old kernel in \(E\), using the actual reverse slope at distance one and \(\chi_E|_T=0\); that part does not require any finite-group hypothesis.
+
+The actual embedded \(N\)-side has injected boundary and its genuine relative genus-two splitting. Apply the single-piece case of the [actual SU(2)-cyclic ball-locality theorem](poincare-r03-disjoint-actual-genus-two-single-port-sides-in-an-su2-cyclic-homology-sphere-lie-in-disjoint-real-balls.md) in precisely this \(Y\). It supplies a genuine opposite compression disk on the actual \(E^\ast\)-side and identifies its true \(N\)-side cap with the standard sphere. Its primitive rim lies in the actual restored integral \(T\)-homology kernel, hence is exactly the unchanged primitive slope \(\lambda_E\). Therefore the actual \(N(\lambda_E)\) is the standard sphere. This argument uses the actual LPZ/Loop-Theorem sphere cut in the ball-locality result and actual known-sphere recognition of the low-genus cap, not an inference from arbitrary finite group. It remains valid if the restored \(Y\) is reducible.
+
+Now the complete actual planar arithmetic classifier, applied to this supplied \(N\), identifies all its degree-one \(SU(2)\)-cyclic recipients. In particular \(N(\lambda_E)\) can be the real sphere only if the classifier has a passing candidate and \(\lambda_E\) is that literal unique unoriented slope. In the true section basis this equality can be checked with its actual degree-one coefficient, not merely by comparing a formal section residue or a slope distance. Thus for an obstructed index the assumed disjoint core placement is impossible.
+
+Every transverse closed curve meets a separating embedded two-sided torus an even number of times, since it alternates between the two actual sides at every hit. The named \(T\) separates by its supplied decomposition. Hence any actual transverse \(\mu'\) meets each obstructed torus at least twice. Because the named tori are distinct and pairwise disjoint, these individual counts add as actual counts, without overlap or a common disk choice. Each argument was local to its own actual \(N_i,E_i\) complement and its own unchanged homology kernel; even nested pieces cause no additional assumption. Summing gives the asserted genuine crossing bound, including for any realization of the minimum under core isotopies. No general position assumption about an arbitrary missing chart is made.
