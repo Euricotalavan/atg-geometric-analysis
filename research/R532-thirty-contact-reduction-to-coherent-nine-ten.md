@@ -1,0 +1,81 @@
+# R532: The thirty-contact problem reduces to one actual coherent nine/ten chart
+
+## Principal results
+
+All results retain their supplied actual diagrams or charts, and separate exact finite arithmetic, independently reproduced computational proofs, and analytic deductions. No unrestricted new Poincaré proof, general genus reduction, or universal upper bound on contacts is claimed.
+
+1. **[All actual thirty-contact diagrams with a two-contact entry have nontrivial original group](poincare-r03-every-actual-strongly-irreducible-genus-three-thirty-contact-diagram-with-a-two-contact-entry-has-nontrivial-original-group.md).** All true connected two-contact comparisons are handled by a physical short pair or one of 27 exact no-short unsigned profiles. Each of the 27 has one same actual short/long comparison with the required local end bounds. The two exact selector replays give 19 short/thin and eight short/(4,5) cases. In that branch a simply connected original is impossible. For a finite original, the accompanying [finite selected comparison theorem](poincare-r03-a-finite-actual-thirty-contact-diagram-with-a-two-contact-entry-has-a-genuine-hyperbolic-nonzero-two-finite-cap-comparison.md) gives at least one actual hyperbolic, nonzero, two-finite-cap chart and the rank-three, abstract $2I$, Casson absolute-value-one conclusion; not every pair at thirty contacts.
+
+2. **[Full actual connected mixed 9/9 no-two thirty-contact obstruction](poincare-r03-every-actual-strong-connected-nine-nine-mixed-thirty-contact-diagram-has-infinite-original-group.md).** The exact physical phase, paired ribbon and disk-face enumeration has 4,784 settings. 1,876 retained-B, 1,264 additional retained-A and 1,520 additional face-band witnesses give 4,660 actual weak pairs; 124 actual original presentations remain. At every remaining marked address the fixed exact witness table verifies either a projective image of order 168 (56 addresses), order 1092 (36 addresses), or an order-60 image with mod-two kernel first Betti number exceeding one (32 addresses). None can come from an actual finite integral homology sphere group, which must be abstractly trivial or $2I$ of order 120. This excludes the supplied connected mixed 9/9 chart, not arbitrary N30 diagrams.
+
+   The phase, full physical chronology and final positive terminal stages were independently reproduced end-to-end. Representative measured wall times: root 301.704 s for the phase, 360.167 s for the full paired chronology, and 1.893 s for direct verification of the same 124 actual word triples; other independent whole chronology and terminal runs verify the same exact counts. These are measured times for the replay, not theoretical efficiency or a performance guarantee.
+
+3. **[Mixed 9/9 is connected in this finite no-two scope](poincare-r03-a-mixed-nine-nine-corner-of-an-actual-finite-no-two-thirty-contact-diagram-is-connected.md).** The signed annulus calculation retains the same actual chart and shows that any supposed disconnected mixed 9/9 has true slope order 1 or 3. The genuine local geometric veto handles those cases. The exact signed annulus replay separately verifies each corner/support mode, without realizing every formal record.
+
+4. **[Sole-short connected 10/10 fallback is impossible](poincare-r03-a-finite-no-two-contact-thirty-diagram-must-have-a-connected-mixed-pair-with-a-width-nine-short-end.md).** Under the stated absence of a connected mixed width-nine short pair, the analytic signed target theorem restricts the remaining 10/10 fallback to 16 ordered signed arrays, and both coherent-three old banks to 437 vetted records. All 381,938 ordered record/map labels, 199,196 references and 1,213 necessary signed phases were checked using the verified exact affine inverse and actual geometry. Zero candidates pass the physical outside block. Root full replay 278.471 s, independent replays reproduced the numerical outputs; the direct older determinant enumeration was validated on the pilot, not repeated on every full reference. This does not claim an unrestricted 10/10 exclusion.
+
+5. **[Synthesis: the only remaining thirty-contact no-two finite possibility has a connected mixed 9/10 comparison and a coherent 9/9 entry](poincare-r03-a-finite-actual-no-two-thirty-contact-diagram-has-a-connected-mixed-nine-ten-pair-and-coherent-nine-nine-entry.md).** Combining the preceding actual same-diagram deductions and the 166 ordered signed coherent-(k) array sector leaves this one marked branch. Together with R530 and the two-entry result, this is also the only remaining branch at thirty contacts for a hypothetical simply connected original with a supplied actual strong genus-three complete diagram. The specified 9/10 branch remains open here.
+
+## Actual restoring exteriors and caps
+
+The independently reviewed general actual genus-three connected mixed two-contact chart [JSJ decomposition](poincare-r03-the-actual-connected-two-contact-restoring-exterior-has-at-most-two-marked-jsj-tori.md) has at most two tori. In the finite-original branch [the actual exterior is hyperbolic or a single small cable](poincare-r03-an-actual-finite-connected-two-contact-original-has-only-a-hyperbolic-exterior-or-one-small-cable.md), with the genuine unchanged opposite cap Haken in the cable case. In a supplied diagram through 29 contacts every [actual restoring exterior is hyperbolic](poincare-r03-every-actual-two-contact-restoring-exterior-in-a-finite-strong-diagram-of-at-most-twenty-nine-contacts-is-hyperbolic.md) and [both actual caps are irreducible and finite](poincare-r03-every-actual-alternate-cap-in-a-finite-strong-genus-three-diagram-of-at-most-twenty-nine-contacts-is-irreducible-and-finite.md). There is at least one same short comparison giving two genuine genus-one lens gluings. These are geometric statements about the specified physical charts and bounds, not recognition of an arbitrary finite group original.
+
+## Reproduction and dependency notes
+
+Run exact public replays in Node.js from the research directory, respecting relative imports. The full 9/9 terminal wrapper regenerates the phase and chronology before verifying positive witnesses. The full 10/10 ordered-target wrapper exhausts the specified cohort; its default covers the entire cohort. The written proofs give actual geometric input coverage and links to previous rosters; the code itself does not prove the geometric assumptions. R531 already publishes four small Lean arithmetic checks; this release adds no new claim of full formalized topology.
+
+### New mathematical notes
+
+- [a finite original forces width at least eight in every actual strong genus three complete diagram](poincare-r03-a-finite-original-forces-width-at-least-eight-in-every-actual-strong-genus-three-complete-diagram.md)
+- [a simply connected actual thirty contact diagram with a two contact entry has only twenty seven long unsigned shapes](poincare-r03-a-simply-connected-actual-thirty-contact-diagram-with-a-two-contact-entry-has-only-twenty-seven-long-unsigned-shapes.md)
+- [a finite actual thirty contact diagram with a unique two contact entry has a nonzero hyperbolic two cap comparison](poincare-r03-a-finite-actual-thirty-contact-diagram-with-a-unique-two-contact-entry-has-a-nonzero-hyperbolic-two-cap-comparison.md)
+- [every actual strongly irreducible genus three thirty contact diagram with a two contact entry has nontrivial original group](poincare-r03-every-actual-strongly-irreducible-genus-three-thirty-contact-diagram-with-a-two-contact-entry-has-nontrivial-original-group.md)
+- [a finite actual thirty contact diagram with a two contact entry has a genuine hyperbolic nonzero two finite cap comparison](poincare-r03-a-finite-actual-thirty-contact-diagram-with-a-two-contact-entry-has-a-genuine-hyperbolic-nonzero-two-finite-cap-comparison.md)
+- [an actual finite connected two contact original has only a hyperbolic exterior or one small cable](poincare-r03-an-actual-finite-connected-two-contact-original-has-only-a-hyperbolic-exterior-or-one-small-cable.md)
+- [every actual two contact restoring exterior in a finite strong diagram of at most twenty nine contacts is hyperbolic](poincare-r03-every-actual-two-contact-restoring-exterior-in-a-finite-strong-diagram-of-at-most-twenty-nine-contacts-is-hyperbolic.md)
+- [every actual alternate cap in a finite strong genus three diagram of at most twenty nine contacts is irreducible and finite](poincare-r03-every-actual-alternate-cap-in-a-finite-strong-genus-three-diagram-of-at-most-twenty-nine-contacts-is-irreducible-and-finite.md)
+- [the actual connected two contact restoring exterior has at most two marked jsj tori](poincare-r03-the-actual-connected-two-contact-restoring-exterior-has-at-most-two-marked-jsj-tori.md)
+- [a genuine nonzero four punctured meridian slope with irreducible fill has a two boundary positive genus surface](poincare-r03-a-genuine-nonzero-four-punctured-meridian-slope-with-irreducible-fill-has-a-two-boundary-positive-genus-surface.md)
+- [a genuine diagonal two contact pocket has essential boundary in the actual original](poincare-r03-a-genuine-diagonal-two-contact-pocket-has-essential-boundary-in-the-actual-original.md)
+- [a diagonal power in both actual rootfree two contact banks cuts off a two cone piece and an atoroidal remainder](poincare-r03-a-diagonal-power-in-both-actual-rootfree-two-contact-banks-cuts-off-a-two-cone-piece-and-an-atoroidal-remainder.md)
+- [the actual diagonal remainder is hyperbolic or a marked order two cable space](poincare-r03-the-actual-diagonal-remainder-is-hyperbolic-or-a-marked-order-two-cable-space.md)
+- [the first eight actual connected nine nine rows have an exact thirty contact phase pilot](poincare-r03-the-first-eight-actual-connected-nine-nine-rows-have-an-exact-thirty-contact-phase-pilot.md)
+- [the initial actual nine nine thirty contact phase pilot has only two unresolved paired ribbons](poincare-r03-the-initial-actual-nine-nine-thirty-contact-phase-pilot-has-only-two-unresolved-paired-ribbons.md)
+- [the two actual initial nine nine thirty contact residuals surject onto psl two seven](poincare-r03-the-two-actual-initial-nine-nine-thirty-contact-residuals-surject-onto-psl-two-seven.md)
+- [the full actual connected nine nine thirty contact phase register has 4784 settings](poincare-r03-the-full-actual-connected-nine-nine-thirty-contact-phase-register-has-4784-settings.md)
+- [the full actual nine nine thirty contact paired chronology leaves 124 settings](poincare-r03-the-full-actual-nine-nine-thirty-contact-paired-chronology-leaves-124-settings.md)
+- [every actual strong connected nine nine mixed thirty contact diagram has infinite original group](poincare-r03-every-actual-strong-connected-nine-nine-mixed-thirty-contact-diagram-has-infinite-original-group.md)
+- [a finite thirty contact diagram cannot have a disconnected short mixed pair with singleton octagon](poincare-r03-a-finite-thirty-contact-diagram-cannot-have-a-disconnected-short-mixed-pair-with-singleton-octagon.md)
+- [the actual connected nine eleven corner of a no two contact thirty contact diagram has a finite marked thirteen contact box](poincare-r03-the-actual-connected-nine-eleven-corner-of-a-no-two-contact-thirty-contact-diagram-has-a-finite-marked-thirteen-contact-box.md)
+- [a mixed nine nine corner of an actual finite no two thirty contact diagram is connected](poincare-r03-a-mixed-nine-nine-corner-of-an-actual-finite-no-two-thirty-contact-diagram-is-connected.md)
+- [a finite n30 nine ten comparison without a connected nine nine pair has two marked sign sectors](poincare-r03-a-finite-n30-nine-ten-comparison-without-a-connected-nine-nine-pair-has-two-marked-sign-sectors.md)
+- [a finite no two contact thirty diagram without a short connected pair forces both nine eleven corners](poincare-r03-a-finite-no-two-contact-thirty-diagram-without-a-short-connected-pair-forces-both-nine-eleven-corners.md)
+- [a thirty contact diagram without a two contact entry has a mixed pair with both widths at most ten](poincare-r03-a-thirty-contact-diagram-without-a-two-contact-entry-has-a-mixed-pair-with-both-widths-at-most-ten.md)
+- [a finite no two contact n30 diagram without a connected width nine short pair has only sixteen signed ten ten rows](poincare-r03-a-finite-no-two-contact-n30-diagram-without-a-connected-width-nine-short-pair-has-only-sixteen-signed-ten-ten-rows.md)
+- [an actual three cuff affine twist register has an exact inverse at a specified signed target](poincare-r03-an-actual-three-cuff-affine-twist-register-has-an-exact-inverse-at-a-specified-signed-target.md)
+- [the first eight actual connected ten ten rows have an exact thirty contact phase pilot](poincare-r03-the-first-eight-actual-connected-ten-ten-rows-have-an-exact-thirty-contact-phase-pilot.md)
+- [all eight actual initial ten ten thirty contact phases have a genuine weak pair](poincare-r03-all-eight-actual-initial-ten-ten-thirty-contact-phases-have-a-genuine-weak-pair.md)
+- [eight coherent actual ten ten rows have an exact ordered target thirty contact pilot](poincare-r03-eight-coherent-actual-ten-ten-rows-have-an-exact-ordered-target-thirty-contact-pilot.md)
+- [a finite no two contact thirty diagram must have a connected mixed pair with a width nine short end](poincare-r03-a-finite-no-two-contact-thirty-diagram-must-have-a-connected-mixed-pair-with-a-width-nine-short-end.md)
+- [every finite no two contact thirty diagram has a connected mixed pair of both widths at most ten](poincare-r03-every-finite-no-two-contact-thirty-diagram-has-a-connected-mixed-pair-of-both-widths-at-most-ten.md)
+- [a finite actual no two thirty contact diagram has a connected mixed nine ten pair and coherent nine nine entry](poincare-r03-a-finite-actual-no-two-thirty-contact-diagram-has-a-connected-mixed-nine-ten-pair-and-coherent-nine-nine-entry.md)
+
+### New exact replays
+
+- [poincare-r03-n30-two-contact-unsigned-and-short-pair-selector.js](replays/poincare-r03-n30-two-contact-unsigned-and-short-pair-selector.js)
+- [poincare-r03-n30-two-contact-short-long-safe-end-selector.js](replays/poincare-r03-n30-two-contact-short-long-safe-end-selector.js)
+- [poincare-r03-thirty-contact-nine-nine-initial-connected-phase-pilot-replay.js](poincare-r03-thirty-contact-nine-nine-initial-connected-phase-pilot-replay.js)
+- [poincare-r03-thirty-contact-nine-nine-initial-chronology-face-replay.js](poincare-r03-thirty-contact-nine-nine-initial-chronology-face-replay.js)
+- [poincare-r03-thirty-contact-nine-nine-initial-projective-terminal-replay.js](poincare-r03-thirty-contact-nine-nine-initial-projective-terminal-replay.js)
+- [poincare-r03-thirty-contact-nine-nine-full-connected-phase-replay.js](poincare-r03-thirty-contact-nine-nine-full-connected-phase-replay.js)
+- [poincare-r03-thirty-contact-nine-nine-full-chronology-face-replay.js](poincare-r03-thirty-contact-nine-nine-full-chronology-face-replay.js)
+- [poincare-r03-thirty-contact-nine-nine-full-projective-terminal-replay.js](poincare-r03-thirty-contact-nine-nine-full-projective-terminal-replay.js)
+- [poincare-r03-thirty-contact-width-eleven-loop-free-mixed-word-bound-replay.js](poincare-r03-thirty-contact-width-eleven-loop-free-mixed-word-bound-replay.js)
+- [poincare-r03-n30-disconnected-mixed-nine-nine-signed-annulus-replay.js](replays/poincare-r03-n30-disconnected-mixed-nine-nine-signed-annulus-replay.js)
+- [poincare-r03-thirty-contact-ten-ten-initial-connected-phase-pilot-replay.js](poincare-r03-thirty-contact-ten-ten-initial-connected-phase-pilot-replay.js)
+- [poincare-r03-thirty-contact-ten-ten-initial-chronology-face-replay.js](poincare-r03-thirty-contact-ten-ten-initial-chronology-face-replay.js)
+- [poincare-r03-thirty-contact-ten-ten-signed-target-inverse-solver.js](poincare-r03-thirty-contact-ten-ten-signed-target-inverse-solver.js)
+- [poincare-r03-thirty-contact-ten-ten-ordered-target-initial-replay.js](poincare-r03-thirty-contact-ten-ten-ordered-target-initial-replay.js)
+- [poincare-r03-thirty-contact-ten-ten-ordered-target-full-replay.js](poincare-r03-thirty-contact-ten-ten-ordered-target-full-replay.js)
+
+The separate working research program must still force arbitrary hypothetical minimal strong splittings into solved structures or prove a new weak reduction. No new manuscript source is modified.

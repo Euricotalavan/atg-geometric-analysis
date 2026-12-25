@@ -6,7 +6,7 @@ Which metric spaces admit one compatible system of tensor spectral prices? This 
 
 [English manuscripts, PDFs and verification programs](#manuscripts)
 
-**Latest topology research update (R531):** [Finite short diagrams, actual cap structure and Lean arithmetic](research/R531-finite-short-diagram-cap-structure-and-lean-arithmetic.md) — 20 independently reviewed research notes and four small Lean 4.19.0 kernel-checked arithmetic sources with companion audits. A finite original in a supplied strong genus-three diagram through 29 contacts must lie in the specific nonzero rank-three branch, abstractly $2I$ with absolute Casson invariant one. A supplied simply connected nonzero connected two-contact chart has exactly one finite cyclic cap and one infinite irreducible non-instanton-L-space cap. Neither result forces an arbitrary diagram into these charts; the Lean work formalizes only the isolated arithmetic, not the topology.
+**Latest topology research update (R532):** [Thirty-contact reduction to one actual coherent nine/ten chart](research/R532-thirty-contact-reduction-to-coherent-nine-ten.md) — 33 independently reviewed mathematical notes and 15 exact replay sources. Every supplied actual strong genus-three 30-contact diagram with a two-contact entry has nontrivial original group. For actual finite no-two 30-contact diagrams, mixed 9/9 and the sole-short 10/10 fallback are excluded: only an actual connected mixed 9/10 chart with coherent 9/9 and 166 signed containing rows remains. The general 30-contact obstruction, arbitrary contact bound and arbitrary genus forcing remain open.
 
 ### Topology: common-kernel systoles
 
