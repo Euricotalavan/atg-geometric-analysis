@@ -1,0 +1,35 @@
+# A genuine nullhomologous knot in an \(SU(2)\)-abelian Heegaard Floer \(L\)-space has irreducible reciprocal filling representations
+
+Let \(V\) be a closed oriented rational homology three-sphere whose every \(SU(2)\) representation is abelian and whose hat Heegaard Floer rank over \(\mathbb F_2\) equals \(|H_1(V;\mathbb Z)|\). Supply an actual nullhomologous knot \(K\subset V\) which does not bound an embedded disk, and mark its genuine meridian \(\mu\) and its genuine Seifert longitude \(\lambda\) in the actual exterior \(B\). Then for every integer \(k\) with \(|k|\ge2\), the group of the genuine filling \(B(\mu+k\lambda)\) has an irreducible \(SU(2)\) representation.
+
+The statement applies to every nontrivial nullhomologous knot in a known lens space and in the known \(S^3\); no exponent-two hypothesis on \(H_1(V)\) is required. In particular every **nullhomologous** knot branch of the [marked cyclic-order-four reduction](poincare-r03-a-toroidal-genus-two-cyclic-order-four-manifold-reduces-to-one-actual-reciprocal-lens-space-surgery.md) gives an irreducible representation of the original toroidal manifold. The order-two knot branch uses a different construction. There is no conclusion here for \(k=0,\pm1\), for a merely rational longitude of a non-nullhomologous knot, or for arbitrary atoroidal manifolds.
+
+## 1. Admissible nonvanishing at the genuine zero slope
+
+Since \(K\) is integrally nullhomologous, the true Seifert longitude has class zero in \(H_1(B;\mathbb Z)\); the actual meridian splits the free summand in
+\[
+           H_1(B;\mathbb Z)=\mathbb Z[\mu]\oplus H_1(V;\mathbb Z).
+\]
+This follows integrally from the exterior-meridian exact sequence and algebraic intersection against a genuine Seifert surface. Therefore the actual zero surgery \(Z=B(\lambda)\) has the same displayed homology and \(b_1(Z)=1\).
+
+If \(Z\) contained a nonseparating two-sphere, cutting its neighborhood out and capping the resulting two spherical boundaries produces a genuine \(Z=W\#(S^1\times S^2)\), with \(W\) a rational homology sphere and \(H_1(W;\mathbb Z)\cong H_1(V;\mathbb Z)\). The Heegaard Floer Euler characteristic inequality for rational homology spheres gives
+\[
+        \dim_{\mathbb F_2}\widehat{HF}(W)\ge |H_1(W;\mathbb Z)|
+        =|H_1(V;\mathbb Z)|
+        =\dim_{\mathbb F_2}\widehat{HF}(V).
+\]
+Apply [Hom–Lidman, Theorem 1.1 and its proof, arXiv PDF pp. 1 and 5](https://arxiv.org/pdf/2006.11249#page=5) directly to the genuine nullhomologous \(K\) in \(V\). Their theorem gives the strict reverse inequality unless \(K\) is unknotted; in the equality case their proof gives \(g(K)=0\). This contradicts the assumption. We do not apply their Corollary 1.2, use its external homeomorphism theorem, or invoke the \(b_1=0\) case of Ni's later theorem, whose proof invokes Geometrization. The use here is the direct rank theorem, proved by twisted surgery mapping cones, Künneth, and genus detection. The Floer Euler inequality and lens rank statement can also be read in [Ozsváth–Szabó's Clay lectures, section on \(L\)-spaces](https://scholar.harvard.edu/sites/scholar.harvard.edu/files/fanye/files/ozsvath-szabo_lectures_on_heegaard_floer_homology.pdf#page=6); the lens calculation uses its actual genus-one diagram.
+
+The true capped Seifert surface in \(Z\) meets the true filling core once. That core is also represented in \(Z\) by a push-off of the old meridian, up to orientation, because \(\Delta(\mu,\lambda)=1\). Thus the line bundle with \(c_1\) Poincaré dual to this oriented meridian pairs by one with an oriented capped surface. By [Ghosh–Sivek–Zentner, Proposition 9.5, printed pp. 51–52](https://www.maths.dur.ac.uk/users/raphael.zentner/homology-rp3.pdf#page=51), the absence of a nonseparating sphere and \(b_1(Z)=1\) imply \(I^w_*(Z)\ne0\). The exact proposition uses prime decomposition and the ordinary instanton nonvanishing and connected-sum formulas; it does not require the unknown \(Z\) to be irreducible, or any closed-manifold recognition. For the same application in a lens space, the authors state the nonvanishing in their Proposition 9.4; our direct rank argument above avoids that proposition's separate nullhomotopic homeomorphism dependency.
+
+## 2. The genuine marked surgery line crosses the cut-open curve in its interior
+
+Apply [Ghosh–Sivek–Zentner, Lemma 3.3 and Theorem 3.4, printed pp. 13–14](https://www.maths.dur.ac.uk/users/raphael.zentner/homology-rp3.pdf#page=14) to \(V,K,w\) and the above nonvanishing. These two results need \(V\) to be \(SU(2)\)-abelian, but not to have homology annihilated by two. The image of the character variety of the real \(B\) on its actual boundary has a homologically essential embedded circle in the cut-open pillowcase
+\[
+                     [0,\pi]_{\alpha}\times(\mathbb R/2\pi\mathbb Z)_{\beta},
+\]
+where coordinates are the simultaneous diagonal angles of the true \(\mu,\lambda\). Orient the circle so its lift in the \(\beta\) coordinate has positive winding. A lift of its real traversal contains a subarc starting at \(\beta=0\) and ending at \(2\pi\) with \(0<\beta<2\pi\) inside: choose a passage from level zero to the first subsequent \(2\pi\), and its last previous level-zero point. This gives a continuous path \((\alpha_t,\beta_t)\) with \(0\le\alpha_t\le\pi\). Each point comes from some actual representation, but selecting these representations continuously is unnecessary.
+
+For \(k\ge2\), the continuous function \(F(t)=\alpha_t+k\beta_t\) starts at a value at most \(\pi\) and ends at a value at least \(4\pi\). It therefore takes the value \(2\pi\) at an interior point. For \(k\le-2\), it starts at a nonnegative value and ends at a value at most \(\pi-4\pi=-3\pi\). It therefore takes the value \(-2\pi\) at an interior point. There an actual \(B\) representation satisfies \(\rho(\mu)\rho(\lambda)^k=1\), because these true boundary holonomies commute and have the displayed angles. It has nonabelian image: its real \(\rho(\lambda)\ne1\) since \(0<\beta<2\pi\), whereas every abelian \(B\) representation kills the genuine integral longitude. The map thus descends across the genuine specified Dehn filling and retains its nonabelian image. This does not rely on the endpoint meridional angles being noncentral, and is not an application of Ghosh–Sivek–Zentner's stronger-shape but exponent-two Theorem 3.5.
+
+For the nullhomologous cyclic-order-four residual, the supplied old \(V\) is a known lens space, hence \(SU(2)\)-abelian and a Heegaard Floer \(L\)-space. Its actual \(B\) has injected boundary, so \(K\) does not bound a disk (such a disk would give a true longitude compression). The existing reduction gives the genuine \(k=\pm ab\) with \(|k|\ge6\), and its actual abelian extension on \(P\) transfers the resulting irreducible representation to the original \(Y\). This application never recognizes an unknown closed manifold as a lens space.
