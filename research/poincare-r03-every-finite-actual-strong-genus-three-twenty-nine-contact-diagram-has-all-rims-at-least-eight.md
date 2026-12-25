@@ -1,0 +1,29 @@
+# Every finite actual strong genus-three twenty-nine-contact diagram has all rims at least eight
+
+Let a closed oriented integral homology sphere have a genuine strongly irreducible genus-three Heegaard splitting and a supplied complete meridian diagram with at most \(29\) contacts. If it has a rim of width seven, its original group is infinite. Equivalently, in the finite group branch every actual rim in this diagram has width at least eight. The proof is a full physical check of the three genuine light profiles and places no connectedness condition on the selected complements. It does not exclude the no-light two-contact case.
+
+## 1. Use the true light profiles and minimum cuts in both banks
+
+Suppose an original group finite with a width-seven rim. The [actual finite lower bound](poincare-r03-every-finite-group-actual-strong-genus-three-diagram-has-at-least-twenty-nine-contacts.md) makes this diagram a true \(29\)-contact global minimum in the same supplied splitting. Thus it is loop-free in both real signed scar cuts. Every scar cut separating some real mate pair has capacity at least the true total width of that pair: the [actual minimum-cut replacement](poincare-r03-twenty-seven-actual-genus-three-contacts-cannot-pass-both-minimum-cuts-and-opposite-interface-tests.md#1-the-full-physical-cuts-give-degree-thresholds-at-exactly-twenty-seven) minimizes that cut between its indicated two mates, with connected induced sides, giving an actual one-slot disk replacement if the threshold fails. This argument applies at 29 for the same global-minimum reason, not because a specific older numeric contact count is inherited. The individual colors span and have no bridge by the [genuine monochromatic condition](poincare-r03-actual-strong-homology-sphere-diagrams-have-monochromatic-cut-bounds-and-an-exact-theta-equality.md). For an actual width-seven color its one-color graph is the physical theta with three paths between the two old cubic mate scars.
+
+The [three actual light profiles](poincare-r03-a-finite-actual-twenty-nine-contact-diagram-with-a-seven-contact-rim-has-only-three-marked-contact-profiles.md) give precisely the three containing unsigned matrices, with the displayed 1, 4 and 4 signed possibilities in their specified actual disk orientations. Keep them all. For the replay exchange the second and third column labels in each input so its now-odd diagonal is the ordinary input convention; the same permutation is applied to every signed mark and every actual opposite mate. The different physical disconnected partners proved in the input theorem are not replaced by any connectedness assumption.
+
+## 2. Retain every actual planar completion of those exact inputs
+
+Use the [already verified complete physical rotation engine](poincare-r03-twenty-eight-actual-genus-three-contacts-cannot-support-a-strong-su2-cyclic-original.md#2-complete-physical-enumeration-with-only-necessary-speed-gates) on these actual sizes and the nine supplied signed matrices. It enumerates all cyclic signed rim words with the correct multiplicities and with no successive inverse letters, including the true last-to-first transition. The length-seven word guard only checks its actual spanning theta and the paired-scar planarity, not connectedness after restoring other pairs: traversal through its three chains gives the permutation of the three marked flags at the two branch vertices; spherical theta rotations are reverse cyclic orders along the same chains, while the actual paired scar map reverses the flagged rotation. Thus the induced chain permutation must preserve cyclic order, i.e. have even sign. The physical census still checks the actual first rotation and every actual insertion.
+
+Anchor the positive rotations, taking the negative scar order in genuine reverse matching, and remove only the one simultaneous reflection. Place each further color in the actual matched gaps of the existing true faces, trying every order compatible with nonalternation at distinct real slots and the physical paired orientation. Opposite words reached in the full cut are the literal directed words of the same paired graph. The first and last genuine cut thresholds use the actual rim totals on each side. The optional maxima tests and the simple planar graph test are the same necessary tests already proved in that engine. The earlier and later face arrays depend on the actual number of inserted edges; with six scars there are at most \(29-4=25\) relevant faces, so the face-bit indices are exact. In particular **all** connectedness vetoes are off. This retains either topology of any actual two-contact complement.
+
+The replay first retains all four old control checks, then returns the following counts for the true \(29\)-contact inputs:
+\[
+\begin{array}{c|r|r|r|r|r}
+\text{input profile}&\text{signed inputs}&\text{first rotations}&
+\text{planar two-color stages}&\text{final gap trials}&\text{terminal rotations}\\\hline
+1&1&24&16&0&0\\
+2&4&24&24&0&0\\
+3&4&48&152&2&0.
+\end{array}
+\]
+The two final gap trials in profile 3 fail the literal opposite-word cut tests; a gap trial is not a completed embedded diagram. The first-bank cut exclusions are \(688828,693344,413396\) tested third-word instances in these partial physical stages, not counts of completed diagrams. There are no positive full physical rotations in any profile. This rules out the actual finite light diagram.
+
+Run the [public exact light profile replay](poincare-r03-finite-n29-light-three-profile-complete-rotation-replay.js), which uses the [archived genuine rotation module](replays/poincare-r03-actual-two-contact-complete-rotation-engine.js). The latter is the previously verified literal rotation engine before its old top-level calls, with only its exports added; the replay fixes the new inputs and verifies all three complete reports.
