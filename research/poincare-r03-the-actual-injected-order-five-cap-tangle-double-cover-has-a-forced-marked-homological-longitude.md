@@ -1,0 +1,51 @@
+# The actual injected order-five cap-tangle double cover has a forced marked homological longitude
+
+Keep the necessary actual interface-injected order-five Poincaré residue, its genuine \(+5\) lens filling, and any of the five identical actual free two-string tangle balls of the [fivefold-cover construction](poincare-r03-the-fivefold-cover-of-the-actual-injected-order-five-residue-has-five-nonparallel-essential-free-tangle-balls.md). Let \(V_H\) be the genuine double branched cover of this one ball branched along its two actual arcs. Its boundary is the marked pillowcase double cover of the old four-holed \(S\), with the four rim circles capped at the four real branch points. In the genuine ordered pillowcase basis \(J,C_0\) specified below, its first homology is \(\mathbb Z\), its boundary map is onto, and its primitive homological longitude is
+\[
+                                 \lambda_H=-2J+C_0
+\]
+up to simultaneous sign. In particular \(\Delta(J,\lambda_H)=1\); the corresponding simple curve in the old pillowcase sphere meets the real \(j\)-seam twice. Moreover \(V_H\) is **not** a solid torus. Here the forced longitude is a homological slope in the branched tangle cover, not a disk rim in the injected handlebody \(H\). No contradiction with the supplied injected original is asserted.
+
+## 1. Genuine branch meridians and the integral homology of the cap-tangle cover
+
+Use the [actual unit exterior Alexander basis, §1](poincare-r03-the-actual-exceptional-unit-restoring-exterior-has-a-two-column-alexander-register.md#1-all-chain-maps-use-the-same-actual-based-s-inclusion), on the real product-side slit pants. Write \(a,b\) for the lower page loops in their real boundary order, \(j=ab\), and \(c_*,d_*\) for the upper inverse copies of \(b,a\), respectively, accessed across the same actual annular span. Thus the true triod, or disk with the three interior punctures in order \(a,b,c_*\) and exterior \(d_*=(abc_*)^{-1}\), has in \(R=F(h,z)\) the images
+\[
+ a=h,\qquad b=h^{-1}z^5,\qquad c_*=z b^{-1}z^{-1}.
+\]
+These are also the actual based triod choices of the [old product-side pillowcase construction, §1](poincare-r03-the-actual-compressible-order-five-poincare-residual-also-has-no-six-hit-compression-rim.md#1-the-actual-triod-and-the-complete-six-hit-list); this part uses only the true two slit pants and their one-step collar passage, not its separate hypothesis of a compressing rim. In the intrinsic \(S\)-group, use its alternative basis \((h,j,h_1)\) as in the Alexander theorem, so \(a=h,\ b=h^{-1}j,\ c_*=j^{-1}h_1\). Here \(h_1\) is the old upper copy of \(h\); the displayed expressions are the two real pants boundary relations transported along their common marked span. Let \(c_0=ac_*\) denote the genuine crossed reference rim, the boundary of a neighborhood of those two specified cuff lips joined by the real triod access.
+
+The actual meridional degree divided by five on \(H\) sends \(a,b\) to \(1\), \(c_*,d_*\) to \(-1\). This follows from the same Alexander marking's degree list, not an arbitrary homomorphism. The actual two arc tubes in the cap ball have their meridian circles at the two pairs of real \(H\)-collar lips; the induced boundary directions within each pair are opposite. Thus the two lower loops of degree \(+1\) cannot be a paired annulus's two opposite lips. They are one actual meridian representative for each different arc in this cap ball. This also follows by the physical four-rim capping: those actual annuli become the two arc-tube boundaries and the four rims on the sphere are their ends. In particular the double-cover monodromy on the real tangle exterior \(H\) is the meridional degree divided by five, modulo two, since that sends each actual meridian once around the deck generator. There is a unique such homomorphism on \(H_1(H)\), where these two unit-winding meridian classes form an integral basis.
+
+Choose the same actual cap basis \((u,v)\) of the Alexander theorem, with degree divided by five equal to \(1,0\) respectively, and let \(y\) be its formal abelianization variable. Write \(A(y)=d_v(h)\), where all displayed \(S\)-words are now read in the true \(H\) group. The earlier defining formulas are \(d_v(j)=(1+y)A(y)+g(y)\) and \(d_v(h_1)=A(y)+f(y)\). The actual free derivatives of the displayed triod words are therefore
+\[
+\begin{split}
+ d_v(a)&=A,\qquad d_v(b)=A+y^{-1}g,\\
+ d_v(c_*)&=-y^{-1}A+y^{-2}(f-g).
+\end{split}
+\]
+Indeed these follow by the Fox inverse and product rules in the specified degree convention. By the exact p5 Alexander register, \(g=y^k,\ f=y^{k-1}\) in the chosen sign of \(v\).
+
+Now take the actual unbranched double cover of the cap handlebody \(H\) associated with \(u\mapsto1,\ v\mapsto0\bmod2\). Its lifted rose has vertices on sheets 0 and 1, with two oriented \(u\)-edges between them and a \(v\)-loop at each vertex. A free integral homology basis is \(U=[u^2]\) and \(V_0,V_1\) the two \(v\)-loops (each based, when necessary, by a lifted \(u\)-path). Every actual meridian word of degree one crosses the sheets, so its square in this cover has \(U\)-coefficient one; its two \(v\)-coefficients are both its full signed \(v\)-exponent \(d_v(w)|_{y=1}\), since the second passage has the opposite sheet from the first. This description works for backward edges as well, whose exponents contribute with the opposite sign.
+
+In the actual branched extension of the cover of \(H\), each of the two original removed proper arc neighborhoods is a disk times an interval; its covering attachment is precisely a disk times an interval along the connected twice-covered meridian annulus. Its meridian word is the square of that arc's actual old meridian, not an arbitrary homology class. The two choices \(a,b\) above read these meridians. Thus the two actual attaching relations on lifted homology are
+\[
+ U+A(1)(V_0+V_1)=0,\qquad
+ U+(A(1)+1)(V_0+V_1)=0 ,
+\]
+because \(g(1)=1\). They kill exactly \(U\) and \(V_0+V_1\). Therefore \(H_1(V_H;\mathbb Z)\cong\mathbb Z[V_0]\), with \(V_1=-V_0\). There are no further components or capping relations: the complement of the tangle arcs is the actual \(H\) and these two tubes complete the genuine branched ball cover.
+
+## 2. The real boundary torus map and the non-solid-torus condition
+
+The actual lifted \(S\) spine uses sheet edges \(e_i^0,e_i^1\) for \(i=a,b,c_*\), all exchanging sheets. Its real four rim caps in the branched boundary torus give the relations \(e_i^0+e_i^1=0\) from the three inside cuff squares; the exterior square \((abc_*)^{-2}\) reads on both sheets and gives only a signed sum of those same relations. Thus the exact integral cycle lattice is
+\[
+ \{(x_a,x_b,x_{c_*})\in\mathbb Z^3:x_a+x_b+x_{c_*}=0\}
+\]
+in the sheet-0 coordinates. This is the actual pillowcase boundary cover, since its three edges are the physical triod loops. In this lattice the two actual chosen lifts of \(j=ab\) and \(c_0=ac_*\) give \(J=(1,-1,0), C_0=(1,0,-1)\), an integral basis, using the true among-the-four-punctures branching. This is the same edge model as the [marked pillowcase calculation](poincare-r03-the-actual-compressible-two-unit-order-five-poincare-cap-is-impossible.md#2-evaluate-at-1-on-the-actual-capped-pillowcase-torus), without using its hypothesis of an actual compression.
+
+In the cap cover a closed lifted boundary path maps, after killing \(U\) and \(V_0+V_1\) as above, to its signed \(v\)-edge count on sheet 0 minus that on sheet 1. Equivalently for any based old \(S\)-word with even parity this is its evaluated \(d_v\) at \(y=-1\). A letter traversed from the other sheet contributes the opposite sign, and an inverse traversal changes the orientation of the corresponding edge. Consequently the map on the displayed whole boundary cycle lattice is the linear combination of the three evaluated triod columns. This also follows by applying the chain map on the rose edges before passing to the cap relations; each doubled cuff edge has zero contribution, as required by the actual branch disk. Put \(\epsilon=g(-1)=\pm1\), so \(f(-1)=-\epsilon\). The three columns evaluate to \(A(-1), A(-1)-\epsilon,A(-1)-2\epsilon\). As the cycle coordinates sum to zero the actual map is
+\[
+ (x_a,x_b,x_{c_*})\longmapsto -\epsilon(x_b+2x_{c_*})[V_0].
+\]
+It is onto, for example on \(J\). In the same basis its primitive kernel is generated by \((-1,2,-1)=-2J+C_0\), so this is exactly the marked homological longitude. Intersection with \(J\) is one in the actual torus, and the corresponding downstairs simple curve has geometric intersection two with \(j\) by the ordinary branched pillowcase determinant rule (the [Futer–Guéritaud pillowcase model, §3.1, physical p. 14](https://irma.math.unistra.fr/~gueritaud/arborescent.pdf#page=14)). No claim is made that this longitude bounds an embedded disk in the given tangle cover or that its associated downstairs simple curve bounds a disk in the actual \(H\).
+
+Finally suppose \(V_H\) is a solid torus. Its **actual** deck involution is orientation-preserving with two proper fixed arcs and no fixed circles, from the two supplied tangle branches. The [classification of handlebody involutions by Pantaleoni–Piergallini, Theorem and Figure 2, physical pp. 1–2](https://www.impan.pl/shop/en/publication/transaction/download/product/88674#page=1) applies to this genus-one handlebody and this nonfree action. With two fixed arcs the model is \(L_1^{2,0}\), with no additional handle pairs; its quotient is a ball with the two trivial arcs of the usual genus-one half-turn model. Descending the conjugating homeomorphism gives a homeomorphism of the *given* quotient ball and two arcs to that rational tangle, not an identification from an abstract group. In particular the two arcs can be separated by a genuine disk in the ball missing their interiors, whose boundary lies essentially on the four-holed tangle sphere. Transferring that disk back gives a real compression of \(S\) in this same actual \(H\). But the supplied interface is injected. This contradiction proves \(V_H\) is not a solid torus. The conclusion is solely a marked homological longitude and a non-solid-torus obstruction for the actual auxiliary tangle cover; it is not a proof that \(V_H\) has injective boundary or that the injected original cannot occur.

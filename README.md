@@ -6,7 +6,7 @@ Which metric spaces admit one compatible system of tensor spectral prices? This 
 
 [English manuscripts, PDFs and verification programs](#manuscripts)
 
-**Latest topology research update (R516):** [Marked charge realization and theta partial-restoration structure](research/R516-marked-charge-realization-and-theta-partial-restoration-structure.md) — 39 independently reviewed marked research notes; exact signed cap charge realization, finite-slope restrictions in the injected order-five residual, and complete local width-nine/ten geometric tests. Arbitrary splitting recognition remains open.
+**Latest topology research update (R517):** [Exceptional simple-rim injectivity and compressible finite classification](research/R517-exceptional-simple-rim-injectivity-and-compressible-finite-classification.md) — 29 independently reviewed marked research notes; the supplied compressible order-five two-unit finite Poincaré branch is excluded, and the injected branch has a marked seven-surgery description but remains open. Arbitrary splitting recognition remains open.
 
 ### Topology: common-kernel systoles
 

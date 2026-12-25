@@ -1,0 +1,47 @@
+# R517 — Exceptional simple-rim injectivity and compressible finite classification
+
+This release records 29 independently reviewed research notes on the **supplied, marked** opposite-lid and mixed-theta routes. It does not claim an independent general proof of the Poincaré conjecture, recognition of all actual strongly irreducible splittings, or a resolution of the injected order-five branch.
+
+## Main results
+
+- The actual compressible, two-unit, exceptional order-five finite Poincaré cap is impossible: the two exact marked slopes exhaust this case, and the true compression-rim comparison (including the six-hit exclusion) rules it out. The actual exceptional cut-companion Alexander polynomial distinguishes its marked simple rim. The remaining marked compressible finite types have the stated actual-parent realizations, not arbitrary finite-group or arbitrary cap recognition.
+- A genuine compressible opposite lid gives a marked weak reduction of its specified two-box level. A unit arm supplies an actual stabilizing pair, and the named compression rim gives a stabilizing pair exactly when its cut companion is a solid torus. The results do not identify this level with an arbitrary supplied splitting.
+- The injected order-five residual is **not excluded**. Its actual degree-five lifted knot has five prime free tangles; the double branched lift has five nonparallel essential seam tori and a five-holed product centre. The exact boundary frame gives a marked integral surgery of magnitude seven on five identical core pairs in a connected sum of integral homology spheres. Whole peripheral normal generation of the leaves follows from the genus-six splitting and Grushko; single-slope normal generation and standardness of the leaf fillings are not claimed.
+- On actual strong odd-genus levels, genuine two-cone pieces force the specified essential torus or infinite filling families under the precise hypotheses, and a genuine single-root octagon remains a satellite after the two other original meridians are restored. The signed Schur pairing gives the actual surface framing; its root-order divisibility is a genuine homology constraint, not a recognition theorem.
+- For one true mixed-bigon partial restoration, the exact folded subgroup replay certifies the actual four-holed sphere's pared acylindricity. Under the stated old-interface malnormality the larger marked two-cusp exterior is hyperbolic by Haken hyperbolization, not by closed 3-manifold geometrization. Canonical common-pants normalization supplies input for subsequent finite turn analysis.
+
+## Verification and scope
+
+These are analytic arguments, conditional marked constructions, and exact finite code certificates where exhibited, not claims of formal Lean certification. Each literal note had at least two independent peer checks and a separate integration review; the retained finite replay was rerun. Dependencies were checked against the existing public parent or the notes here. In particular the closed nontrivial finite-original alternatives, the injected order-five residual, and the all-chart forcing/genus-lowering step remain distinct open issues.
+
+## Literal research notes
+
+- [An actual knot on a strong Heegaard level cannot be nontrivially local outside the standard sphere](poincare-r03-an-actual-knot-on-a-strong-heegaard-level-cannot-be-nontrivially-local-outside-the-standard-sphere.md)
+- [An actual three-cone Seifert integral homology sphere has no strongly irreducible odd-genus splitting](poincare-r03-an-actual-three-cone-seifert-integral-homology-sphere-has-no-strongly-irreducible-odd-genus-splitting.md)
+- [The actual compressible order-five Poincaré residual also has no six-hit compression rim](poincare-r03-the-actual-compressible-order-five-poincare-residual-also-has-no-six-hit-compression-rim.md)
+- [A true two-cone piece carrying an actual strong-level regular fibre forces the \(2,3,5\) finite branch](poincare-r03-a-true-two-cone-piece-carrying-an-actual-strong-level-regular-fibre-forces-the-235-finite-branch.md)
+- [Every actual two-nonunit finite opposite-lid cap has order three, and outside two residues the restored group already contains a torus](poincare-r03-every-actual-two-nonunit-finite-opposite-lid-cap-has-order-three.md)
+- [At either allowed foot residue an actual opposite lid has a paired cut with a solid-torus companion](poincare-r03-at-either-allowed-foot-residue-an-actual-opposite-lid-has-a-paired-cut-with-a-solid-torus-companion.md)
+- [The actual compressible two-unit order-five Poincaré cap is impossible](poincare-r03-the-actual-compressible-two-unit-order-five-poincare-cap-is-impossible.md)
+- [A genuine two-cone piece carrying a regular fibre on an odd strong level has essential boundary in the original](poincare-r03-a-genuine-two-cone-piece-carrying-a-regular-fibre-on-an-odd-strong-level-has-essential-boundary-in-the-original.md)
+- [A given actual order-three opposite lid realizes a two-nonunit Poincaré cap with its regular restoring fibre](poincare-r03-a-given-actual-order-three-opposite-lid-realizes-a-two-nonunit-poincare-cap-with-its-regular-restoring-fibre.md)
+- [The Alexander polynomial of an actual exceptional cut companion determines its marked simple rim](poincare-r03-the-alexander-polynomial-of-an-actual-exceptional-cut-companion-determines-its-marked-simple-rim.md)
+- [The genuine two-cone theta configurations have entire infinite filling lines and grids](poincare-r03-the-genuine-two-cone-theta-configurations-have-entire-infinite-filling-lines-and-grids.md)
+- [Every actual finite exceptional compressible cap has one of two explicit marked compression rims](poincare-r03-every-actual-finite-exceptional-compressible-cap-has-one-of-two-explicit-marked-compression-rims.md)
+- [An actual exceptional cut companion is Seifert exactly for a true two-hit rim](poincare-r03-an-actual-exceptional-cut-companion-is-seifert-exactly-for-a-true-two-hit-rim.md)
+- [A primitive-homology rim in an actual genus-two handlebody has a solid-torus or an incompressible-torus handle addition](poincare-r03-a-primitive-homology-rim-in-an-actual-genus-two-handlebody-has-a-solid-torus-or-an-incompressible-torus-handle-addition.md)
+- [The fivefold cover of the actual injected order-five residue has five nonparallel essential free-tangle balls](poincare-r03-the-fivefold-cover-of-the-actual-injected-order-five-residue-has-five-nonparallel-essential-free-tangle-balls.md)
+- [The actual common-pants square-offset test can be normalized before the two old marked banks are paired](poincare-r03-the-actual-common-pants-square-test-normalizes-canonically-from-individual-marked-old-banks.md)
+- [The actual fivefold order-five lift has a double branched cover with a five-holed Seifert centre](poincare-r03-the-actual-fivefold-order-five-lift-has-a-double-branched-cover-with-a-five-holed-seifert-centre.md)
+- [The actual injected order-five cap-tangle double cover has a forced marked homological longitude](poincare-r03-the-actual-injected-order-five-cap-tangle-double-cover-has-a-forced-marked-homological-longitude.md)
+- [Every remaining marked finite type is realized on its actual exceptional opposite-lid parent](poincare-r03-every-remaining-marked-finite-type-is-realized-on-its-actual-exceptional-opposite-lid-parent.md)
+- [Restoring one true mixed bigon leaves the actual theta exterior hyperbolic under marked old-interface malnormality](poincare-r03-one-true-mixed-bigon-meridian-restoration-is-hyperbolic-under-marked-old-interface-malnormality.md)
+- [The actual octagon cuff framing is the signed old Schur pairing](poincare-r03-the-actual-octagon-cuff-framing-is-the-signed-old-schur-pairing.md)
+- [A supplied paired compression rim stabilizes the actual two-box relative genus-three level exactly when its cut piece is a solid torus](poincare-r03-a-supplied-paired-compression-rim-stabilizes-the-actual-two-box-relative-genus-three-level-exactly-when-its-cut-piece-is-a-solid-torus.md)
+- [An actual compressible opposite lid gives a marked weak reduction, and each unit arm gives a real two-box stabilization](poincare-r03-an-actual-compressible-opposite-lid-gives-a-marked-weak-reduction-and-each-unit-arm-gives-a-real-two-box-stabilization.md)
+- [A genuine rooted octagon has nonzero surface framing divisible by its actual root orders](poincare-r03-a-genuine-rooted-octagon-has-nonzero-surface-framing-divisible-by-its-actual-root-orders.md)
+- [A genuine single-root octagon remains a satellite after its two other original cusp restorations](poincare-r03-a-genuine-single-root-octagon-remains-a-satellite-after-its-two-other-original-cusp-restorations.md)
+- [The five actual leaf tangles are prime and give five nonparallel essential tori in the branched lift](poincare-r03-the-five-actual-leaf-tangles-are-prime-and-give-five-essential-tori-in-the-branched-lift.md)
+- [One true mixed-bigon restoration makes the theta-side four-holed sphere acylindrical](poincare-r03-one-true-mixed-bigon-restoration-makes-the-actual-theta-side-four-holed-sphere-acylindrical.md)
+- [The actual fivefold branch lift is a marked seven-surgery on five identical cap cores](poincare-r03-the-actual-fivefold-branch-lift-is-a-marked-seven-surgery-on-five-identical-cap-cores.md)
+- [The actual injected order-five leaf boundary normally generates its branched tangle cover](poincare-r03-the-actual-injected-order-five-leaf-boundary-normally-generates-its-branched-tangle-cover.md)
