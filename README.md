@@ -6,7 +6,7 @@ Which metric spaces admit one compatible system of tensor spectral prices? This 
 
 [English manuscripts, PDFs and verification programs](#manuscripts)
 
-**Latest topology research update (R524):** [Wide conjugate theta closure and instanton opposite-lid obstruction](research/R524-wide-conjugate-theta-closure-and-instanton-opposite-lid-obstruction.md) — 19 independently reviewed notes; all 1,424 supplied wide-conjugate settings in each traversal have actual weak pairs, so finite strong light nine/ten two-star charts must be both clean. A genuine injected opposite-lid comparison with simply connected original excludes instanton-L-space opposites (including finite groups); the three genuine product references independently have instanton and hat Floer ranks three. General forcing remains open.
+**Latest topology research update (R525):** [Clean cuff-rank obstruction and three Brieskorn knot exteriors](research/R525-clean-cuff-rank-obstruction-and-three-brieskorn-knot-exteriors.md) — 27 independently reviewed research notes and 17 exact replay sources. Both clean rank-one branches of the supplied light nine/ten two-star chart are closed (640/644 or 1296/1340 genuine weak pairs, all residuals have explicit projective quotient witnesses). Three actual product reference originals are the same oriented Brieskorn sphere Σ(2,3,11), with three distinct genuine hyperbolic fibred restoring knots and critical reducing surgeries. General forcing remains open.
 
 ### Topology: common-kernel systoles
 
