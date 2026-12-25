@@ -1,0 +1,21 @@
+# The actual reflection quotients give marked degree-m irregular theta covers with exact edge-cycle data
+
+Keep the actual \(\Sigma_{j,m}\), the real \(D_m=\langle r,b\rangle\) (\(r=a^2\)), and the actual labelled theta graph in the known \(S^3\) from [the genuine regular theta quotient](poincare-r03-the-actual-orientation-preserving-dihedral-branch-quotient-is-a-marked-theta-graph-in-the-known-sphere.md). For \(m\ge2\), the genuine quotient \(R_{j,m,b}=\Sigma_{j,m}/\langle b\rangle\) gives a real degree-\(m\) intermediate branched covering of that same sphere. Off the graph it is the actual transitive dihedral coset cover, nonregular for \(m\ge3\). Each of the two actual graph vertices has one preimage, and the native edge interior has one sheet of ramification index \(m\). On the two order-two edge interiors the cycle data are:
+\[
+\begin{array}{c|c|c}
+&\text{first order-two edge}&\text{second order-two edge}\\
+m\ {\rm odd}&1,\ 2^{(m-1)/2}&1,\ 2^{(m-1)/2}\\
+m\ {\rm even}&1,1,\ 2^{(m-2)/2}&2^{m/2}.
+\end{array}
+\]
+Here \(2^q\) in the table means \(q\) cycles of length two, and at even degree the first edge is the real branch arc with \(b\)-type stabilizer. The other reflection quotient has the same description with its own reflection and the corresponding even-degree relabelling. Its underlying manifold is the actual \(m-1\) genus-bound homology-sphere quotient of [the marked reflection theorem](poincare-r03-every-actual-orientation-preserving-reflection-quotient-of-the-joint-branch-family-is-a-marked-low-genus-homology-sphere.md); this asserts neither a new manifold structure determined from these numbers alone nor a link-branch model omitting the two vertices.
+
+Indeed remove the full graph and its real preimages. The upstairs ordinary cover remains connected (the removed set is a finite locally tame graph of axes, so a path can be perturbed off it), has group \(D_m\), and factors by the specified subgroup \(\langle b\rangle\) to the actual ordinary complement cover. Identify its physical cosets using the actual deck rotation \(r^t\), \(t\in\mathbb Z/m\); changing access paths just conjugates the permutation records. The actual action of \(r\) is the full cyclic shift, and \(r^k b\) acts as \(t\mapsto k-t\). The latter has a two-cycle except when \(2t=k\bmod m\). This gives the displayed counts as soon as the two actual edge classes are named. Nonregularity follows since \(rbr^{-1}=r^2b\) is not in \(\langle b\rangle\) for \(m\ge3\), while \(m=2\) is the normal exceptional case already supplied by the genuine reflection double covers.
+
+At a true native graph vertex the ordinary local coordinates of the real cap identify the rotation with \(z'\mapsto e^{2\pi i/m}z'\) and the \(k\)-th reflection with \(z'\mapsto e^{2\pi i k/m}\bar z'\), reversing its real longitudinal displacement. Its fixed diameter has arguments \(k\pi/m\) and \(k\pi/m+\pi\). The true native quotient is \(z=(z')^m\), so when \(m\) is even the diameter maps onto just one ray of the genuine \(\iota\)-axis, positive for even \(k\) and negative for odd \(k\). Along the two genuine open edge arcs the respective stabilizer conjugacy classes travel by the ordinary covering, so this genuine assignment at a vertex gives one edge of each parity globally. For odd \(m\), the reflections form one conjugacy class and either old ray has the same cycle record. The edge coordinate associated to \(r\) uses the true native cyclic cover, so has the displayed single full cycle, not a multiple native lift component assumption.
+
+At each actual vertex the full group fixes its one actual native ramification point. The genuine ball map on the intermediate quotient is the map of cone balls on
+\[
+                       S^2/\langle b\rangle\longrightarrow S^2/D_m.
+\]
+This is a map of actual spheres: on the left the local \(b\) is a half-turn, and on the right the orientation-preserving finite rotation group has quotient sphere with its three marked cone points. Equivalently these are the exact local transverse half-axis diagrams in the real linear chart, so this extension across the vertices does not depend on abstract graph monodromy data. The theorem refers only to the constructed theta graph and its marked intermediate actual covering.

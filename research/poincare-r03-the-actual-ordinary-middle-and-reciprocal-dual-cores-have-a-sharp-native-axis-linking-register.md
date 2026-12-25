@@ -1,0 +1,27 @@
+# The actual ordinary middle and reciprocal dual cores have a sharp native-axis linking register
+
+Supply the [genuine jointly avoided ordinary disjoint middle-orbit residual](poincare-r03-a-genuine-jointly-avoided-disjoint-middle-orbit-over-su2-cyclic-reduces-to-one-marked-symmetric-bridge-link-residual.md) of a true strongly irreducible genus-three native comparison over an actual \(SU(2)\)-cyclic integral homology sphere \(U\). Choose the real characteristic free-bank rim and the real even native rim \(r\) off that very supplied orbit as there. Let \(a,d\) be the positive absolute windings in the opposite and native leaves, respectively, so \(\min(a,d)=1\) and the actual reciprocal denominator is \(h=ad\). Let \(K\) remain the actual native core, and \(t=t(r)\) be the genuine signed bridge integer of [the native scar-degree register](poincare-r03-the-actual-even-native-scar-bridges-realize-every-signed-native-leaf-core-degree.md).
+
+Orient the actual annular-union cores \(J_1,J_2\) by the exchange, and orient the corresponding old middle knots \(\gamma_1,\gamma_2\) with longitudinal degree \(+h\) relative to their true annular-union cores. There is one coherent signed native winding \(d_s=\pm d\) of the two middles relative to their marked native leaf generators. In the genuine known-sphere comparator before any separate JSJ untying, orient the reciprocal surgery duals \(J_i^*\) by its actual preferred bases. Then
+\[
+ \operatorname{lk}_{U}(K,\gamma_i)
+       =d_s t
+       =h\,\operatorname{lk}_{U}(K,J_i)
+       =h\,\operatorname{lk}_{S^3}(K,J_i^*)
+       \qquad(i=1,2).
+\]
+In particular \(a\mid t\), and \(|\operatorname{lk}_{S^3}(K,J_i^*)|=|t|/a\). Thus in the A-nonunit branch \(a=h>1\) the actual native scar integer is divisible by \(h\); in the C-nonunit branch \(d=h>1\) the dual linking magnitude is exactly \(|t|\). Here the denominator divides the **old middle** linking; it is not asserted to divide the true reciprocal dual linking. Neither nonzero linking nor persistence under a later untying of the comparator is claimed.
+
+## 1. Read the old level and true core separately
+
+The actual even native separator \(r\) and its true upstairs exchanged leaves are the ones supplied by the ordinary-orbit residual. Use the oriented real bridge \(b\) of its actual two scars and its two true lifts as in the scar-degree register. The two lift orientations are exchanged by the real action. The actual middles lie in these two leaf faces, with coherent signed winding \(d_s\) under the exchanged orientations. A collar push leaves them disjoint from the real native tube and identifies their degree in the true \(E_U(K)\) with \(d_s t\), by the actual leaf generator computation. This degree is precisely linking with the original native \(K\) in the genuine integral homology sphere \(U\), using the named meridian orientation.
+
+The two actual \(W_i\) of [the genuine marked unit-winding comparison](poincare-r03-an-actual-unit-winding-distinct-middle-orbit-reduces-to-a-marked-exchanged-reciprocal-two-component-filling-of-the-sphere.md) are solid tori obtained by a true unit annular collar enlargement of their designated winding-\(h\) banks. They are disjoint from the real native \(K\) and its tube. The genuine old middle \(\gamma_i\) is their regular fibre, with actual outer slope \(\epsilon_i\mu_i+h\lambda_i\) in the true preferred basis for their actual core \(J_i\), not the core itself when \(h>1\). Its class in \(H_1(W_i)\) is \(h[J_i]\). This holds also when \(h=1\), choosing the genuine A core as in that comparison. Taking classes in the actual native exterior, disjoint from the entire solid torus operations near \(K\), gives
+\(\operatorname{lk}_U(K,\gamma_i)=h\operatorname{lk}_U(K,J_i)\).
+The orientation-reversing symmetry preserves the old \(\mu_K\) class, so it preserves the actual native degree; its chosen transport of each oriented middle or core consequently gives the same signed value on the other.
+
+## 2. The genuine reciprocal exterior keeps the normalized mark
+
+By [the actual dual link and comparator core model](poincare-r03-the-actual-unit-winding-orbit-has-a-marked-two-component-one-bridge-dual-link-in-the-known-sphere.md), the reciprocal comparison changes only the two actual attachments to the core-link exterior, retaining the actual \(K\) in its complement. Drilling the two dual cores returns this very exterior with genuine boundary collars. In particular the same actual embedded oriented \(K\) is read in its first homology; in the known comparator it is the actual B-core unknot, without any assumption that it had been an unknot in \(U\).
+
+The original core link \(J_1,J_2\) in \(U\) is algebraically split, so its genuine exterior \(H_1\) is freely based by the two actual core meridians \(\mu_i\) and both true \([\lambda_i]\) vanish. The two installed reciprocal meridians, oriented by the comparison, are \(\mu_i^*=\mu_i+\epsilon_i h\lambda_i\), with the same true \(\lambda_i\) preferred in the dual bases. Thus \([\mu_i^*]=[\mu_i]\) in the one actual link exterior. The coefficients of the same \([K]\) in these two actual meridional bases are precisely its two signed linking numbers before and after the reciprocal caps. This proves their equality, not merely a congruence. Since \(h=ad\), comparing with \(d_s t\) gives \(a\mid t\) and absolute value \(|t|/a\). All statements refer only to the original actual ordinary orbit and its constructed comparator with \(K\) retained.
