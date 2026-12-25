@@ -1,0 +1,26 @@
+# The actual coherent-return cable fibre cannot be the old rim or coexist with a spanning annulus
+
+Supply the actual [coherent two-return-hit Möbius band and its order-two cable neighbourhood](poincare-r03-two-coherent-actual-return-face-hits-force-a-marked-mobius-band-and-an-order-two-cable-piece.md) in the genuine no-split annular domain \(E'\) of a nontrivial actual known-sphere core. Thus \(C\subset E'\) is the actual cable piece between \(T_k\) and its genuine essential inner torus \(T'\). Its true regular fibre slope \(f\) on \(T_k\) is the single actual Möbius rim.
+
+Then \(f\) has **nonzero** integral image in \(H_1(E')\). In the true basis \((\alpha_k,\beta_k)\) the primitive slope \(f=p\alpha_k+q\beta_k\) therefore has \(q\ne0\) and \(q\) even, so the actual distance \(\Delta(f,\alpha_k)\) is at least two. There can be no genuine essential spanning annulus from the actual \(T_j\) to the actual \(T_k\) in this same \(E'\). In particular in the stipulated simply connected nonstandard no-split chart, an actual opposite-sign two-hit joining-face compression and an actual coherent two-hit return-face compression cannot coexist. This is a constraint on two supplied physical disk modes, not a bound on an arbitrary geometric compression minimum.
+
+## 1. The actual cone torsion obstructs killing the fibre
+
+Write \(R=\overline{E'-C}\), the actual connected other piece with boundary \(T',T_j\). In \(H_1(C)\), the genuine regular fibre \(h\), the actual two boundary section generators \(d_k,d'\), and the genuine order-two cone section \(x\) give the relations
+\[
+            2x+\nu h=0,\qquad d_k+d'+x=0
+\]
+with coherent section orientations, possibly changing the second relation by a multiple of \(h\). This is the standard actual planar punctured-base section presentation: remove the singular tube, use the two genuine boundary section/fibre bases, and add its real meridian relation. See [Hatcher, §2.1, printed pp. 32--33](https://pi.math.cornell.edu/~hatcher/3M/3Mfds.pdf#page=33). In particular the figure \(2\) is the actual wrapping-two neighbourhood of the given Möbius band, not an abstract homology guess.
+
+Suppose the image of \(h\) in \(H_1(E')\) were zero. In the genuine connected two-piece Mayer--Vietoris quotient for \(C\cup_{T'}R\) we could then set \(h=0\) without changing the group. The actual boundary injection relations on \(T'\) identify \(h,d'\) with their respective transported classes \(h_R,d'_R\) in \(H_1(R)\), using the actual port basis. Setting \(h=0\) therefore first kills \(h_R\) and makes \(d'\) removable via \(d'=d'_R\). The remaining base relation removes \(d_k\), with unit coefficient. The actual group would be
+\[
+                 H_1(E')\cong
+                 \bigl(H_1(R)/\langle h_R\rangle\bigr)\oplus \mathbb Z/2.
+\]
+The separate order-two summand is the still genuine cone generator \(x\); there is no other attached boundary on \(C\) through which it could be killed. This contradicts the genuine torsion-free \(H_1(E')=\mathbb Z^2\). Hence the actual fibre has nonzero image. By the true \(\alpha_k\)-kernel and the genuine Möbius rim parity from the cited cable construction, \(q\) is even and nonzero. This is exactly the claimed marked distance.
+
+## 2. An actual spanning annulus would force the excluded slope
+
+Suppose a genuine essential annulus \(A\) spans the two actual outer tori of \(E'\). Its slopes are exactly \(\alpha_j,\alpha_k\), by the true independent peripheral lines. Because the actual \(T'\) separates \(T_k\) from \(T_j\), isotope \(A\) with true boundary fixed to meet \(T'\) minimally and still nontrivially. The usual innermost disk argument in this irreducible \(E'\) makes the intersection circles essential on both injected surfaces. The annular portion in \(C\) adjacent to the true \(T_k\)-rim then has one boundary on \(T_k\) and one on \(T'\). It is an essential annulus: it is incompressible by the injected \(T_k\)-rim, cannot be boundary parallel into distinct components, and a boundary compression would require an arc in \(\partial C\) joining those different components. This uses only that actual annular piece; no assertion about canonical positioning of the whole annulus is required.
+
+In the true annulus-base order-two Seifert piece \(C\), this essential annulus is vertical by [Hatcher, Proposition 1.12 and the horizontal covering calculation, printed pp. 20--23](https://pi.math.cornell.edu/~hatcher/3M/3Mfds.pdf#page=21). Indeed a horizontal annulus would finitely cover the actual base orbifold, whose Euler characteristic is \(0-(1-1/2)=-1/2\), not zero. Consequently its \(T_k\)-rim is the actual fibre \(f\), whereas it is also the original literal \(\alpha_k\). This contradicts §1. The [joining-face opposite-sign two-hit theorem](poincare-r03-an-actual-opposite-sign-two-hit-joining-face-meridian-forces-a-marked-spanning-annulus.md) supplies such a true spanning annulus whenever that stated disk exists in the simply connected nonstandard residual. Thus the two stipulated actual disk modes cannot coexist. No claim is made about all placements of meridian disks or about either mode occurring.
