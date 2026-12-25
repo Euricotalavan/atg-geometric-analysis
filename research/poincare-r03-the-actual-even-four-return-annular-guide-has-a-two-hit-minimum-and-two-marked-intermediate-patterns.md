@@ -1,0 +1,42 @@
+# The actual even four-return annular guide has a two-hit minimum and two marked intermediate patterns
+
+Supply the genuine shared nonprimitive planar layer with even actual spanning order \(p\), smaller actual block size \(k\), actual successor \(r\), and the positive mechanical-gap Seifert condition of the [actual shortest-gap theorem](poincare-r03-the-actual-planar-mechanical-gap-seifert-test-needs-only-its-shortest-gap-to-be-positive.md). Thus \(k,b\) are coprime genuine cone orders, units modulo \(p\), and \(k\not\equiv\pm1,\ r\not\equiv\pm k\bmod p\). Supply exactly four true removed rooted returns and the genuine narrow guide with both actual endpoints annular. Keep the actual restoring core in the actual shared preferred-zero comparison, not an arbitrary loop having its exponent sum.
+
+Then the exact geometric minimum of its intersections with the named separating torus \(T\) is two, even over freely homotopic loops.
+
+In addition, if the actual guide has an intermediate annular interval, it has exactly one such interval, and there are only the following two actual contact patterns for its two genuine \(S\)-excursions, reading the guide in the radial direction from the original cap to its carried cap, with the unique actual \(a\)-crossing first:
+\[
+\begin{array}{c|c|c|c}
+\text{numbers of true }b'\text{ contacts}&
+\text{first }S\text{ excursion}&\text{second }S\text{ excursion}&
+\text{necessary actual marks}\\ \hline
+(1,3)&\text{same cuff}&\text{opposite cuffs}&
+r\equiv\pm1,\quad k=3,\quad |E_2|=3\\
+(2,2)&\text{opposite cuffs}&\text{same cuff}&
+E_2=0,\quad |E_1|=2
+\end{array}
+\]
+Here \(E_i\) is the genuine signed \(b'\)-crossing sum of that excursion; each sign is taken in the actual affine orientation. In the first row the genuine cone orders of the positive-gap cut are \(3,p-3\). It has no degree-one standard-sphere filling. Its only possible finite degree-one filling is the already identified actual \(2,3,5\) model when \(p=8\), at distance one from the lens filling slope \(f\); otherwise every degree-one filling has infinite group. This is a restriction on the supplied marks, not an assertion that any given even four-return chart or endpoint placement occurs.
+
+## 1. Local cuff arithmetic in the actual guide
+
+There are five actual transverse graph crossings of the genuine narrow guide: the one \(a\)-crossing followed from the original cap \(p_{\rm old}\) by four real moved \(b'\)-copies. This is the literal narrow rectangle of the [actual signed-gap guide, §2](poincare-r03-the-actual-planar-cap-guide-has-a-signed-gap-register-and-an-annular-endpoint-screen.md#2-the-actual-narrow-guide-and-the-endpoint-screen), read in the opposite direction from its \(p'\to p_{\rm old}\) affine convention. Its five short graph-edge rectangles separate six actual complementary segments, indexed \(0,\ldots,5\). Keep segments \(0,5\) in the actual \(A\)-face by the premise on the two marked endpoints. No consecutive complementary segments can both lie in \(A\), by the true gap adjacency exclusion in that theorem. Segments \(1,4\) are therefore outside \(A\). At most one of the remaining segments \(2,3\) can be in \(A\). If there is none, there is a single genuine \(S\)-excursion. If segment \(2\) is in \(A\), then the two \(S\)-excursions have respectively the actual \(b'\)-counts \(1,3\), since the first contacts are \(a,b'\); if segment \(3\) is in \(A\) those counts are \(2,2\). The physical annulus interval may span or return; no assumption about such an interval is needed for this arithmetic.
+
+For each of these two actual \(S\)-excursions use its base path from wall to wall. It lies outside \(\operatorname{int}A\), hence misses any true interior annular core \(\delta\) used for the slit-cuff marking of the signed-gap theorem. The two real cuff addresses differ by \(0\) for identical cuffs and by one of \(\pm k\bmod p\) for opposite cuffs. The true signed gap law on the slit level gives
+\[
+             d_1=\epsilon-rE_1,\qquad d_2=-rE_2
+                   \pmod p,\qquad \epsilon\in\{1,-1\}.
+\]
+There is no \(\delta\)-term, and the unique \(a\)-term belongs to the first \(S\)-excursion. Reversing the traversal reverses all signed contributions together and does not change any subsequent parity or absolute-value condition. The actual \(k,r\) are odd units modulo the even \(p\). Thus the parity of \(d_1\) is \(1-t_1\bmod2\), and that of \(d_2\) is \(t_2\bmod2\), where \(t_i\) is the number of real \(b'\)-contacts. The value \(0\) corresponds precisely to even parity among the three possibilities \(0,\pm k\). This proves the asserted same-/opposite-cuff readings.
+
+For \((t_1,t_2)=(1,3)\), the first \(d_1=0\) and \(E_1=\pm1\) imply \(r\equiv\pm1\bmod p\). The opposite-cuff endpoint mark for the second gives \(rE_2\equiv\pm k\bmod p\). Since \(E_2\) is the sum of three unit signs, it lies in \(\{\pm1,\pm3\}\). The two possibilities of absolute value one would force \(k\equiv\pm1\), already excluded. Hence \(|E_2|=3\) and \(k\equiv\pm3\bmod p\). The genuine smaller block convention is \(2\le k\le p/2\), and \(k\) is coprime to \(p\). The even spanning order then forces \(p\ge8\): \(p=4\) has no smaller odd \(k\ge2\), and \(p=6\) has only \(k=3\) among smaller odd candidates, not a unit. Thus \(k=3\).
+
+The true inverse successor sign \(q=p-1\) has \(3q=2p+(p-3)\), hence the positive-gap condition holds with quotient \(2\), inverse \(c=2\bmod3\), and remainder \(p-3\), since \(p>p-3\). Its other sign has quotient zero. By the exact mechanical-gap theorem's sign uniqueness this gives the actual cone order \(b=p-3\). The genuine marked fibre and section have degree \(3(p-3)\) and \(p\) in the actual exterior. The [actual two-cone finite-roster theorem](poincare-r03-a-genuine-planar-small-inverse-residue-forces-a-two-cone-seifert-layer-and-an-exact-finite-filling-roster.md) consequently permits degree-one sphere filling only when the actual distance \(v\ge1\) from \(f\) satisfies \(3v(p-3)=p\pm1\). For every even \(p\ge8\), \(3(p-3)>p+1\), excluding this. A finite nonsphere degree-one filling requires the actual \(2,3,5\) cone roster. With one cone \(3\) and the other \(p-3\ge5\), this requires \(p=8\), \(p-3=5\), actual remaining cone order \(2\); the same marked determinant gives \(15v=16\pm1\), hence \(v=1\). This uses the genuine known fillings of the supplied Seifert exterior, not a closed recognition from rank or a hypothetical planar chart.
+
+For \((t_1,t_2)=(2,2)\), the second \(d_2=0\) implies \(E_2=0\) modulo \(p\), and \(|E_2|\le2<p\) gives its exact vanishing. The total signed sum \(E\) is nonzero by the actual even four-return obstruction below, so \(E_1=E=\pm2\). This also records that the two second-excursion contacts have opposite signs and the two first-excursion contacts have the same sign. Every condition used here comes from the actual path and its named cuffs.
+
+## 2. Exact crossing minimum, without a spanning assumption
+
+The [actual multiple-excursion signed-budget theorem, §3](poincare-r03-the-actual-planar-multiple-excursion-core-has-a-signed-contact-budget-obstruction.md#3-the-actual-even-four-return-consequence) gives \(E\in\{\pm2,\pm4\}\) in this positive-gap even spanning-order case. It proves that the actual torus crossing count is at least two even for every loop freely homotopic to the core: both genuine coprime cone orders are odd and at least three, their sum minus two exceeds four, and neither divides \(E\). Its proof counts the four true contacts, not a substituted reduced word, and allows any actual numbers of intermediate spanning or returning intervals. Its hypotheses are exactly supplied here.
+
+The [actual disjoint bridge-disk isotope](poincare-r03-every-actual-both-annular-narrow-cap-guide-has-a-supported-at-most-two-hit-core-isotopy.md) gives an actual isotopic representative meeting this same named torus at most twice, because both old cap endpoints in this chart lie in the true annular face. Thus the two numbers are equal to two, for the knot isotopy minimum as well as the free-homotopy minimum. This conclusion does not require an extra assumption that the interposed annular interval exists or spans, and does not claim that removing such an interval by an abstract word reduction would constitute an isotope.
