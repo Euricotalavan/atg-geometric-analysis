@@ -1,0 +1,27 @@
+# The actual square layer cover cannot close on its marked self-rejoin
+
+Supply a genuine closed manifold \(Z\) obtained by rejoining the two actual negative faces of one [marked capped two-handle layer \(P\)](poincare-r03-the-actual-capped-two-handle-layer-has-exact-face-indices-and-a-marked-square-cover.md), with \(H_1(Z;\mathbb Z)=\mathbb Z\). Use the true matching supplied by that rejoin, not an arbitrary common marking. This applies, for example, to each actual cut in the [shared-cuff surface descent](poincare-r03-the-actual-shared-cuff-zero-filling-has-a-recursive-marked-two-handle-surface-descent.md). Let \(\ell\) be the signed intersection of its two marked compression rims, let \(N>1\) divide \(|\ell|\) (any \(N\) when \(\ell=0\)), and let \(\chi=(\chi_a,\chi_b)\) be the actual square deck character of \(P\) to \(D=(\mathbb Z/N)^2\) from the two paired evaluations.
+
+The canonical local \(N^2\)-sheet cover of \(P\) cannot be glued directly across this actual rejoin, even by permuting its boundary components. Further, let \(Q\) be any actual finite quotient of \(\pi_1(Z)\) and \(H\) the image of \(\pi_1(P)\) in \(Q\). If \(\chi\) factors through this actual \(H\), then \(N^3\) divides \(|H|\) and \(|Q|\), and \(|Q|\ge3N^3\). There is no assertion that such a finite quotient exists, nor a lower bound for an arbitrary quotient without the indicated factorization.
+
+## 1. The two real boundary characters are independent after the actual marking
+
+Use the actual common rejoin surface \(S\) and let \(j_a,j_b\) be the real two face maps, with the supplied rejoin used to put them on that same source. Write
+\[
+                       \alpha=\chi_b j_a,\qquad \beta=\chi_a j_b .
+\]
+Here \(\chi_a j_a=0\) and \(\chi_b j_b=0\) by the actual orthogonal-face computation; \(\alpha,\beta\) each surject to \(\mathbb Z/N\). They are in fact jointly onto \((\mathbb Z/N)^2\). For any prime \(p\mid N\), reduce both characters modulo \(p\). In the genuine Mayer–Vietoris sequence for the connected cut and rejoin, the degree-one crossing map \(H_1(Z;\mathbb F_p)\to H_0(S;\mathbb F_p)\) is an isomorphism, since the genuine nonseparating middle surface has a once-crossing loop and \(H_1(Z;\mathbb Z)=\mathbb Z\). Thus
+\[
+                  (j_a-j_b):H_1(S;\mathbb F_p)\twoheadrightarrow H_1(P;\mathbb F_p).
+\]
+If the nonzero reduced \(\alpha,\beta\) were dependent, say \(\alpha=t\beta\), the nonzero reduced functional \(t\chi_a+\chi_b\) would annihilate that onto face difference. It is nonzero since the actual paired character of \(P\) is itself jointly onto. This is impossible. Hence the reduced pair is onto at every \(p\mid N\); the original pair is onto, since a nonzero finite cokernel of exponent dividing \(N\) would have a nonzero quotient modulo some such prime. These arguments use the actual face maps, not coordinates transported by a new gluing.
+
+Each actual connected boundary lift of the square cover over face \(a\) has kernel \(\ker\alpha\) when read on \(S\); one over face \(b\) has kernel \(\ker\beta\). They are the kernels of true cyclic regular degree-\(N\) covers on those faces. They differ because the pair is jointly onto and \(N>1\). Therefore no such two connected actual boundary covers are isomorphic over the prescribed rejoin, so no permutation of the lifts yields a direct gluing of this square cover.
+
+## 2. Genuine finite quotient restriction
+
+Suppose \(\chi\) factors through \(H\). The restrictions of the actual quotient map to the common \(S\) have images \(B_a,B_b\subset H\), conjugate by the image \(t\) of the actual stable passage through the rejoin. This follows from the true van Kampen relation across the two faces and requires no separate injectivity of \(\pi_1(P)\to\pi_1(Z)\). In particular the two restrictions from \(\pi_1(S)\) have exactly the same kernel. Thus the pair \((\alpha,\beta)\) factors onto \(D\) through \(B_a\) and also through \(B_b\); it follows that \(N^2\) divides each of their orders. Their images under \(H\twoheadrightarrow D\) are the two distinct axes. Each axis has index \(N\) in \(D\), so \(N\) divides the corresponding index of \(B_a\) or \(B_b\) in \(H\). Consequently \(N^3\mid |H|\), and hence \(N^3\mid |Q|\).
+
+The subgroup \(H\) is proper in \(Q\): conjugation inside \(H\) would act trivially on its abelian quotient \(D\) and could not exchange these two axis images. Thus \(|Q|\ge2N^3\). Suppose equality. Then \(H\) has order \(N^3\) and index two in \(Q\), hence is normal. Each \(B_i\) has order \(N^2\) and equals the full preimage of its axis in \(H\). Thus each is normal in \(H\), and their intersection is \(K=\ker(H\to D)\). Take the sign of the true stable passage so that \(t B_a t^{-1}=B_b\). Since \(t^2\in H\), conjugation by \(t\) also sends \(B_b\) back to \(B_a\), and it preserves \(K\). It therefore induces an isomorphism \(B_a/K\to B_b/K\). The same actual stable relation on the common source \(S\) would now make \(\beta\) equal to \(\alpha\) followed by an isomorphism of the two order-\(N\) axes. Their pair would have image only an order-\(N\) graph, contradicting §1. This excludes \(2N^3\); divisibility gives the claimed lower bound.
+
+In cover language a connected regular cover of \(Z\) whose restriction on a connected actual lift of \(P\) dominates the prescribed local square cover meets precisely the stated factorization condition for its finite deck quotient. Nothing here constructs such an extension, recognizes \(Z\), or changes the original meridional filling.

@@ -1,0 +1,43 @@
+# A genuine paired-cuff attachment identifies the exact residual embedding problem for matched meridian rims
+
+Keep the genuine marked comparison \(Y=A\cup_\Sigma B\), \(S^3_{\rm known}=W\cup_\Sigma B\), integral homology-sphere original, actual complete \(A\)-meridian rims \(\alpha_i\), and the genuine one-boundary dual surfaces \(F_i\). Write
+\[
+    C=B\cup_{\coprod_i A_i}\coprod_i(F_i\times I),\qquad
+    A_i=\partial F_i\times I ,
+\]
+for the actual complementary piece of the cut, with the full carried \(B\), its closing ball and all actual attachment marks retained. This is the same \(C\) as in [the actual cut-boundary theorem](poincare-r03-the-actual-all-positive-dual-surface-cut-has-injecting-outer-bank-and-compressible-domain-boundary.md), but the present construction does not assume strong irreducibility or positive genus of all faces.
+
+For a selected set of labels \(J\), attach true boundary \(2\)-handles to \(C\) along **both** actual cuffs of each \(A_i\), \(i\in J\). Denote this actual pair-marked enlargement by \(C[J]\). Let \(B[J]\) mean the genuine original \(B\) with one true \(2\)-handle along the actual original annulus of \(\alpha_i\) for each \(i\in J\), and put
+\[
+                     C_{\mathrm{res}}[J]=
+                     B[J]\cup_{\coprod_{i\notin J} A_i}\coprod_{i\notin J}(F_i\times I).
+\]
+These are actual partial handle additions, not presentation quotients regarded as manifolds.
+
+Then \(C[J]\) embeds in an independently known standard sphere **if and only if** \(C_{\mathrm{res}}[J]\) does. Such an embedding produces a genuine new marked null extension with actual simultaneous shared \(A\)-meridian disks along the selected original \(\alpha_i\). In particular for \(|J|\ge g-2\), the [actual at-most-two unmatched meridian recognition](poincare-r03-at-most-two-nondisks-in-an-actual-dual-surface-system-recognize-a-simply-connected-original.md) applies to a simply connected original. This is a sufficient occurrence criterion, not a claim that every residual piece embeds or that a different favourable extension must come from this particular \(C\).
+
+## 1. The actual caps on the paired annulus
+
+In the given cut and product collars, the boundary of each joining annulus \(A_i\) consists of its two old seams on \(\partial C\). One may attach at slight parallel representatives on the \(S\)-side of the seams (where the old cut \(\Sigma\) lies), then slide the narrow attaching collars onto the true seams for the intrinsic calculation. This is an ordinary collar isotopy respecting the labels and both disjoint copies, with the \(B\) and all unselected collars carried along.
+
+In \(C[J]\), cap the real internal annulus \(A_i\) with the middle disks of its two actual new \(D^2\times I\) handles. This is a genuine embedded separating sphere: its annular interior is the old separating interface of this leaf product, and its two disk pieces separate the halves of the respective new handle products. Its two sides are the original \(F_i\times I\) leaf side and the original central \(B\) side, with the corresponding attached half-handles. Distinct selected labels give disjoint actual spheres. Cut on them and cap both sides with true balls. Locally a cap ball is \(D^2\times I\), with its vertical annulus matching the carried \(A_i\) and its two end disks matching the two middle disk faces. The half-handles at those ends merely add short product collars to the end disks of this same cap. On the \(B\) side this gives exactly one true handle \(D^2\times I\) on the old \(\alpha_i\)-annulus. On the leaf side this gives exactly the product of the capped \(F_i\) with \(I\), since its genuine vertical \(\partial F_i\times I\) is capped by that same product. Thus, retaining all unselected annular marks in the central piece, the exhibited spheres give the actual interior connected sum
+\[
+                     C[J]\ \cong\
+                     C_{\mathrm{res}}[J]\ \mathbin{\#}\
+                     \mathop{\#}_{i\in J}(\bar F_i\times I),
+\]
+where \(\bar F_i\) is the actual \(F_i\) capped by one disk. If \(F_i\) is a disk, this piece is \(S^2\times I\) and is included with the same real product proof.
+
+Every \(\bar F_i\times I\) individually embeds into a known sphere as a true collar of a standard embedded oriented surface. If the central piece embeds there too, use genuine interior balls at the indicated cap locations and take the connected sum of those **known ambient spheres**. It is an independently known standard sphere (the ball complements glue), and the manifold connected sum just displayed is embedded in it, with its transported actual \(C\) and marks.
+
+Conversely, if \(C[J]\) embeds in a known sphere, the actual displayed separating spheres in that embedding each bound real balls there. Choose for each its side containing the corresponding leaf and not the actual central piece, which is connected. These chosen balls are disjoint: for a distinct displayed sphere its leaf and its collar join the central piece on the side of the first sphere opposite its leaf. Capping the central cut component with those actual ambient balls thus embeds the true \(C_{\mathrm{res}}[J]\). This is a genuine capped submanifold in a known sphere, not recognition of a group of a closed summand.
+
+## 2. What an embedding certifies, and the remaining problem
+
+Given such an actual embedding, retain the transported intrinsic \(C\), \(B\), its closing ball, and all the transported annuli and fibre-product markings. As in [the actual marked Fox normalization, §2](poincare-r03-fox-reembedding-normalizes-a-genuine-marked-dual-surface-cut-to-a-handlebody-without-raising-its-genus.md), remove the embedded transported closing ball to get a real standard domain ball and its proper \(B\)-core arcs, with the old pairing and angular parameters. The genuine complement of \(C\) is connected by its connected boundary; it need not be a handlebody here. Make the rose map constant on that complement and read \(x_i\) across the actual transported \(F_i\times I\). The based boundary mark is the original \(A\)-disk collapse. A real collar homotopy in the rose makes the whole boundary map equal to the original \(q_A\) pointwise; then the actual old relator-tube maps give an extension of the exact old canonical top sphere with no closed fibres.
+
+The genuine middle disks of the added handles lie outside the transported \(C\), so each is an actual disk in the new \(W\), with its actual rim on the carried \(S\)-side cuff of the original \(\Sigma\). Take one for each selected label. Those boundaries are pairwise disjoint and can be slid to the actual old \(\alpha_i\) by their real vertical annular collars on \(\Sigma\), extending the isotopy across a small boundary collar of \(W\). This leaves the disk interiors genuine and disjoint. Thus they are the desired true same-rim disks, not merely relations in \(\pi_1(W)\).
+
+More intrinsically, existence of an embedding of this particular \(C[J]\) is exactly existence of some embedding of the carried \(C\) in a known sphere with simultaneous actual complementary disks for the **two prescribed cuffs of every selected label**: the two handles give one direction, and product neighborhoods of such actual disks give the other as literal \(2\)-handles. The same formulation with one specified cuff per label also gives a sufficient test for making those selected genuine matched disks, but the paired formulation supplies the central residual description of §1. A disk for an \(\alpha_i\) in an independently chosen \(W\) may cross the particular dual family; we do not turn that disk into paired disjoint disks for this fixed \(C\) by assertion.
+
+For \(J\) all labels the central residual is exactly \(B\) with the full original opposite \(2\)-handle system: the actual original \(Y\) minus its one closing ball. Its embeddability in a known sphere is equivalent to \(Y\) being standard, since the embedded actual boundary sphere has a genuine complementary ball there and can be capped with its true old boundary marking. This endpoint must not be used as an assumed occurrence theorem. For \(|J|\ge g-2\) the residual requirement concerns only the remaining at-most-two actual annular handles, but embeddability is still an extra input. For comparison, [Scharlemann's marked refinement of Fox, printed pp. 1115–1116](https://web.math.ucsb.edu/~mgscharl/papers/fox.pdf) assumes a genuine **framed unlink** among the specified boundary data; no such unlink follows merely from the old dual surfaces or from group triviality. Thus the unproved favorable-choice step is the occurrence of a genuinely embeddable residual piece (or another construction of enough actual shared rims), not the subsequent closed recognition.
