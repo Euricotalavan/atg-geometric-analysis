@@ -1,0 +1,11 @@
+# R552 Lean fork prime and physical relator arithmetic kernel check
+
+The exact finite-field witness in the [actual shared odd fork order-thirty-seven theorem](poincare-r03-the-actual-shared-odd-fork-common-trace-has-a-verified-order-thirty-seven-finite-field-witness.md) has a bounded arithmetic kernel check in [R552ForkWitness.lean](R552ForkWitness.lean). It verifies the exact modular arithmetic, not any unprovided topological occurrence or general group theorem.
+
+- primeOrderRegister checks the factorization of \(1657231-1\), the full modular power of \(23\), and the five proper-divisor power residues. factor1493Register checks the small factor's nonzero divisor residues. The ordinary integer prime argument from those residues is in the mathematical note, not a theorem formalized here.
+- matrixDeterminants and matrixPeriods check the true determinant-one matrices and the order-five/order-thirty-seven powers, including the upper-right entry \(1\) of \(V\). physicalForkWord checks exactly \(W=S^2V^2S^2\), matrixInverseCheck checks both products with its modular adjugate, and signedForkRelator checks \(SWV^5W^{-1}V=I\) in the specified order.
+- The bounded modular powers use repeated squaring with a fixed fuel of 24 for scalar exponents below \(2^{21}\), and fuel 8 for the matrix exponents at most 37. These bounds cover all actual computations here. The source does not claim general correctness of arbitrary unbounded fuel parameters.
+
+The exact source SHA-256 is ed83a1822798aa36d76753585c873afbbc503504deac2ac5bb914fa590448f05. Independent compiler verification used Lean 4.19.0, x86_64 Linux, commit 6caaee842e94, with the exact bytes supplied through stdin twice, both exit code zero. The source imports only Std.Tactic. All seven print-axioms statements report that their theorem does not depend on any axioms. No sorry, custom axiom, or nonstandard trusted proposition occurs.
+
+The algebraic representation proof and the actual marked topological quotient identification remain the separately reviewed mathematical sources. In particular the kernel check alone does not infer that a genuine original has this rejoin or establish any group-recognition implication.

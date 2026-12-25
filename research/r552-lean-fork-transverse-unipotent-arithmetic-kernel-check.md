@@ -1,0 +1,9 @@
+# R552 Lean fork transverse unipotent arithmetic kernel check
+
+The arithmetic of the [actual odd fork full special-linear generation proof](poincare-r03-the-actual-odd-fork-finite-field-witness-generates-the-full-special-linear-group.md) is independently checked in [R552ForkUnipotent.lean](R552ForkUnipotent.lean), using the same exact prime modulus and actual marked generator images as the prior finite-field witness arithmetic.
+
+The theorem wordRegister verifies the exact six-block word \(C=S V^2 S^2 V^{17} S^3 V^{12}\), its determinant, trace \(P-2\), and both off-diagonal entries nonzero. The theorem conjugateRegister verifies the exact matrices \(U_1=C^2,U_2=SU_1S^{-1}\), trace two and both nonidentity. The theorem diagonalRegister checks the genuine diagonal matrix \(S\), distinct diagonal entries, and both matrix-inverse products. Powers are evaluated by binary modular powering with fuel eight, covering every exponent in the displayed register.
+
+Exact compiler source SHA-256: c1ec50d7e85717ed853e861428a224861911aa11cdc176c337aafa3c3223245f. Independent compiler verification used Lean 4.19.0, x86_64 Linux, commit 6caaee842e94, supplying the exact bytes to stdin twice, both exits zero. All three print-axioms results report no dependencies on any axioms. No sorry, custom axiom, or nonstandard trusted result occurs.
+
+These are arithmetic kernel checks only. The actual field prime proof, Cayley–Hamilton unipotent argument, distinct fixed lines, prime-field generation, actual quotient transfer and separate finite three-manifold obstruction remain the reviewed mathematical proofs.

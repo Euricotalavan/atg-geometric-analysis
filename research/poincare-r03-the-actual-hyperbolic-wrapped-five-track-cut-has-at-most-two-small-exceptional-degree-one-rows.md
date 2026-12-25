@@ -1,0 +1,18 @@
+# The actual hyperbolic wrapped five-track cut has at most two small exceptional degree-one rows
+
+Supply the [actual wrapped even five-track cut](poincare-r03-the-entire-actual-wrapped-even-five-track-planar-annular-cut-is-hyperbolic.md) with \(j=2m\), \(m\ge8\) even, and true short inverse successor \(q=(3m+\epsilon)/5\), \(\epsilon=\pm1\). Keep the true lens meridian \(f\) and the actual primitive degree \(\phi\) of its integral homology solid torus. Every actual degree-one filling of \(S\) is hyperbolic except possibly the unique marked filling at distance five from \(f\) when \(j=16\), or the unique marked filling at distance seven when \(j=24\). In particular every degree-one filling is hyperbolic in every supplied row with \(j\ge36\). None of the degree-one fillings in any supplied row has finite group.
+
+Choose a genuine section \(s\) meeting \(f\) once and orient the true primitive degree so \(\phi(f)=j\). In either permitted small row the candidate is concretely the unique unoriented slope \(u f+v s\), \(v>0\) as above, determined by \(ju+v\phi(s)=\pm1\). This describes the real peripheral mark; neither exceptional behavior nor occurrence of either small row is asserted.
+
+## Proof in the actual slope basis
+
+The true smaller track block has size \(5\) and the real arithmetic of the [marked two-gap section and degree-one slope formula](poincare-r03-the-actual-nonprimitive-planar-cut-has-an-exact-arithmetic-su2-cyclic-filling-classifier.md#1-the-genuine-distance-restriction-has-one-possible-sphere-survivor) gives
+\[
+   \phi(s)\equiv\pm 5^2 r^{-1}\pmod j,
+   \qquad \Delta(f,u f+v s)=v
+\]
+for \(v>0\), where \(r\) is the actual successor. Thus the positive distances of actual degree-one slopes are exactly the positive integers \(v\equiv\pm r\,5^{-2}\pmod j\); \(5\) is a unit by the real nonprimitive contact mark. A distance-zero primitive slope would be \(f\), which has degree \(j>1\). The signed primitive equation at each allowed positive distance has exactly one choice of sign, since \(j>2\); that sign then fixes exactly one integer \(u\). Conversely the resulting slope is primitive because its degree is a unit.
+
+In the actual wrapped row \(5q=3m+\epsilon\). Squaring and using \(m\) even gives \((5q)^2\equiv1\bmod 2m\): \(9m^2\) and \(6m\epsilon\) are multiples of \(2m\). Since \(rq\equiv\pm1\bmod j\), it follows that \(r\,5^{-2}\equiv\pm q\bmod j\). Also \(0<q<m=j/2\). Therefore the smallest true distance is \(q\), and the next positive one is \(j-q\).
+
+The real lens filling \(S(f)\) is exceptional for the supplied actual complete finite-volume one-cusped hyperbolic \(S\). [Lackenby–Meyerhoff, *The maximal number of exceptional Dehn surgeries*, Theorem 1.2](https://arxiv.org/pdf/0808.1176#page=1) forces every other exceptional slope on this same torus to lie at distance at most eight from \(f\). The integer condition \(5q=3m+\epsilon\) admits \(m\equiv2,3\bmod5\), with \(m\) even. The first two values are \(m=8,\epsilon=1,q=5\) and \(m=12,\epsilon=-1,q=7\). In those rows the next distances are \(11\) and \(17\), respectively. The next permitted even \(m\) is \(18\), and then \(q\ge(3m-1)/5>8\). This leaves only the stated two possible exceptional rows, with exactly one actual marked candidate in each. Finally [Boyer–Zhang, *A proof of the finite filling conjecture*, Theorem 1.1](https://www.nsm.buffalo.edu/~xinzhang/finite-conjecture.pdf#page=2) gives distance at most three between distinct finite or cyclic slopes on this actual hyperbolic exterior. Since the actual lens slope is cyclic and every degree-one slope has distance at least five, none has finite group. This final conclusion is also consistent with the earlier independent wrapped rank and finite-cap obstruction.
