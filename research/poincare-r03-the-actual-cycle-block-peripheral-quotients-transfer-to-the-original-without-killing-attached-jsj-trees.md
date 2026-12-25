@@ -1,0 +1,37 @@
+# The actual cycle-block peripheral quotients transfer to the original without killing attached JSJ trees
+
+Supply a genuine knot \(K\) in an oriented integral homology sphere \(Y\), with its actual meridian \(\mu\), preferred longitude \(\lambda\), and actual preferred-zero filling \(Z=Y_0(K)\). Suppose the actual \(Z\) is irreducible, not Seifert fibred, with a genuine nonseparating injected torus. Use the genuine unique-cycle JSJ decomposition of the [actual canonical-cycle theorem](poincare-r03-a-nonseparating-torus-in-an-actual-integral-rank-one-jsj-manifold-forces-one-canonical-cycle.md) and cut **only** its cycle tori as in the [actual marked block factorization](poincare-r03-the-actual-nonseparating-torus-cycle-has-a-marked-multiplicative-instanton-block-factorization.md). Retain the genuine connected blocks \(W_i\) with their two true cycle boundary tori, including all their actual attached separating JSJ branches. Put
+\[
+          Q_i=\pi_1(W_i)/
+              \langle\!\langle\pi_1(T_i^-),\pi_1(T_i^+)\rangle\!\rangle .
+\]
+Every \(Q_i\) is perfect. For any collection of actual prescribed representations of these whole block quotients into one compact connected Lie group, there is a genuine representation of the actual \(\pi_1(Y)\) preserving the chosen block images in its common trace quotient. If each \(Q_i\) has a prescribed finite quotient \(F_i\), some actual finite quotient of \(\pi_1(Y)\) contains an injected copy of \(\prod_i F_i\).
+
+In particular, if the actual \(\pi_1(Y)\) is simply connected, every such \(Q_i\) has no nontrivial finite quotient. If the actual original is \(SU(2)\)-cyclic (no irreducible \(SU(2)\) representation), every \(Q_i\) has no nontrivial representation into \(SO(3)\). This is strictly a transfer of representations from the genuine cycle blocks: it does not identify the actual \(\pi_1(Y)\) with the quotients, or claim the groups \(Q_i\) inject in the original. Unlike the earlier [all-vertex peripheral-kill transfer](poincare-r03-actual-capped-jsj-vertex-quotients-survive-a-genuine-unit-exponent-meridian-word-as-finite-subgroups.md), the true separating edges within a block are retained.
+
+## 1. The real graph quotient and original meridian exponent
+
+The actual JSJ graph has one cycle; cutting its cycle edges gives exactly one connected block at each cycle vertex, with two actual torus boundary occurrences, including when there is a loop or a two-edge cycle. Its true graph-of-groups presentation uses these actual block groups and actual cyclic edge inclusions with chosen based access paths. Killing only those indicated edge torus groups kills both of each edge's images and leaves the exact quotient
+\[
+                 \pi_1(Z)\twoheadrightarrow
+                 D=\left(*_i Q_i\right)*\langle t\rangle ,
+                         \qquad \langle t\rangle=\mathbb Z .
+\]
+Indeed the actual graph has a spanning tree and just one edge outside it; after its peripheral images are killed the corresponding stable letter is free. The other actual separating-edge identifications were already present within the \(W_i\) groups and have not been independently killed.
+
+The actual \(H_1(Z;\mathbb Z)=\mathbb Z\) maps onto the graph \(\mathbb Z\) by the real crossing loop, and the crossing map is an isomorphism. In the displayed quotient the \(\mathbb Z\) summand thus already exhausts the abelianization of \(Z\); the direct-sum abelianization of the remaining actual free-product factors must vanish. Hence each \(Q_i\) is perfect. The actual old meridian gives a based word \(w\in D\) of \(t\)-exponent \(+1\) or \(-1\), because its actual homology class generates \(H_1(Z;\mathbb Z)\). This does not require a representative of the core crossing every canonical torus geometrically once; the homological graph exponent suffices.
+
+The actual meridian and preferred longitude are the slopes of the genuine old exterior \(E(K)\). Thus
+\[
+  \pi_1(Z)/\langle\!\langle\mu\rangle\!\rangle
+       =\pi_1(E(K))/\langle\!\langle\lambda,\mu\rangle\!\rangle
+\]
+is a quotient of the actual meridional filling \(\pi_1(Y)\), and the indicated \(D/\langle\!\langle w\rangle\!\rangle\) is a further quotient of this actual common trace.
+
+## 2. Actual compact transfer and finite residuals
+
+For a compact connected Lie group \(L\), substitute the prescribed actual block-representation images as coefficients of this very word \(w\), leaving \(t=x\) variable. Its evaluation map \(f:L\to L\) is homotopic to \(x\mapsto x^\epsilon\), \(\epsilon=\pm1\), by taking each constant coefficient along a path to the identity in \(L\). Hence it has degree \(\pm1\) and is onto (the trivial-group case is immediate). Choose \(x\) with \(f(x)=1\). The true free-product presentation now gives the representation of the actual \(D/\langle\!\langle w\rangle\!\rangle\), and so of the actual original, retaining all its prescribed block images. This is the genuine degree argument of the earlier all-vertex transfer applied to the different actual quotient in §1. It uses no assumption that the word is linear in \(t\) or that its based coefficients commute.
+
+For the chosen finite quotients \(F_i\), map each \(Q_i\) to its coordinate in \(F=\prod_i F_i\) and faithfully represent \(F\) by permutation matrices in the connected unitary group \(U(|F|)\). The actual original image supplied by the degree argument contains the whole \(F\) generated by those coordinate images. Its ambient matrix image is finitely generated. The true finite specialization argument from §2 of the all-vertex transfer then preserves \(F\): in the finitely generated integral entry ring of generators and their inverses, invert one nonzero entry of \(f-I\) for every \(f\in F\setminus\{1\}\), and choose a maximal finite residue field. Such a field is finite by Zariski's lemma over the prime field; characteristic zero is impossible for a field finitely generated as a ring over \(\mathbb Z\) by the common-denominator argument there. The reduction gives a finite quotient separating all the indicated nonidentity elements of \(F\), so injects that whole finite group. If \(\pi_1(Y)\) is finite its order is divisible by \(|F|\). If it is trivial, all possible \(F_i\) must be trivial.
+
+Finally if any genuine \(Q_i\) has a nontrivial representation into \(SO(3)\), prescribe that one and trivial representations on the other blocks. Compact transfer gives a nontrivial actual original \(SO(3)\) representation. Its obstruction to lifting through the central extension \(SU(2)\to SO(3)\) lies in \(H^2(\pi_1(Y);\mathbb Z/2)\), which injects into \(H^2(Y;\mathbb Z/2)=0\) since one constructs the group classifying space from the actual \(Y\) by attaching cells only in dimensions at least three. Thus it has a genuine lift, nontrivial because its projection is nontrivial. The actual integral homology-sphere group's perfectness makes this lift irreducible: a reducible unitary two-dimensional representation has abelian image. Therefore \(SU(2)\)-cyclicity excludes every nontrivial prescribed \(SO(3)\) image of any such whole block \(Q_i\). This stronger silence condition includes the true internal separating-edge relations, not a fictitious transfer through the original meridional piece. No arbitrary occurrence of the geometric chart is asserted.

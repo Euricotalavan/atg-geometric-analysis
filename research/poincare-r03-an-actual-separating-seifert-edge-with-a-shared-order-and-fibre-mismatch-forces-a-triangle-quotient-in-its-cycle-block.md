@@ -1,0 +1,56 @@
+# An actual separating Seifert edge with a shared order and fibre mismatch forces a triangle quotient in its cycle block
+
+Supply the genuine preferred-zero JSJ comparison of an actual knot in an oriented integral homology sphere \(Y\), with an irreducible non-Seifert zero filling containing a genuine nonseparating injected torus. Use the [actual cycle-block peripheral transfer](poincare-r03-the-actual-cycle-block-peripheral-quotients-transfer-to-the-original-without-killing-attached-jsj-trees.md) and its actual perfect groups \(Q_i\).
+
+Let a genuine **separating** JSJ torus join two actual Seifert vertices \(P,S\). Let \(b\) be the geometric intersection of their two true regular fibre slopes on this common torus. Suppose \(P\) has a genuine cone of order \(a\ge2\), and \(S\) has any two distinct genuine cones of orders \(p,q\ge2\). Write \(d=\gcd(a,b)\) (including the usual \(\gcd(a,0)=a\) convention).
+
+If \(d>1\), the whole genuine cycle-block quotient containing this actual tree edge surjects onto the actual triangle group
+\[
+               \Delta(p,q,d)=\langle A,B,C\mid A^p=B^q=C^d=ABC=1\rangle.
+\]
+In particular \(p,q,d\) are necessarily pairwise coprime. The actual original has an irreducible \(SU(2)\) representation. Thus for an actual \(SU(2)\)-cyclic original the indicated genuine separating edge must satisfy \(\gcd(a,b)=1\), for every such choice of one versus two cone orders.
+
+If the actual original group is finite and \(d>1\), then \(\{p,q,d\}=\{2,3,5\}\), and the actual original group surjects onto \(2I\), the binary icosahedral group. This residual retains the same exact marked sixty-element extension test as a single chosen triangle quotient in the actual whole-block register. No occurrence or recognition of an arbitrary original is asserted, and this edge test is not applied to a nonseparating cycle edge already killed in the actual \(Q_i\).
+
+## 1. Genuine peripheral gluing and the retained tree-edge quotient
+
+The separating torus is a bridge of the actual one-cycle JSJ graph. Thus its two actual vertices are distinct and lie in the same genuine cycle block \(W_i\). After the actual nonseparating cycle tori are cut, the graph of genuine JSJ pieces inside this block is a tree. Its actual fundamental group is the iterated tree amalgam using its true based peripheral inclusions. Its \(Q_i\) kills precisely the two indicated cycle-boundary torus groups; the separating torus presently considered is not among them.
+
+In each chosen Seifert vertex, use its actual regular oriented fibre \(h\), true based section loops on its genuine boundary tori, and oriented genuine cone generators. By the [actual canonical-cycle theorem](poincare-r03-a-nonseparating-torus-in-an-actual-integral-rank-one-jsj-manifold-forces-one-canonical-cycle.md), the bases are orientable planar and each vertex's cone orders are pairwise coprime. The actual usual presentation is obtained from the product circle bundle over its base with all cone disks removed, adding the actual cone meridian relations. After imposing \(h=1\), it gives the cone powers and the one actual base boundary-product relation over a genus-zero surface. In particular on retaining only one boundary torus and chosen cone generators, killing the other boundary loops and cone generators, the actual relation reads the product of the retained cone generators followed by that retained boundary section equal to one. The based access paths can be chosen to put this boundary last in the base polygon; an oriented section change by a fibre power makes no difference after \(h=1\). Orient the chosen true section on each side in this way.
+
+Write the actual common-torus gluing in the two genuine fibre-section bases as
+\[
+             h_P=h_S^\alpha s_S^\beta,\qquad
+             s_P=h_S^\gamma s_S^\delta .
+\]
+Here the integral matrix is unimodular, with determinant sign determined by the actual boundary orientations, and \(b=|\beta|\). The based equality uses the real common edge access in the actual tree presentation, with the two actual torus bases transported through that gluing. One can choose vertex frames along this actual spanning tree to express exactly these equalities; changing paths only conjugates the corresponding genuine vertex inclusions, with no new stable edge relation on a tree. In particular there is no assumption of any arbitrary conjugation between unrelated peripheral traces.
+
+For \(d=\gcd(a,|\beta|)>1\), define a homomorphism from the actual subtree groups into the displayed triangle group as follows:
+\[
+\begin{array}{c|ccc}
+  S&h_S\mapsto1 & \text{chosen cone generators}\mapsto A,B
+                                    &s_S\mapsto C\\
+  P&h_P\mapsto1 & \text{chosen order-}a\text{ generator}\mapsto C^{-\delta}
+                                    &s_P\mapsto C^\delta .
+\end{array}
+\]
+All other cone generators and other boundary section loops in these two genuine vertices map to identity, so the two real base product relations are \(ABC=1\) and \(C^{-\delta}C^\delta=1\). Their real cone-power relations hold because \(A^p=B^q=C^d=1\) and \(d\mid a\); regular fibres are killed. The two actual shared-edge relations hold: \(C^\beta=1\) since \(d\mid\beta\), and the true section identity reads \(C^\delta=C^\delta\). Orienting both base presentations as above ensures these are the actual exponents, rather than ignoring the sections on this edge.
+
+Send every other genuine JSJ vertex group in the block trivially. Every edge other than the selected one has trivial image of both of its actual boundary entries, since all side-boundary sections and both fibres have been killed in the selected vertices. Thus all true tree-amalgam relations are satisfied. Both actual cycle-boundary groups of \(W_i\) are killed too: they are among those other boundary occurrences, since the selected edge is separating. Consequently this defines a homomorphism of precisely \(Q_i\). It is onto \(\Delta(p,q,d)\), since the two indicated cone images \(A,B\) generate it. No condition on whether one of the two selected vertices is a leaf is required, because all the actual extra branches are sent trivially with the correct side-boundary images.
+
+The genuine \(Q_i\) is perfect by the cycle-block theorem, so its triangle quotient has zero abelianization. The abelianization is
+\[
+                  (C_p\oplus C_q\oplus C_d)/
+                                \langle(1,1,1)\rangle .
+\]
+It vanishes precisely when the least common multiple of the three orders is their product, hence they are pairwise coprime. In particular this gives the actual homological restriction \(\gcd(a,b,p)=\gcd(a,b,q)=1\), even without any representation hypothesis.
+
+The same edge construction also proves the following elementary homological restriction if **each** of the two actual vertices has only one selected cone, of orders \(a\) and \(p\), rather than two on \(S\): necessarily \(\gcd(a,b,p)=1\). If their common divisor were \(e>1\), replace the triangle target above by \(C_e=\langle C\rangle\), put the chosen cone of \(S\) at \(C^{-1}\), and use all the same remaining assignments. The very same true base/edge relations give a surjection from the perfect \(Q_i\) onto this nontrivial abelian group, impossible. Thus every pair of actual cone orders across a genuine separating Seifert edge must be coprime to its actual fibre mismatch in this common-divisor sense, even for single-cone vertices.
+
+## 2. Actual original projective and finite consequences
+
+For \(d>1\), this actual triangle group has a nontrivial representation into \(SO(3)\), by the explicit three-angle construction of the [actual three-cone vertex theorem, §1](poincare-r03-three-cones-in-an-actual-preferred-zero-jsj-piece-force-an-irreducible-su2-representation-of-the-original.md#1-a-prescribed-nontrivial-projective-image-on-the-actual-vertex). It applies to the indicated triangle orders as an abstract presentation with real retained generators: choose angles \(\pi\lfloor p/2\rfloor/p,\pi\lfloor q/2\rfloor/q,\pi\lfloor d/2\rfloor/d\), all in \([\pi/3,\pi/2]\); the two rotation-axis scalar product can be chosen giving the required third angle strictly between the difference and sum. The product-one lifts then project to nontrivial rotations with the three indicated projective power relations. Composing with the actual block quotient and using the [actual cycle-block compact transfer](poincare-r03-the-actual-cycle-block-peripheral-quotients-transfer-to-the-original-without-killing-attached-jsj-trees.md) gives a nontrivial representation of the actual original \(\pi_1(Y)\) into \(SO(3)\). Its genuine \(SU(2)\) lift exists because the actual integral homology-sphere group has zero second mod-two cohomology (the group classifying-space construction from the actual manifold injects this cohomology into the zero manifold cohomology of degree two). Since the group is perfect, this nontrivial lift is irreducible. The assertion for an actual \(SU(2)\)-cyclic original follows.
+
+If the actual original is finite, the three pairwise-coprime orders with \(1/p+1/q+1/d\ge1\) must be \(2,3,5\) up to order, by the elementary spherical triple check in the [actual finite vertex-triple theorem](poincare-r03-a-finite-original-allows-only-a-two-three-five-exceptional-jsj-triple-in-its-actual-preferred-zero-filling.md). Otherwise this is the infinite hyperbolic triangle group, in its genuine linear isometry realization; its arbitrarily large finite quotients follow by finite specialization of the matrix entries, as in that theorem and the original compact transfer. Since this actual \(Q_i\) surjects onto it, the actual whole-block finite transfer would force finite quotients of unbounded order in the original, impossible. In the remaining \(2,3,5\) case the actual triangle quotient is \(A_5\), the genuine icosahedral rotation group.
+
+Prescribe precisely this block image as the marked \(I=A_5\subset SO(3)\), and kill the other actual cycle-block images. The actual meridian word then lies in \(I*\langle t\rangle\) with \(t\)-exponent \(\pm1\), by the actual crossing-map argument of the block transfer. The [actual binary icosahedral sixty-element comparison](poincare-r03-an-actual-two-three-five-zero-vertex-forces-a-binary-icosahedral-quotient-of-any-finite-original.md) applies verbatim to this particular actual triangle quotient: the compact degree gives an \(SO(3)\) extension, and every finite \(SO(3)\) subgroup containing this \(I\) equals \(I\). Thus if the original group is finite some solution of the actual marked word occurs among its sixty elements; failure of that exact marked test itself forces infinite original group. A solution gives an actual onto projective representation of the original into \(I\), whose genuine \(SU(2)\) lift surjects onto \(2I\): if it missed the central kernel it would embed \(A_5\) into \(SU(2)\), impossible because of the latter's sole involution. This proves the stated quotient, not an identification of the original by its group. No claim of such a separating edge in an arbitrary zero filling is made.
