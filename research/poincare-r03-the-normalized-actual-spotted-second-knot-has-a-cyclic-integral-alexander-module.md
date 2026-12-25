@@ -1,0 +1,26 @@
+# The normalized actual spotted second knot has a cyclic integral Alexander module
+
+Supply the [genuine retained-tube normalization of the spotted four-joining recut](poincare-r03-retained-tube-normalization-of-the-actual-spotted-four-joining-recut-gives-a-genus-two-ribbon-plus-target.md), with exact newly known sphere, actual second knot \(c'\), true target \(V=R'(\delta)\), and the marked ribbon plus comparison. In particular \(g(V)\le2\), \(H_1(V;\mathbb Z)=\mathbb Z\), and the actual integral cyclic module of \(V\) is identified with the actual knot Alexander module of \(c'\). Put \(\Lambda=\mathbb Z[t,t^{-1}]\), with the compatible primitive deck directions. Then
+\[
+                         H_1(\widetilde X_{c'};\mathbb Z)
+                           \;\cong_{\Lambda}\; \Lambda/(\Delta_{c'}(t)).
+\]
+Here \(\widetilde X_{c'}\) is the genuine infinite cyclic cover of the compact known-sphere knot exterior and \(\Delta_{c'}\) its usual integral Alexander polynomial, specified up to the ordinary signed Laurent unit. In particular a noncyclic integral Alexander module of a supplied proposed \(c'\) obstructs this normalized residue. No occurrence of such a proposed knot or any absolute genus bound for \(c'\) is asserted.
+
+## 1. The actual genus-two target has a cyclic module
+
+A genuine genus-two Heegaard handle structure of \(V\) gives an actual CW model with one zero-cell, two one-cells, two two-cells and one three-cell. If its supplied genuine splitting has lower genus, add a genuine ordinary stabilization; this changes neither \(V\) nor its primitive deck character. Let \(p,q\) be the integer degrees of the two physical one-cell generators under that character. They generate \(\mathbb Z\) because the character is onto, so \(\gcd(p,q)=1\). In its actual cyclic cover the lifted degree-one boundary matrix on chosen lifts is
+\[
+                          \partial_1=(t^p-1,\ t^q-1).
+\]
+For integer \(n\), write \(A_n=(t^n-1)/(t-1)\in\Lambda\), including \(A_0=0\). The equations \(A_{r+s}=A_r+t^r A_s\) and \(A_{-r}=-t^{-r}A_r\) give Euclid's algorithm on the indices: the ideal \((A_p,A_q)\) equals \((A_1)=\Lambda\). Thus choose \(u,v\in\Lambda\) with \(uA_p+vA_q=1\). The genuine chain change of basis
+\[
+                      \begin{pmatrix}u&-A_q\\ v&A_p\end{pmatrix}
+\]
+has determinant one over \(\Lambda\), and takes the displayed row to \((t-1,0)\). Since \(t-1\) is not a zero divisor, its kernel is free cyclic. Dividing by the image of the genuine two-cell boundary makes \(H_1(\widetilde V;\mathbb Z)\) a quotient of that cyclic \(\Lambda\)-module. This uses an algebraic basis change in the actual cover chain groups, not a claim that the physical Heegaard attaching disks undergo any corresponding slide. The exact previously proved ribbon plus transfer, including the actual preferred-zero fill and longitude cover, carries this cyclic module to the true integral Alexander module of \(c'\).
+
+## 2. The annihilator ideal is the full integral Alexander ideal
+
+Write this cyclic finitely presented module as \(\Lambda/I\). For a cyclic presentation its zeroth Fitting ideal is exactly \(I\), since a one-generator presentation takes its maximal minors from the row of actual defining relations. Recall that the maximal-minor ideal is independent of the finite presentation over this commutative ring: changes of bases preserve it by the determinant identities; adding a redundant relation does not change it by determinant multilinearity; adjoining a generator together with its defining relation, then eliminating the other coordinates in that relation, appends an identity block and preserves the ideal. Two finite presentations can be compared by adjoining their generators with defining relations in one another, then adding and removing redundant relations, so this verifies the independence used here without a principal-ideal assumption on \(\Lambda\).
+
+For the genuine known-sphere knot \(c'\), its actual Seifert surface construction gives a square integral Laurent presentation for the same cyclic Alexander module. Specifically, cut the true exterior on a connected Seifert surface of genus \(g\). Both its \(H_1\) and that of its cut complement have rank \(2g\) and are free (for the latter use Alexander duality for the embedded bordered surface in the known sphere). The cyclic-cover Mayer–Vietoris register uses the difference of the two genuine push maps, with a deck factor on one of them. The connected \(H_0\) register is multiplication by \(1-t\), which is injective. Thus the actual \(H_1\) presentation is the indicated square matrix. In the usual Seifert basis it is the Seifert-matrix difference, up to choice of deck and basis convention, and its determinant is \(\Delta_{c'}(t)\) up to a unit. Its zeroth Fitting ideal is therefore \((\Delta_{c'})\). Comparing with the one-generator presentation gives \(I=(\Delta_{c'})\) as ideals of the full integral Laurent ring, proving the stated module isomorphism. In particular, a specialized actual square Alexander matrix with cokernel dimension at least two over any residue field of \(\Lambda\) already precludes this cyclic model. No finite-cover realization or bound is needed for this module-only test.

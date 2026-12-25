@@ -1,0 +1,27 @@
+# An actual rank-one homology-sphere filling of a primitive Floer-simple exterior forces a strict genus-distance bound
+
+Supply the genuine irreducible boundary-injected torus exterior \(X\) with \(H_1(X)=\mathbb Z\), its actual primitive degree-\(p\) slope \(f\) (\(p=|[f]|\ge1\)), actual comparison \(L=X(f)\), and its actual dual core \(J\) satisfying \(\dim KHI(L,J)=p\). Suppose there is also a supplied genuine degree-one slope \(\mu\) whose actual integral homology-sphere fill \(Y=X(\mu)\) has framed instanton rank one.
+
+Then \(p\ge2\), the genuine preferred fibre genus \(g\) of \(X\) is positive, and the **strict marked inequality**
+\[
+                         \boxed{p>(2g-1)\Delta(\mu,f)}
+\]
+holds. No recognition of the actual source \(Y\) from its rank, and no existence assertion for either of these supplied comparisons, is made. In particular for \(p=2\) or \(3\) this forces \(g=1\); for \(p=2\) it also forces \(\Delta(\mu,f)=1\), while for \(p=3\) the possible distances are one or two.
+
+If in addition the actual exterior has a genuine genus-at-most-two filling comparison as in the [actual low-genus finite rank theorem](poincare-r03-an-actual-finite-group-at-heegaard-genus-at-most-two-forces-minimal-framed-instanton-rank.md), then any supplied finite integral homology-sphere fill of it necessarily satisfies this same strict inequality. This last application requires the actual low-genus bound for that fill; it is not deduced from mere finiteness of an arbitrary integral homology sphere group.
+
+## Proof on the two genuine fillings
+
+If \(p=1\), the supplied comparison is an integral homology sphere and its core is null-homologous. Any true minimal one-boundary preferred surface has positive genus by boundary injection. Its actual two opposite taut sutured cuts give distinct nonzero extreme grades of the meridional KHI (the usual \(+g,-g\) grades), by the general decomposition and taut nonvanishing theorems of Kronheimer--Mrowka as used in the [genuine general integral-source proof, §1](poincare-r03-a-nonzero-integral-instanton-l-space-surgery-over-any-integral-instanton-l-space-forces-the-genus-threshold-and-fibering.md). Thus the prescribed rank one is impossible when \(p=1\).
+
+For \(p\ge2\), use the [genuine primitive Floer-simple fibre and graded register theorem](poincare-r03-a-genuine-primitive-instanton-floer-simple-core-has-an-exact-cyclic-gap-rank-recipe-at-coprime-distances.md#1-actual-meridional-grades-and-the-genuine-fibre) on this true \(X,f,J\). It makes \(X\) an actual surface bundle with its one-boundary preferred fibre of genus \(g\ge1\). Its true Alexander polynomial has breadth \(2g\) by the actual monodromy determinant. Moreover the actual meridional polynomial
+\[
+                            P(t)\doteq\Delta_X(t)(1+t+\cdots+t^{p-1})
+\]
+has exactly one supported grade in each residue modulo \(p\). This statement used the actual rank \(p\), the actual integral Euler characteristic and its reduction modulo \(t^p-1\); it is not a polynomial supplement to an unverified topological classification.
+
+In the actual \(Y=X(\mu)\), the real filling core \(K\) has compact exterior exactly \(X\), and its preferred longitude is the genuine primitive kernel slope \(\lambda_X=\partial F\). Because \(\mu\) is primitive of degree one and the boundary map is onto, \((\mu,\lambda_X)\) is an actual integral basis. The supplied \(f\) is a genuine nonzero primitive rational coefficient of numerator magnitude \(p\) and denominator \(v=\Delta(\mu,f)>0\); in particular \(\gcd(p,v)=1\) by slope primitivity. The denominator cannot be zero since \(p\ge2\) whereas \(\mu\) has degree one. Its actual comparison \(L\) has framed rank \(p\): Li--Ye Proposition 1.5 bounds the genuine unmarked framed rank by the genuine core's knot-instanton rank \(p\), and the Euler lower bound is the actual first homology order \(p\). Thus the real knot \(K\) over the supplied rank-one integral homology sphere has an actual rational instanton L-space surgery at coefficient of magnitude \(p/v\).
+
+The [arbitrary integral rank-one source rational genus threshold theorem](poincare-r03-a-rational-instanton-l-space-surgery-over-an-arbitrary-integral-instanton-l-space-forces-the-genus-threshold-and-fibering.md), also the explicit [actual rational coherent-chain rank law, §3](poincare-r03-the-direct-rational-instanton-cone-gives-exact-large-ranks-and-the-complete-nonzero-rank-formula-in-the-l-space-ray-case.md#3-actual-coherent-chain-computation-at-every-nonzero-rational-slope), applies to this same \(K\) and its genuinely irreducible exterior. Hence \(p/v\ge2g-1\). This is the general rational theorem in an arbitrary integral rank-one ambient, not a theorem only for knots in known \(S^3\).
+
+If equality held, \(p=(2g-1)v\) and coprimeness would force \(v=1,\ p=2g-1\). The actual meridional polynomial \(P\) has breadth \(2g+p-1\): both the leading and trailing coefficients of the monodromy polynomial are units and multiplying by the consecutive length-\(p\) geometric sum preserves these extreme coefficients. At the hypothesized equality this breadth would be \(2p\). Its two distinct end grades would therefore both be supported in the same residue modulo \(p\), contradicting the independently proved actual rank-\(p\) one-line-per-residue register. Equality is impossible, proving the strict bound. The applications at \(p=2,3\) follow directly, and the low-genus finite comparison application uses only the actual rank-one conclusion of its cited theorem.

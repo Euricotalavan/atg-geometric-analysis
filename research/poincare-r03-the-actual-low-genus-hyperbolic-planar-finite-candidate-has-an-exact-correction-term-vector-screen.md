@@ -1,0 +1,69 @@
+# The actual low-genus hyperbolic planar finite candidate has an exact correction-term vector screen
+
+Supply the genuine nonprimitive coherent planar annular cut \(S\) and its real comparator lens filling \(S(f)\) of order \(p=j\ge5\), as in the [actual primitive height and finite-filling theorem](poincare-r03-an-actual-nonprimitive-coherent-planar-cut-has-a-marked-fibre-genus-and-a-strict-finite-filling-screen.md). Thus \(S\) has the actual relative Heegaard splitting of genus two, injected sole boundary, genuine positive fibre genus \(g\), true symmetrically normalized Alexander polynomial \(\Delta(t)\), and true dual lens core of instanton rank \(p\). Assume for the hyperbolic application that this actual \(S\) is hyperbolic. A genuine finite-group degree-one filling \(Y=S(\xi)\) must then have actual distance \(v=\Delta(f,\xi)=1\) and \(p\ge2g\). More generally the screen below applies to any actual supplied degree-one finite filling of this planar exterior of distance one, including the genuine Seifert cases.
+
+Give the actual surgery orientation in which the true lens surgery along the core \(J\subset Y\) has coefficient \(+p\). Use the convention \(L(p,q)=S^3_{+p/q}(U)\) in this orientation (with \(U\) the standard unknot), so its actual lens comparator has parameter \(q\) a unit modulo \(p\). If the input knows the genuine lens parameter only up to orientation, take both \(q\) and \(p-q\), with their representatives in \(0<q<p\); an ordered-solid-torus interchange replaces \(q\) by \(q^{-1}\) and describes the same oriented lens, so does not change the test. For the genuine planar input the two choices \(q=\pm r\bmod p\) follow from the [marked actual successor lens theorem](poincare-r03-the-actual-planar-lens-filling-reads-its-second-parameter-from-the-retained-successor.md) and the actual meridian convention there. The chosen positive orientation must of course be used throughout if it is known.
+
+Write \(\Delta(t)=\sum_{k=-g}^g a_k t^k\), with \(a_{-k}=a_k\), and put \(t_s=\sum_{k>s}(k-s)a_k\) for \(s\ge0\). Set \(D(1,0;0)=0\), and for coprime \(p>q>0,\ 0\le i<p\), define the exact rational recursion
+\[
+ D(p,q;i)=\frac{(2i+1-p-q)^2-pq}{4pq}
+              -D(q,p\bmod q;i\bmod q).
+\]
+For \(0\le i<p\) use \(s_i=\min(i,p-i)\), and define
+\[
+ U_i=D(p,1;i)-2t_{s_i},\qquad
+ \delta=\frac{1}{p}\left(\sum_{i=0}^{p-1}D(p,q;i)
+                           -\sum_{i=0}^{p-1}U_i\right).
+\]
+Every true finite candidate in the stated orientation necessarily passes **both** conditions
+\[
+ \boxed{\quad \delta\in\{0,2\},\qquad
+   \exists h\in(\mathbb Z/p)^\times,\ c\in\mathbb Z/p:
+     D(p,q;c+hi\bmod p)=\delta+U_i
+          \quad(0\le i<p).\quad}                         \tag{1}
+\]
+In particular the two multisets of rational correction values on the two sides agree. The true source \(Y\), if actually finite, is the actual standard sphere when \(\delta=0\), or the actual Poincaré sphere in the orientation bounding the negative \(E_8\) plumbing when \(\delta=2\). Neither passing (1) nor a rank-one filling itself proves finiteness. Here all affine relabelings may be tested: this is an exact unmarked necessary screen from the true \((p,q,\Delta)\), not an assumption that the geometric core's particular marked homology class is any arbitrarily selected unit \(h\). It does not depend on a full Tange-realization classification.
+
+## 1. True low-genus finite recognition and the integral lens slope
+
+The genuine genus-two relative decomposition of \(S\) supplies a real Heegaard splitting of genus at most two for each actual filling by attaching the negative compression-body torus; the resulting filling handlebody is genuine. Thus the [actual low-genus finite-group proof, §§1–2](poincare-r03-an-actual-finite-group-at-heegaard-genus-at-most-two-forces-minimal-framed-instanton-rank.md) applies to the actual degree-one finite \(Y\). Specifically that proof produces the genuine twofold branched quotient over independently standard \(S^3\), proves the actual link orbifold irreducible and atoroidal, and uses its nonempty-ramification spherical uniformization to obtain a real spherical metric on \(Y\). If its actual linear deck group is trivial, this gives the standard sphere directly. Otherwise the same proof obtains a genuine Seifert structure by Scott's theorem for actual free finite linear groups. We use this obtained structure, not an abstract finite-group recognition.
+
+For completeness its genuine Seifert integral-homology-sphere possibilities are exactly the two named models. The actual closed abelian presentation excludes nonorientable base: crosscap conjugation gives \(2h=0\), the cone rows give \(a_i x_i+\beta_i h=0\), and the base row has twice the sum of crosscap generators. Positive rank or the genus-one nonorientable determinant \(4\prod a_i\) is incompatible with \(H_1=0\). The orientable base has genus zero since its handle generators would otherwise survive abelianization. Zero, one, or two true cone orders yield two genuine solid tori defining a genus-one volume, with meridian determinant one since \(H_1=0\), hence the standard sphere. With at least three true cones, the actual orbifold quotient of the finite group is finite and perfect. The only possible spherical base is a three-cone sphere, and its cyclic free abelian cone register has order \(\prod a_i/\operatorname{lcm}(a_i)=1\), forcing pairwise coprime orders. The only spherical such triple is \((2,3,5)\). Orient to negative rational Seifert Euler number \(e=-b+\sum\beta_i/a_i\), with \(0<\beta_i<a_i\). The actual integral homology determinant gives \(-30e=1\); its residues force the genuine normalized marks
+\[
+                 b=2,\qquad (\beta_2,\beta_3,\beta_5)=(1,2,4).
+\]
+These are the actual normalized circle-product and cap slopes of the standard \(E_8\)-boundary Poincaré sphere (or reverse all signs for its other orientation), as in the [genuine Seifert finite roster](poincare-r03-a-supplied-seifert-lens-exterior-has-an-exact-marked-sphere-and-poincare-degree-one-filling-roster.md). The identification is geometric in true supplied low Heegaard genus.
+
+Now suppose the actual exterior \(S\) is hyperbolic. The genuine \(J\) is the core of the actual cap \(\xi\) in this recognized actual \(Y\), and its compact exterior is exactly \(S\). The original real lens slope \(f\) has degree of magnitude \(p\), and its distance \(v\) from the actual meridian \(\xi\) is the absolute denominator of this genuine rational surgery coefficient. If \(Y\) is the standard sphere, the Culler–Gordon–Luecke–Shalen cyclic surgery theorem gives \(v=1\), since the actual meridian and lens slope are two cyclic slopes on the hyperbolic exterior (see also the exact statement quoted in [Boyer–Zhang, printed p.1005](https://www.nsm.buffalo.edu/~xinzhang/finite-JAMS.pdf#page=1)). If \(Y\) is the actual Poincaré sphere, [Caudell, *On lens space surgeries from the Poincaré homology sphere*, Corollary 1.5, physical p.4](https://arxiv.org/pdf/2308.15569#page=4) directly states that lens space surgeries on actual hyperbolic knots in this Poincaré sphere are integral. Its assertion is about the true supplied known Poincaré model, and reversing the actual orientation changes the surgery sign but not the denominator. Thus \(v=1\) in this case too. We use only this integral-slope corollary, not the paper's separate small-lattice-rank omitted Tange enumeration.
+
+The already supplied actual genus-two finite theorem gives framed instanton rank one for \(Y\). The earlier true planar height-distance theorem then yields \(p>(2g-1)v\); with \(v=1\) this is exactly \(p\ge2g\). This verifies the strict genus premise for this actual correction screen. The same premise holds for any genuine distance-one finite candidate of the planar exterior, whether hyperbolic or Seifert, by that same rank theorem. Orientation reversal, if needed to make the actual coefficient \(+p\), preserves the symmetric normalization of the Alexander polynomial.
+
+## 2. Exact rational correction vector and the absence of a marking ambiguity claim
+
+The true \(Y\) belongs to the two independently recognized models. Both orientations are Heegaard Floer integral L-spaces. In the conventions of [Ozsváth–Szabó, *Absolutely graded Floer homologies and intersection forms for four-manifolds with boundary*, §8.1, PDF physical p.46](https://arxiv.org/pdf/math/0110170#page=46), the sphere has correction term zero and the indicated negative-\(E_8\)-boundary Poincaré sphere has correction term two, with minus two for its opposite orientation. Indeed their explicit right-handed trefoil \(+1\)-surgery calculation gives the opposite Poincaré sphere tower starting at \(-2\) with no reduced group, and orientation reversal gives the named convention. Moreover [Tange, *On the non-existence of L-space surgery structure*, Theorem 1.1, PDF physical p.1](https://arxiv.org/pdf/0707.0197#page=1) rules out any positive integral lens surgery on that actual reverse-oriented Poincaré sphere. Its theorem explicitly uses the reverse orientation (the overline in the primary statement), not the positive-\(d\) model. This proves \(d(Y)\in\{0,2\}\) in the chosen actual positive-surgery orientation.
+
+The primary formula of [Ozsváth–Szabó, Proposition 4.8, physical pp.25–26](https://arxiv.org/pdf/math/0110170#page=25) computes the actual correction terms of \(-L(p,q)\) in its stated circular Spin-c index by the negative of the displayed square term, followed by subtraction of the corresponding smaller lens-space correction term. Reversing orientation gives exactly the displayed \(D\) recursion for \(L(p,q)=+p/q\) surgery, with terminal sphere zero. This yields \(D(p,1;i)=((2i-p)^2-p)/(4p)\), which checks the sign explicitly.
+
+Now use [Tange, *Lens spaces given from L-space homology 3-spheres*, §2, equation (4), PDF physical p.3](https://arxiv.org/pdf/0709.0141#page=3), which is expressly for an arbitrary actual Heegaard Floer L-space integral homology sphere with positive integral lens surgery, and uses this positive lens orientation (stated on its physical p.1). Its true surgery formula is
+\[
+                 d(Y)-d(Y_p(J),Q(i))+d(L(p,1),i)
+                         =2t_i(J) .
+\]
+The torsion coefficients in the actual surgery index are computed by the symmetric Alexander coefficients above for \(|i|\le p/2\); our verified \(p\ge2g\) ensures there are no missing farther translates with nonzero coefficient. For \(0\le i<p\) they are exactly \(t_{s_i}\), including the even midpoint, which is zero if \(p=2g\). Both the actual source and actual lens hypotheses are satisfied; this formula is the arbitrary-L-space absolute-grading extension of the original standard-sphere surgery formula. We use the affine nature of \(Q\), not an assumed matching of its specific slope basis to our real two-gap lens diagram. The original [Ozsváth–Szabó §7, physical p.36 and §10.3, physical pp.76–77](https://arxiv.org/pdf/math/0110170#page=76) explicitly uses the surjective equivariant surgery correspondence on the Spin-c torsors and tests all affine unit maps \(i\mapsto c+hi\) in the lens correction index. This is a finite overinclusive enumeration of the possible true correspondence, without asserting that every affine map realizes the actual marked core. Hence at least one such map must satisfy the second equation of (1) with \(d(Y)\) on its right.
+
+Summing that equation over all \(i\) eliminates the unknown affine bijection and gives \(d(Y)=\delta\) exactly. Moreover because \(p\ge2g\), all nonzero torsion coefficients occur with their full symmetric multiplicity in the sum. Directly,
+\[
+           2\sum_{i=0}^{p-1} t_{s_i}
+                         =2\sum_{k=1}^g k^2 a_k=\Delta''(1),
+\]
+since the coefficient of \(a_k\) in \(\sum t_{s_i}\) is \(k+2\sum_{i=1}^{k-1}(k-i)=k^2\). Thus the first check can also be computed from the mean correction difference and the exact true Alexander second derivative. This is an exact signed formula in the chosen positive-surgery orientation; the full vector still must agree with one affine relabeling. If neither genuinely possible orientation passes, there is no finite filling in the stated actual scope. If one passes, it labels the only possible finite known model in that orientation, not a proof of its occurrence.
+
+## 3. Small exact arithmetic controls, without occurrence assertions
+
+The [tiny rational control replay](replays/poincare-r03-actual-planar-correction-vector-control-replay.js) implements the displayed recursion, true integral height-polynomial division for the two numerical planar inputs, and the explicit affine test over exact rational integers. Its controls are:
+
+* the actual known standard-sphere trefoil \(+5\) lens \(L(5,4)\), with symmetric polynomial \(t-1+t^{-1}\), gives \(\delta=0\), affine assignments \((h,c)=(2,4),(3,4)\); the opposite lens orientation gives \(2/5\) and no assignment;
+* the numerical strict planar input \((j,k,r)=(22,5,3)\), genus eleven, gives \(\delta=2\) for \(q=3\), assignments \((5,12),(17,12)\), while the opposite gives \(15/11\) and none. This is compatible with the known Poincaré \(22\)-lens data, not a finite-group claim for an arbitrary chart realizing just these integers;
+* the numerical input \((11,4,3)\), with polynomial \(t^2-1+t^{-2}\), yields mean values \(2/11,-1/11\), neither admissible, and no assignment. This is an arithmetic negative control rather than a proof that this strip occurs geometrically.
+
+These few controls check the normalization of (1); no new finite threshold, count of actual terminal diagrams, or Tange classification is inferred from them.

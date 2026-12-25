@@ -1,0 +1,19 @@
+# The actual branched Whitehead cable fibre normally generates and has a simple witness at zero twist
+
+Supply the [actual marked native Whitehead satellite double branched cover](poincare-r03-the-actual-native-whitehead-satellite-double-branched-cover-has-a-marked-order-two-cable-core.md) in a nonstandard simply connected original \(Y\). Keep its actual decomposition into the two physical copies of \(D=B'(\alpha_j)\) and the actual middle order-two cable space \(P\). Write \(h=x_0^2\) for its actual regular fibre, oriented by that marked cable word, and let \(G\) be the group of this very branched cover.
+
+Then \(h\) is a nonidentity actual normal generator of \(G\), and its ordinary homology class generates the actual cyclic group of order \(|1-4\epsilon k|\). In the genuine zero-twist case \(k=0\), this actual **branched cover group itself** has a finite nonabelian simple quotient detecting the marked \(h\). No auxiliary finite-index subgroup is required for that statement. We assert no such simple witness at all twists and do not identify the supplied base \(Y\) with a known sphere.
+
+## The actual normal closure and the finite simple witness
+
+The real \(P\)-side injections and the genuine \(D\)-side injections identify the group as the actual tree amalgam of these three pieces. In particular the genuine cable group embeds in \(G\), and \(h\) is nontrivial there (already \([x_0^2]\ne0\) in the absolute homology of \(P\)). The real two peripheral markings identify the meridians \(U_0,U_1\) of the two \(D\)-copies with \(h^\epsilon,h^{-\epsilon}\), respectively, with the indicated actual access conjugacies. For each copy, filling on this actual \(U_i\) is the same genuine \(D(\alpha_k)=Y\). Since the supplied \(Y\) is simply connected, the true \(U_i\) normally generates the corresponding \(D\)-group by the actual solid-torus filling presentation.
+
+Now kill \(h\) in the whole tree amalgam. This kills both genuine \(U_i\)'s, hence the two indicated vertex groups of the \(D\)-copies. Their actual boundary identifications therefore kill the two genuine companions \(f_0,f_1\) in \(P\). These generate the actual cable group (its presentation uses \(f_0,x_0=f_1^{-1}f_0\)), so the full quotient is trivial. Thus the asserted normal generation tracks the original fibre, not an unspecified weight-one element of a group with the same homology. In the actual homology computation \(f_1=-f_0\) and
+\[
+                        [h]=2(f_0-f_1)=4f_0 .
+\]
+Since \(1-4\epsilon k\) is relatively prime to four, this very class generates the cyclic homology of the indicated order.
+
+For the finite witness, the genuine compact cable space is irreducible: it is the known-sphere exterior of the nonsplit \((2,\pm4)\) torus link. Each actual \(D\)-side is irreducible, since a sphere there bounds a ball in the actual derivative zero surgery and that ball cannot contain the injected derivative lower torus. Gluing the three irreducible orientable pieces along their actual incompressible boundaries gives a genuine irreducible closed branched cover (the usual innermost-circle sphere reduction). Its injected internal tori make it Haken. Thus [Hempel, Theorem 1.1](https://www.degruyterbrill.com/document/doi/10.1515/9781400882083-018/html) gives residual finiteness of this actual group, without applying any general closed manifold recognition.
+
+If \(k=0\), the already computed homology is zero, so \(G\) is perfect. Choose an onto finite quotient \(Q\) detecting its actual nonidentity \(h\). The image of \(h\) normally generates \(Q\) and \(Q\) is nontrivial perfect. Any maximal proper normal subgroup of \(Q\) omits this particular normal generator. Passing to the corresponding finite simple quotient therefore still detects \(h\); that quotient is perfect, hence nonabelian. This requires no simplicity statement about the entire finite image and no prescribed target size.

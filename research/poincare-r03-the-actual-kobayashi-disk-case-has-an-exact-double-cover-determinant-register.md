@@ -1,0 +1,40 @@
+# The actual Kobayashi disk case has an exact double-cover determinant register
+
+## 1. The true pinch comparison and its ordinary double covers
+
+Retain the actual higher-genus charge-two pants comparator \(L=X(f)\), with genuine connected ordinary double cover \(L_2\) of first homology \(C_M\), \(M=2g+1\ge5\). Here the group and its order come from the [actual comparator double cover](poincare-r03-the-actual-charge-two-comparator-has-a-marked-generalized-dihedral-quotient-from-its-double-cover.md). Suppose the actual toroidal \(L\) has the marked Kobayashi case (iii): its true Seifert piece \(P\) has disk base with \(s=2\) or \(3\) actual cone orders \(a_i\ge2\), the other true piece \(B\) is the exterior of an actual two-bridge knot \(K\) in the known \(S^3\), and its real meridian \(\mu\) equals the transported true regular fibre \(h\) of \(P\), up to orientation. This is the actual marking of [Kobayashi's main theorem, printed p.437](https://ir.library.osaka-u.ac.jp/repo/ouka/all/6170/ojm21_02_14.pdf#page=2). Such a case is a supplied real hypothesis, not inferred from any polynomial or rank.
+
+In this case exactly one of the following necessary marked registers holds:
+* All actual cone orders are odd and pairwise coprime, and the actual two-bridge numerator \(\det K\) equals \(M\).
+* There are three actual cones, exactly two even orders of gcd two and one odd order \(M\). This odd order is coprime to the two even ones. In particular the two-even case is impossible for a genuine two-cone \(P\).
+
+Let \(\lambda\) be the real preferred longitude of \(K\subset S^3\). Replace the true \(B\) by a genuine solid torus \(V\) with meridian the actual \(\lambda\) on the common torus \(T\), putting \(Q=P(\lambda)\) with this marked replacement. Ordinary Mayer--Vietoris identifies \(H_1(Q)\) with \(H_1(L)=C_2\), by the identity on \(P\) and by matching the actual knot-meridian generator of \(H_1(B)\) with the actual core generator of \(H_1(V)\). Both boundary maps are genuinely \(\mu\mapsto1,\lambda\mapsto0\). In particular the unique nonzero mod-two characters of the two closed manifolds correspond on \(P,T\), and on the indicated free generator. The replacement is an actual topological solid-torus filling, not an identification of the actual \(B\) with a solid torus.
+
+If this common character is nonzero on \(\mu\), the actual \(B,V,T\) lifts are connected and the two actual boundary generators upstairs are \(\widehat\mu,\widehat\lambda\) projecting to \(2\mu,\lambda\). The genuine lifted knot exterior \(B_2\) has
+\[
+ H_1(B_2;\mathbb Z)=\mathbb Z[\widehat\mu]\oplus H_1(\Sigma_2(K);\mathbb Z),
+ \qquad [\widehat\lambda]=0 .
+\]
+Indeed a genuine Seifert surface of \(K\) lifts with one actual boundary \(\widehat\lambda\): its fundamental group has zero old meridional character since each closed curve on it may be pushed sideways off that same surface before computing the actual intersection number. The actual ordinary double-cover character \(\deg/2\) on \(B_2\) makes \([\widehat\mu]\) primitive of degree one; the actual branched cap has meridian \(\widehat\mu\) (the covering meridian projects twice around the original knot). Its genuine filling thus gives the complementary summand, and the actual \(\widehat\lambda\) class is zero by the lifted surface. The true two-bridge branched cover is a lens space, by gluing the actual double covers of the two trivial two-string balls, each a solid torus. Its actual order is the two-bridge numerator, equivalently the usual knot determinant, denoted \(\det K\) here; see the explicit Schubert marking in [Grigsby, §4, printed p.1374](https://msp.org/agt/2006/6-3/agt-v6-n3-p13-s.pdf#page=20). The actual \(V_2\) has identical boundary columns on its one \(\mathbb Z\), with \(\widehat\mu\) its core generator. The restriction to the real \(P\) is the same connected cover in the two constructions. Thus true cover Mayer--Vietoris, using these identical columns and the actual extra cyclic summand on \(B_2\) disjoint from their images, gives
+\[
+                 H_1(L_2)\cong H_1(Q_2)\oplus C_{\det K}.
+\]
+If the character is zero on \(\mu\), it is trivial on \(B,V,T\). They lift as two actual copies each, and the connected lift of \(P\) is again the same in both constructions. The two actual boundary homology maps are identical on each corresponding pair of copies, so actual Mayer--Vietoris now gives \(H_1(L_2)\cong H_1(Q_2)\). In both arguments only the genuine cover incidence is used, with no assumption that the original restoring core avoids this decomposition.
+
+## 2. The genuine Seifert cover of the section cap
+
+The real \(\lambda\) is a section of \(P\), since \(\Delta(\mu,\lambda)=1\) and \(h=\mu\) on the common torus. Thus \(Q\) is an actual Seifert structure over \(S^2\) with the same true cone orders \(a_1,\ldots,a_s\), no new exceptional point, and signed rational Euler number \(e\). Its actual homology determinant is
+\[
+                 \left(\prod_i a_i\right)|e|=2 .
+\]
+Killing the real regular fibre gives the base orbifold group, with abelianization of order \(\prod_i a_i/\operatorname{lcm}_i a_i\), a divisor of two. This makes all odd orders coprime to every other cone order and allows at most two even orders, with gcd two when both occur. Exactly one even order is impossible: the corresponding normalized Seifert numerator is odd, so its term alone in the genuine homology determinant is odd, while every other term has an even factor.
+
+If all orders are odd, the unique nonzero mod-two character sends \(h\) to one (if it vanished, all actual cone sections would also vanish by their odd relations). The actual \(Q_2\) is the degree-two fibrewise cover with the same base and same cone orders, and Euler number \(e/2\). Explicitly, for genuine presentation \(x_i^{a_i}h^{\beta_i}=1\), \(\prod x_i=h^{-b}\), use \(x_i'=x_i h^{\delta_i}\) of even character and use \(h^2\) as the actual lifted regular fibre. Here \(\delta_i\in\{0,1\}\) cancels the mod-two character. The lifted coefficients are \(\beta_i'=(\beta_i-\delta_i a_i)/2\), still coprime to the odd \(a_i\), and the true section obstruction is \(b'=(b-\sum_i\delta_i)/2\), making the Euler expression exactly \(e/2\). It follows that \(|H_1(Q_2)|=1\). Since \(\mu=h\), the connected-cover case of §1 gives \(M=\det K\).
+
+If both even orders occur, the mod-two character kills \(h\) by either even cone relation with odd numerator, and kills every odd cone section. The actual base relation and its nontriviality then give character one on both even sections. Thus \(Q_2\to Q\) is the actual Seifert pullback over the degree-two base orbifold cover, branched as a surface exactly over the two even cone centres; the base is a sphere. Each even cone order \(a_i\) lifts to one true cone of order \(a_i/2\) (order one ordinary), while each odd cone lifts twice with its original order. The regular-fibre covering degree is one, and the true rational Euler number is \(2e\): on the ordinary punctured-base circle product the total section obstruction doubles, and the actual local lifts contribute twice each old rational term, by two ordinary copies over an odd cone or by the one genuine cone of halved order over an even cone with numerator unchanged modulo that new order. Any integral normalization is absorbed by the same actual section change. Hence
+\[
+       |H_1(Q_2)|=\frac{\prod_i a_i}{4}
+                      \left(\prod_{a_i\ {\rm odd}}a_i\right)2|e|
+                 =\prod_{a_i\ {\rm odd}}a_i .
+\]
+Here \(\mu=h\) is even, so the two-copy comparison in §1 gives \(M=\prod_{a_i\ {\rm odd}}a_i\). With \(s=2\) this is one, impossible for the actual \(g\ge2\). With \(s=3\) it is the genuine single odd cone order, giving precisely the second register. No arbitrary toroidal occurrence or closed finite-group recognition is asserted.
