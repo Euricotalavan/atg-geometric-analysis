@@ -6,7 +6,7 @@ Which metric spaces admit one compatible system of tensor spectral prices? This 
 
 [English manuscripts, PDFs and verification programs](#manuscripts)
 
-**Latest topology research update (R530):** [Strong genus-three simple-connectivity obstruction through 29 contacts](research/R530-strong-genus-three-simply-connected-contact-threshold-thirty.md) — 11 independently reviewed notes and seven exact replay sources. Every actual complete meridian diagram of a strongly irreducible genus-three splitting of an integral homology sphere with at most 29 geometric contacts has nontrivial original fundamental group. The hypothetical simply connected case therefore requires at least 30 contacts in every complete system of that supplied splitting. This is a bounded-contact theorem, not an arbitrary contact bound, genus reduction, obstruction to every finite nontrivial original, nor a new general Poincaré proof.
+**Latest topology research update (R531):** [Finite short diagrams, actual cap structure and Lean arithmetic](research/R531-finite-short-diagram-cap-structure-and-lean-arithmetic.md) — 20 independently reviewed research notes and four small Lean 4.19.0 kernel-checked arithmetic sources with companion audits. A finite original in a supplied strong genus-three diagram through 29 contacts must lie in the specific nonzero rank-three branch, abstractly $2I$ with absolute Casson invariant one. A supplied simply connected nonzero connected two-contact chart has exactly one finite cyclic cap and one infinite irreducible non-instanton-L-space cap. Neither result forces an arbitrary diagram into these charts; the Lean work formalizes only the isolated arithmetic, not the topology.
 
 ### Topology: common-kernel systoles
 
