@@ -6,7 +6,7 @@ Which metric spaces admit one compatible system of tensor spectral prices? This 
 
 [English manuscripts, PDFs and verification programs](#manuscripts)
 
-**Latest topology research update (R526):** [Complete two-star nine/ten obstruction and marked Seifert residues](research/R526-complete-two-star-nine-ten-obstruction-and-marked-seifert-residues.md) — 26 independently reviewed notes and 10 exact replay sources. The supplied connected light 9/10 two-star branch now excludes every finite strongly irreducible original at total ≤29 (32,728 short rank-two/rank-two settings, 32,380 genuine weak witnesses, 348 exact original-group witnesses). The missing-star physical domain is extended and one subbranch closed; new actual Seifert and mixed-root constraints remain scoped. No arbitrary forcing claim.
+**Latest topology research update (R527):** [Finite genus-three disconnected two-contact and no-two 29-contact obstructions](research/R527-finite-genus-three-disconnected-two-contact-and-no-two-n29-obstructions.md) — 37 independently reviewed research notes and six exact replay sources. Every actual disconnected opposite-sign two-contact chart in a strong genus-three integral homology sphere has infinite original group, without contact bound. Every finite actual strong genus-three diagram at total ≤29 must have a connected mixed two-contact pair and all widths at least eight. New connected-chart and reciprocal instanton results are scoped; general forcing remains open.
 
 ### Topology: common-kernel systoles
 

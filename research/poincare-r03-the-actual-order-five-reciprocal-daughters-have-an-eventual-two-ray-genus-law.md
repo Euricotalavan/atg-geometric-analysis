@@ -1,0 +1,40 @@
+# The actual order-five reciprocal daughters have an eventual two-ray genus law
+
+Retain the actual link \(\rho\cup f\) in \(Y\), its genuine hyperbolic two-cusp exterior \(W\), and the actual reciprocal daughter exteriors \(E_n=W(\mu_f+n\lambda_f^Y)\) in the integral homology spheres \(Y_n\), as in the [actual signed reciprocal comparison](poincare-r03-reciprocal-surgery-on-the-actual-order-five-opposite-cone-fibre-preserves-the-old-marked-comparison.md) and [actual two-cusp theorem](poincare-r03-drilling-the-actual-order-five-opposite-cone-fibre-gives-a-hyperbolic-two-cusp-parent.md). Write \(k=\operatorname{lk}_Y(\rho,f)=5c\ne0\), set \(u,v\in H^1(W;\mathbb Z)\) to be dual to the actual meridians \(\mu_\rho,\mu_f\), and denote the Thurston norm of the dual of a cohomology class \(\phi\) on \(W\) by \(x_W(\phi)\). Let \(g_n\) be the actual Seifert genus of the retained \(\rho\) knot in \(Y_n\).
+
+For all sufficiently large \(|n|\),
+\[
+   2g_n-1=x_W(u-nk v)-|k| .
+\]
+In particular there are integers \(A_+,A_-\) with
+\[
+   2g_n=|n|\,|k|\,x_W(v)+A_{\operatorname{sgn} n}\qquad (|n|\text{ sufficiently large}),
+   \qquad x_W(v)\ge |k|+1,\qquad x_W(v)\equiv |k|+1\pmod 2 .
+\]
+Thus along either actual end the genus increases by exactly \(|k|x_W(v)/2\) per step away from zero, at least \(|k|(|k|+1)/2\). In the actual original \(Y\), any spanning disk for \(f\), if one exists, meets \(\rho\) transversely in at least \(|k|+2\) points. More generally a connected oriented spanning surface for \(f\) of genus \(b\) meeting \(\rho\) transversely in \(r\) points satisfies \(2b+r\ge |k|+2\). No statement here assumes that \(f\) is an unknot, recognizes \(Y\), or asserts simple connectivity or any Floer condition for the daughters.
+
+## 1. Actual restricted class and the winding term
+
+Write \(\lambda_f=\lambda_f^Y\). The true link homology gives \([\lambda_\rho]=k[\mu_f]\) and \([\lambda_f]=k[\mu_\rho]\). The \(f\)-filling relation is \([\mu_f]+nk[\mu_\rho]=0\). Thus the integral character of \(H_1(E_n)=\mathbb Z[\mu_\rho]\) taking the retained actual meridian to \(+1\) restricts to \(u-nkv\). Poincaré–Lefschetz duality identifies restriction of a character with cutting a dual relative surface along the actual filled tube, which is precisely the map \(\rho_b\) of [Baker–Taylor, pp. 1–2, equation (‡)](https://arxiv.org/pdf/1608.02443#page=2). On the new tube, a curve \(r\mu_f+s\lambda_f\) with \(s-nr=\pm1\) represents the oriented new core up to sign, since its intersection with the actual filling meridian is one. Its value under the restricted character is \(k(s-nr)\). The winding number is exactly \(|k|\); no geometrically minimal puncture count is assumed.
+
+The actual \(W\) is compact, connected, orientable, irreducible and boundary-irreducible, with torus boundaries. Its hyperbolic interior excludes both a cable space and a torus product. The actual slopes \(\mu_f+n\lambda_f\) are pairwise distinct. [Baker–Taylor, Theorem 4.6, pp. 10–11](https://arxiv.org/pdf/1608.02443#page=10) therefore gives the exact norm equality
+\[
+          x_W(u-nkv)=x_{E_n}(\widehat u_n)+|k|
+\]
+outside a finite set of integers, with \(\widehat u_n\) the oriented meridian character just used. The theorem is for this actual exterior and does not require reciprocal surgery on an unknot; we do not apply the paper's later unknot-family formulation.
+
+For sufficiently large \(|n|\) the filled exterior \(E_n\) is itself hyperbolic. Its one boundary torus is incompressible, and \(H_2(E_n;\mathbb Z)=0\), by the homology sphere ambient and the knot exterior sequence. To see that \(x_{E_n}(\widehat u_n)=2g_n-1\), start with a norm minimizer, cap and push in innermost inessential boundary circles using boundary collars, then discard closed components, which are zero in homology. All remaining essential boundary circles are parallel on the actual torus. Their algebraic total is the primitive new longitude by duality, so their slope is the longitude and the difference of the two orientation counts is one. Whenever both orientations occur, pair adjacent opposite circles by the annulus between them in the boundary and push the resulting oriented surface slightly into the collar. This preserves the relative class and does not increase the norm: the affected components have no disks (essential boundary and incompressibility of the torus), and attaching an annulus preserves their summed Euler characteristic, whether it connects two components or joins two ends of one. Remove closed components as before. The final component with boundary is a genuine Seifert surface with one longitude; the standard radial annulus in the meridional solid torus gives a spanning surface for the actual retained knot. Its genus is positive since a disk would compress the boundary. The reverse inequality follows from a least-genus Seifert surface.
+
+## 2. Two affine ends and the marked disk obstruction
+
+By [Thurston, Theorem 2](https://people.math.harvard.edu/~ctm/home/text/others/thurston/norm/norm.pdf#page=5), \(x_W\) is the maximum of finitely many linear forms on the actual real cohomology (equivalently use the finite dual norm polytope). For \(\eta=\pm1\) and \(t\to+\infty\), the maximum at \(u-t\eta k v\) is eventually the maximum over exactly those forms whose slope in \(t\) is maximal. The latter slope is \(|k|x_W(v)\) for either sign, since the norm is symmetric and homogeneous. The remaining maximum is constant in \(t\), proving the two affine formulas, with integral intercepts by the integer norm values and integer slope.
+
+In the actual \(E_n\) the maintained alternate \(\sigma\) is reducing: the physical capped sphere has a nontrivial lens factor on one side and the infinite hyperbolic-base trefoil filling on the other, so it bounds a ball on neither side. The true alternate coefficient in the new preferred frame of the same knot is \(5N-nk^2\). For every sufficiently large \(|n|\) the [Matignon–Sayari Corollary 1.2, p. 128](https://www.math.sci.hiroshima-u.ac.jp/hmj/v33.1/P127-136.PDF#page=2), on the actual hyperbolic \(E_n\) with its longitudinal slope, gives
+\[
+         |5N-nk^2|=\Delta(\sigma,\lambda_{\rho,n})\le 2g_n-1 .
+\]
+Its proof excludes the twice-pierced reducing sphere alternative by essential annuli; this is the general one-torus hyperbolic statement, not the paper's later \(S^3\)-knot specialization. Divide by \(|n|\) and let \(|n|\to\infty\) in the two-ray formula. The result is \(k^2\le|k|x_W(v)\), so \(x_W(v)\ge|k|\).
+
+For the improvement by one, take a norm minimizer representing the dual of \(v\). By duality its actual boundary totals are \(\pm\lambda_f\) on \(T_f\) and \(\pm k\mu_\rho\) on \(T_\rho\): \(v(\mu_f)=1,v(\lambda_f)=0,v(\mu_\rho)=0,v(\lambda_\rho)=k\). Cap and push in inessential boundary circles by collars and remove sphere components by irreducibility; disks with essential boundary cannot occur. Norm does not increase, hence remains minimal. On each torus the remaining essential circles are parallel, so their counts mod two equal the absolute coefficient of its primitive boundary slope mod two. On every oriented component with nonpositive Euler characteristic, \(-\chi\) is congruent to the number of boundary circles mod two; closed components contribute an even number. Thus the norm is \(1+|k|\) mod two. Together with the preceding inequality this proves \(x_W(v)\ge|k|+1\) and also makes the two genus slopes integral.
+
+Finally remove the actual tubes from any connected oriented spanning surface for \(f\) intersecting \(\rho\) in \(r\) transverse points. Choose its genuine radial collar at \(f\), so the boundary at \(T_f\) is the preferred longitude, and each puncture at \(T_\rho\) is meridional, with signed total determined by \(k\). The punctured surface represents the dual of \(v\): its oriented intersection values on the two actual meridians are \(0,1\). Since \(r\ge|k|\ge5\), its Euler complexity is \(2b+r-1\). Hence \(2b+r-1\ge x_W(v)\ge |k|+1\), giving the stated bound including the disk case.
