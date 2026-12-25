@@ -6,7 +6,7 @@ Which metric spaces admit one compatible system of tensor spectral prices? This 
 
 [English manuscripts, PDFs and verification programs](#manuscripts)
 
-**Latest topology research update (R523):** [Opposite sole-square closure and mixed-root solid-torus reduction](research/R523-opposite-sole-square-closure-and-mixed-root-solid-torus-reduction.md) — 25 independently reviewed notes; each supplied narrow-clean/wide-sole-square short-chart traversal has 480/488 actual weak witnesses and the eight remaining have actual PSL(2,7)/PSL(2,13) quotient witnesses. Nonconjugate mixed-root finite branch reduces to a unique nonseparating solid-torus cap at minimum genus four; three explicit product references are fibred and have infinite group. General forcing remains open.
+**Latest topology research update (R524):** [Wide conjugate theta closure and instanton opposite-lid obstruction](research/R524-wide-conjugate-theta-closure-and-instanton-opposite-lid-obstruction.md) — 19 independently reviewed notes; all 1,424 supplied wide-conjugate settings in each traversal have actual weak pairs, so finite strong light nine/ten two-star charts must be both clean. A genuine injected opposite-lid comparison with simply connected original excludes instanton-L-space opposites (including finite groups); the three genuine product references independently have instanton and hat Floer ranks three. General forcing remains open.
 
 ### Topology: common-kernel systoles
 

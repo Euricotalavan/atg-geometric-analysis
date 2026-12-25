@@ -1,0 +1,54 @@
+# The three actual product reference originals have one odd reduced Floer generator and correction term two
+
+For every [actual oriented product reference](poincare-r03-three-explicit-marked-product-comparisons-have-genuine-positive-integral-homology-sphere-restorations.md), over \(\mathbb F_2\) its actual original satisfies
+\[
+ \dim HF^+_{\rm red}(Y)=1,\qquad \chi(HF^+_{\rm red}(Y))=-1,\qquad
+ \operatorname{rk}\widehat{HF}(Y)=3,\qquad d(Y)=2 .
+\]
+The actual restoring knot has exactly two next-to-top hat knot Floer generators. If \(M\) is the absolute Maslov degree of its unique top Alexander generator, they are in absolute degrees \(M-1\) and \(2\); the reduced ambient generator is in degree \(M-1\). This is an exact computation of these ranks and the correction term, not a value of \(M\), and not a claim about a rational-only version of the invariant.
+
+## 1. The actual plus cone and its top corner
+
+Write \(n_0=nm=2g-1\) for the genuine positive restoring alternate framing in these references. That observed alternate is the actual oriented lens-space sum, hence has pure plus tower in every spin-\(c\) row. Work over \(\mathbb F_2\) throughout; the [actual fibering theorem](poincare-r03-the-critical-pages-of-the-three-actual-product-references-give-genuine-fibre-exteriors.md) and [non-L-space theorem](poincare-r03-the-three-actual-product-reference-originals-are-not-l-spaces-by-a-finite-cover-monodromy-test.md) apply to this same actual exterior and source. In particular \(\dim HF^+_{\rm red}(Y)>0\). Let \(C=CFK^\infty(Y,\rho)\) be a reduced bifiltered model, obtained over this field by cancelling the differential preserving both coordinates, so its associated graded groups at a fixed \(j-i\) are the actual Alexander hat groups. Hence \(|j-i|\le g\). Set
+\[
+ A_s=C\{\max(i,j-s)\ge0\},\quad B=C\{i\ge0\},\quad
+ K_s=C\{i<0,\ j\ge s\}.
+\]
+There is a short exact sequence of complexes \(0\to K_s\to A_s\xrightarrow{v_s}B\to0\), with \(v_s\) the actual degree-preserving vertical projection.
+
+For clarity about the cone, use [Ozsváth–Szabó, *Knot Floer homology and integer surgeries*, Theorem 4.1 and §4.1, physical pp. 24–26](https://msp.org/agt/2008/8-1/agt-v8-n1-p05-p.pdf#page=24). In each spin-\(c\) row at \(+n_0\) there is exactly one central source in the interval \(-g+1\le s\le g-1\), with left-tail horizontal and right-tail vertical chain equivalences: for \(s\le-g\) the horizontal quotient is all of \(A_s\) by the width bound, and for \(s\ge g\) the vertical quotient is all. In the positive-surgery truncation of that theorem cancel the right-tail vertical maps starting at the central end and the left-tail horizontal maps starting at that end, or use the corresponding inclusion of the sole surviving source after elementary cone cancellation. No noncentral source or target survives, and no differential on the surviving central \(A_s\) is changed: the eliminated positive-tail summands map only to outputs farther to its right via their other map, and the eliminated negative-tail summands only farther to its left. Choosing the truncation large enough as in §4.1 proves \(H(A_s)\cong\mathcal T^+\) for each central \(s\), with its inherited grading up to the explicit surgery shift. The same cancellation holds with the inherited grading and respects the spin-\(c\) row. It does not require a source L-space.
+
+Denote \(R=HF^+_{\rm red}(Y)\) and \(b=\dim R\). Write \(V_s\) for the exponent on the infinite tower of \((v_s)_*\). Its image is exactly the tower of \(H(B)\): the tower projection is the surjective \(U^{V_s}\), and a \(U\)-divisible module maps trivially to the finite \(U\)-nilpotent quotient \(R\). Thus there is an exact graded sequence
+\[
+        0\longrightarrow R[-1]\longrightarrow H(K_s)
+                    \longrightarrow \ker(U^{V_s}\vert_{\mathcal T^+})\longrightarrow0
+\]
+for every central \(s\), where the first map is the connecting homomorphism, dropping the Maslov degree by one. Here \(\dim H(K_s)=b+V_s\), and the tower kernel is even: the source and target tower gradings agree modulo two under a nonzero degree-preserving map that on homogeneous terms differs by powers of \(U\), and the integral-homology-sphere tower is even with the usual absolute Euler convention. The latter also follows from \(\chi\widehat{HF}(Y)=1\): any finite reduced part contributes zero to the Euler characteristic of the \(U\)-kernel/cokernel exact sequence, leaving the tower's even bottom.
+
+At \(s=g-1\) the only corner is \((-1,g-1)\). Its homology is the unique top hat generator shifted by \(U\) (absolute degree \(M-2\)), using [Ozsváth–Szabó, *Heegaard Floer homologies and contact structures*, Theorem 1.1, physical p.2](https://arxiv.org/pdf/math/0210127#page=2) and mirror duality to read the top group in \(Y\). The actual leading Alexander coefficient is \(+1\), so \(M\) is even. Thus \(b+V_{g-1}=1\); the actual non-L-space result forces \(b=1\) and \(V_{g-1}=0\). The connecting map identifies the entire \(R\) with this corner shifted up one Maslov degree, so its unique generator is odd of degree \(M-1\). Since \(b=1\), \(U\) acts by zero on the finite quotient. The short exact sequence with the full tower splits as a module, because the divisible tower over the PID \(\mathbb F_2[U]\) is injective. The exact sequence for multiplication by \(U\) now gives \(\dim\widehat{HF}(Y)=2+1=3\) (two from the reduced summand and one from the tower).
+
+## 2. The next corner and its genuine grading
+
+The adjacent exponent satisfies \(0\le V_{g-2}\le V_{g-1}+1=1\). Directly, \(U\) gives a well-defined map \(A_{g-1}\to A_{g-2}\) (it lowers both coordinates once), and \(v_{g-2}\circ U=U\circ v_{g-1}\) on these complexes. The restriction of this first map to towers is a nonnegative \(U\)-power, giving the inequality, since high tower levels survive the projection. The finite corner \(K_{g-2}\) has only three positions:
+\[
+ x:\ (-1,g-1),\quad H:\ (-1,g-2),\quad z:\ (-2,g-2).
+\]
+The ends \(x,z\) are the one-dimensional top generator, respectively at Maslov degrees \(M-2,M-4\). The middle \(H\) is the next-to-top group at its degree shift \(-2\). Its Euler characteristic is zero by the actual \(T^{g-1}\) coefficient, already checked in the non-L-space proof. Therefore \(\chi K_{g-2}=2\). Its homology dimension \(b+V_{g-2}\le2\) is consequently exactly two and purely even, and \(V_{g-2}=1\).
+
+Projection of \(A_{g-2}\) to \(A_{g-1}\) commutes with the same vertical map to \(B\). It induces the literal projection \(K_{g-2}\to K_{g-1}\) with \(x\mapsto x\), killing \(H,z\). By naturality on the shared connecting class of \(R\), this projection is onto on homology. Hence some cycle in \(K_{g-2}\) contains \(x\) with nonzero coefficient. Its middle-coordinate differential is exactly that coefficient times the middle component of \(\partial x\), since the reduced differential provides no differential internal to a position and no other position can map into \(H\). Thus \(\partial x\) has zero middle component. The direct \(x\to z\) differential is zero as both ends are even; the only possible remaining differential runs from \(H\) to \(z\) and has rank at most one. If \(r=\dim H\), the already computed corner homology dimension is \(2=(r+2)-2\operatorname{rk}\partial\), so \(r\le2\). Since the actual non-L-space theorem gave positive even rank, \(r=2\) and this last differential is nonzero.
+
+The odd generator in \(H\) maps nontrivially to \(z\), so its absolute degree before the corner shift is \(M-1\). The other (even) generator is the surviving middle class; it is the kernel of the projection on homology to the \(x\)-corner. In the preceding connecting exact sequence this kernel identifies with the one-dimensional tower kernel for \(V_{g-2}=1\), because the \(R[-1]\) summand projects isomorphically onto the \(x\)-corner by naturality. As the degree-preserving vertical map is \(U\) on those towers, that tower kernel has degree \(d(Y)-2\). Undoing the corner shift \(-2\) puts the even next-to-top hat generator in degree \(d(Y)\).
+
+## 3. Exact spin calibration in the actual oriented lens target
+
+The true zero-centred row is the unique spin row at the odd slope \(n_0\). The finite corner \(K_0\) has Euler characteristic \(t_0=\sum_{j>0}j[T^j]\Delta_\rho(T)\), because each Alexander-\(j>0\) group contributes its \(j\) negative-\(i\) translates with unchanged parity. From the same exact sequence and the now-known odd \(R\),
+\[
+                         t_0=V_0-\chi R=V_0+1 .
+\]
+The [actual Fox polynomial](poincare-r03-the-three-actual-positive-product-references-have-casson-minus-two-by-an-independent-fox-calculation.md) gives \(t_0=11,12,14\) in the three rows. Use the absolute grading in Ozsváth–Szabó Theorem 4.1 and its equation (2), physical pp. 24 and 10. The sole surviving \(A_0\) has its inherited grading shifted by \(d(L(n_0,1),0)\). In the grading preceding Theorem 4.1 its \(B_0\) is shifted by \(-1\) and \(v_0\) drops degree one, so \(A_0\) uses its inherited degree before addition of the explicit shift. The same normalization can be checked on the unknot in \(S^3\), where \(A_0=B\) has bottom degree zero. As its pure tower maps by \(U^{V_0}\) to the source tower, it has inherited bottom degree \(d(Y)-2V_0\). Thus in these **pure central rows**, without assuming the original is an L-space,
+\[
+          d(Y_{n_0}(\rho),\mathrm{spin})
+                       =d(Y)-2V_0+d(L(n_0,1),0).
+\]
+
+The actual targets are \(L(3,2)\#L(23,4)\), \(L(5,2)\#L(17,3)\), \(L(9,2)\#L(11,3)\) in the positive-surgery lens convention. The signs and actual lens labels come from the reference construction, not from abstract group orders. The unique spin structure restricts to the two lens spin structures. In [Ozsváth–Szabó's recursion, Proposition 4.8, physical pp. 25–27](https://arxiv.org/pdf/math/0110170#page=25), use the sign for positive \(a/b\) surgery, the spin label \(2i=b-1\bmod a\), and add across the actual lens summands. This gives output corrections \(-1,1,1/2\), respectively, and \(d(L(n_0,1),0)=(n_0-1)/4\). These arithmetic values also occur in the [independent numerical table and recurrence, §§2–3](poincare-r03-every-actual-injected-nonunit-two-l-space-endpoint-has-original-correction-four-and-casson-minus-two.md#2-genuine-spin-correction-term-and-the-separate-casson-surgery-check); only its numerical lens recursion and actual polynomial sums are used here, **not** its conditional value for \(d(Y)\). Substituting \(V_0=10,11,13\) in the last absolute formula gives \(d(Y)=2\) in each actual orientation. Hence the even next-to-top generator found above is at absolute degree \(2\), as asserted. This also agrees with the independently computed Casson number \(-2\) and the odd reduced-generator parity.
