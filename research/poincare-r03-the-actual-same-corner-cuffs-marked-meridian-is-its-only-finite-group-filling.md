@@ -1,0 +1,27 @@
+# The actual same-corner cuff's marked meridian is its only finite-group filling
+
+## 1. Actual scope and the two topological bands of slopes
+
+Keep the actual simply connected old same-corner comparison and the genuine old cuff \(c\), with true peripheral coordinates \((\mu_c,\lambda_c)\), from [the actual toroidal preferred-zero theorem](poincare-r03-the-actual-same-corner-cuff-zero-filling-is-irreducible-and-toroidal-and-the-cuff-is-not-fibred.md) and [the actual deep genus-two cut](poincare-r03-the-actual-same-corner-cuff-has-a-closed-injected-genus-two-surface-in-its-exterior-and-every-nonunit-numerator-filling.md). The actual old knot \(c\) has genus one, is not fibred, and has irreducible exterior by these proofs. Then its actual meridian is its **only** finite-group filling slope. In particular every actual nonmeridional recipient, including all nontrivial reciprocal homology-sphere recipients, has infinite fundamental group. This is a conclusion about this supplied marked cuff exterior, not the existence of such a cuff in arbitrary simply connected originals.
+
+The genuine meridional cap is the original \(Y\), which by premise has trivial group. In the actual preferred-zero recipient the marked toroidal theorem supplies a nonabelian free subgroup, hence an infinite group. For every primitive slope \(p\mu_c+q\lambda_c\) with \(|p|\ge2\), the actual deep closed genus-two surface remains embedded and \(\pi_1\)-injective, so these recipients also have infinite group. It remains to consider precisely the slopes \(\mu_c+u\lambda_c\) for nonzero integers \(u\); we take the unoriented primitive representative of positive meridional coefficient here. This leaves the true marking in place and does not identify different denominators.
+
+## 2. The actual reciprocal Casson and rank obstruction
+
+The actual original \(Y\) is \(SU(2)\)-cyclic since it is simply connected. Thus its ordinary Casson invariant is zero and its framed instanton rank is one (only the trivial flat class, or the rank-one case of the actual finite-group result below). Write
+\[
+                         a_c=\Delta_c''(1)/2
+\]
+for the original actual cuff's integer Alexander second derivative in symmetric augmentation-one normalization. The [genuine even cuff coefficient proof](poincare-r03-an-actual-local-cuff-after-even-old-level-surgery-forces-even-casson-drift-and-an-exact-alexander-factor.md) applies to this very cuff: its genuine old \(w\)-level coefficient is \(\epsilon jQ\) with \(j=2m\) even, the actual link with \(w\) is algebraically split, and in that real old-level recipient the actual \(c\) is a local unknot with its marked old preferred disk framing, as in [the actual cuff cap](poincare-r03-the-actual-clean-old-level-comparison-caps-the-old-two-port-and-gives-a-two-hit-cuff-disk.md). In particular \(a_c\) is even, including the possibility zero.
+
+The real reciprocal cap \(Y_{1/u}(c)\) is an integral homology sphere by the old slope marks. The ordinary normalized Casson surgery formula on that actual marked slope gives
+\[
+             \lambda(Y_{1/u}(c))=\lambda(Y)+u\,\Delta_c''(1)/2=u\,a_c .
+\]
+Here \(u<0\) is the actual negative reciprocal, and the old meridional recipient has \(u=0\). For example the correction term and sign are the \(p=1\) case of [Ni–Wu, Proposition 3.1, equation (7)](https://www.its.caltech.edu/~yini/Published/Cosmetic.pdf#page=9), with the unknot normalization term zero. Thus every one of these actual Casson values is even.
+
+Suppose for contradiction that one nontrivial reciprocal cap has finite group. The [pre-recognition finite-group integral homology-sphere theorem](poincare-r03-an-actual-finite-group-integral-homology-sphere-has-framed-instanton-rank-one-or-three-before-any-closed-manifold-recognition.md) gives absolute Casson invariant at most one, and when the Casson invariant is zero it gives framed rank one. In particular this does not use recognition of a finite-group closed manifold: its proof bounds the actual ordinary instanton complex by at most two nondegenerate irreducible classes from the finite homology-sphere group calculation, and uses the actual reduced-to-framed comparison and parity of the two surviving grades in the rank-three case. Evenness of \(u a_c\) now forces this actual reciprocal cap's Casson invariant to be zero, and therefore its framed rank is one.
+
+This would exhibit an actual nonzero rational instanton L-space surgery of the positive-genus cuff over an actual rank-one source. By [the actual signed rational L-space theorem, irreducible exterior part](poincare-r03-a-nonzero-rational-instanton-l-space-surgery-over-rank-one-determines-the-entire-signed-rank-ray-and-alexander-threshold.md#3-actual-fibred-exterior-under-the-stated-irreducibility-guard), it would be genuinely fibred. This contradicts the actual toroidal zero comparison, whose group contains \(F_2\) and so cannot be the group of the torus bundle that a fibred genus-one cuff would produce. Hence all nontrivial reciprocal caps have infinite group. Together with §1 this proves the claimed exact finite-group locus.
+
+If \(a_c\ne0\) in the actual chart, the same signed Casson formula distinguishes the closed reciprocal recipients for distinct integers \(u\) up to orientation-preserving diffeomorphism, and distinguishes them even without orientation whenever their \(|u|\) differ. This last conclusion is conditional on \(a_c\ne0\); no distinction by this invariant, nor any closed hyperbolicity, has been asserted when \(a_c=0\).
