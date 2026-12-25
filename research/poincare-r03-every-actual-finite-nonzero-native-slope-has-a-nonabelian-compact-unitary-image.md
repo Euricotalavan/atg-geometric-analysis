@@ -1,0 +1,15 @@
+# Every actual nonzero rational native slope has a nonabelian compact unitary image
+
+Let \(Q\) be a supplied irreducible \(SU(2)\)-cyclic integral homology sphere, and \(E=Q-\operatorname{int}N(K)\) an actual boundary-injective, irreducible knot exterior with the genuine free orientation-reversing native involution preserving its meridian slope \(\mu\). Let \(\lambda\) be the genuine preferred longitude. For every primitive \(u\mu+v\lambda\) with \(uv\neq0\), the actual filled group has a nonabelian compact special-unitary image. More precisely put \(N=|u|/\gcd(|u|,2)\).
+
+* If \(\Delta_E\) does not vanish on any \(N\)-th root of unity, the filled group has an irreducible \(SU(2)\) representation.
+* Otherwise there is a genuine finite cyclic cover of the filled manifold with positive first Betti number, so its group is infinite. For every primitive \(m\)-th root of unity at which \(\Delta_E\) vanishes with \(m\mid N\), the actual filled group has an infinite-image irreducible \(SU(m)\) representation.
+* In particular, if \(4\mid u\) and the actual knot determinant is different from one, the filled group also has an irreducible \(SU(2)\) representation by the genuine binary-dihedral construction, whether or not the root-nonvanishing premise holds.
+
+## 1. Exact composition
+
+The [actual native rank-ray theorem](poincare-r03-the-actual-native-reflection-forces-an-even-instanton-rank-ray-and-excludes-all-cyclically-finite-nonzero-fillings.md) uses this same meridional rank-one \(Q\), the same preferred longitude \(\lambda\), actual irreducibility and boundary injection, and the genuine native reflection on slopes. Its explicit nonvanishing-root corollary is the first case above. No additional identification of the supplied meridional filling is made.
+
+In the complementary case, \(\Delta_E(1)=1\) implies that the vanishing root has order \(m>1\). The [actual cyclotomically degenerate filling theorem](poincare-r03-an-actual-cyclotomically-degenerate-knot-filling-has-positive-first-betti-cover-and-an-infinite-irreducible-unitary-image.md) applies to the same exterior and the same primitive filled slope, with precisely the above choice of \(N\). It constructs the genuine cyclic filling cover and an actual irreducible \(SU(m)\) representation with an infinite torus image; the defining meridional relation is respected because \(m\mid N\). An irreducible unitary representation in dimension \(m>1\) cannot have abelian image, since commuting unitary matrices diagonalize simultaneously. This proves the second case.
+
+The [actual binary-dihedral theorem](poincare-r03-an-actual-integral-homology-sphere-knot-with-nonunit-determinant-has-a-binary-dihedral-representation-at-every-four-divisible-numerator.md) gives the final independent sufficient condition. These conclusions concern genuine nonzero nonmeridional fillings, not the meridional \(Q\) or the preferred zero filling. They do not assert an irreducible \(SU(2)\) representation in every degenerate-root case, nor any symmetry of an arbitrary original manifold.

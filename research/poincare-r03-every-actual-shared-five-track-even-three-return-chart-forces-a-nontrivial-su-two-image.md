@@ -1,0 +1,15 @@
+# Every actual shared five-track even three-return chart forces a nontrivial SU(2) image
+
+**R556 — actual shared five-track chart, both inverse ranges.** Let \(Y\) be an oriented integral homology sphere with a supplied genuine even three-return antipodal-annulus smaller-five chart and its actual shared first and opposite cut-back products. Require the actual distinct-corner three-trajectory address of the five-track row, \(j=2m\), \(m>4\) even. Then \(\dim_{\mathbb C} I^\#(Y)>1\), so \(\pi_1(Y)\) admits a nontrivial irreducible \(SU(2)\) representation. In particular the supplied chart cannot lie over a simply connected \(Y\). This conclusion does not infer occurrence of any chart, does not cover unshared opposite banks, and does not exclude all finite nontrivial original groups from the nonminimal rank alone.
+
+## 1. The same actual old-level surgery in both ranges
+
+By the [physical shared all-size five-track surgery](poincare-r03-every-actual-shared-five-track-chart-has-a-marked-two-lens-old-level-surgery.md) the very same old antipodal \(w\) has an actual integral level surgery
+\[
+Y_{\pm jQ}(w)=L_j\#N
+\]
+where \(N\) is the genuine genus-one cap of order \(Q>0\), hence an actual lens or known sphere, and \((j,Q)=1\). It is rank-minimal. The true Far reference is the \(j/e\)-filling of a known unknot, up to orientation, with \(e=5-m\bmod j\). The actual inverse core projects to \(\pm(m+1)\) times the named reference meridian; this is the result of comparing the opposite \(w\)-spot directions in the two **actual** cap disks, not imposing a hull marking from the order of the lens. Equivalently the actual linking forces \(Q\equiv\pm e^{-1}\bmod j\). These markings are independent of the wrap: neither lower short strip nor either old \(w\)-spot is replaced by one in another realization.
+
+## 2. The two pure marked obstructions exhaust this actual address
+
+The [true size-five successor](poincare-r03-the-actual-even-three-return-antipodal-annulus-has-two-exact-marked-successor-residues.md) has positive short inverse \(0<q<m\), with \(5q=m\pm1\) or \(5q=3m\pm1\). In the former case the [unwrapped five-track pure phase obstruction](poincare-r03-the-actual-unwrapped-five-track-far-marks-make-two-cyclic-coefficients-too-large-for-rank-one.md) applies to exactly the marked Far factor and the actual rank-minimal \(N\), including \(Q=1\). In the latter case the [wrapped five-track actual Far norm obstruction](poincare-r03-the-actual-wrapped-five-track-far-mark-violates-the-binary-short-register-bound-at-one-root.md) applies to the same geometric factors; the real linking supplies the stated short-register bound via \(Q\ge q\). Both obstructions assert that the genuine source cannot have framed rank one. Since an integral homology sphere has framed rank at least one, this gives strict rank excess. The genuine integral-homology-sphere representation consequence of rank excess, as cited in those two arguments, gives the asserted nontrivial representation; it is irreducible because the actual original abelianization is zero.

@@ -1,0 +1,7 @@
+# R556 Lean check of the actual shared even-two Far register arithmetic
+
+The [standalone Lean arithmetic](R556SharedEvenTwoArithmetic.lean) was compiled twice, without modification, by the Lean 4.19.0 kernel (commit `6caaee842e94`) via `lean --stdin`. Both runs exited 0. The exact UTF-8 source SHA-256 was `3f8c8d679b7056a8bceba23b03203dc803b1b60a9dce467ab33e04ae5c101b83`.
+
+The seven statements check only integer parts of the [actual complementary half-order proof](poincare-r03-the-complementary-actual-shared-even-two-return-charts-also-force-a-nontrivial-su-two-image.md) and [all-shared synthesis](poincare-r03-every-actual-shared-even-two-return-antipodal-chart-forces-a-nontrivial-su-two-image.md). They include selection of the unique complementary Near order under the actual residue and range; the literal \(b=3q,c=4q-1,j=6q-2\) scaling and \(b^2=1\bmod j\) for odd \(q\); the full clipped cyclic Far coefficient register, including the endpoint wrap; its support lengths \(4q-3\) and strict conflict with seven, with the ratio \(5<j/q<6\); and the direct coefficient-two backup at order eight. The octic theorem is a finite list calculation with no axioms; the six remaining theorems use only the listed standard `propext`, `Quot.sound` and, for two statements, `Classical.choice`. No `sorryAx`, custom axiom, or `native_decide` appears.
+
+This is an arithmetic kernel check, not a formal proof of the real surface and peripheral markings, finite Fourier lemma, gauge rank results, or existence of an actual chart.

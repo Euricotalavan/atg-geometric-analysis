@@ -1,0 +1,31 @@
+# An actual hyperbolic native exterior over a nonstandard simply connected original has no proper orientable manifold quotient
+
+Retain an actual irreducible nonstandard simply connected closed oriented three-manifold \(Q\), a genuine hyperbolic knot exterior \(E\subset Q\) with its actual meridian \(\mu\), and the actual free orientation-reversing native involution preserving \(\mu\) and reversing the preferred oriented longitude. Suppose there is a genuine finite-sheeted manifold covering \(f:E\to N\) of compact connected three-manifolds. Then if \(N\) is orientable its degree is one; if \(N\) is nonorientable its degree is exactly two and \(E\) is its actual orientation double cover. In the latter case the deck involution has the same outer automorphism as the native involution. No analogous conclusion about orbifold or branched quotients is asserted.
+
+## 1. Actual boundary connectedness forces regularity
+
+The entire boundary of \(N\) is covered by the single genuine boundary torus of \(E\), so it is connected. First suppose \(N\) is orientable. Its boundary is then a closed connected oriented surface covered by a torus. Multiplicativity of Euler characteristic implies that this boundary is itself a torus. Let \(\Gamma=\pi_1(N)\) and view \(H=f_*\pi_1(E)\) as an actual finite-index subgroup, choosing basepoints on these boundaries. Let \(P\) be the image of \(\pi_1(\partial N)\) in \(\Gamma\); it is abelian because the actual boundary is a torus. Its monodromy action on the fiber of \(f\) at the boundary basepoint is transitive, since the actual restricted boundary covering is connected.
+
+The genuine meridional element \(\mu\) of \(H\) lies in \(P\) (here and throughout, identify it with its image by the injective covering homomorphism). Its monodromy fixes the base sheet corresponding to \(H\). Since \(P\) is abelian and acts transitively, \(\mu\) fixes every sheet. Thus \(\mu\) belongs to the normal core
+\[
+                  C=\bigcap_{\gamma\in\Gamma}\gamma H\gamma^{-1}.
+\]
+The actual solid-torus meridional filling of \(E\) is the simply connected \(Q\); van Kampen therefore gives \(H=\langle\!\langle\mu\rangle\!\rangle_H\). Since \(C\) is normal in \(H\) and contains \(\mu\), we obtain \(H=C\). Consequently the actual covering is regular, with genuine finite deck group \(D=\Gamma/H\). This deduction used the real meridional filling and actual boundary monodromy, rather than an a priori regularity assumption.
+
+## 2. The actual deck group injects into the orientation-preserving isometries
+
+The common universal covering manifold of \(E\) and \(N\) is contractible: the complete hyperbolic interior of \(E\) is aspherical, and inserting its compact boundary collar is a homotopy equivalence. Thus \(\Gamma\) is torsion free. Indeed a nontrivial subgroup of prime order would have a finite-dimensional aspherical classifying CW complex by covering the compact manifold CW complex, whereas \(H^*(C_p;\mathbb F_p)\) is nonzero in arbitrarily high degrees. Also \(H\) is centerless, being a non-elementary torsion-free finite-covolume hyperbolic lattice: an isometry of hyperbolic space centralizing the entire lattice must fix its full limit set pointwise and hence be the identity.
+
+The conjugation homomorphism
+\[
+                      \Gamma/H\longrightarrow\operatorname{Out}(H)
+\]
+is injective. If \(\gamma\in\Gamma\) induces an inner automorphism of \(H\), multiply it by an appropriate element of \(H\) to obtain \(c\in\Gamma\) centralizing \(H\). A positive power \(c^k\) lies in \(H\) since the quotient is finite; it lies in the center of \(H\), so \(c^k=1\). Torsion freeness gives \(c=1\), and hence \(\gamma\in H\).
+
+By Mostow–Prasad rigidity for complete finite-volume hyperbolic three-manifolds, each such outer automorphism of \(H\) is represented by a unique hyperbolic isometry of \(\operatorname{int}E\); uniqueness follows also from the centerless lattice and its full limit set. These representatives compose exactly, so the actual deck group injects into \(\operatorname{Isom}(\operatorname{int}E)\). If \(N\) is oriented, actual deck transformations of the orientable covering are orientation preserving. Their isometric representatives are orientation preserving as well. To see the sign in the actual markings, the peripheral outer automorphism of each transformation is preserved by replacing it by its isometric representative; on the unique cusp its determinant is the orientation sign on the boundary torus, which is also the ambient orientation sign. (Conjugating the peripheral subgroup does not change its induced homology map under the corresponding identification.) In particular \(D\) injects into \(\operatorname{Isom}^+(\operatorname{int}E)\).
+
+The exact [actual native symmetry theorem, §4](poincare-r03-the-actual-hyperbolic-native-exterior-over-a-nonstandard-su2-cyclic-homology-sphere-has-odd-orientation-preserving-symmetry-order.md) shows that this orientation-preserving group is trivial under the present supplied simply connected hypotheses. Hence \(D=1\) and the actual orientable covering has degree one.
+
+For nonorientable \(N\), the genuine orientation character of its tangent bundle vanishes upon restriction to \(H\), because the actual covering \(E\) is orientable. Consequently \(f\) factors through the connected actual orientation double cover \(N^+\to N\). The remaining covering \(E\to N^+\) has degree one by the orientable result just proved. Thus \(f\) has degree two and is the actual orientation double covering. The same deck-group injection argument (which for a regular covering did not require orientability of its target) assigns the nontrivial deck transformation a nontrivial orientation-reversing isometric representative. By the cited symmetry theorem the full isometry group is of order two with the native isometric involution as its sole nontrivial element. Therefore these two involutions have the same outer action on the actual exterior group. We do not identify their arbitrary topological quotients by any unsupported rigidity statement.
+
+This is a manifold-covering obstruction on the actual terminal exterior, not a forcing theorem for the existence of the supplied native exterior or a result about singular peripheral or orbifold covers.

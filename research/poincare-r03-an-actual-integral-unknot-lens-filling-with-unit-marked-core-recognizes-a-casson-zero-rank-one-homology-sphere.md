@@ -1,0 +1,48 @@
+# An actual integral unknot-lens filling with unit marked core recognizes a Casson-zero rank-one homology sphere
+
+**R555, an actual marked recognition test.** Let \(Y\) be an oriented integral homology three-sphere with \(\dim I^\#(Y)=1\) and ordinary Casson invariant \(\lambda(Y)=0\). Let \(K\subset Y\) be a genuine knot. Suppose that in the actual preferred meridian-longitude marking a genuine integral \(\epsilon p\)-filling (\(\epsilon=\pm1,\ p>1\)) is supplied with a homeomorphism to one of the two known unknot lens models \(S^3_{\delta p}(U)\), \(\delta=\pm1\). Require that this homeomorphism take the actual surgery-dual homology class to plus or minus the actual image of the reference unknot meridian (not just an arbitrary cyclic generator).
+
+Then \(K\) actually bounds an embedded disk and \(Y\) is homeomorphic to the standard \(S^3\). In particular this genuine marked filling cannot occur over a nonstandard SU(2)-cyclic integral homology sphere: the latter's framed rank is one and its Casson invariant vanishes. The conclusion is not made about an unmarked lens, about an arbitrary rank-one closed manifold or about the occurrence of such a supplied surgery.
+
+## 1. All actual characters and the sharp Alexander residue
+
+Use the actual meridional generator of the cyclic recipient; for the integral surgery it is, up to sign, the true dual class, because the meridian has distance one from the attached slope. For every nontrivial \(p\)-th root \(\zeta\), compare the **same** recipient character taking this generator to \(\zeta\). By the marking hypothesis it takes the reference unknot meridian to \(\zeta^{\pm1}\).
+
+The [Turaev--Sakai formula, Kadokami--Yamada Theorem 2.2, printed p.79](https://www.cambridge.org/core/services/aop-cambridge-core/content/view/EFA1B82DDC1DE6C5E2052CF17768F745/S0004972700038995a.pdf/div-class-title-a-deformation-of-the-alexander-polynomials-of-knots-yielding-lens-spaces-div.pdf#page=5) applies to actual surgery on a knot in an integral homology sphere at every nontrivial divisor order of \(p\). Its denominator in either integral \(\pm p\) framing has magnitude \(|\zeta-1|^2\). The actual unknot numerator is \(1\). The only ambiguity of the torsion comparison has unit modulus; orientation reversal does not change these magnitudes. Thus, writing the actual normalized symmetric Alexander polynomial \(D(t)=D(t^{-1})\), \(D(1)=1\), one has \(|D(\zeta)|=1\) for every \(p\)-th root, including \(1\).
+
+Let \(c_i\in\mathbb Z\) (\(i\in\mathbb Z/p\)) be its cyclic coefficient register. Finite Fourier orthogonality gives
+\[
+                \sum_i c_i^2=\frac1p\sum_{\zeta^p=1}|D(\zeta)|^2=1.
+\]
+As \(\sum_i c_i=D(1)=1\), precisely one coefficient is \(+1\), all others zero. Symmetry requires its index to equal its negative modulo \(p\). For even \(p\), the nonzero half-turn index \(p/2\) has even coefficient in any symmetric integral Laurent polynomial: exponents there pair with distinct negative exponents with equal coefficients. Hence it cannot have coefficient \(1\). For odd \(p\), zero is the only index equal to its negative. In all cases
+\[
+                    D(t)\equiv1\pmod{t^p-1}.                    \tag{1}
+\]
+
+Every genuine lens space is an instanton L-space by [Baldwin--Sivek Corollary 4.7, physical p.26](https://arxiv.org/pdf/2004.08699#page=26). Our [actual arbitrary-ambient integral rank-one surgery theorem](poincare-r03-an-actual-integral-instanton-l-space-surgery-over-rank-one-forces-the-alternating-alexander-bound-and-the-sharp-degree-threshold.md#1-the-primary-arbitrary-ambient-coherent-chain) therefore applies with \(n=p\): the nonzero coefficients of \(D\) alternate, each with magnitude one, and \(D\) is supported on \([-\lfloor(p+1)/2\rfloor,\lfloor(p+1)/2\rfloor]\). The degree bound is the cited theorem's §2; it did not assume that the exterior was irreducible.
+
+For even \(p=2m\), the only collision of different exponent positions in this interval is the pair \(m,-m\); symmetry and (1) give \(2[t^m]D=0\). All noncentral exponents are thus zero and \(D=1\). For odd \(p=2m+1>1\), the sole collisions are \(m+1,-m\) and \(m,-(m+1)\); \(m\ge1\). Equation (1) sets every other noncentral coefficient to zero, sets the constant coefficient to \(1\), and forces \([t^m]D=-[t^{m+1}]D\). If these are not zero, alternation of nonzero coefficients with the constant coefficient \(1\) forces the exact possibility
+\[
+       D=t^{m+1}+t^{-m-1}-t^m-t^{-m}+1,\qquad
+       D''(1)/2=(m+1)^2-m^2=p.                                  \tag{2}
+\]
+There is no other nonconstant possibility.
+
+## 2. Actual orientation pin, Casson, and the disk conclusion
+
+A possibly orientation-reversing identification to a reference unknot lens can first be made orientation-preserving by replacing the reference with its actual mirror: reflection of the standard unknot pair interchanges signs of surgery and preserves the meridional generator up to sign. Hence use \(\delta\) for the resulting oriented reference sign.
+
+For the actual integral \(n\)-surgery on any knot in an oriented integral homology sphere, the linking form on its actual meridional generator has self-pairing \(\pm1/n\) in \(\mathbb Q/\mathbb Z\) with one common convention sign. This needs no closed-manifold recognition. Indeed, combine the attached meridian disk with boundary \(n\mu+\lambda\), the negative of a genuine Seifert surface with boundary \(\lambda\), and a boundary-torus 2-chain correcting their boundary classes to \(n\mu\). In computing the self-pairing of \(\mu\), use a parallel meridian pushed slightly into the exterior collar. It misses the filling disk and boundary 2-chain and crosses the original Seifert-surface collar with signed intersection \(\pm1\); the sign is determined by the common oriented meridian-longitude conventions and is independent of the knot and of \(n\). Dividing by \(n\) (or by \(|n|\) after changing the chain sign when \(n<0\)) gives the stated pairing. The same computation in the actual reference unknot exterior has exactly the same convention sign.
+
+An oriented homeomorphism preserving the generator up to sign preserves its self-pairing. Consequently the marking implies \(\epsilon\equiv\delta\bmod p\). For \(p>2\) this forces \(\epsilon=\delta\). The case \(p=2\) has already given \(D=1\), requiring no orientation pin. In the only remaining candidate (2), \(p\ge3\), so the true oriented recipient is the reference \(S^3_{\epsilon p}(U)\). Apply the Casson--Walker surgery identity in the actual signed framing, [Lidman--Sivek Eq.(2.1), printed/physical p.4](https://arxiv.org/pdf/1507.04705#page=4):
+\[
+ 0=\lambda(Y_{\epsilon p}(K))-\lambda(S^3_{\epsilon p}(U))
+   =\lambda(Y)+\frac{1}{\epsilon p}\frac{D''(1)}2.
+\]
+The normalization on the integral homology sphere is the ordinary Casson invariant. Thus (2) would give \(\lambda(Y)=-\epsilon\ne0\). This excludes it. We have proved \(D=1\) in every case.
+
+The real knot exterior is irreducible in this situation. To see this without assuming original irreducibility, let an embedded sphere in its interior be given. It bounds a genuine ball in the known lens recipient, which is irreducible (the standard lens model). The filling solid torus is connected, disjoint from the sphere, so is either inside that ball or outside. If outside, the ball is already in the actual knot exterior. If inside, undoing the genuine filling in that ball leaves the complementary punctured lens unchanged as an actual connected-sum piece of \(Y\), closed by the ball on the separating sphere. Mayer--Vietoris across this sphere then makes its \(\mathbb Z/p\) a direct summand of \(H_1(Y;\mathbb Z)\), impossible since \(p>1\). Thus every such sphere bounds a ball in the exterior.
+
+If \(K\) had positive Seifert genus \(g\), the genuine irreducible-exterior conclusion of the [same arbitrary-ambient rank-one surgery theorem, §3](poincare-r03-an-actual-integral-instanton-l-space-surgery-over-rank-one-forces-the-alternating-alexander-bound-and-the-sharp-degree-threshold.md#3-genuine-genus-when-the-exterior-is-irreducible) would give \(\deg D=g>0\), contradiction. So an actual genus-zero Seifert surface exists, an embedded disk bounded by \(K\). A regular neighborhood of that disk enlarged slightly about its boundary is a genuine ball containing \(K\) as the standard local unknot. Its true integer surgery inside this ball gives the punctured reference lens. The whole recipient is therefore the actual connected sum of \(Y\) and a genuine lens of order \(p\). Its separating sum sphere bounds a ball since the recipient is a genuine irreducible lens; the punctured lens summand cannot itself be a ball because its first homology is \(\mathbb Z/p\). Thus the punctured \(Y\) side is a genuine ball, and capping it recovers the standard sphere via the ordinary extension of a sphere homeomorphism over a ball. This is the claimed actual recognition, not an appeal to Poincaré recognition of a simply connected manifold.
+
+If \(Y\) is SU(2)-cyclic, its integral homology makes all SU(2) representations trivial; there are no irreducible Casson points and the ordinary Casson invariant vanishes. The actual framed instanton rank-one consequence is [Baldwin--Sivek, *Instanton L-spaces and splicing*, introductory discussion, physical p.1](https://arxiv.org/pdf/2103.08087#page=1), which states that nonminimal framed rank is equivalent to nonzero reduced instanton homology, implying a nontrivial SU(2) representation. Accordingly the stated SU(2)-cyclic version requires no extra homology or Floer rank hypothesis.
