@@ -6,7 +6,7 @@ Which metric spaces admit one compatible system of tensor spectral prices? This 
 
 [English manuscripts, PDFs and verification programs](#manuscripts)
 
-**Latest topology research update (R515):** [All marked charge-zero conventions and connected light theta constraints](research/R515-all-marked-charge-zero-conventions-and-connected-light-theta-constraints.md) — 31 individually reviewed marked research notes; all 32 compatible actual charge-zero convention rows have infinite group, and finite actual light mixed N29 named selections must be connected with a common marked octagon. Arbitrary splitting recognition remains open.
+**Latest topology research update (R516):** [Marked charge realization and theta partial-restoration structure](research/R516-marked-charge-realization-and-theta-partial-restoration-structure.md) — 39 independently reviewed marked research notes; exact signed cap charge realization, finite-slope restrictions in the injected order-five residual, and complete local width-nine/ten geometric tests. Arbitrary splitting recognition remains open.
 
 ### Topology: common-kernel systoles
 
