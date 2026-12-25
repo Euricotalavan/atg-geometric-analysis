@@ -6,7 +6,7 @@ Which metric spaces admit one compatible system of tensor spectral prices? This 
 
 [English manuscripts, PDFs and verification programs](#manuscripts)
 
-**Latest topology research update (R519):** [General directed genus obstructions and moderate-distance geometry](research/R519-general-directed-genus-obstructions-and-moderate-distance-geometry.md) — 20 independently reviewed marked research notes; general injected unit and nonunit zero-step two-L-space comparisons are excluded, and genuine distance-two/three and marked outside geometry is sharpened. Arbitrary splitting and simply connected manifold recognition remain open.
+**Latest topology research update (R520):** [Actual weak-pair closure, restoring-slope rigidity, and fixed-endpoint structure](research/R520-actual-weak-pair-closure-and-restoring-slope-rigidity.md) — 35 independently reviewed marked research notes; the supplied two-star nonclean width-nine/ten branch is weakly reducible, nonunit two-L-space comparisons force an odd minimal slope, and the marked group, moderate-distance, and symmetry obstructions are strengthened. Arbitrary splitting and a new general proof remain open.
 
 ### Topology: common-kernel systoles
 
