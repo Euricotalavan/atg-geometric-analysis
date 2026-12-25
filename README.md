@@ -6,7 +6,7 @@ Which metric spaces admit one compatible system of tensor spectral prices? This 
 
 [English manuscripts, PDFs and verification programs](#manuscripts)
 
-**Latest topology research update (R517):** [Exceptional simple-rim injectivity and compressible finite classification](research/R517-exceptional-simple-rim-injectivity-and-compressible-finite-classification.md) — 29 independently reviewed marked research notes; the supplied compressible order-five two-unit finite Poincaré branch is excluded, and the injected branch has a marked seven-surgery description but remains open. Arbitrary splitting recognition remains open.
+**Latest topology research update (R518):** [Directed free-tangle genus obstruction and marked four-rim forcing](research/R518-directed-free-tangle-genus-obstruction-and-marked-four-rim-forcing.md) — 29 independently reviewed marked research notes; the exceptional odd injected unit finite-original L-space-opposite branch is excluded, but the non-L-space opposite case and arbitrary splitting recognition remain open.
 
 ### Topology: common-kernel systoles
 
