@@ -1,0 +1,53 @@
+# Every embedded actual Klein scar circuit has degree zero, one or two in magnitude
+
+Supply the genuine marked isolated-involution comparison with actual quotient bank \(\overline A\), actual two-sided attaching rim \(\beta\), realized paired-scar sphere diagram, and the true Klein-bottle boundary \(\partial M\) after compressing on \(\beta\). Keep the [actual scar-seam spine graph](poincare-r03-the-actual-quotient-scar-face-graph-computes-the-primitive-peripheral-degree.md) of \(\partial\overline A\setminus\operatorname{int}\nu\beta\), including its signed edge degree marks. Its orientation character is the actual primitive degree reduced modulo two.
+
+Then every embedded graph circuit \(C\), including a single loop edge or a circuit of two parallel edges, has
+\[
+                 \boxed{\quad |\phi(C)|\in\{0,1,2\} .\quad}
+\]
+An orientation-odd circuit has \(|\phi(C)|=1\). An orientation-even one has magnitude zero or two. In particular any paired-scar candidate rotation with an embedded circuit of degree magnitude at least three cannot realize the supplied marked Klein-boundary comparison, regardless of whether its peripheral image passes the gcd-one test.
+
+Moreover the actual connected seam graph in a tight diagram of \(n\) contacts has rank three. Thus it has at most seven embedded unoriented circuits, and at least one of them has degree magnitude one. This is a finite necessary screen on the actual marked sphere rotations, not an assertion that a primitive degree-one read is primitive in a free group or that any surviving candidate is realized.
+
+## 1. Use the actual orientation-double torus and its two eigenslopes
+
+An embedded graph circuit gives an actual embedded simple circle on the complementary surface: cross each of its chosen seam rectangles once and join the two feet in each visited actual disk face by an embedded arc in that face. Since the circuit has no repeated vertices except the cyclic start, there is only one pair of feet in each visited disk, and each pair is distinct, including the two feet of a loop edge. Round the joins in the genuine rectangles. This is exactly the initial geometric construction of the [actual primitive one-sided scar theorem](poincare-r03-an-actual-primitive-one-sided-scar-loop-gives-a-real-opposite-meridian.md#1-from-a-true-graph-circuit-to-a-physical-meridian-of-the-opposite-bank), without its primitivity hypothesis. The resulting simple circle survives the two real compression caps unchanged: its entire support is off the removed \(\beta\)-annulus and lies in the interior of the actual complementary surface. Its degree in the true Klein bottle is the sum of the actual signed edge marks by the peripheral-degree theorem; write this signed integer as \(\phi(C)\).
+
+For the genuine \(\partial M\) use the [actual native Klein-bottle peripheral model](poincare-r03-the-actual-isolated-involution-survivor-gives-a-marked-klein-bottle-exterior-and-two-equivariant-filling-slopes.md). Its fundamental group has presentation
+\[
+       \langle a,b\mid aba^{-1}=b^{-1}\rangle,\qquad
+                        \phi(a)=1,\quad \phi(b)=0 .
+\]
+The orientation-double cover is the actual torus \(\partial E\) with meridian \(\mu=a^2\) and longitude \(\lambda=b\). The actual deck action on its first homology is
+\[
+                 (\mu,\lambda)\longmapsto(\mu,-\lambda).
+\]
+Indeed this is conjugation by \(a\) on the orientation kernel, with the based paths chosen as in the real peripheral model; in the abelian torus group no inner conjugation changes the formula. The pullback of \(\phi\) sends \(\mu\) to \(2\) and \(\lambda\) to zero.
+
+An embedded essential simple closed curve in this actual torus is primitive in its first integral homology. To see this directly, a separating curve on an orientable torus bounds a disk (the two sides have one boundary each and genera summing to one). Cutting on an essential simple curve therefore gives an annulus. A genuine joining arc of that annulus becomes a closed curve intersecting the old curve once after rejoining; the homological intersection then forces the old class primitive. An inessential circle has homology zero.
+
+If \(\phi(C)\) is odd, the inverse image of the simple circle \(C\) in the actual orientation double is a single embedded circle \(\widetilde C\) projecting twice to \(C\). Its class has meridian coefficient \(\phi(C)\), because if this class is \(k\mu+l\lambda\), pulling back \(\phi\) gives \(2k=2\phi(C)\). In particular it is nonzero and the true curve is essential. Its primitive slope line is invariant under the actual deck action, since the lift is one circle preserved setwise. Thus \((k,-l)=\pm(k,l)\). The integer \(k=\phi(C)\) is odd and nonzero, so the sign must be plus, and \(l=0\). Primitivity now gives \(k=\pm1\), proving the odd case and its actual meridian slope.
+
+If \(\phi(C)\) is even, the actual inverse image consists of two disjoint embedded circles \(\widetilde C_1,\widetilde C_2\), each projecting once to \(C\). Orient them by their projections to the same oriented \(C\). Their classes are \(k\mu+l\lambda\) and \(k\mu-l\lambda\), with \(2k=\phi(C)\) by the same pullback degree. Their intersection is zero because the actual circles are disjoint; hence \(-2kl=0\). If \(k=0\) the degree is zero, including any inessential lift. If \(k\ne0\), then \(l=0\) and both actual lifts are essential, so their primitive classes give \(k=\pm1\). Thus the degree is \(\pm2\), and in this latter case the two true lifted circles are themselves the actual meridian slope. This proves the claimed restriction for every actual embedded graph circuit. It is not a classification of arbitrary immersed or based Bézout loops on the Klein bottle.
+
+## 2. The true finite circuit count and a definite odd circuit
+
+In the genuine tight scar-punctured sphere diagram the connected ribbon graph has its four actual scar vertices and \(n\) genuine turning edges, one between each consecutive pair of actual crossings along \(\beta\). Euler characteristic of the sphere gives \(n-2\) disk faces. This is the true face graph of the twisted-paired-scar minimum theorem, not an arbitrary signed disk graph with the same degrees.
+
+The actual seam-spine construction uses those \(n-2\) actual disk faces as vertices, and one seam edge per interval of a positive scar. The two positive scars together have \(n\) such intervals, counting the actual contact on either inverse scar at its paired occurrence. The genuine seam graph is connected because its complementary surface is connected: capping its two boundary circles by the actual compression disks cannot join different components, and the resulting actual Klein bottle is connected. Thus its rank is
+\[
+                           n-(n-2)+1=3.
+\]
+Every embedded unoriented graph circuit gives a distinct nonzero element of its mod-two cycle space, by assigning one to its traversed edges and zero to the other edges. Here a loop contributes one to its own edge and has zero mod-two boundary; parallel edges are kept as distinct genuine seams. Conversely the connected degree-two supports of nonzero mod-two cycle vectors are precisely these embedded circuits (a loop counts twice toward its vertex degree). Directions of a given circuit give the same vector. The rank-three cycle space consists of seven nonzero vectors, hence there are at most seven such circuits. They can be found by taking the seven nonempty mod-two sums of three fundamental cycles and retaining the connected degree-two supports. The signs in an actual degree read are then determined by either orientation of the retained circuit, not by an arbitrary direction independently assigned to its edges.
+
+The actual peripheral degree image is all of \(\mathbb Z\) by the true Möbius-side meridian mark. In any spanning tree of the connected seam graph, the three fundamental cycles (each is the non-tree edge and its tree path, possibly a single loop edge) are embedded circuits, and their signed degrees generate that actual integral image. At least one degree is odd, since otherwise their integer combinations would all be even. By §1 each odd circuit has degree magnitude exactly one. Thus the actual chart always supplies at least one embedded degree-one circuit; there is no need to search for an immersed Bézout loop to obtain such a circle in this realized geometry.
+
+The degree condition alone does not make its read primitive in either actual bank. An additional primitive-word certificate is still needed before invoking any cancellation theorem. No universal occurrence of the supplied chart, bound in an arbitrary free basis, or realization of a particular passing sphere rotation is asserted.
+
+
+## 3. A separate conditional even-circuit disk consequence
+
+If an actual embedded circuit has \(|\phi(C)|=2\), the two true lifts of \(C\) itself (not of a boundary of a Möbius neighborhood) are actual simple meridian curves on \(\partial E\) by §1. Each is off the actual compression disk scars, because the old complementary surface containing \(C\) survives the \(\beta\)-compression unchanged on its interior. In the genuine Klein comparison the actual \(B\)-bank cut on its two real \(\beta\)-disks is a solid torus \(V\). Each of the stated actual lifted curves is its true meridian, therefore bounds an actual proper meridian disk inside \(V\): carry a product meridian disk to the specified boundary curve using the corresponding boundary isotopy extended over a collar. The resulting disk has that exact boundary off the scars and its interior in the interior of \(V\). Regrafting the actual two old disk-product handles on their scars retains this as a genuine proper disk of \(B\). There is no inference that a homotopic lift can simply be substituted across a scar.
+
+If additionally either of those two real lifted curves represents a primitive element in the actual upstairs \(A\)-bank free group, Gordon's geometric primitive-curve theorem ([Cho–Koda–Lee, Lemma 3.1](https://top.jbnu.ac.kr/CrossEditor/binary/files/000007/primitive_revision.pdf#page=4)) gives a genuine \(A\)-disk meeting that actual \(B\)-disk boundary once. This is a cancelling pair of the supplied actual Heegaard splitting, so in genus three it contradicts strong irreducibility. This corollary is different from the odd-circuit theorem, which uses the two-sided boundary of the actual one-sided circuit's small Möbius neighborhood, reading its square. Neither downstairs nor upstairs primitivity follows automatically from a degree value; the extra primitive certificate in this corollary must be checked in the real free-bank marking.

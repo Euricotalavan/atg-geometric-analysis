@@ -1,0 +1,33 @@
+# The actual Klein-boundary scar word recovers the native meridian square and original group
+
+Supply the genuine isolated-involution quotient comparison with actual quotient bank \(\overline A\), a complete quotient disk system, and its actual tight attaching rim \(\beta\), read as \(v\) in the induced free basis \(x,y\). Keep its realized paired-scar sphere rotation. Let \(M=\overline A[\beta]\), \(E\) be the actual native orientation double of \(M\), and \(Q\) the actual original. Then the realized rotation and the single marked word \(v\) recover the actual meridian conjugacy class in \(\pi_1(E)\) up to choice of direction and the common path from the boundary basepoint. They also recover a presentation for a group surjecting to \(C_2\) whose kernel is \(\pi_1(Q)\). There is no need to know the old other rim as an independent free string. This is conditional on the supplied realization, not a claim that any rotation accepted by the paired-scar count comes from an original.
+
+## 1. Read whole based words on the actual compressed boundary
+
+Use the genuine [scar-face graph and true intervals](poincare-r03-the-actual-quotient-scar-face-graph-computes-the-primitive-peripheral-degree.md), not just its integral degree. Each vertex is a true disk face and each edge is a physical scar-seam rectangle thickening. Choose a path from a centre of each disk face to each of its seam feet in that disk. For a positive \(x\)-scar interval with first dart \(d\), its \(x\)-seam edge starts at the face \(F(I(d))\) and ends at \(F(I(J(d)))\) when \(x\) is odd, or at \(F(I(J(R(d))))\) when \(x\) is even. Here \(R\) is the true vertex rotation, \(I\) pairs the two ends of a turning edge, \(J\) matches the before/after darts of a real contact, and \(F\) records the face cycles of \(RI\). The \(y\)-seam uses the same rule for its own character. Direct these edges positive-to-inverse and label them by the respective actual generator, reversing the sign for traversal in the opposite direction. Use the compatible signed choice of the bank basis when reading \(v\).
+
+In the actual bank, the face paths are inside the cut ball. Contracting that ball to a single vertex and recording the old handle traversals therefore reads the literal word of each based seam loop in the actual free group. The paths in each disk face add no generator; the seam rectangle crosses the one indicated true handle once with its indicated direction. Geometrically this is the exact bank inclusion of the complemented surface spine, up to a common access from a bank basepoint to the selected disk face centre. Taking the actual compression caps of \(\beta\) passes through the true relation \(v=1\) in \(M\), so these words continue to read their actual boundary loops in \(M\), not merely their values under abelianization.
+
+Take a real graph spanning tree and use its unique signed path from the root to each vertex. If \(s_e\) is the generator on a directed edge and \(t_-,t_+\) are the two indicated tree words, the elementary cycle reads \(t_-s_e t_+^{-1}\). These cycles generate the free group of the spine. Write \(v\)'s primitive abelian row as \((r,s)\); then the actual primitive character is \(\phi(x)=s,\ \phi(y)=-r\), after an overall orientation choice. By the actual Klein-bottle comparison the image of its boundary is all of \(\mathbb Z\), so the signed degrees of the cycles have gcd one. A literal product of integer powers of these based cycles, with Bézout coefficients, therefore gives a whole based word \(u\) with \(\phi(u)=1\). It is unnecessary for the chosen representative of this loop in the spine to be simple. If one elementary cycle already has degree \(1\) or \(-1\), it or its inverse suffices.
+
+## 2. The true Klein square and the actual index-two group
+
+In the [actual native Klein-bottle model, §1](poincare-r03-the-actual-isolated-involution-survivor-gives-a-marked-klein-bottle-exterior-and-two-equivariant-filling-slopes.md#1-keep-the-actual-two-handle-transfer-and-the-two-möbius-bands), write
+\[
+        \pi_1(\partial M)=\langle a,b\mid aba^{-1}=b^{-1}\rangle
+\]
+based at the selected point, where \(a\) is the transported core of one actual Möbius side directed to have \(\phi(a)=1\) and \(b\) is the genuine degree-zero longitude. The torus boundary of \(E\) is its orientation double, with true meridian \(\mu=a^2\) and longitude \(b\). Every degree-one element of the actual Klein-bottle group is \(a b^k\) for some integer \(k\), and \((a b^k)^2=a^2\). A degree-minus-one element squares to \(a^{-2}\). Thus the based loop read as \(u\) has square exactly the true meridian in the boundary torus at the selected lift, after the common basepath used to identify the groups. This equality is checked in the **actual Klein boundary group**, before applying the boundary inclusion. No peripheral subgroup injectivity is required.
+
+Put \(G=\langle x,y\mid v\rangle=\pi_1(M)\) and let \(H=\ker(\phi\bmod2)\) be the actual \(\pi_1(E)\). Since \(u\notin H\), every element of \(G\) is in \(H\) or in \(Hu\). Conjugating \(u^2\) by an element of \(Hu\) has exactly the same effect as conjugating it by the corresponding element of \(H\). Consequently
+\[
+ \langle\!\langle u^2\rangle\!\rangle_G
+          =\langle\!\langle u^2\rangle\!\rangle_H\subset H.
+\]
+Killing this literal meridian in \(H\) is the actual original meridian filling, hence gives \(\pi_1(Q)\). Equivalently, it is the orientation-character kernel of the exact two-relator register
+\[
+                \langle x,y\mid v,\ u^2\rangle
+                     \longrightarrow C_2 .
+\]
+The quotient group is not asserted to be the fundamental group of a closed quotient manifold across the two isolated fixed-point balls. The formula identifies the ordinary group of the actual oriented original via the free orientation cover and genuine meridian filling. Different seam-based choices for \(u\) give the same meridian normal closure in the actual groups; different candidate rotations are not assumed to have the same marked embedding.
+
+As a small [standalone based-word replay](poincare-r03-actual-klein-boundary-scar-word-meridian-square-replay.js), the four old genus-two-coordinate words at length thirteen each have two sphere-order states. In one of the states of \(\texttt{XXYXXyxYxxyy}\) the genuine seam-word candidate is \(\texttt{y}\), and in the other it is \(\texttt{XXYxyxx}\); its second displayed square freely reduces to \(\texttt{XXYxxyxx}\). Capitals invert letters. These are illustrative candidate readouts, not new realizations: those length-thirteen rows already fail the independent geometric band test. No longer length bound or general symmetry occurrence is claimed.

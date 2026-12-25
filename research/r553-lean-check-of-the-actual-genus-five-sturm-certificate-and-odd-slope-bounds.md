@@ -1,0 +1,9 @@
+# R553 Lean check of the actual genus-five Sturm certificate and odd-slope bounds
+
+The [companion Lean file](R553ActualGenusFiveSturmArithmetic.lean) compiled twice using Lean 4.19.0 (commit `6caaee842e94`) and the kernel, via `lean --stdin`. Both runs exited 0. The checked statements are arithmetic parts of the [actual known-sphere odd slope theorem](poincare-r03-actual-odd-prime-power-sphere-surgeries-below-eleven-are-su2-abelian-only-at-trefoil-or-cinquefoil-lens-slopes.md):
+
+- The recurrence table for \(t^j+t^{-j}\) in \(X=t+t^{-1}\), the eight alternating half-derivative values, and the four necessary exact coefficient rows.
+- Every coefficient of the sixteen positive Sturm-remainder identities \(\ell A=(q+rX)B-kC\), with \(\ell,k>0\), the degree-length drops, the four derivatives, all endpoint signs and the zero-stripped variations.
+- The eleven scaled odd-slope inequalities under \(q\ge1,\ n<11q\), equivalently using the integer margin \(n\le11q-1\). These arithmetic inequalities also verify the genus-three and genus-four comparisons without requiring the article's finer small-n numerical splits.
+
+The first six named checks print “does not depend on any axioms.” The `omega` integer inequality theorem prints exactly `[propext, Classical.choice, Quot.sound]`. There is no `sorry`, native decision axiom, or custom axiom. The geometric proof, abstract Sturm theorem, signature comparison, group representation, and gauge-theory invariants are not formalized here. The stand-alone JavaScript replay remains available for the complete Sturm register; this companion verifies its specific arithmetic outputs by independent kernel reduction of explicitly supplied coefficient identities.
