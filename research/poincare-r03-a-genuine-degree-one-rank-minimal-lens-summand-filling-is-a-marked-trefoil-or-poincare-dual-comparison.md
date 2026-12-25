@@ -1,0 +1,48 @@
+# A genuine degree-one rank-minimal lens-summand filling is a marked trefoil or Poincare dual comparison
+
+Let \(Y,C'\) be actual oriented integral homology spheres with framed instanton rank one. Supply a genuine knot \(K\subset Y\) with nonconstant symmetric normalized Alexander polynomial of Laurent degree one, and a genuine reduced rational preferred surgery \(u/v\), where \(v>0\), \(\gcd(u,v)=1\), \(|u|=p>1\). Suppose the actual recipient is a genuine lens \(L\) of order \(p\) summed with \(C'\), in the actual filling orientation:
+\[
+                            Y_{u/v}(K)=L\#C'.
+\]
+There is no marked-core assumption on this actual lens.
+
+Then the true boundary-prime summand of the knot exterior is the genuine trefoil exterior of some chirality \(\eta=\pm1\). In its known-sphere marking \((\mu_T,\lambda_T)\), the actual old meridian is \(\mu_T+j_0\lambda_T\) with \(j_0=0\) or \(j_0=\eta\); the actual old preferred longitude is \(\lambda_T\) with the compatible simultaneous sign choice. The true remaining connected-sum factor of the exterior is a genuine integral homology sphere homeomorphic to \(C'\) orientation-preservingly. The genuine filled prime is \(L\), and the exact alternatives are
+\[
+\begin{array}{c|c|c|c}
+ &\text{actual old cap}&\text{actual slope equation}&\lambda(Y)-\lambda(C')\\\hline
+ j_0=0 & S^3 & |u-6\eta v|=1 &0\\
+ j_0=\eta & \text{signed unit trefoil (Poincare) cap}
+        & |5u+6\eta v|=1 &\eta .
+\end{array}
+\]
+The actual knot is the indicated known trefoil or its indicated actual signed-unit filling dual, in that genuine prime factor of the original. Both marked models give the asserted lens-summand fillings when supplied with these actual slope equations. In particular the first row gives a genuine ball-local trefoil in \(Y\cong C'\). If \(Y\) has no irreducible \(SU(2)\) representation, or if \(\lambda(Y)=\lambda(C')\), only this first row is possible. For **integral** surgery only the first row is possible irrespective of Casson, and the only coefficients are \(u=5\eta\) or \(7\eta\). No rank-one recognition of an arbitrary closed manifold or knot of higher Alexander degree is claimed.
+
+## 1. Extract and mark the genuine genus-one exterior prime
+
+By [Baldwin--Sivek, Lemma 4.1 and Corollary 4.2](https://arxiv.org/pdf/2103.08087#page=12) on genuine punctured connected-sum factors with equatorial sutures, cancelling the extra puncture factors, the actual rank of the filled comparison is \(p\). The [actual arbitrary rank-one rational surgery theorem](poincare-r03-a-nonzero-rational-instanton-l-space-surgery-over-rank-one-determines-the-entire-signed-rank-ray-and-alexander-threshold.md) gives an alternating normalized polynomial of leading coefficient \(+1\). The stated degree gives exactly \(D=t+t^{-1}-1\). It has positive degree, so the actual knot has positive Seifert genus by the Seifert matrix formula; a compression disk on its genuine exterior boundary would bound the true primitive preferred longitude and extend to an actual Seifert disk in the tube. Thus the boundary is incompressible.
+
+Take the actual Kneser--Milnor decomposition \(E=E_0\#C\) of its genuine exterior, where \(E_0\) is the boundary-prime component. It is irreducible and boundary-injected: the prime nonirreducible orientable exception is closed, and the genuine boundary injection remains in this free factor. In each actual filling the same connected-sum factor \(C\) is retained, with the old meridian and longitude on the actual unique torus. The genuine old cap \(Y=Y_0\#C\), \(Y_0=E_0(\mu)\), makes both factors integral homology spheres. Connected-sum rank multiplicativity gives rank one for each. The genuine \(u/v\) cap on \(E_0\) is therefore rank-minimal, since its homology order is \(p\) and the filled total rank is \(p\). The actual Alexander module is unchanged by this extraction: in the genuine cyclic cover the punctured copies of \(C\) are attached on actual sphere boundaries at each deck translate, and all their integral first homologies vanish. Mayer--Vietoris gives the same equivariant first homology as the cover of \(E_0\).
+
+Now the irreducible-exterior clause of the actual arbitrary-ambient rational surgery theorem gives real fibredness and actual genus equal to the Alexander degree, hence one. The genuine trace-one monodromy integral basis calculation and Culler--Jaco--Rubinstein unmarked bundle classification of [the two-rank-one-filling theorem, §2](poincare-r03-two-distinct-rank-one-integral-homology-sphere-fillings-of-an-actual-irreducible-torus-boundary-manifold-force-a-solid-torus-or-the-trefoil-exterior.md#2-obtain-unmarked-topology-first-then-recover-the-two-genuine-slopes) therefore identify the boundary prime with an actual known trefoil exterior; no hypothesis of two rank-one fillings is used in that monodromy classification. The same cited genuine trefoil model computation reads all its actual rank-one integral homology sphere slopes: \(j_0=0,\eta\) in the true known-sphere meridian-longitude basis. Thus the actual old rank-one cap \(Y_0\) fixes its real meridian to one of these two possibilities. Its preferred longitude is the kernel of the genuine boundary homology map, hence the actual \(\lambda_T\) up to the required simultaneous sign. The actual slope under this genuine peripheral change is therefore
+\[
+                              u\mu_T+(uj_0+v)\lambda_T .
+\]
+This is a peripheral identification after an actual unmarked bundle homeomorphism, not an assumed identification of the old meridian.
+
+## 2. The genuine lens factor forces true fibre distance one
+
+On the actual trefoil of chirality \(\eta\) the regular fibre slope is \(6\eta\mu_T+\lambda_T\). The absolute transverse intersection of the actual filling slope with it is
+\[
+                          a=\big|u-6\eta(uj_0+v)\big|.
+\]
+The actual cap order is still \(p\), from its meridian coefficient \(u\). We examine all three geometric cases.
+
+If \(a=0\), the actual slope is the regular fibre itself. Its genuine cap is the connected sum of the two actual torus-knot lens factors of orders \(2,3\), by the physical cabling annulus and [Moser, Proposition 4](https://msp.org/pjm/1971/38-3/pjm-v38-n3-p17-s.pdf#page=8). The real slope is primitive, so \(p=6\). Both actual lenses are irreducible prime factors and neither has order six. Since every actual prime factor of \(C\) has trivial first homology, the genuine prime decomposition of this entire recipient cannot include an order-six lens. This contradicts \(L\#C'\).
+
+If \(a\ge2\), the actual cap extends the disk-with-two-cones trefoil Seifert structure to the genuine sphere with cone orders \(2,3,a\), by [the actual torus-knot filling, Moser Proposition 3.1](https://msp.org/pjm/1971/38-3/pjm-v38-n3-p17-s.pdf#page=6), with reflection for the mirror. The resulting group surjects onto its noncyclic triangle group: for \(a=2,3,4,5\) these are genuine dihedral, tetrahedral, octahedral or icosahedral rotation groups; for \(a=6\) the Euclidean triangle group is noncyclic, and for \(a>6\) the orientation-preserving hyperbolic triangle group is noncyclic. These are the standard triangle actions with angles \(\pi/2,\pi/3,\pi/a\) on the sphere, Euclidean plane or hyperbolic plane, respectively; the fibre-kill quotient is the triangle presentation from the true Seifert cap. In particular the actual cap group is not cyclic. The actual Seifert manifold is irreducible by [Hatcher, Proposition 1.13](https://pi.math.cornell.edu/~hatcher/3M/3Mfds.pdf#page=24): the orientable reducible exceptions \(S^1\times S^2\), \(\mathbb{RP}^3\#\mathbb{RP}^3\) have nonfinite or noncyclic first homology, whereas our actual first homology is cyclic of order \(p>1\).
+
+By the actual oriented prime uniqueness theorem, [Hatcher, Theorem 1.5](https://pi.math.cornell.edu/~hatcher/3M/3Mfds.pdf#page=8), the supplied genuine prime lens \(L\) must occur among the prime summands of the filled boundary prime summed with \(C\). It cannot be one of the genuine prime factors of \(C\), whose first homologies are all zero. In the \(a\ge2\) case the filled boundary prime is itself a prime with noncyclic group, hence cannot equal \(L\). This is another contradiction.
+
+Thus \(a=1\), which is the real Seifert cap of distance one, giving an actual lens of order \(p\) by the same local cap (or Moser Proposition 3.2). The displayed alternatives follow by substituting the two actual \(j_0\). Both equations yield this true distance one in the stated supplied marked models, so the converse really gives a lens and the genuine rank-minimal comparison, not just an order count. The actual oriented prime cancellation now identifies that cap with \(L\) and \(C\) with \(C'\) orientation-preservingly. The original \(Y=Y_0\#C\), with the real old knot core in that genuine punctured \(Y_0\), has precisely the stated description. If \(Y_0\) is the known sphere, its true punctured summand is a ball containing the actual trefoil, and \(Y\cong C'\).
+
+Finally \(\lambda(Y_0)=0\) or \(\eta\) by the actual known trefoil unit surgery formula in the cited marking theorem; ordinary Casson additivity gives the displayed offset. The signed Poincare cap also retracts from the actual connected sum on fundamental groups and has a nontrivial \(SU(2)\) representation. This excludes its row for an actual \(SU(2)\)-cyclic original. For integral \(v=1\), the second row would require \(|5u+6\eta|=1\), impossible for \(|u|>1\) since \(|5u+6\eta|\ge10-6=4\). The first becomes precisely \(u=5\eta\) or \(7\eta\). No sphere recognition from an abstract group was used.

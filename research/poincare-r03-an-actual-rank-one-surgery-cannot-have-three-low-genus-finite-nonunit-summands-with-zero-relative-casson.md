@@ -1,0 +1,33 @@
+# An actual rank-one surgery cannot have three low-genus finite nonunit summands with zero relative Casson
+
+Let \(Y\) be a genuine oriented integral homology sphere of framed instanton rank one. Supply an actual nonzero preferred integer surgery of coefficient \(\epsilon N\), \(\epsilon=\pm1\), on a genuine knot in \(Y\), whose actual recipient is a connected sum
+\[
+                Y_{\epsilon N}(K)
+                   =M_1\#\cdots\#M_k\# C_1\#\cdots\#C_l .
+\]
+Here each actual \(M_i\) has first-homology order \(d_i>1\), finite fundamental group, and a **supplied genuine Heegaard splitting of genus at most two**; each \(C_j\) is an actual integral homology sphere of supplied rank one. The orientation of the equality is the actual surgery orientation. Then \(N=\prod_i d_i\), the \(d_i\) are pairwise coprime, and \(k\le3\).
+
+If \(k=3\), the actual orders are \(2,3,5\), each \(M_i\) is a genuine lens space, and
+\[
+                           \lambda(Y)-\sum_{j=1}^l\lambda(C_j)=-\epsilon .
+\]
+In particular this three-factor case is impossible when the displayed relative Casson value is zero. It is impossible for an actual \(SU(2)\)-cyclic integral homology sphere \(Y\) if there are no extra order-one summands or their Casson sum is zero. It does not follow merely from finiteness of an unspecified high-genus factor that its manifold is a lens.
+
+## 1. Actual low-genus finite factors become genuine lenses in the triple case
+
+The [actual low-genus finite-group theorem, §§1–2](poincare-r03-an-actual-finite-group-at-heegaard-genus-at-most-two-forces-minimal-framed-instanton-rank.md) applies to the supplied true Heegaard splitting and finite fundamental group of each \(M_i\). Crucially its proof constructs the genuine two-ball orbifold quotient over the already known sphere, applies the ramified Boileau--Leeb--Porti uniformization theorem there, and obtains an actual spherical metric of \(M_i\). That metric is an actual quotient of the standard round sphere by a genuine finite orientation-preserving linear deck group. Its rank-minimal conclusion gives \(\dim I^\#(M_i)=d_i\). No general closed-manifold elliptization or recognition of an unknown simply connected cover is needed. Connected-sum multiplicativity of the actual framed ranks, with the supplied rank-one \(C_j\), gives an actual rank-minimal recipient. Basic integral surgery homology gives its cyclic first homology of order \(N\), hence the asserted coprimeness and product.
+
+The [actual multiple rank-minimal summand width theorem, §§1–2](poincare-r03-an-actual-multiple-rank-minimal-summand-surgery-has-at-most-three-nontrivial-orders-and-three-lenses-force-nonzero-casson.md) now gives \(k\le3\), and exactly \(2,3,5\) if \(k=3\). The [actual flat torsion port integral cover theorem, §2](poincare-r03-the-actual-flat-torsion-ports-of-rank-minimal-summand-surgery-have-integral-homology-sphere-abelian-covers.md) gives all three genuine connected universal abelian covers as integral homology spheres. Therefore the [finite group theorem for actual integral abelian covers](poincare-r03-an-actual-finite-group-rational-homology-sphere-with-integral-abelian-cover-has-only-cyclic-or-binary-icosahedral-times-cyclic-group.md) applies to the actual supplied finite fundamental groups. As their three abelianization orders are divisible by \(2,3,5\) respectively, each actual finite group is cyclic of its own order.
+
+This last group conclusion becomes a genuine lens **only using the actual linear spherical models supplied above**. In each such model take an actual generator of the finite cyclic orientation-preserving orthogonal group on \(\mathbb R^4\). A real orthogonal change of basis decomposes it into two invariant two-plane rotations of angles \(2\pi a/d_i,2\pi b/d_i\). There are no eigenvalues \(+1\) by actual freeness; for odd \(d_i\) the other eigenvalues come in nonreal pairs, and for \(d_i=2\) the generator must be \(-I\), which is also of that form. Every nonidentity power acts without fixed vectors on the sphere, so both \(a,b\) are units modulo \(d_i\). The actual torus \(|z_1|=|z_2|\) in these two orthogonal planes is preserved, and each of its genuine solid-torus sides has quotient a solid torus: on a disk times its longitudinal circle the cyclic action rotates the circle freely, and the quotient is the disk mapping torus of a rotation, hence a solid torus by isotoping that rotation to the identity. Thus the actual quotient has a genuine genus-one splitting and is a lens. This uses no arbitrary manifold recognition from a cyclic group alone.
+
+## 2. Retain the extra order-one summands in the signed Casson comparison
+
+In the triple case the same multiple-summand theorem gives the exact centered Alexander polynomial of degree \(15\), with \(D''(1)/2=60\), and absolute values \(15,10,6\) at the actual nontrivial pure order-\(2,3,5\) characters. We now have genuine lens factors, so its marked lens torsion argument applies: in each factor the true inverse core has unit class in a real unknot reference, the absolute two sine factors at a primitive root force the reference denominator to be a unit of class \(\pm1\), and the actual signed linking congruence fixes that denominator to \(\epsilon\bmod d_i\) since \(30/d_i\equiv1\bmod d_i\). The extra \(C_j\) have trivial local character and order one, so their actual torsion determinants contribute one and they change neither this calculation nor the actual linking form.
+
+In the genuine oriented surgery convention of [Ni--Wu, Propositions 3.1 and 3.3, physical p.9](https://www.its.caltech.edu/~yini/Published/Cosmetic.pdf#page=9), the three now physically established lens terms have sum \(-23\epsilon/180\); the actual unknot surgery lens \(L(30,\epsilon)\) has value \(-203\epsilon/180\). These are the Dedekind values computed in the multiple-summand proof. The true surgery correction is \(60/(\epsilon30)=2\epsilon\). Using the additive Casson--Walker invariant of the genuine oriented connected sum, the actual surgery identity therefore reads
+\[
+ -\frac{23\epsilon}{180}+\sum_j\lambda(C_j)
+     =-\frac{203\epsilon}{180}+\lambda(Y)+2\epsilon .
+\]
+This is exactly the displayed relative Casson identity. In particular a zero relative Casson value is excluded independently of any actual extra summand's recognition. The ordinary Casson invariant of an actual \(SU(2)\)-cyclic integral homology sphere vanishes by its empty irreducible count, so the stated application follows with the actual sum of the retained \(C_j\) included.
