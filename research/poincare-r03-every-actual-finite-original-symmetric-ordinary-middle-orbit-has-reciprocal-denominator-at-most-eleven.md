@@ -1,0 +1,34 @@
+# Every actual finite-original symmetric ordinary middle orbit has reciprocal denominator at most eleven
+
+**R561 — denominator bound without a hyperbolic-exterior assumption on the supplied link.** Retain the actual strong genus-three ordinary middle-orbit hypotheses of the [actual symmetric bridge-link residual](poincare-r03-a-genuine-jointly-avoided-disjoint-middle-orbit-over-su2-cyclic-reduces-to-one-marked-symmetric-bridge-link-residual.md) over an SU(2)-cyclic integral homology sphere U. Suppose additionally that the **actual group of U is finite**, including the simply connected case. Then the genuine residual winding/reciprocal denominator obeys
+
+**1≤h≤11.**
+
+In particular the bound does not require the original genuine dual-link exterior to be hyperbolic. This is a restriction for an actual supplied jointly avoided ordinary middle orbit, not a bound on a hypothetical arbitrary manifold or a claim that SU(2)-cyclicity implies finiteness.
+
+## 1. Actual hyperbolic comparison and simultaneous cusp metrics
+
+The case h=1 is immediate. For h≥2 use the [actual same-denominator hyperbolic description descent](poincare-r03-the-actual-symmetric-reciprocal-residual-admits-a-genuine-hyperbolic-two-cusp-description-at-the-same-denominator.md), which supplies a genuine known-sphere two-component link with actual hyperbolic exterior M, whose actual signed preferred reciprocal fillings of that exact h give the same oriented original U. Its actual exterior has a genuine orientation-reversing homeomorphism g exchanging the two true cusp ports, the two meridian lines, and the two reciprocal return slope lines. No preservation of an involution or of the original bridge chart is needed.
+
+Mostow–Prasad rigidity realizes the genuine g on M by an actual isometry exchanging the two cusps and the specified actual slope lines. The peripheral slope identification follows from its outer automorphism on the actual conjugacy classes of the rank-two peripheral subgroups. Although the isometry need not square to identity, its square preserves each cusp and each horotorus section therein. Indeed a lift preserving the actual cusp at infinity acts on horospheres by a Euclidean similarity, with the similarity scaling its height; its conjugation preserves the true rank-two lattice, so the lattice covolume is unchanged and the similarity scale is one. This shows that any sufficiently small embedded choice of a horocusp about the first actual end and its isometric image about the second gives a genuine pair invariant under that isometry.
+
+Expand these two actual neighborhoods equally in the hyperbolic normal-distance parameter to their first tangency, as in the [actual equivariant cusp-packing proof](poincare-r03-an-actual-hyperbolic-dual-link-of-a-finite-original-unit-middle-orbit-has-reciprocal-denominator-at-most-forty-one.md), §1. This first tangency occurs at a finite parameter because both cusp volumes increase without bound if expansion continues, and the total hyperbolic volume is finite. The limiting compact horotorus fronts have two different contacting lifts: by local injectivity and locally finite lifted horoball packing, first failure of continued strict disjoint embeddedness is either a self-tangency or a mutual tangency. If it is a mutual tangency, both cusps have an actual tangent lift; if it is self-tangency for one, the isometric image gives one for the other. Thus each actual cusp has a lift tangent to a distinct horoball of the genuine pair's packing. For all sufficiently small equal shrinks, the two actual horocusps are embedded and disjoint with the paired slopes still isometric.
+
+At either cusp take coordinates in the upper half-space model with its selected horoball at infinity of height 1. A distinct horoball tangent to it has Euclidean diameter exactly 1. Every nonzero element of the true rank-two peripheral translation lattice sends that finite-centered horoball to a different lift of the genuine equivariant packing. Since those horoball interiors are disjoint, the distance between their Euclidean centers is at least 1. Their center difference is precisely the corresponding lattice translation. The induced limiting horotorus at height 1 therefore has the following actual systole bound:
+
+**Every nonzero lattice vector on either limiting cusp torus has length at least 1.**
+
+This uses the actual simultaneous cusp scaling, not incompatible independently maximal cusp metrics.
+
+## 2. A strict marked triangle bound using the actual longitude
+
+Apply [Lackenby, *Word hyperbolic Dehn surgery*, Theorem 3.1, physical PDF p.12](https://people.maths.ox.ac.uk/lackenby/word8-12.pdf#page=12) to the actual simultaneous meridional filling of M, which gives the known sphere. If either true meridian had limiting length greater than 6, both would by the actual paired isometry. A small equal shrink would preserve that strict inequality with genuine disjoint embedded cusp neighborhoods. Lackenby's actual all-slopes-long theorem would force the filled group to be infinite, contrary to this known sphere. Thus both genuine meridional limiting lengths are at most 6.
+
+Do the same for the actual pair of reciprocal return slopes. They are exchanged by the actual isometry, and their genuine recipient has finite group by the additional supplied hypothesis on U. Hence both actual reciprocal limiting lengths are at most 6 as well. This uses the actual multiple-cusp theorem twice; it makes no claim that each slope individually has bounded length for arbitrary multislope fills.
+
+Now work on either limiting actual horotorus. Use the true oriented Euclidean lattice vectors μ and λ of its actual preferred meridian and longitude basis, and the representative ρ=μ+εhλ, ε=±1, of its actual unoriented reciprocal return line. The actual slope distance of μ and ρ is h, so those vectors are linearly independent. The preceding systole bound applies to their nonzero actual longitude λ. The strict Euclidean triangle inequality, using the compatible genuine oriented vector representative of ρ, gives
+h|λ|=|ρ−μ|<|ρ|+|μ|≤12.
+
+Since |λ|≥1 on this actual limiting cusp and h is a genuine positive integer, h<12 and hence h≤11.
+
+Thus the earlier finite-original h bound both sharpens and loses its old conditional hyperbolicity assumption on the originally supplied bridge-link exterior: the new known-sphere hyperbolic description retains the same exact h, and the argument uses the **difference** of the true marked return and meridian vectors rather than their determinant. No sharpness example at h=11 or arbitrary existence of the ordinary middle orbit is asserted.

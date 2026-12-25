@@ -1,0 +1,35 @@
+# The actual symmetric two-component dual link has zero Conway polynomial in either orientation and is not an ordinary fibred link
+
+**R561 — conditional invariant of the actual dual residual.** Keep the genuine actual two-component dual link L=L₁∪L₂ in the known S³ from [the actual marked symmetric bridge-link residual](poincare-r03-a-genuine-jointly-avoided-disjoint-middle-orbit-over-su2-cyclic-reduces-to-one-marked-symmetric-bridge-link-residual.md). Then its ordinary sign-normalized Conway polynomial is identically zero for **every** orientation of its two real components. Consequently neither oriented total-meridian character defines an actual fibration. In particular this actual link is not an ordinary fibred link in any component orientation (an ordinary link fibre has one genuinely coherently oriented page boundary on each component and its character evaluates +1 on all the corresponding meridians). This does not assert the vanishing of its full two-variable Alexander polynomial, rule out fibrations for arbitrary unequal meridional weights, or recognize the old original.
+
+## 1. The actual component-exchanging orientation reversal and the Conway invariant
+
+In the [actual dual bridge and core theorem, §2](poincare-r03-the-actual-unit-winding-orbit-has-a-marked-two-component-one-bridge-dual-link-in-the-known-sphere.md#2-actual-bridge-arcs-involution-and-return-marks), genuine choices of oriented core meridians and preferred longitudes are
+\[
+ \mu_i^*=\mu_i+\epsilon_i h\lambda_i,\qquad
+ \lambda_i^*=\lambda_i,qquad \epsilon_2=-\epsilon_1.
+\]
+The original actual oriented cores were chosen exchanged by τ, so the old actual τ sends λ₁ to λ₂ and μ₁ to −μ₂. These formulas show that its actual extension on the known comparator sphere likewise sends λ₁* to λ₂* and μ₁* to −μ₂*. Thus there is a genuine choice of orientations on the actual dual components for which the true orientation-reversing involution exchanges them preserving their directed core orientations. If one changes the orientation of precisely one component, the same map now reverses both directed core orientations while exchanging the components. If one changes both orientations, it again preserves both. The physical sphere involution and actual core isotopy choices used here are those of the genuine antecedent, not arbitrary symmetry of a diagram.
+
+For either component orientation convention choose an actual connected oriented Seifert surface H of that oriented link in the known sphere. Its first homology has odd rank n=2g(H)+1 because H has exactly two boundary components. In any integral basis let V be its Seifert matrix with the positive ambient-oriented push-off convention, e.g. V_{ij}=lk(a_i,a_j^+). The usual sign-fixed Alexander–Conway determinant identity for a connected oriented Seifert surface identifies
+\[
+         D_H(x)=\det(xV-x^{-1}V^{\mathsf T})
+                     =\nabla_L(x-x^{-1}).
+\]
+One can equivalently use the standard Conway skein normalization (unknot value one, positive minus negative crossing equals z times oriented smoothing). The determinant identity is the actual sign-normalized one, not an assertion only up to arbitrary sign: see [Cromwell, *Knots and Links*, ch.8, Alexander–Conway polynomial determinant](https://www.cambridge.org/core/books/abs/knots-and-links/alexanderconway-polynomial/78767F0691C17E0AA4B94880BB00B20F).
+
+When τ preserves both chosen core orientations under its exchange, the actual surface τH with the transported surface orientation is a second connected Seifert surface of the same oriented link. Its ambient-positive normal is the image of the old negative normal since τ reverses ambient orientation. Symmetry of linking and the usual positive/negative push-off identity give its genuine matrix V'=-Vᵗ: the negative push-off linking is Vᵗ, and the orientation reversal of the ambient changes its sign. Consequently
+\[
+ \det(xV'-x^{-1}V'^{\mathsf T})
+  =(-1)^n\det(xV^{\mathsf T}-x^{-1}V)
+  =-D_H(x).
+\]
+Since both genuine surfaces have the same actual oriented boundary link, the sign-fixed invariant also gives equality with D_H(x). Thus D_H=0 over the integral Laurent ring.
+
+When τ reverses both chosen core orientations under exchange, take instead τH with its surface orientation reversed, so its actual boundary agrees with this chosen oriented link. Now the old positive push-off is carried to the new positive push-off (both the ambient and the surface orientation reverse), while ambient linking still reverses sign. In the transported basis its actual matrix is V'=-V, giving again the same sign-fixed determinant equal to (-1)^n D_H(x)=-D_H(x). Thus D_H=0 in this convention too. These two cases include all orientations of a two-component link. Substitution z=x-x^{-1} is injective on Z[z] (the highest x exponent of a nonzero polynomial is its degree), so the genuine ordinary Conway polynomial vanishes identically for either orientation convention.
+
+## 2. The marked ordinary fibre obstruction
+
+For any of the chosen component orientations let φ be the actual primitive character on the genuine dual-link exterior sending each of its two corresponding oriented meridians to 1. The true connected F=H∩exterior with its ordinary boundary collars is a dual Seifert surface for this character. The classical integral cut-and-stack Alexander presentation gives tV−Vᵗ (or its transpose with t inverted, according to the two face conventions) for H₁ of the actual infinite cyclic cover as a Z[t,t^-1]-module. The marked construction is to cut the genuine exterior on this actual connected Seifert surface, and glue its two faces between consecutive actual copies of the cut manifold. By Alexander duality the first homology of the cut complement is the dual free lattice to the actual surface H₁ via linking. Its two face maps are the actual positive and negative push-off Seifert forms. Mayer–Vietoris of the cyclic stack gives their Laurent difference tV−Vᵗ as a square presentation; the H₀ difference is t−1 and is injective because the real surface and the cut complement are connected. This is the actual standard presentation for the ordinary link character, not the full two-variable module.
+
+Since D_H(x)=0, replacing x² by t gives det(tV−Vᵗ)=0 identically. Over the fraction field Q(t) the module therefore has positive rank. In particular H₁ of the actual cyclic cover has infinite Q-vector-space dimension. But if this actual character came from a genuine surface bundle over the circle with compact fibre, its actual infinite cyclic cover would be the fibre times R and would have finite-dimensional rational first homology. This is impossible. Hence neither component orientation gives an ordinary fibre for the actual link. Reversing the overall character does not alter the same cyclic covering, so the two conventions exhaust ordinary link orientations. No conclusion about arbitrary different meridian weights follows.
