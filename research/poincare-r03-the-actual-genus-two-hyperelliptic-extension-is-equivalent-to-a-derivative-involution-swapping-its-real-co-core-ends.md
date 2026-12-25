@@ -1,0 +1,38 @@
+# The actual genus-two hyperelliptic extension is equivalent to a derivative involution swapping its real co-core ends
+
+Let \(M\) be a compact connected oriented smooth three-manifold with actual closed genus-two boundary \(S\). Attach a genuine two-handle \(D^2\times[-1,1]\) at a marked annular neighborhood of a nonseparating simple circle \(a\subset S\), giving \(W=M[a]\) with torus boundary. Keep the physical arc
+\[
+\gamma=\{0\}\times[-1,1]\subset W
+\]
+with its two ends at the centers of the actual cap disks in \(\partial W\). Corners can be rounded. The following are equivalent:
+
+* \(M\) admits an orientation-preserving smooth involution whose boundary action is hyperelliptic (sphere quotient with six fixed points).
+* The genuine pair \((W,\gamma)\) admits an orientation-preserving smooth involution taking \(\gamma\) to itself, **swapping** its two actual endpoints, whose boundary action has four fixed points.
+
+The equivalence retains the real two-handle attachment up to collar conjugacy and the real co-core up to identification of its own regular tube. It does not say that an arbitrary involution of \(W\) preserves this arc, or that either involution exists.
+
+## 1. From the genus-two action to the actual capped pair
+
+Write \(j\) for the hyperelliptic boundary action. In its six-point quotient sphere choose a simple arc between two branch points, disjoint from the other four. Its full lift is a circle reversed by \(j\) and fixed at its two ends over the branch points. This circle is nonseparating: the complement of the lifted small annular neighborhood is the double cover of the complementary disk branched at four points, hence is connected. Any two nonseparating circles in \(S\) are related by an orientation-preserving surface diffeomorphism (cut each to the same genus-one surface with two labeled boundary circles). The genus-two commuting-representative statement in [Birman–Hilden, proof of Theorem 5, printed p. 327](https://www.math.columbia.edu/~jb/hs_of_bcovs.pdf#page=14) gives a representative commuting with \(j\) in that mapping class. The statement for this particular \(j\) follows from the model one by conjugating the two genuine six-point double covers. In the smooth category the generating commuting Dehn twists in the cited proof can be chosen smooth with product models on invariant annuli. Thus the actual isotopy class of \(a\) has a smooth invariant representative, reversed by \(j\).
+
+Use a \(j\)-invariant metric on the surface to take a small invariant annulus of that representative. In arclength and signed normal coordinates, the action is \((\theta,t)\mapsto(-\theta,-t)\): reversal on the circle and surface orientation preservation give the two minus signs. Choose this coordinate annulus not meeting the other four fixed points. Transport it to the actual attaching annulus by a boundary diffeomorphism isotopic to the identity, sending its parametrized circle and its product regular neighborhood to the actual attaching coordinates. More explicitly, choose the orientation of the parameter circle to agree with the isotopy to \(a\); extend the circle isotopy, including an orientation-preserving reparametrization, by isotopy extension. The two product tubular neighborhoods of the circle may then be matched by their relative tubular-neighborhood isotopy (and enlargement in their collars). The signed normal parameter is chosen to make the annular identification orientation preserving. Extend this surface diffeomorphism to \(M\) using its isotopy in a collar of \(S\), and conjugate the supplied action. Its action on the literal attaching annulus is now \((\theta,t)\mapsto(-\theta,-t)\) in the real handle coordinates. This step transports the action, not the attachment.
+
+Extend over the actual two-handle by
+\[
+              (z,t)\longmapsto(\bar z,-t).
+\]
+It agrees on its entire lateral attaching annulus, preserves three-dimensional orientation, and interchanges the actual ends of \(\gamma\). Invariant collars give a smooth product gluing and symmetric corner rounding. On the new torus boundary the two cap disks are exchanged; the two old fixed points in the attaching annulus were removed and the other four remain. This gives the stated action on \((W,\gamma)\).
+
+## 2. Drill the actual reversed arc and count the fixed points
+
+Conversely let \(k\) be the supplied action on \((W,\gamma)\). The endpoints of \(\gamma\) are a two-element orbit, so their small cap disks can be taken disjoint, exchanged and free of the four old boundary fixed points. The reversed interval has exactly one fixed point in its interior; in invariant arclength on the interval choose it to be at \(t=0\). At that point the tangent action is \(-1\), so the normal plane has determinant \(-1\) (ambient orientation is preserved). Its order-two orthogonal action is a reflection. Choose an invariant actual tubular neighborhood of the proper arc with those cap disks. For example, arrange a product near the two exchanged ends using an invariant boundary collar, take a normal exponential tube for an invariant metric in the interior, and match the two collars by transporting one to the other by \(k\). A small tube then has exactly two fixed points on its lateral surface: the two unit vectors in the reflection line over the midpoint; at every other base value the fibre is exchanged with a different one.
+
+Drilling this genuine tube and rounding its corners retains the four old torus-boundary fixed points and adds these two. It gives the original \(M\) with its actual genus-two level up to collar identification: the complementary annulus between a small tube of the actual co-core and the old handle sides is just the product of the lateral annulus with a radial interval in the old \(D^2\) coordinate. Tubular-neighborhood uniqueness rel the proper arc identifies the chosen invariant tube to such a smaller one, preserving the two actual end labels. Conjugate the drilled action by this identification. On the now genus-two boundary it is orientation preserving and has exactly six fixed points. Its quotient is an orientable surface and
+\[
+              -2=2\chi(S/k)-6
+\]
+gives quotient Euler characteristic \(2\), hence the action is hyperelliptic. This is again an action on the same actual common region, not a new gluing.
+
+In contrast, if an orientation-preserving nontrivial involution with four torus-boundary fixed points preserves the arc but fixes its two ends individually, it fixes the interval pointwise (an increasing involution of an interval is the identity). The normal action is the half-turn, not the identity, as a finite smooth isometry with identity derivative at a fixed point would be locally, hence globally, the identity. Drilling removes the two old endpoint fixed points and adds none on the lateral annulus. The quotient of the drilled genus-two boundary has genus one, so this arc action does **not** produce the required hyperelliptic extension.
+
+In the supplied [normalized four-joining twice-hit derivative](poincare-r03-the-actual-four-joining-twice-hit-domain-normalizes-to-a-handlebody-and-has-a-nullhomologous-derivative.md), \(M=M_2\), \(W=M_2[a]\), and \(\gamma\) is the co-core of that very marked \(a\)-handle. A supplied action on this pair with the swap and four-point hypotheses therefore triggers the earlier [actual genus-two hyperelliptic-extension recognition](poincare-r03-an-actual-genus-two-common-region-with-a-hyperelliptic-boundary-extension-recognizes-the-original-sphere.md) under its original assumptions. No action of either type on the native comparison is asserted to occur.
