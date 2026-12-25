@@ -6,7 +6,7 @@ Which metric spaces admit one compatible system of tensor spectral prices? This 
 
 [English manuscripts, PDFs and verification programs](#manuscripts)
 
-**Latest topology research update (R520):** [Actual weak-pair closure, restoring-slope rigidity, and fixed-endpoint structure](research/R520-actual-weak-pair-closure-and-restoring-slope-rigidity.md) — 35 independently reviewed marked research notes; the supplied two-star nonclean width-nine/ten branch is weakly reducible, nonunit two-L-space comparisons force an odd minimal slope, and the marked group, moderate-distance, and symmetry obstructions are strengthened. Arbitrary splitting and a new general proof remain open.
+**Latest topology research update (R521):** [Actual two-L-space finite-group obstruction and marked symmetry](research/R521-actual-two-l-space-finite-obstruction-and-symmetry.md) — 32 independently reviewed notes; all supplied injected two-L-space comparisons force infinite original group, with three marked nonunit modulus pairs, original d=4 and Casson −2. Actual supplied symmetry and short-rim obstructions sharpen; the general forcing theorem remains open.
 
 ### Topology: common-kernel systoles
 
