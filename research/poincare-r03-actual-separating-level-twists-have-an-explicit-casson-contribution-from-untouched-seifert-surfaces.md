@@ -1,0 +1,47 @@
+# Actual separating level twists have an explicit Casson contribution from untouched Seifert surfaces
+
+Take an actual fixed-level multitwist of an oriented integral homology sphere \(Y_0\), with nonzero integer rates \(k_i t\) calibrated to one common handedness. Assume infinitely many actual members are integral homology spheres. Split the true active curves into two registers \(S,N\). For each \(i\in S\), supply a genuine orientable spanning surface \(F_i\), with all these surfaces pairwise disjoint and disjoint from the other actual active curves, and with the true level framing on \(c_i=\partial F_i\) its preferred zero framing. This condition always holds if \(S\) is the register of all actual **separating** active curves on the level, by §1. It does not hold just from a linear dependence among nonseparating curve classes.
+
+Let \(Z_t\) be the actual partial surgery on \(N\) alone and keep every \(F_i\) as a real embedded surface in \(Z_t\). Let \(V_i(t)\) be its Seifert matrix in a fixed actual integral basis, \(J_i=V_i(0)-V_i(0)^{\mathsf T}\), and \(h_i\) its genus. With the empty trace understood as zero,
+\[
+       \lambda(Y_t)=\lambda(Z_t)+
+       \frac{t}{2}\sum_{i\in S}k_i
+              \left(h_i-\operatorname{tr}\!\left((J_i^{-1}V_i(t))^2\right)\right).
+\]
+The matrices \(V_i(t)\) themselves have the explicit integral polynomial expression in §2. If \(n=|N|>0\) and \(\nu\) is the nilpotency index of the true signed framed product on \(N\), the total degree is at most \(\max(n,2\nu+1)\), as well as at most the [full active count](poincare-r03-a-persistent-actual-mixed-handed-homology-sphere-twist-line-has-a-casson-polynomial-without-a-zero-framing-assumption.md). In particular a nonzero term of degree \(>n\) from the displayed \(S\)-contribution certifies a nonconstant polynomial without knowing any coefficients of \(\lambda(Z_t)\). When all active curves are separating, the Casson polynomial is exactly affine, regardless of signs; its linear coefficient is \(\sum_i k_i\Delta_{c_i}''(1)/2\) in the fixed base.
+
+## 1. The actual disjoint surfaces and unchanged preferred marks
+
+For the separating-curve assertion cut the oriented level only along these individually separating curves, not along the other active curves. Its genuine dual graph is connected and every edge is a bridge. Otherwise a graph circuit using an edge once would give an actual path returning between the two shores without crossing its separating curve, by choosing connections in the remaining cut components. Thus the graph is a tree. Choose a root component. Each selected curve \(c_i\) bounds on the side away from the root an actual connected subsurface of the level with just that rim. The chosen subsurfaces are nested or disjoint, as seen by the actual subtrees. Use a single real level collar on one side. Give each subsurface a strictly positive height, taking every proper ancestor higher than its descendants. Put the subsurface at that height and attach the genuine vertical annulus of its rim back to height zero, rounding its corner. These are embedded spanning surfaces. For nested subsurfaces the ancestor rim lies outside the descendant subsurface and the descendant's vertical annulus stops below the ancestor; for disjoint subsurfaces there are no intersections before or after the small rounding. Their only points on the level are their own actual rims, so all other active level curves miss every surface. A true level push-off of any one rim is disjoint from its spanning surface, so that level framing is the preferred zero framing. This realizes the full condition with all scopes simultaneously, even when nonseparating active curves lay inside the unpushed subsurfaces.
+
+For either way of supplying the surfaces, take all surgery tubes for \(N\) sufficiently small to miss them and the selected Seifert basis parallels. The framing and pairwise linking rows of all \(c_i\), \(i\in S\), vanish integrally in the base: for other components compute linking by actual intersection with \(F_i\). Thus the true framed matrix is the direct sum of its principal block \(G_N\) and a zero block. With \(K_N=\operatorname{diag}(k_j)_{j\in N}\), the genuine persistent homology-sphere condition implies \(D=K_NG_N\) is nilpotent by the [actual framing determinant](poincare-r03-a-persistent-actual-same-handed-multitwist-of-integral-homology-spheres-has-zero-framed-linking-matrix.md), whose determinant step does not require one handedness. The partial filled family \(Z_t\) is itself an integral homology-sphere family by the same determinant on this block. All \(F_i\) survive as actual disjoint spanning surfaces in \(Z_t\); hence the original level longitudes on \(S\) are still their actual preferred ones after the partial filling. This verifies the geometric hypothesis for the remaining true reciprocal surgeries.
+
+## 2. The signed surgery correction on the actual surfaces
+
+For \(t\ne0\), write
+\[
+ R(t)=G_N+t^{-1}K_N^{-1},\qquad
+ Q(t)=R(t)^{-1}=(I+tD)^{-1}t K_N
+                  =\sum_{a=0}^{\nu-1}(-tD)^a t K_N .
+\]
+Here \(R_{jj}\) is the true rational surgery coefficient in the preferred framing in \(Y_0\), and the off-diagonals are the fixed linking numbers. Set \(Q(0)=0\) by the polynomial expression. Choose actual oriented cycles \(x_a\) for the Seifert basis on \(F_i\) and its actual positive normal parallels. Let \(B_i\) have entry \(\operatorname{lk}_{Y_0}(c_j,x_a)\) in row \(j\in N\), column \(a\). The real parallels are isotopic to their cycles in the complement of the surgery tubes, so have the same entries. Then
+\[
+                   V_i(t)=V_i(0)-B_i^{\mathsf T}Q(t)B_i .
+\]
+For completeness the multicomponent linking correction, with the sign indicated in the one-component case in [Lescop, Lemma 9.5, physical p. 24](https://msp.org/agt/2009/9-2/agt-v9-n2-p12-p.pdf#page=24), follows directly on the real link exterior. For cycles \(x,y\) away from the tubes, a bounding chain of \(x\) cut off from the tubes has boundary \(x-\sum_j a_j\mu_j\), where \(a_j=\operatorname{lk}_{Y_0}(c_j,x)\). A spanning chain of \(c_j\) similarly cut has boundary \(\lambda_j^0-\sum_{\ell\ne j}(G_N)_{\ell j}\mu_\ell\), and its intersection with \(y\) is \(\operatorname{lk}_{Y_0}(c_j,y)\). In the filling subtract from this second chain the rational multiple of the actual new meridian disk whose boundary is \(R_{jj}\mu_j+\lambda_j^0\). The resulting chain has boundary \(-\sum_\ell R_{\ell j}\mu_\ell\). Subtracting their linear combination with coefficients \(R^{-1}a\) from the cut bounding chain of \(x\) now bounds \(x\) in \(Z_t\). Intersecting with \(y\) gives exactly the correction \(-a^{\mathsf T}R^{-1}b\). Applying this to the actual pushed and unpushed basis curves proves the claimed Seifert matrix. In particular its skew part stays \(J_i\), since \(Q\) is symmetric. At \(t=0\) the formula is the original matrix. If \(N\) is empty, all matrices stay constant and there is no surgery correction.
+
+## 3. Exact Casson evaluation and the degree test
+
+For each actual \(t\), the remaining \(S\)-link in \(Z_t\) has its genuine pairwise disjoint spanning surfaces. [Lescop's alternating Casson formula, Proposition 6.1, physical p. 15](https://msp.org/agt/2009/9-2/agt-v9-n2-p12-p.pdf#page=15), therefore has zero pair and triple coefficients (the actual surface intersections are empty); its larger sublink coefficients are zero as in that proposition. Applying it with \(p_i=1,\ q_i=tk_i\) in the true preferred slopes, or summing the sequential one-knot reciprocal changes along these disjoint surfaces, gives
+\(\lambda(Y_t)-\lambda(Z_t)=\sum_i tk_i\,\Delta_{c_i\subset Z_t}''(1)/2\).
+At zero it is the actual unchanged value.
+
+The normalized Seifert determinant in an integral homology sphere is
+\[
+ \Delta_{c_i\subset Z_t}(z)=z^{-h_i}\det\bigl(zV_i(t)-V_i(t)^{\mathsf T}\bigr);
+\]
+see for instance [Poudel, §4, physical p. 6](https://ms.mcmaster.ca/~ppoudel/Research/Lescop.pdf#page=6), or [Lescop, Proposition 13.2, physical p. 51](https://msp.org/agt/2009/9-2/agt-v9-n2-p12-p.pdf#page=51) in its order-one case. Write \(A=J_i^{-1}V_i(t)\). The determinant with \(z=1+s\) is \(\det(I+sA)\) because the actual skew form \(J_i\) is the unimodular surface intersection form up to convention and has determinant \(1\). By taking transposes and using \(J_i^{\mathsf T}=-J_i\) one gets \(\operatorname{tr}(J_i^{-1}V_i(t)^{\mathsf T})=-\operatorname{tr}(A)\). Taking the trace of \(J_i^{-1}(V_i(t)-V_i(t)^{\mathsf T})=I_{2h_i}\) thus gives \(\operatorname{tr}(A)=h_i\). The coefficient of \(s^2\) in
+\((1+s)^{-h_i}\det(I+sA)\) is
+\(\bigl(h_i-\operatorname{tr}(A^2)\bigr)/2\), by the elementary principal-minor expansion. This proves the exact formula.
+
+Each \(Q(t)\) entry has degree at most \(\nu\), and the trace is of a square matrix product, hence has degree at most \(2\nu\). The partial Casson polynomial has degree at most \(n\) by the genuine all-mixed formula applied to \(N\). These give the degree and nonconstant tests stated above. A nonconstant polynomial implies [eventual infinite actual fundamental group at the fixed genus](poincare-r03-a-nonconstant-casson-polynomial-on-an-actual-fixed-genus-homology-sphere-twist-line-forces-eventual-infinite-group.md), but a constant polynomial provides no such recognition. This argument has not changed the real level or identified geometric twists merely because some of their homology columns vanish.

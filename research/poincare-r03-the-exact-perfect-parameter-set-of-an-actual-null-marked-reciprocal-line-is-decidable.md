@@ -1,0 +1,73 @@
+# The exact perfect-parameter set of an actual null-marked reciprocal line is decidable
+
+Retain the genuine marked reciprocal link family with initially perfect kernel, finite-support actual equivariant linking \(\Lambda\), diagonal signed integral rates \(K_0\), and module
+\[
+ M_t = H_1(\ker q_t;\mathbb Z)
+       = \operatorname{coker}(I+tK_0\Lambda)
+\]
+in the row-coefficient convention of the [actual multicomponent perfect-parameter dichotomy](poincare-r03-an-actual-multicomponent-null-marked-reciprocal-line-has-either-all-perfect-kernels-or-only-finitely-many.md). Assume the finite group-ring coefficients and the genuine marking have been supplied exactly.
+
+There is a terminating, entirely algebraic certificate algorithm which determines the exact set of all integer parameters \(t\) for which \(\ker q_t\) is perfect. Its output is either a finite integral polynomial-identity certificate proving every \(t\) perfect, or a finite quotient of \(F_g\) giving a finite list of candidate integers, together with exact inverse or finite-cover rank certificates determining the surviving sublist. This works also for mixed handedness and without deciding any topology of the filled comparison. The bound is only on the dimension of the finite-field representation used below, not a practical complexity bound. The perfect-parameter set is not the set of parameters with trivial kernel or a returning standard sphere.
+
+## 1. A uniform finite presentation witness dimension
+
+For all integer \(t\), the actual presentation has \(m\) distinguished vertex module generators \(e_j\) and \(m\) relation rows,
+\[
+ e_i+t k_i\sum_{j=1}^m\sum_{w\in\operatorname{supp}\Lambda_{ij}}
+                     a_{ijw}\, w e_j=0 .
+\]
+Here \(w\) is its actual freely reduced group word in the fixed marked basis of \(F_g\), and \(a_{ijw}\) is the given nonzero integer coefficient. Define the following finite bound directly from the supplied supports:
+\[
+ B=m+\sum_{i,j}\sum_{w\in\operatorname{supp}\Lambda_{ij}} |w| .
+\]
+The identity word has length zero, repeated occurrences in different relation rows may be counted separately, and the bound does not depend on \(t\). For \(m=0\) the module is already zero for every parameter; assume henceforth \(B\ge1\).
+
+If \(M_t\ne0\) at any integer \(t\), the general [finite-dimensional module witness proof, §1](poincare-r03-perfectness-of-the-actual-marked-tangle-kernel-is-decidable-by-a-finite-cover-or-an-integral-inverse.md#1-finite-dimensional-witnesses-for-a-finitely-presented-free-group-module) yields a nonzero module image in a finite-dimensional space over a prime field. Its dimension is at most \(B\): in the elementary field proof, the subspace is spanned by the \(m\) generator images and by at most \(|w|\) extra intermediate vectors for each indicated word occurrence, beginning with the generator vector and applying the actual operators in word-action order. A negative generator transition is recorded as the opposite positive transition, ensuring the extended invertible operator realizes that inverse too. All these finitely many actual vector relations are satisfied by the independent free-generator linear extensions. In the rational case the same space over \(\mathbb Q\) was reduced outside finitely many excluded determinants, denominators and a nonzero coordinate; dimension does not increase. In the torsion case the finitely generated integral module has bounded exponent and a nonzero prime reduction as in that proof. Thus the bound works for the complete integral alternative, even if some coefficients vanish after evaluating \(t\) or reducing at a prime.
+
+We can pad any such witness of dimension \(d\le B\) to exactly \(B\) by a direct sum with a trivial action and zero additional coordinates in every module generator vector. This changes none of the relations or the nonzero image.
+
+## 2. One explicit finite polynomial ideal over the integers
+
+Use a set of scalar variables for an unknown parameter \(T\), two \(B\times B\) matrices \(X_a,Y_a\) for each of the actual free generators \(x_a\) (to represent a matrix and its inverse), a \(B\)-coordinate column \(v_j\) for each of the \(m\) actual module generators, and one auxiliary \(B\)-coordinate row \(s_j\) for each \(v_j\). Form the following finite system of integer-coefficient polynomial equations:
+
+* Both matrix products \(X_a Y_a\) and \(Y_a X_a\) equal \(I_B\), entry by entry.
+* For each actual relation row \(i\), require the vector equation
+\[
+ v_i+T k_i\sum_{j,w} a_{ijw}\,w(X,Y)v_j=0
+\]
+in all \(B\) coordinates. Here \(w(X,Y)\) is the word product in the written order, using \(X_a\) for a positive and \(Y_a\) for a negative letter. When it acts on a column vector, the rightmost matrix acts first, consistently with the left action of the actual group on the actual module. No commutation relations are added.
+* Require the scalar normalization \(\sum_j s_j v_j=1\).
+
+Let \(\mathcal I\) be the ideal generated by all these polynomial equations after moving their right sides to the left, in the ordinary **commutative** polynomial ring \(\mathbb Z[\text{all these variables}]\). Matrix multiplication in the equations is still the prescribed ordered matrix multiplication; only the scalar coordinate variables commute.
+
+Over any field, a solution supplies an actual finite-dimensional representation of the free group, and nonzero marked generator data satisfying exactly the indicated relations at the scalar \(T\). The normalization is just a way to express a nonzero vector list algebraically: it excludes the zero list, and if any coordinate is nonzero the auxiliary rows can be chosen to make the sum one. Conversely any dimension-\(B\) witness of the indicated relations with some nonzero vector satisfies the system after such a choice. In particular if some integer \(t\) is nonperfect, §1 gives a solution over some \(\mathbb F_p\) with \(T\) equal to the reduction of that integer.
+
+We also need a precise converse for solutions with arbitrary field-valued scalars. Every proper ideal in this polynomial ring has a solution over a **finite field**, allowing a finite extension of a prime field. Indeed choose a maximal ideal containing it. Its quotient is a field \(k\) finitely generated as an algebra over \(\mathbb Z\). If its characteristic were zero, then since \(k\) contains \(\mathbb Q\), the same finite algebra generators generate it over \(\mathbb Q\). Zariski's lemma makes it a finite algebraic extension of \(\mathbb Q\). Choose a positive integer \(D\) clearing the finitely many denominators of the monic equations for these algebraic generators, so they are integral over \(\mathbb Z[1/D]\). The field \(k=\mathbb Z[\alpha_1,\ldots,\alpha_\ell]\) is then integral over \(\mathbb Z[1/D]\): adjoining the finitely many integral generators gives an integral extension, and the latter ring is contained in \(k\) because \(k\) is a field. But \(1/p\in k\) for any rational prime \(p\) not dividing \(D\), and it is not integral over \(\mathbb Z[1/D]\). To see this, multiply any putative monic integral-dependence equation for \(1/p\) by the highest power of \(p\); reducing modulo \(p\) in \(\mathbb Z[1/D]\) gives \(1=0\) in \(\mathbb F_p\). This rules out characteristic zero. In characteristic \(p>0\), the field is finitely generated as an algebra over \(\mathbb F_p\); again Zariski's lemma makes it finite algebraic over \(\mathbb F_p\), hence a finite field. Applying the quotient map to the coordinate variables gives a solution of the original equations in that finite field. This reasoning is not a claim that all proper ideals have solutions over a prime field itself.
+
+Now suppose a solution has been found over a finite field \(k=\mathbb F_{p^r}\), possibly with \(T=\tau\notin\mathbb F_p\). Its actual free-generator matrix tuple has finite image \(L\le\mathrm{GL}_B(k)\), giving a finite quotient \(F_g\twoheadrightarrow L\). Work with the supplied relation matrix \(I+U K_0\Lambda\) as a polynomial in the formal scalar \(U\). The solution vector list gives a nonzero module image of the \(k[F_g]\)-presentation specialized at \(U=\tau\). Since the action factors through \(L\), the module image factors through \(k[L]\) coinvariants. Consequently the finite regular matrix \(D_L(U)\) of the actual marked reciprocal family has nonzero cokernel after evaluating at \(U=\tau\) in \(k\). Its genuine integral determinant polynomial \(P_L(U)\) satisfies \(P_L(\tau)=0\) over \(k\). It cannot therefore be the constant polynomial \(1\) over \(\mathbb Z\), which would evaluate to \(1\) in every field. This step is why arbitrary extension-field scalars are safe: we are obtaining **one nonconstant integral determinant polynomial for a real finite regular cover**, not asserting that \(\tau\) is the mod-\(p\) reduction of an actual integer parameter.
+
+By the actual multicomponent dichotomy, such an \(L\) gives only finitely many integer perfect parameters, with all other parameters detected by this finite regular cover; in particular some integers are nonperfect. We have proved the exact equivalences
+\[
+ \mathcal I\text{ proper}
+ \quad\Longleftrightarrow\quad
+ \text{some finite-field solution of the system}
+ \quad\Longleftrightarrow\quad
+ \text{some integer parameter is nonperfect}.
+\]
+The direction from a nonperfect integer is precisely the bounded witness construction in §1. If \(\mathcal I\) is the whole ring then no field solution exists, so every integer parameter gives a perfect kernel.
+
+## 3. A terminating certificate computation of the whole parameter set
+
+There is no need to assume a fast polynomial-ideal algorithm. One may use two interleaved exact enumerations, each with finite stages. On the first side enumerate tuples of integer polynomials \(b_\ell\) by bounds on degrees and absolute coefficients, and test the exact polynomial identity
+\[
+                     \sum_\ell b_\ell f_\ell=1
+\]
+where \(f_\ell\) are the explicitly given finite generators of \(\mathcal I\). If the ideal is the whole ring this search eventually finds an identity. This is a finite checkable certificate of the all-perfect alternative.
+
+On the second side enumerate primes, positive extension degrees, finite fields of the corresponding sizes, and all assignments of the finitely many coordinate variables therein, interleaving the finite lists. For example these fields can be constructed using monic irreducible polynomials over a prime field, tested by elementary exact polynomial division and factor search. Check the displayed matrix identities, all marked word relation vectors and the scalar normalization. If the ideal is proper this search eventually finds a solution by §2. The two searches cannot both succeed. Therefore after finitely many stages the correct branch is determined.
+
+In the solution branch compute the actual finite group \(L\) generated by the matrices and the integral right-regular \(D_L(U)\) exactly. Its determinant polynomial is nonconstant by §2. A perfect integer parameter lies among the roots of the two nonzero polynomials \(P_L(U)-1\), \(P_L(U)+1\). There are finitely many such integers and they can be listed exactly, for example by enumerating integers within the ordinary rational coefficient root bound for each nonzero polynomial and evaluating it. Outside this list the genuine fixed regular \(q_t\)-cover has nonzero integral first-homology cokernel, by the previous theorem.
+
+For every integer on the finite list, run the exact module decision on \(I+t K_0\Lambda\): enumerate integral group-ring inverse candidates and finite quotient prime-field rank witnesses in parallel. This is the same two-certificate proof as the earlier perfectness decision, now using its general finite-support module witness construction rather than the smaller bound for a single dual-surface incidence matrix. If the module vanishes, surjectivity of its square relation matrix produces a one-sided integral group-ring inverse (with rows as above); the residual-finite free-group square-matrix argument of that theorem makes it two-sided. If the module is nonzero, the finite-dimensional field witness gives a finite regular coinvariant rank defect on the actual marked \(q_t\)-cover. Each of these individual decisions terminates, and there are only finitely many to make. Report exactly those integers certified perfect by the integral inverse, with the finite rejection certificates for the others. The certificate \(P_L\) independently rules out every integer outside the list.
+
+This decides the full actual perfect-parameter set from the supplied matrix, despite permitting mixed signed rates. No runtime estimate is claimed for the enumerations. No existence of a marked link with any prescribed matrix is assumed. In particular one may interpret the answer as a statement about actual tangle changes only for those supplied parameters which independently return the known domain with the requisite boundary marking, and the procedure does not decide that latter topological condition.

@@ -1,0 +1,52 @@
+# A persistent actual mixed-handed homology-sphere twist line has a Casson polynomial without a zero-framing assumption
+
+Let \(Y_0\) be an oriented integral homology sphere with an actual Heegaard level and a finite actual link of \(m\) disjoint active level curves \(c_i\). Use the genuine marked twists with signed nonzero integer rates \(k_i t\); the signs may be different, and the true surface-framed linking matrix \(G\) need not vanish. Parallel curves may be retained, or genuine isotopic twists combined and rates zero deleted before defining \(m\). Suppose infinitely many actual integer members are integral homology spheres. Then there is a rational polynomial \(P(t)\) of degree at most \(m\) with
+\[
+                        \lambda(Y_t)=P(t)
+\]
+on the actual parameter line. Its values are integral and every actual member is an integral homology sphere. The fixed actual link and framed matrices below give the coefficients by a finite exact formula.
+
+Consequently if \(P\) is not identically zero, at most \(m\) actual parameters can be simply connected. This is an obstruction to persistent simple connectivity, without assuming the true preferred-longitude data are algebraically split. It makes no converse claim and does not classify any manifold whose Casson invariant vanishes. If \(m=0\) the family and polynomial are constant.
+
+## 1. One fixed actual integer surgery link
+
+The [marked fixed-link surgery theorem](poincare-r03-a-genuine-marked-multitwist-progression-is-simultaneous-reciprocal-surgery-on-one-actual-level-link.md) gives the actual fillings on \(c_i\) by \(\mu_i+k_i t\ell_i\), with \(\ell_i\) its level longitude. With \(\lambda_i^0\) its genuine preferred longitude in \(Y_0\), write \(\ell_i=\lambda_i^0+f_i\mu_i\); here \(f_i\) is the actual level framing. The attaching determinant in the [framed linking theorem](poincare-r03-a-persistent-actual-same-handed-multitwist-of-integral-homology-spheres-has-zero-framed-linking-matrix.md) is a polynomial with value \(1\) at zero, without needing the one-sign hypothesis for that determinant calculation. It takes values \(\pm1\) on infinitely many actual parameters, so is identically \(1\). That proves the homology-sphere assertion for the line.
+
+For each actual core \(c_i\), place a small actual meridian \(d_i\) inside its fixed tube, push it off the core, and give it linking \(+1\) with the core. These local additions are disjoint in different tubes. Replace the one filling on \(c_i\) by integer fillings on \(c_i,d_i\) with coefficients \(f_i,-k_i t\) in their true preferred framings in \(Y_0\). Here is the oriented marked verification, including \(t=0\).
+
+For this verification write the genuine tube with coordinates \((\theta,r,\varphi)\), longitude first and positive meridian angle \(\varphi\) last, giving the ambient orientation in that order. The meridian \(d_i\) is the positive \(\varphi\)-circle at a fixed interior point \((\theta,r)\). After drilling it and the core, the actual region is \(S^1_\varphi\times P\), where \(P\) is the annulus of \((\theta,r)\) with a small open disk removed. Choose the orientation \((\theta,r)\) on \(P\). The fibre \(u\) is the core meridian on both core/outer tori and the preferred longitude of \(d_i\): its parallel in a nearby \(\theta\)-level bounds a normal disk disjoint from the original normal disk. At the three base circles the positive boundary sections are \(-\lambda_{\rm out}^0,+\lambda_{\rm in}^0,-\mu_{d_i}\), respectively. In particular the last sign comes from the removed disk: its normal orientation for the positive meridian is \((\theta,r)\), so the section has the opposite boundary direction. Their sum in homology is zero.
+
+The coefficient \(f_i\) fills the inner core at \(f_i u+\lambda_{\rm in}^0\), distance one from the fibre. It caps that base circle by a regular-fibre solid torus, giving a genuine \(T^2\times I\) connecting the two remaining tori: the oriented circle bundle on the annulus is a product. Under this product identification
+\(\mu_{d_i}=-\lambda_{\rm out}^0-f_i u\).
+Consequently the true second slope \(-k_i t\mu_{d_i}+u\) is carried to
+\[
+          (1+k_i t f_i)u+k_i t\lambda_{\rm out}^0
+          =\mu_i+k_i t\ell_i
+\]
+on the unchanged outer torus. The product plus that fill is the true solid-torus replacement with this meridian, so this comparison is relative to the outside and has the stated sign. At \(t=0\) it is the genuine original meridional restoration.
+
+To use a published integral formula stated for surgery links in \(S^3\), fix any oriented integral surgery presentation of \(Y_0\) by a framed link \(Q\) in \(S^3\) (the [Lickorish surgery theorem](https://sites.iiserpune.ac.in/~tejas/Teaching/Spring2017/Notes/A%20representation%20of%20orientable%20combinatorial%203-manifolds_Lickorish.pdf#page=11)). Isotope the one fixed marked augmented link off the actual surgery cores of that presentation. This is ordinary general position for finitely many circles in dimension three, with all framing collars carried by the isotopy. Remove sufficiently small tubes of those cores. Their complement is the original \(Q\)-exterior with product collars, so the augmented link now pulls back to genuine disjoint curves in the exterior of \(Q\) in \(S^3\). The true positive meridians are unchanged. The preferred longitudes in the two ambient manifolds differ in their respective coordinates by fixed integral meridian multiples, since both have positive winding one on each indicated tube. Thus this one actual link \(J\subset S^3\), the union with \(Q\), gives all the actual \(Y_t\) by integral surgery. Its only varying framing entries are the \(m\) distinct diagonals of the added \(d_i\), now of the form \(a_i-k_i t\) for fixed integers \(a_i\). The other frames and all pairwise linkings in \(S^3\) are constant; no identification of those pairwise linkings with \(G\) is made.
+
+## 2. The degree bound, including the quadratic framing contribution
+
+Write \(L(t)\) for the symmetric linking matrix of this fixed unframed link \(J\) with the indicated integral framings. The integral surgery homology presentation gives \(\det L(t)=\pm1\) on the actual integer line. Since this is a polynomial, it is identically one of these constants. The real symmetric pencil is therefore nondegenerate for every real \(t\), so its positive and negative indices are constant. This does not claim a surgery meaning at nonintegral \(t\).
+
+Use the formula of [Casejuane–Meilhan, Theorem 5.1, printed p. 490 / physical p. 34](https://smf.emath.fr/system/files/filepdf/CASEJUANE_MEILHAN.pdf#page=34) (the integral version of Lescop's formula). On integral homology spheres its normalization is Casson's, by their §2.3. Write \(L_{\bar I}(t)\) for the principal matrix obtained by deleting the rows and columns in \(I\), and \(\sigma_-,\sigma\) for the negative index and signature of \(L\). Their formula is
+\[
+ (-1)^{\sigma_-}\frac{\det L(t)}8\,\sigma
+    +\sum_{\varnothing\ne I\subseteq\{1,\ldots,|J|\}}
+         (-1)^{\sigma_-+|I|}\det L_{\bar I}(t)\,\mu_{|I|}(J_I(t)).
+\]
+The signature term is constant. A principal minor uses each varying diagonal at most once. We must also check the framing degrees inside the sublink coefficients; it is not enough to bound only the minors.
+
+For \(|I|\ge2\), the coefficient \(\mu_{|I|}\) has total degree at most one in the framings, with the unframed link fixed. For two components this is explicit in [Lemma 4.6, physical p. 29](https://smf.emath.fr/system/files/filepdf/CASEJUANE_MEILHAN.pdf#page=29). For at least three components use [Notation 4.8 and Theorems 4.9–4.10, physical pp. 31–32](https://smf.emath.fr/system/files/filepdf/CASEJUANE_MEILHAN.pdf#page=31). A chain of linking factors with distinct endpoints never uses a framing, even when the chain is empty. In the figure-eight products the two chains start and end at the same designated label, but the first chain is required nonempty, so at most the second chain is empty and gives that one frame. The other displayed factors are off-diagonal linkings or \(U_{|I|+1}\), which depends only on the unframed Conway coefficients and off-diagonal linkings by their Definition 2.1. Therefore if \(I\) removes \(v\ge1\) varying indices, the term has degree at most \((m-v)+1\le m\); if \(v=0\), its coefficient is constant and the minor has degree at most \(m\).
+
+For a singleton, [Lemma 4.5, same physical p. 29](https://smf.emath.fr/system/files/filepdf/CASEJUANE_MEILHAN.pdf#page=29) gives
+\(\mu_1(K)=\mathrm{fr}(K)^2/24-c_2(K)+1/12\).
+If its frame is constant there is no extra degree. For a singleton consisting of a varying index \(i\), let \(F\) be the set of all \(m\) varying indices. The coefficient of \(t^m\) in \(\det L(t)\) is
+\[
+                 \left(\prod_{j\in F}(-k_j)\right)\det L_{\overline F}.
+\]
+Here the principal matrix on the right is constant. Since the determinant of the full pencil is constant and the slopes are nonzero, this principal determinant is zero when \(m>0\). In the minor deleting \(i\), the putative top coefficient at degree \(m-1\) is likewise \(\bigl(\prod_{j\in F\setminus\{i\}}(-k_j)\bigr)\det L_{\overline F}=0\). Thus this minor has degree at most \(m-2\) if \(m\ge2\), and is identically zero if \(m=1\). Multiplying by the actual quadratic coefficient still gives degree at most \(m\). This cancellation is what removes an otherwise unjustified extra degree.
+
+The finite formula is hence a rational polynomial of degree at most \(m\), with the claimed actual integral values. One can alternatively determine it exactly by \(m+1\) distinct actual parameter evaluations. Different choices of \(Q\) or of the fixed transport give the same polynomial, since the genuine values agree on infinitely many parameters. Finally, an actual simply connected member has no irreducible \(SU(2)\) representations and Casson's integer is zero by the empty transverse intersection in [Taubes, Definition 3.1, physical p. 14](https://projecteuclid.org/journals/journal-of-differential-geometry/volume-31/issue-2/Cassons-invariant-and-gauge-theory/10.4310/jdg/1214444327.pdf#page=14). Thus there are at most \(m\) simply connected actual parameters if the polynomial is nonzero, with no use of any general sphere recognition. When \(G=0\), the [actual cubic formula](poincare-r03-an-actual-zero-framed-multitwist-line-has-a-cubic-casson-polynomial-with-a-triple-linking-obstruction-to-persistent-simple-connectivity.md) gives the sharper explicit geometric coefficients in the original fixed base.
