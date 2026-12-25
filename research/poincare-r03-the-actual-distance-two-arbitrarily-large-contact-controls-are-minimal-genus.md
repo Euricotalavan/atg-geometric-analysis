@@ -1,0 +1,18 @@
+# The actual distance-two arbitrarily large-contact controls are minimal genus
+
+Keep the genuine genus-\(g\ge3\) integral homology-sphere family of the [actual distance-two high-contact control](poincare-r03-actual-integral-homology-sphere-splittings-of-distance-two-can-have-arbitrarily-large-minimum-opposite-contact.md). Its actual level is \(\Sigma\), its marked nonseparating middle is \(c\), and \(F=\overline{\Sigma\setminus N(c)}\). After a finite initial segment these levels are minimal genus. Consequently imposing actual minimum Heegaard genus on a strongly irreducible integral homology-sphere splitting of exact distance two and fixed genus still does not force any bounded-contact opposite disk pair. This adds no finite-fundamental-group claim and uses no closed recognition.
+
+## 1. The actual annulus complement retains its core
+
+Take a closed copy \(F'\) of \(F\) trimmed just inside its two genuine boundary collars. The complement \(\Sigma\setminus F'\) is the open annulus obtained by enlarging the original \(c\)-annulus, and contains both original boundary circles of \(F\), parallel to the actual \(c\). The open manifold \(Y\setminus F'\) is the union of the two actual handlebody interiors across that annulus. More precisely, thicken the open annulus on both sides in the actual level collar, tapering its thickness to zero towards the removed \(F'\); the two open sets consisting of each bank interior and that open collar deformation retract, up to pushing into the corresponding bank boundary collars, to spaces of the homotopy types of the true handlebodies. Their intersection is the open annulus times an interval up to the same taper. Van Kampen computes
+\[
+                  \pi_1(Y\setminus F')
+                     \cong \pi_1(A)*_{\langle c\rangle}\pi_1(B).
+\]
+Here these are the actual inclusions of the marked annular core. It is nontrivial in each free group, since the construction has \(c\) geometrically primitive in both actual banks and the reglueings fixed its annulus. Both cyclic maps are therefore injections. Amalgam normal form shows that the genuine \(c\) has infinite order in \(Y\setminus F'\). No assertion about its image after restoring \(F'\) is needed.
+
+## 2. A lower actual level would falsely cap that annulus
+
+The actual full disk-set distance in \(AC(F)\) diverges in this family. The [Johnson--Minsky--Moriah Theorem 1.1, PDF p.1](https://msp.org/agt/2010/10-4/agt-v10-n4-p13-s.pdf#page=1) says that once it exceeds \(2g(\Lambda)+c(F)\), another actual Heegaard surface \(\Lambda\) may be isotoped so that its intersection with \(\Sigma\) contains this very \(F\). Here \(F\) is a proper compact essential subsurface of genus \(g-1\) with two holes, so \(c(F)=0\) for \(g\ge3\). The actual isotopy conclusion is enough; if both surfaces have been moved, apply the inverse ambient motion of the old one to use the original \(F\).
+
+If there were any Heegaard splitting of lower genus, stabilize it if necessary to obtain one actual \(\Lambda\) of genus \(g-1\ge2\). For all sufficiently large members it must contain the genuine embedded \(F\) by that theorem. The closure of its complement of \(F\) has two boundary circles and Euler characteristic \(2\), so consists of two disks (each component has a boundary, and there can be at most two). In particular either such cap is an embedded disk with honest rim one of the two original boundary circles of \(F\), disjoint from the shrunk \(F'\). That circle is parallel to the actual \(c\) in the annulus of §1. It cannot bound a disk in \(Y\setminus F'\) by the actual injected amalgam. This contradiction excludes that lower-genus \(\Lambda\), and proves the stated minimality for the same constructed sequence.

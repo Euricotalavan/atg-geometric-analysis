@@ -6,7 +6,7 @@ Which metric spaces admit one compatible system of tensor spectral prices? This 
 
 [English manuscripts, PDFs and verification programs](#manuscripts)
 
-**Latest topology research update (R532):** [Thirty-contact reduction to one actual coherent nine/ten chart](research/R532-thirty-contact-reduction-to-coherent-nine-ten.md) — 33 independently reviewed mathematical notes and 15 exact replay sources. Every supplied actual strong genus-three 30-contact diagram with a two-contact entry has nontrivial original group. For actual finite no-two 30-contact diagrams, mixed 9/9 and the sole-short 10/10 fallback are excluded: only an actual connected mixed 9/10 chart with coherent 9/9 and 166 signed containing rows remains. The general 30-contact obstruction, arbitrary contact bound and arbitrary genus forcing remain open.
+**Latest topology research update (R533):** [Thirty-contact simple-connectivity obstruction and structural controls](research/R533-thirty-contact-simple-connectivity-obstruction-and-structural-controls.md) — 19 mathematical and audit notes, eight exact replay sources and one narrow Lean kernel check. Every supplied actual strongly irreducible genus-three complete meridian diagram with at most 30 contacts has nontrivial original group; at exactly 30 without a two-contact entry the original group is infinite. New arbitrary-genus synchronized rectangle-strip and branched-cover structure, actual planar four-contact conditional reductions, and minimal-genus distance-two high-contact controls sharpen the general forcing gap. No arbitrary contact bound, genus bound or new Poincaré proof is claimed.
 
 ### Topology: common-kernel systoles
 
