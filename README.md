@@ -6,7 +6,7 @@ Which metric spaces admit one compatible system of tensor spectral prices? This 
 
 [English manuscripts, PDFs and verification programs](#manuscripts)
 
-**Latest topology research update (R518):** [Directed free-tangle genus obstruction and marked four-rim forcing](research/R518-directed-free-tangle-genus-obstruction-and-marked-four-rim-forcing.md) — 29 independently reviewed marked research notes; the exceptional odd injected unit finite-original L-space-opposite branch is excluded, but the non-L-space opposite case and arbitrary splitting recognition remain open.
+**Latest topology research update (R519):** [General directed genus obstructions and moderate-distance geometry](research/R519-general-directed-genus-obstructions-and-moderate-distance-geometry.md) — 20 independently reviewed marked research notes; general injected unit and nonunit zero-step two-L-space comparisons are excluded, and genuine distance-two/three and marked outside geometry is sharpened. Arbitrary splitting and simply connected manifold recognition remain open.
 
 ### Topology: common-kernel systoles
 
