@@ -6,7 +6,7 @@ Which metric spaces admit one compatible system of tensor spectral prices? This 
 
 [English manuscripts, PDFs and verification programs](#manuscripts)
 
-**Latest topology research update (R521):** [Actual two-L-space finite-group obstruction and marked symmetry](research/R521-actual-two-l-space-finite-obstruction-and-symmetry.md) — 32 independently reviewed notes; all supplied injected two-L-space comparisons force infinite original group, with three marked nonunit modulus pairs, original d=4 and Casson −2. Actual supplied symmetry and short-rim obstructions sharpen; the general forcing theorem remains open.
+**Latest topology research update (R522):** [One-clean light theta closure and marked opposite-lid structure](research/R522-one-clean-theta-closure-and-marked-opposite-lid-structure.md) — 24 independently reviewed notes; each of the four supplied narrow-J01−/wide-clean light width-nine/ten short-chart traversal registers has 728/732 actual weak witnesses and the four remaining have actual bank-swapping finite-group vetoes. Additional actual opposite-lid and genus-three Goeritz restrictions; arbitrary strong-splitting forcing remains open.
 
 ### Topology: common-kernel systoles
 
