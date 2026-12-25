@@ -1,0 +1,33 @@
+# The actual Whitehead derivative forces crossings of two native interface tori
+
+Supply the [actual Whitehead outside-handlebody derivative comparison](poincare-r03-the-actual-whitehead-outside-handlebody-gives-a-marked-derivative-zero-surgery-test.md) with nonstandard simply connected original \(Y\). Keep the [genuine native upper marking](poincare-r03-the-actual-whitehead-derivative-pieces-are-the-native-alpha-j-caps-with-the-upper-port-retained.md), so the actual derivative surgery can be written
+\[
+       Z_a=H[a]\ \cup_{T_C}\ C\ \cup_{T_k}\ D,\qquad
+       D=B'(\alpha_j),\quad Y=D(\alpha_k).
+\]
+Here \(T_C=T'\) under the true marked cap identification; \(T_k\) is the actual other boundary of the marked Whitehead piece \(C\), now wholly on the true \(M[a]\)-side. The derivative core \(a^\ast\) is the actual inverse core of the new true zero surgery on \(a\). These tori are genuinely separating, injected and nonparallel. Every transverse isotopic representative of this derivative core meets **each** of the two actual interfaces at least twice. Hence it has at least four hits on their union. The lower-interface assertion measures the **new** derivative core; it does not assert anything about the intersection minimum for the old native inverse core or exact attainment of two on \(T_k\).
+
+In addition, for each \(n\ne0\) the actual filling \(M[a](\eta+n\gamma)\) of the upper port has infinite fundamental group, with a subgroup \(\mathbb Z^2\) at the same genuine lower torus. In particular, if \(m\ne0\), the fixed upper opposite slope \(\eta-m\gamma\) is among these infinite-group caps. No such slope is substituted for the actual original \(\eta\)-fill.
+
+## 1. The actual lower boundary injects on its opposite side
+
+The derivative theorem and the present nonstandard hypothesis give an actual nontrivial known-sphere derivative knot \(a\), and both actual \(T_C\)-inclusions inject in its zero surgery. That closed surgery is irreducible by Gabai. Its real side \(M[a]=C\cup_{T_k}D\) is irreducible as well: a sphere there bounds a ball in \(Z_a\), and this ball cannot contain the actual injected torus \(T_C\). Since that torus separates, the ball lies on the same indicated side as the sphere.
+
+Suppose the actual one-torus-boundary \(D\) admitted a compression disk. Cutting on this proper disk gives a connected piece with one sphere boundary: its essential rim on a torus is nonseparating, so the two real disk scars are on the same connected compressed boundary (every new component must meet a scar). Push that sphere slightly into \(D\), keeping the actual boundary collar and disk product. On the exterior side in \(M[a]\) lie the true piece \(C\) and the whole \(T_C\) boundary; the sphere cannot bound its irreducibility ball on that side. Thus the actual cut \(D\) is a ball. Restoring its real one-handle makes \(D\) a genuine solid torus. The actual \(Y=D(\alpha_k)\) is then a genus-one gluing with trivial group, hence is standard, contradiction. The Loop Theorem proves the \(D\)-side injection. The genuine marked Whitehead exterior has both boundary injections. Van Kampen therefore gives injection of the now internal \(T_k\) in \(M[a]\) and \(Z_a\). The two actual tori separate their indicated connected sides, and the region between them is the nonproduct Whitehead exterior \(C\). A real parallelism would occupy that intervening component, so the two tori are not parallel.
+
+## 2. The true opposite slope on the lower torus
+
+Write \(E=H[a]\cup_{T_C}C\), the actual connected opposite side of the lower interface. The [peripherally marked Whitehead model](poincare-r03-the-actual-distinct-gap-four-return-piece-is-a-peripherally-marked-whitehead-link-exterior.md) has \(H_1(C;\mathbb Z)=\mathbb Z\langle f,\eta\rangle\); the upper \(\gamma\) is zero there, the lower \(\alpha_k\) is zero there, and the true lower \(f\)-companion is its indicated primitive generator. The derivative \(H[a]\) has integral basis \(\beta_j,\gamma\), with actual upper rows \(\gamma\) and \(\eta=m\gamma\). Actual Mayer–Vietoris on their one common \(T_C\) therefore kills the \(H[a]\) coordinate \(\gamma\) and then the \(C\) coordinate \(\eta\), giving
+\[
+         H_1(E;\mathbb Z)=\mathbb Z\langle\beta_j,f\rangle,\qquad
+         \ker\{H_1(T_k)\longrightarrow H_1(E)\}=\mathbb Z[\alpha_k].
+\]
+All slope identifications are the real upper and lower markings of the two port surfaces; optional orientation reversals give the same primitive kernel. The actual absolute derivative character is zero on \(M[a]\) by the [upper derivative character calculation](poincare-r03-the-actual-whitehead-derivative-torus-requires-exactly-two-restoring-core-hits-in-a-nonstandard-original.md#1-exact-boundary-markings-and-the-derivative-character). It is thus zero on all of \(D\), while it is one on the actual \(a^\ast\).
+
+If an actual isotopic representative of \(a^\ast\) misses \(T_k\), it lies in \(E\), by that character. The [actual character-zero reverse-slope theorem](poincare-r03-vanishing-of-the-actual-core-character-gives-a-canonical-off-core-compression-slope.md) preserves the full above kernel on the restored \(E\)-side. The actual reverse filling is the independently known source sphere; as the \(D\)-side still injects, the true opposite side compresses (otherwise its torus group would embed in that known sphere group). Its genuine primitive rim is the preserved \(\alpha_k\). Transferring the disk and capping the genuine compression sphere in the known sphere therefore gives \(D(\alpha_k)\) itself standard by Schoenflies. This is exactly the physical original \(Y\), contradiction.
+
+The cited upper derivative theorem already forbids zero hits on \(T_C\) in this nonstandard case. Each of the two actual separating tori contributes an even positive number of transverse hits, and the two tori are disjoint. The lower bound of four follows.
+
+## 3. The actual upper axis after filling
+
+For real \(n\ne0\), the marked Whitehead theorem identifies the compact actual \(C(\eta+n\gamma)\) as the exterior of its genuine nontrivial known-sphere knot (the marked meridian-cap computation is trivial only at \(n=0\)). Its remaining old \(T_k\) is accordingly injected. Filling \(M[a]\) along that true upper slope is the real gluing of this filled \(C\) to the unchanged true \(D\), because the filling collar is disjoint from \(T_k\). Both \(T_k\)-inclusions inject, giving a \(\mathbb Z^2\) subgroup in the filled group. The substitution \(n=-m\) identifies exactly the above upper opposite slope if \(m\ne0\). This axis test says nothing about a general upper slope or an occurrence of the nonstandard residue.

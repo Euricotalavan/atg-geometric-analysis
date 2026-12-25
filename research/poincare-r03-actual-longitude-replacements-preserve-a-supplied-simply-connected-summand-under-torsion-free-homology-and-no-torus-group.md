@@ -1,0 +1,38 @@
+# Actual longitude replacements preserve a supplied simply connected summand under torsion-free homology and no torus group
+
+Let a connected compact one-torus-boundary piece \(U\) be the actual exterior of a nontrivial knot in an independently known sphere, and let that same physical piece with its genuine boundary be embedded in an actual closed oriented connected
+\[
+                          M\cong Y\#N,\qquad \pi_1(Y)=1 .
+\]
+Assume \(H_1(M;\mathbb Z)\) is torsion-free and \(\pi_1(M)\) has no subgroup isomorphic to \(\mathbb Z^2\). Replace the interior of this actual \(U\) in the two embeddings by a genuine solid torus whose meridian is its intrinsic preferred longitude. Then the first ambient remains an independently known sphere. The second modified ambient \(M_{\rm new}\) again has torsion-free first homology, no torus group, and a genuine splitting
+\[
+                              M_{\rm new}\cong Y\#N_{\rm new}
+\]
+for some closed oriented \(N_{\rm new}\). It is the same supplied simply connected summand up to homeomorphism, not merely some group-trivial factor. The whole second ambient need not be unchanged. One can repeat this for finite disjoint genuine terminal knot exteriors, because the assumptions on the second ambient and its specified summand persist. This differs from the [actual simply connected](poincare-r03-an-actual-known-sphere-knot-exterior-embedded-in-a-simply-connected-original-can-be-replaced-with-its-longitude-solid-torus.md) and [cyclic-infinite](poincare-r03-the-actual-known-sphere-longitude-replacement-also-preserves-a-cyclic-infinite-second-ambient.md) variants, which preserve the whole actual second ambient.
+
+## 1. The actual cap is either standard or a genuine nontrivial-group prime
+
+The actual torus injects in the supplied nontrivial known-knot exterior \(U\). Its actual complementary side in \(M\) is connected. If that boundary injected there as well, the genuine amalgam theorem would embed \(\mathbb Z^2\) into \(\pi_1(M)\), excluded. Thus take a real complementary compression disk with essential primitive rim \(\sigma\). The actual disk-product transfer and sphere cut give the genuine decomposition
+\[
+                         M\cong P\#M_D,\qquad P=U(\sigma),
+\]
+where \(M_D\) is the actual cut complement capped by a ball. In the true meridian/preferred coordinates write \(\sigma=p\mu_U+q\lambda_U\). Since \(H_1(P;\mathbb Z)=\mathbb Z/p\mathbb Z\) is a direct summand of the given torsion-free homology, \(p=0\) or \(|p|=1\).
+
+* At \(p=0\) the true slope is preferred zero. The genuine cap of the nontrivial known knot is irreducible by [Gabai, as stated in Gordon--Luecke Corollary 3.2, printed p.372](https://doi.org/10.1090/S0894-0347-1989-0965210-7), and its first homology is \(\mathbb Z\). Thus it is a genuine prime of nontrivial group.
+* At \(|p|=1,q\ne0\), the actual filling is an integral homology sphere and is irreducible by [Gordon--Luecke Corollary 3.1, the same printed page](https://doi.org/10.1090/S0894-0347-1989-0965210-7). Its nonzero signed coefficient has absolute value at most one, so [Kronheimer--Mrowka Theorem 1, p.1](https://people.math.harvard.edu/~kronheim/hrpthree.pdf#page=1) gives a noncyclic representation. Thus this prime also has nontrivial group.
+* At \(|p|=1,q=0\) the actual slope is the genuine meridian, and the actual cap is the independently known sphere by restoring the original knot tube.
+
+In particular no cap from this real disk cut is a nonstandard simply connected prime. The prime decomposition of the specified actual \(Y\) consists entirely of simply connected primes, by the connected-sum free-product formula. Kneser--Milnor applied to the two actual decompositions \(M\cong Y\#N\cong P\#M_D\) therefore implies that all the nonstandard prime factors of that specified \(Y\) occur, with their multiplicities and oriented types, in \(M_D\): the actual \(P\) is either standard or a prime of nontrivial group. Taking the remaining actual prime factors of \(M_D\) gives \(M_D\cong Y\#N_D\). This identifies a supplied summand by genuine prime comparison, not an unidentified group-trivial piece from its group. If \(Y\) is the standard sphere the assertion simply imposes no nontrivial summand.
+
+## 2. Replacement preserves the summand and the hypotheses
+
+In the independently known sphere the replacement is the genuine genus-one gluing along \(\lambda_U\) with the old complementary knot tube of genuine meridian \(\mu_U\); determinant one gives a known sphere. In the second ambient keep the actual old complementary disk and cap operation. The same physical \(\sigma\)-filling of the replacement solid torus has meridian determinant \(|p|\); it is the actual standard sphere if \(|p|=1\), or the actual \(S^2\times S^1\) if \(p=0\), by the ordinary two-solid-torus gluing. Cutting and capping the same transferred sphere consequently gives
+\[
+        M_{\rm new}\cong Q\#M_D\cong Y\#(Q\#N_D),
+        \qquad Q=S^3\ \text{or}\ S^2\times S^1.
+\]
+This proves preservation of the specified summand and torsion-free homology. The group of \(M_D\) embeds as a free factor of the previous \(\pi_1(M)\), so contains no \(\mathbb Z^2\). The new group is its free product with either the trivial group or \(\mathbb Z\). A noncyclic abelian subgroup of a free product lies in a conjugate of one of its factors: in the usual free-product tree with trivial edge stabilizers an element acting by translation has cyclic centralizer (the kernel of its centralizer's action on the invariant line is an edge stabilizer), whereas commuting elliptic elements in a finitely generated abelian subgroup have a common vertex (fixed subtrees of commuting elements intersect, and the finite subtree Helly property applies). Thus this free product still contains no \(\mathbb Z^2\). Each disjoint actual remaining known knot exterior retains its intrinsic longitude and its complete known-sphere embedding; repeat with the modified actual second ambient and its same specified simply connected summand. This is a finite actual replacement argument, no condition about arbitrary toroidal ambient groups.
+
+## 3. Actual common terminal compression bounds the summand's genus
+
+In particular suppose the supplied second ambient has an actual comparison \(M=V\cup_S A_k\), with \(A_k\) a genuine genus-\(k\) handlebody and the same connected compact \(V\) embedded in an independently known sphere. If the actual \(V\) admits a finite boundary-compression system ending in sphere or torus boundaries, do the [actual terminal sphere/torus compression transfer, §1](poincare-r03-a-genuine-common-compression-to-spheres-and-tori-lowers-the-original-to-the-comparison-genus.md#1-the-true-terminal-pieces-in-the-known-sphere) on its genuine pieces. Their connected boundaries persist throughout the true cuts; the terminals are real balls, solid tori and disjoint nontrivial known-sphere knot exteriors. Apply §§1--2 to that actual finite exterior list, keeping the marked outer boundary and genuine \(A_k\) fixed. The actual restored 1-handle graph on the terminal balls and solid tori gives a genuine genus-\(k\) handlebody. The final modified second ambient therefore has an actual genus-\(k\) Heegaard splitting and a genuine summand homeomorphic to the specified \(Y\). Haken additivity gives \(g(Y)\le k\). This bounds the genus of the **specified simply connected summand**; it does not bound the genus of the unchanged original second ambient, nor assert that its other summand remained homeomorphic, nor recognize general homotopy sphere factors.
