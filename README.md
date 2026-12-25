@@ -6,7 +6,7 @@ Which metric spaces admit one compatible system of tensor spectral prices? This 
 
 [English manuscripts, PDFs and verification programs](#manuscripts)
 
-**Latest topology research update (R527):** [Finite genus-three disconnected two-contact and no-two 29-contact obstructions](research/R527-finite-genus-three-disconnected-two-contact-and-no-two-n29-obstructions.md) — 37 independently reviewed research notes and six exact replay sources. Every actual disconnected opposite-sign two-contact chart in a strong genus-three integral homology sphere has infinite original group, without contact bound. Every finite actual strong genus-three diagram at total ≤29 must have a connected mixed two-contact pair and all widths at least eight. New connected-chart and reciprocal instanton results are scoped; general forcing remains open.
+**Latest topology research update (R528):** [Unfiltered nine/nine local obstruction and finite planar-port descent](research/R528-unfiltered-nine-nine-local-obstruction-and-finite-planar-port-descent.md) — four independently reviewed research notes and three exact replay sources. The full genuine mixed-three width-nine register (all 36,536 short settings) is exhausted even without the coherent/checkerboard restriction, by real weak pairs or exact infinite-original-group witnesses. This excludes the supplied connected local row/column-three pattern even when two-contact entries occur elsewhere. The actual finite planar-port rank-three descent is conditional. No arbitrary contact bound, global forcing or new Poincaré proof is established.
 
 ### Topology: common-kernel systoles
 
