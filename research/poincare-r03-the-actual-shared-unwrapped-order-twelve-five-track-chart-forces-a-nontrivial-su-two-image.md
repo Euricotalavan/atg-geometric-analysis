@@ -1,0 +1,19 @@
+# The actual shared unwrapped order-twelve five-track chart forces a nontrivial SU(2) image
+
+Supply the genuine shared **unwrapped even three-return antipodal-annulus five-track chart of order twelve**, with both actual index-one cut-back banks realizing products on the same true once-punctured \(S_0\), in an oriented integral homology sphere \(Y\). Then
+\[
+                          \dim_{\mathbb C}I^\#(Y)>1,
+            \qquad \pi_1(Y)\longrightarrow SU(2)
+                    \ \text{has a nontrivial representation}.
+\]
+In particular neither a simply connected nor an \(SU(2)\)-cyclic integral homology sphere admits this supplied chart. The assertion includes every actual outer fibre distance in this order-twelve chart, in particular the distance-one branch. This is a result for the stated genuine shared chart only. It does not infer that a finite original is impossible, that another given order admits this argument, or that an arbitrary splitting admits the supplied chart.
+
+## 1. Apply the marked order-twelve obstruction to the actual second surgery
+
+Let \(w\) be the genuine core of the old antipodal annulus, and \(d>0\) the genuine outer fibre distance of the native preferred-zero comparison. The [second actual \(w\)-level surgery](poincare-r03-the-actual-shared-unwrapped-order-twelve-five-track-chart-gives-a-second-marked-level-surgery.md) provides honest primitive dual disks for \(w\) and the same true \(c\)-sphere in its actual surface-framed filling. In the two genuine capped genus-one splittings this surgery is \(L_{12}\# L_d\). The real Near determinant equals \(d\), because it compares the same two true \(w\)-transports on the capped \(S_0\) that mark the original shared fibre distance. In particular the actual preferred integer slope of this **second** surgery is \(\pm12d\), not the preferred-zero slope of the native core.
+
+The [actual Far dual class proof](poincare-r03-the-actual-shared-order-twelve-five-track-level-surgery-has-far-dual-class-five.md) keeps the two genuine Far inverse core access intervals, with the actual correcting path of the \(c\)-cap centre. It identifies \(L_{12}\) with genuine known-unknot \(\pm12\) surgery and reads the projection of the actual dual as \(\pm5\) times its actual meridian generator. The same proof transfers the genuine shared congruence \(d\equiv\pm1\bmod12\). The other lens factor requires no peripheral slope marking. Neither the Far curve identification nor its dual class depends on making Near a ball; that is needed only to replace the determinant-one Near cap by its known sphere when \(d=1\).
+
+Thus this actual marked filling satisfies all hypotheses of the [portable marked lens-sum rank-one obstruction](poincare-r03-an-actual-marked-order-twelve-lens-sum-surgery-obstructs-framed-instanton-rank-one.md). For \(d=1\) the exact torsion residue already makes the actual constant coefficient three in the Li--Ye degree bound. For \(d>1\) the mixed characters divide off the integral torus-knot polynomial and the genuine pure characters give the same order-twelve obstruction, while the actual alternating sum has every cyclic residue at most one. Both conclusions are properties of the same actual \(w\) surgery with its true dual. Hence the ambient has framed rank larger than one and, by the actual integral-homology-sphere representation implication cited there, a nontrivial \(SU(2)\) image.
+
+For \(d>1\) the earlier [actual injected genus-two surface](poincare-r03-the-actual-shared-unwrapped-order-twelve-five-track-chart-gives-a-second-marked-level-surgery.md#2-the-true-j12-far-point-push-and-actual-boundary-injection) also gives infinite original group by an independent geometric argument. At \(d=1\) the present proof does not make that stronger infinitude assertion.
