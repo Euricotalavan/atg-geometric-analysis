@@ -1,0 +1,32 @@
+# The actual two-face cover has an unsigned chronological quotient with a deck-coinvariant test
+
+Keep the [actual two-odd-face square-dual branched cover](poincare-r03-two-actual-odd-faces-make-the-unsigned-contact-matrix-present-the-branch-cover-homology.md) of the supplied genuine genus-\(g\) integral homology-sphere diagram. The branch set is one actual knot \(K\) in the original \(Y\). Let \(w_j^+\) be the **unsigned chronological word** read around the actual \(B_j\) rim in a chosen direction and from a chosen cyclic origin: record the true \(A\)-meridian name at each hit but omit only its sign. From the actual covered manifold group there is a quotient
+\[
+    H^+=\langle x_1,\ldots,x_g\mid
+                   w_j^+,\operatorname{rev}(w_j^+)\ (1\le j\le g)\rangle
+\]
+inducing an isomorphism on integral first homology. Its actual induced deck action sends \(x_i\) to \(x_i^{-1}\). The deck coinvariant of the **whole actual covered group** is exactly \(\pi_1(Y)\); the deck coinvariant of \(H^+\) is therefore a genuine quotient of \(\pi_1(Y)\), and is precisely
+\[
+        \langle x_1,\ldots,x_g\mid x_i^2=1,\ w_j^+=1\rangle .
+\]
+In particular a nontrivial assignment of involutions or identities in any finite group satisfying the actual unsigned chronological relations proves that this \(Y\) is not simply connected. There is no assertion that every actual diagram admits such an assignment, and first homology by itself does not test the asserted nonabelian coinvariant.
+
+## 1. The actual oriented lift gives the unsigned and reversed words
+
+Use a basepoint on the genuine branch string in the first lifted cut ball. The two lifts of each original first-bank disk cut the covered handlebody back to this very ball. Choose the \(+\) sheet handle generator \(x_i^+\) by a based loop crossing its real lifted disk once in the positive direction, using paths in the cut ball to the two handle ends. The deck transformation fixes the basepoint, exchanges the two true handles above an original one, and reverses their disk orientations. Choose the other generator by \(x_i^-=\tau_*(x_i^+)^{-1}\). This is a true dual basis: each such generator uses precisely its own handle in the indicated positive direction, with the connecting paths in the simply connected cut ball. The identities \(\tau_*(x_i^+)=(x_i^-)^{-1}\) and \(\tau_*(x_i^-)=(x_i^+)^{-1}\) therefore hold as based words, not just after abelianization.
+
+Use the two actual lifted second-bank rims giving the complete attaching set. Orient every lifted rim in the global positive square-dual directions. Each lifted second-bank rim thus crosses actual first-bank meridians with positive signs. Label its two lifts by whether the original oriented tangent pulled up to that lift agrees with this global direction. The positive agreement lift traverses the true original \(B_j\) rim in its original direction; the negative agreement lift traverses it in reverse when oriented positively upstairs. Consequently after imposing \(x_i^+=x_i^-=x_i\), the two actual covered attaching words are \(w_j^+\) and its reversal, up to harmless cyclic starting positions. This comes from the whole physical contact itinerary, not from exponent sums. The deck exchanges paired generators with inversion, so it preserves the quotient and acts as asserted. The quotient induces an integral \(H_1\) isomorphism: on the actual covered generator lattice the imposed differences \(x_i^+-x_i^-\) are already zero, since the matrix of the covered diagram takes \((u,-u)\) to \((Mu,-Mu)\) and the actual signed original \(M\) is unimodular. Equivalently both homologies are the actual cokernel of the unsigned matrix.
+
+For the deck coinvariant of \(H^+\), identifying each generator with its deck image imposes \(x_i^2=1\). With those relations the reversal of a word is its inverse, so the reversed relators become redundant. In particular a concrete nontrivial involutory assignment satisfying all the actual \(w_j^+\) gives a nontrivial group image. The same criterion also checks directly on the original signed words, since changing the sign of any involutory generator does not change its value. The cover calculation identifies where this particular unsigned test lives in the actual deck-equivariant geometry; it does not replace the original diagram by a new group with merely the same homology.
+
+## 2. The exact branched-knot group quotient and the based deck action
+
+Let \(E=Y\setminus\operatorname{int}\nu K\) be the actual knot exterior, and \(\mu\) its genuine meridian. Set \(P=\pi_1(E)\). The cover of \(E\) coming from the actual branch construction is unbranched and connected with index-two subgroup \(P_0\), and \(\mu\notin P_0\). Because the actual meridian exchanges the two sheets, the preimage of the one peripheral torus is connected. The lift of \(\mu^2\) is its true filled meridian. Its normal closure in \(P\) equals its normal closure in \(P_0\): every element of \(P\) has the form \(p_0\mu^\epsilon\), and conjugation by \(\mu\) fixes \(\mu^2\). It follows that the actual branched orbifold quotient has a split exact sequence
+\[
+  1\longrightarrow G=\pi_1(\widetilde Y)
+  \longrightarrow P/\langle\!\langle\mu^2\rangle\!\rangle
+  \longrightarrow C_2\longrightarrow1 ,
+\]
+split by the class of the actual involutory meridian. The identification of the kernel is the real meridian filling of the connected covered exterior, not a declaration that the entire branched cover is unbranched.
+
+To verify the precise action, choose the exterior basepoint on a small genuine meridian circle and its lifted point \(z\) adjacent to a fixed point \(p\) on the real branch string in the first cut ball. The lift of one meridian is a half-circle from \(z\) to \(\tau(z)\). In the filled cover it is homotopic rel endpoints, within this very meridian disk, to the two radii \(z\to p\to\tau(z)\). Transporting to basepoint \(p\) therefore identifies conjugation by the involutory meridian with the **actual based** deck action used in §1, with no unknown inner twist. Killing that meridian in the orbifold quotient gives the genuine original filling \(P/\langle\!\langle\mu\rangle\!\rangle=\pi_1(Y)\). In the displayed semidirect product it imposes exactly \(\tau_*(g)=g\) for all \(g\in G\), proving the full-group coinvariant assertion. This uses the one genuine branch component: no analogous assertion from killing just one meridian is made for an unrelated multicomponent branch link.
