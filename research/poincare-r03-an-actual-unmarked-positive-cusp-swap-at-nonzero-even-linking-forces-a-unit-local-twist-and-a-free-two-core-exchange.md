@@ -1,0 +1,36 @@
+# An actual unmarked positive cusp swap at nonzero even linking forces a unit local twist and a free two-core exchange
+
+Supply a genuine normalized simple irregular threefold presentation of an actual closed oriented irreducible simply connected \(Q\) over a knot in the independently known sphere. Let \(B\) be its actual disk-bounding ramification and \(J\) the actual pseudobranch, with signed linking \(\ell\ne0\) even, and assume their two-component exterior \(E\) is hyperbolic. Suppose \(Q\) is not the known sphere and there is a genuine positive isometry \(g\) of \(E\) swapping its cusps, with **no initial assumption** about what it does to the true old meridians.
+
+In the actual meridian basis \((x,y)=([\mu_B],[\mu_J])\) of \(H_1(E;\mathbb Z)\), this swap has matrix
+\[
+             \begin{pmatrix}a&b\\c&-a\end{pmatrix},
+ \qquad \ell\mid a,\qquad a\ne0,\qquad |b|=1,\qquad
+             bc=1-a^2 .
+\]
+In particular \(|c|=a^2-1\). The actual cross-filling on the \(B\)-port by \(g(\mu_J)\) and on the \(J\)-port by the true old \(\mu_J\) is a genuine nonzero **unit reciprocal local twist** on \(B\) giving the same underlying oriented \(Q\). In that recipient the two marked cap cores both bound actual disks, and \(g\) extends to a genuine **free positive involution** exchanging them. Their absolute linking remains \(|\ell|\). Thus a residual unmarked swap forces a supplied local twist and a free two-core exchange, not arbitrary preservation of the old meridian tuple. No occurrence of a residual swap, or exclusion of the resulting free action, is asserted.
+
+## 1. Actual signs and the physical exchanged caps
+
+The [direct even-linking symmetry criterion](poincare-r03-an-actual-even-linked-hyperbolic-two-component-exterior-with-a-disk-bounding-component-recognizes-its-simply-connected-source-from-positive-cusp-symmetry.md) makes the positive subgroup preserving both actual cusp labels trivial in this hypothetical nonstandard source. Hence \(g^2=1\). The true peripheral inclusion matrices into \(H_1(E)\), in the respective ordered \((\mu,\lambda)\) bases, are
+\[
+                  P_B=\begin{pmatrix}1&0\\0&\ell\end{pmatrix},
+              \qquad
+                  P_J=\begin{pmatrix}0&\ell\\1&0\end{pmatrix},
+\]
+because \([\lambda_B]=\ell y,\ [\lambda_J]=\ell x\). The \((\mu,\lambda)\) bases have the same agreed boundary orientation sign on the two tori: their meridians come from oriented normal disks, paired with the genuine oriented longitudinal cores. Since the actual \(B\)-to-\(J\) torus map is positive, its determinant is \(+1\). Thus if \(A=g_*\) on \(H_1(E)\), then \(\det(P_J^{-1}AP_B)=+1\) and \(\det A=-1\). Together with \(A^2=I\), this gives trace zero and the displayed form with \(bc=1-a^2\). The membership \(Ax\in\langle y,\ell x\rangle\) gives \(\ell\mid a\). Both actual peripheral maps are injective over \(\mathbb Z\), so in the true torus bases
+\[
+              g(\mu_J)=b\mu_B-(a/\ell)\lambda_B,\qquad
+              g(\mu_B)=c\mu_J+(a/\ell)\lambda_J .
+\]
+If \(a=0\), then \(bc=1\), and this is a true old meridian-tuple swap, impossible by [the actual marked swap recognition theorem](poincare-r03-an-actual-meridian-marked-hyperbolic-ramification-exterior-recognizes-its-simply-connected-source-from-a-cusp-swap-or-positive-symmetry.md). Thus \(a\ne0\); since \(\ell\) is even, \(|a|\ge2\) and \(b,c\ne0\).
+
+Fill the actual \(B\)-port with \(s_B=g(\mu_J)\) and the actual \(J\)-port with \(\mu_J\). These primitive lines are genuinely exchanged by \(g\). On the actual two corresponding affine horotori choose the real respective meridian lines of these **cross** caps and complementary integral longitudes. As in the explicit affine extension of the marked swap theorem, the maps extend jointly across both true solid tori and their true cores: in angular coordinates a meridian-preserving affine map, with the tori exchanged, expands to the disk–circle angular shear formula on the solid torus, and the formulas obey the same group law. Thus \(g\) is an actual smooth effective positive involution on this closed recipient, exchanging its two marked cap cores.
+
+## 2. Actual local surgery and the invariant prime tree
+
+Capping the true old \(\mu_J\) merely restores the genuine tube of \(J\); the remaining actual surgery is \(s_B\) on the original disk-bound \(B\) in \(Q\). Put the genuine disk and \(B\) in an actual product ball. The real surgery in that ball, completed by an ordinary ball on its sphere, is the genuine two-solid-torus gluing with meridian intersection \(\Delta(s_B,\lambda_B)=|b|\), hence is an actual lens \(L\) (the known sphere if \(|b|=1\)). The actual closed recipient is \(Q\#L\), with the cross \(B\)-cap core supplied by that true local gluing. This conclusion is about real sphere summands, not just the group of the filling.
+
+If \(|b|\ge2\), the actual lens \(L\) is irreducible with nontrivial finite cyclic group, hence is a distinct nonstandard prime from the simply connected irreducible hypothetical \(Q\). Use an actual invariant triangulation and Dunwoody actual equivariant prime-sphere decomposition as in [the genuine capped prime recognition argument, §§2–3](poincare-r03-an-actual-extra-positive-isometry-of-a-large-ramified-knot-exterior-recognizes-its-simply-connected-prime-source.md). All genuine spheres separate since \(H_2(Q\#L;\mathbb Z)=0\), so the actual dual graph is a tree. By oriented prime uniqueness it has one genuine \(Q\)-vertex and one genuine \(L\)-vertex, and the actual positive involution fixes both (their types differ). Their actual joining path and in particular its first boundary edge at \(Q\) are preserved, with the cut \(Q\) side itself preserved. Equivariant PL capping of its boundary spheres, smoothing the resulting actual cyclic action as in the cited proof, gives a nontrivial positive action on the actual capped irreducible simply connected \(Q\) with a fixed center at this genuine preserved spherical port. The pre-Poincaré positive cyclic-action recognition there makes \(Q\) the known sphere, contradiction. Therefore \(|b|=1\).
+
+Write the actual unoriented \(s_B\) as \(\mu_B+k\lambda_B\), with \(k=-a/(b\ell)\ne0\). Its local ball surgery gives the known sphere factor, so the real ambient recipient is oriented-homeomorphic to \(Q\). The new \(B\)-cap core truly bounds a disk in that local ball, since it is a core of the true meridian-intersection-one genus-one gluing. Its image under the actual extended swap is the genuine \(J\)-cap core, which thus also bounds a disk in the recipient. The actual involution on this simply connected irreducible recipient must be free: any fixed point would give the same genuine nonfree positive cyclic-action recognition of the known sphere. Finally the real local twist preserves the absolute signed linking, by the [actual disk-twist marking](poincare-r03-an-actual-local-unit-ramification-twist-can-always-make-the-true-preferred-cusp-basis-nonorthogonal.md); equivalently in the real new meridian basis \(x'=b x-a y,\ y\), the old \([\lambda_J]=\ell x\) has surviving coefficient \(\ell/b\) along \(x'\), after subtracting the own meridian term. Thus the new signed linking in compatible orientations has absolute value \(|\ell|\). This is the claimed necessary residual only. \(\square\)
