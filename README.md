@@ -6,7 +6,7 @@ Which metric spaces admit one compatible system of tensor spectral prices? This 
 
 [English manuscripts, PDFs and verification programs](#manuscripts)
 
-**Latest topology research update (R589):** [Even contact bound, actual slit matrices and nonabelian pair controls](research/R589-even-contact-bound-actual-slit-matrices-and-nonabelian-pair-controls.md) — 37 independently reviewed notes and replays. Genuine two-unlink disk totals are even and at least eight on a hypothetical nonstandard simply connected prime; marked matrix, cap and contact controls sharpen the (3,5)/(4,4) cases. Actual active regular knots can be made mutually complement-nullhomotopic without splitting. General forcing remains open; no independent Poincaré proof is claimed.
+**Latest topology research update (R590):** [Annular disk recognition, actual six-disk protection and three-adic closure](research/R590-annular-disk-recognition-actual-six-disk-protection-and-three-adic-closure.md) — 38 independently reviewed notes. Every ordinary elevation can individually bound an inertia-avoiding disk; genuine two-contact annular cores recognize the source, and the actual ordinary pro-three closure has a marked central Heisenberg or abelian form. Discrete residual-three remains conditional; no independent Poincaré proof is claimed.
 
 ### Topology: common-kernel systoles
 
