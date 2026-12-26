@@ -1,0 +1,43 @@
+# An actual two-contact solid-torus pocket removal has injective old and new closed port levels and equal cyclic cobordism indices
+
+**R608 — the genuine annular-pocket deletion is a nonproduct nested port move.** Work in the actual atoroidal primary-minimum failure setting, with all original old ports positive-genus and \(m\ge2\). Suppose an actual invariant essential same-port annulus with a two-contact lower disk quotient cuts off the true port-free child with two old marks in the old \(i\)-sphere, as in [the actual two-mark rational solid-torus pocket theorem](poincare-r03-a-port-free-two-mark-two-contact-child-at-an-atoroidal-minimum-is-a-genuine-rational-solid-torus-with-nonprimitive-annular-winding.md). Denote its real solid torus by \(P\), its old annular trace in \(T_i\) by \(W\), its actual shared annular frontier by \(A\), and the unchanged other side by \(U\), so \(M=P\cup_A U\). Its true absolute annular winding in \(P\) is \(p\ge2\). Remove the actual \(P\), making \(U\) the new central bank with the same old genus vector and the genuine new port \(T_i'\), whose marked annulus \(A\) replaces the actual old \(W\). This is the genuine same-primary atoroidal failure of [the actual branch-arc comparison theorem, §1](poincare-r03-a-two-mark-rational-annular-pocket-at-an-atoroidal-minimum-has-an-exact-endpoint-pair-pressure-under-a-second-branch-arc-minimum.md#1-the-actual-removal-comparison-stays-within-the-atoroidal-primary-class).
+
+Take the actual intervening compact port cobordism \(C_i\) inside \(M\), obtained by taking the real \(T_i\)-collar together with the real \(P\), its original old boundary \(T_i\) and its new interior boundary a literal parallel copy of the true \(T_i'\), with the other old ports disjoint from it. Up to genuine boundary collars it is precisely
+\[
+                     C_i=(T_i\times[0,1])\cup_W P
+\]
+with the given face marking. Then both actual boundary inclusions \(T_i,T_i'\to C_i\) are injective on the ordinary fundamental group. Hence the actual new closed port level injects into the original \(M\) (and is a genuine embedded incompressible separating level after pushing its collar inside). Moreover \(H_1(C_i;\mathbb Z)\) is free abelian of rank \(2g_i\), and both true inclusion maps from the two indicated closed boundary surfaces on integral first homology are injective with cyclic cokernels of order precisely \(p\). In particular \(C_i\) is not an ordinary product collar. These conclusions apply to both the genuine odd-through and even-return annular pocket pairings; they do not require a minimum of the norm or canonical weights.
+
+## Proof
+
+The old \(W\) is the actual connected annular double of the two-mark old disk. Its complementary trace \(S=T_i-\operatorname{int}W\) is connected, of genus \(g_i-1\), with its same two genuine common cuffs: it is the actual double of the complementary old disk with \(2g_i\ge2\) marks. Accordingly a genuine annular core of \(W\) is nonseparating on \(T_i\) (removing the core leaves its two sides joined by the connected \(S\)); its integral homology class is primitive. The new \(T_i'\) is precisely \(S\cup A\) with the actual two common cuff identifications, no unmarked comparison imposed.
+
+Choose actual basepoints \(q_0,q_1\) on these two real cuffs. Choose an actual path \(s\) in \(S\) from \(q_0\) to \(q_1\), a path \(w\) across the genuine \(W\)-annulus from \(q_0\) to \(q_1\), and a path \(a\) across the true complementary \(A\)-annulus of \(\partial P\) from \(q_0\) to \(q_1\). Use the basepoint \(q_0\) throughout. Write \(u\) for the actual first cuff loop based there and \(v=s\mu_1s^{-1}\) for the second cuff based there by its actual transport through \(S\), where \(\mu_1\) is oriented in the same annular core direction as \(u\) along \(W\). These two cuff subgroups inject in the genuine surface group \(G_S=\pi_1(S,q_0)\); this is true also for \(g_i=1\), where \(S\) is an annulus. The actual cuff directions are also in the same annular core direction in \(A\), since \(W,A\) are complementary annuli on the very same real torus boundary of \(P\). Thus the old whole-port group has the genuine ordinary surface HNN presentation
+\[
+                 \pi_1(T_i)=\langle G_S,t\mid t v t^{-1}=u\rangle,
+                       \qquad t=w s^{-1}.
+\]
+This is ordinary van Kampen for the attached annulus between the two specified cuffs, with the based paths retained. The inclusion of \(\pi_1(W)\) into this actual surface group is injective. In the genuine solid torus write \(z\) for a chosen orientation of its core group generator, so the oriented \(u\) maps to \(z^p\) (replace the generator by its inverse if necessary). The actual annular injection into \(P\) is nontrivial, since \(p\ge2\).
+
+The genuine port cobordism is constructed by gluing the ordinary old-port collar to the real \(P\) along \(W\) at its actual marking, retaining ordinary short collars on the indicated faces. Its ordinary group is the actual amalgam of the old whole-port surface group with \(\langle z\rangle\) over \(u=z^p\). In particular the old closed port injects. Equivalently, using the actual based presentation just given, its group is
+\[
+ G_C=\langle K,t\mid t v t^{-1}=z^p\rangle,\qquad
+          K=G_S*_{\langle u\rangle=\langle z^p\rangle}\langle z\rangle.
+\]
+These are genuine injected edge groups in the displayed amalgam and HNN extension, by ordinary subgroup normal forms; there is no change of the based access \(s\).
+
+The new whole-port surface \(S\cup A\) has the same true HNN description with its stable path \(t'=a s^{-1}\). In the actual solid-torus fundamental group the loop \(a w^{-1}\) represents one \(z^k\) for some integer \(k\), since these are two genuine paths in the same \(P\) with identical endpoints. Thus the new true based stable loop has image
+\[
+                             t'=z^k t \quad\text{in }G_C .
+\]
+The map fixing \(K\) and taking \(t\) to \(z^k t\) is an actual abstract automorphism of this genuine cobordism group: the HNN relation is preserved as \((z^kt)v(z^kt)^{-1}=z^k z^p z^{-k}=z^p\); its inverse sends \(t\) to \(z^{-k}t\). The old and new surface HNN groups are identified rel \(G_S,u,v\) by their respective actual stable paths, since the common cuff orientations across the two actual annuli were fixed above. Under this identification the new-port inclusion into \(G_C\) is exactly the old inclusion followed by the displayed automorphism. Hence the actual new closed port injects as well. This is a based computation of the actual two port maps, not just a conclusion from isomorphic abstract closed surface groups.
+
+The exterior removal theorem verifies that the true \(U\) is another actual same-primary failure in the unchanged source and hence retains original inside \(\partial U\)-injection. Its new port is precisely \(T_i'\). After the genuine short collars the original \(M=C_i\cup_{T_i'}U\) is its actual recombination. Its two true maps from that common closed surface group are now injective, so ordinary amalgam normal form proves the actual \(T_i'\to M\) injection (and both vertex injections). The actual \(T_i'\) level separates off \(C_i\), containing the original \(T_i\)-boundary, from the actual central remainder with all other old ports. Push the short common collar to the interior if desired; no actual marked attachment changes.
+
+Finally ordinary integral Mayer–Vietoris on the connected \(W\)-gluing of the actual \(C_i\) identifies
+\[
+                 H_1(C_i;\mathbb Z)
+         = \bigl(H_1(T_i;\mathbb Z)\oplus\mathbb Z z\bigr)
+                       /\langle(c,-p z)\rangle ,
+\]
+where \(c\) is that actual primitive old annular core class. The terminal \(H_0\) map is injective. Its relation is primitive because \(c\) is primitive on the old surface; this is a free lattice of rank \(2g_i\). The actual old port inclusion on this lattice is injective (a relation multiple with second coordinate zero must be zero) and its cokernel is \(\mathbb Z/p\) by projecting to the genuine solid torus generator modulo \(p\). The just-proved actual based automorphism relating the two surface maps induces an automorphism of \(H_1(C_i)\), and the surface HNN identification is an isomorphism on the free rank-\(2g_i\) source lattice. Thus the actual new port inclusion on first homology is likewise injective with cyclic cokernel of order exactly \(p\). A genuine product collar between these two levels would instead induce integral homology isomorphisms. The index \(p\ge2\) therefore rules it out. All arguments use ordinary marked annulus gluings in the actual pocket; no later minimum or volume comparison is used. \(\square\)
