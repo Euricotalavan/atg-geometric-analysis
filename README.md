@@ -6,7 +6,7 @@ Which metric spaces admit one compatible system of tensor spectral prices? This 
 
 [English manuscripts, PDFs and verification programs](#manuscripts)
 
-**Latest topology research update (R606):** [Zero-framed overlap sphere recognition, marked cap rigidity and weighted flow](research/R606-zero-framed-overlap-sphere-recognition-marked-cap-rigidity-and-weighted-flow.md) — 36 independently reviewed source files. In the supplied actual old both-unfavorable zero-high-rim chart with nontrivial high-pocket knot, one of two genuine surgery axes is a zero-framed disk unknot and the simultaneous result is the independently known sphere. Partial reverse surgery and Gabai’s theorem recognize this specified source as S³, without invoking Poincaré. Additional exact marked rational cap, minimum branch disk, weighted periodic splice and free fibre-cover conditions remain scoped. No arbitrary-counterexample forcing theorem is claimed.
+**Latest topology research update (R607):** [Complementary handlebody caps, one-rim surgery and marked-cover structure](research/R607-complementary-handlebody-caps-one-rim-surgery-and-marked-cover-structure.md) — 35 independently reviewed source files. A general Fox-type compression-tree argument constructs independently marked complementary handlebody caps whose oriented connected sum is the actual simply connected source; a true finite transitive branch-sphere partition admits analogous marked trivial-tangle caps. The supplied old one-rim chart now admits genuine two-axis surgery to the known sphere with a four-arm recipient, but its original source is not recognized. No arbitrary-counterexample forcing theorem or novel proof of Poincaré is claimed.
 
 ### Topology: common-kernel systoles
 
