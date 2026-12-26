@@ -6,7 +6,7 @@ Which metric spaces admit one compatible system of tensor spectral prices? This 
 
 [English manuscripts, PDFs and verification programs](#manuscripts)
 
-**Latest topology research update (R595):** [Hyperbolic integral lens residual, genuine multiport obstructions and full compact link registers](research/R595-hyperbolic-lens-residual-multiport-obstructions-and-full-compact-link-registers.md) — 32 independently reviewed notes. Actual toroidal lens surgeries recognize their supplied simply connected sources; all remaining lens cases must be hyperbolic fibred with integral max(17,2g)≤p≤4g−2, g≥5. The order-fourteen hold is closed. Genuine arbitrary-source Property P, marked positive-genus cap guards and full compact pair/triple zero with all thirty pair nulls provide additional structural tools. No new general Poincaré proof is claimed.
+**Latest topology research update (R596):** [Real symmetry and surgery obstructions, marked torus pockets, and prong spectra](research/R596-real-symmetry-and-surgery-obstructions-marked-torus-pockets-and-prong-spectra.md) — 34 independently reviewed notes. Every supplied actual hyperbolic lens surgery over a hypothetical nonstandard simply connected prime has a trivial full hyperbolic isometry group; a nontrivial positive finite action forces recognition of the source. Actual nondisk knots in SU(2)-cyclic integral homology spheres have nonabelian representations after all genuine nonzero rational surgeries of absolute slope at most two. The marked ordinary exterior, integral instanton, prong-zeta, graph-knot pocket and actual long-arm results retain their precise hypotheses. No new general Poincaré proof is claimed.
 
 ### Topology: common-kernel systoles
 
