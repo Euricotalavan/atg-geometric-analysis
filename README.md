@@ -6,7 +6,7 @@ Which metric spaces admit one compatible system of tensor spectral prices? This 
 
 [English manuscripts, PDFs and verification programs](#manuscripts)
 
-**Latest topology research update (R582):** [Degree-nine unknotted-branch reduction and source-retaining crossing obstructions](research/R582-degree-nine-unknotted-branch-reduction-and-source-retaining-crossing-obstructions.md) — 38 independently reviewed notes. Actual forward and reverse threefold covers yield a Poincaré-equivalent sphere-to-sphere degree-nine wreath-monodromy register, with one branch component an unknot and algebraically split linking available. Actual source-retaining crossing choices preserve locality of ramification, but an exact two-disk twist comparison and hyperbolic core obstruction show why prescribed marked pseudobranch unknotting is not yet obtained. Reverse regular closure recognition is proved under the stated finite hypothesis. General intermediate recognition remains open in this independent programme; no new Poincaré proof.
+**Latest topology research update (R583):** [Split four-component ramification and source-retaining homology reduction](research/R583-split-four-ramification-and-source-retaining-homology-reduction.md) — 36 independently reviewed notes. Actual degree-nine wreath presentations admit a split four-component ramification unlink and exact marked ordinary erasure on both cusps, but the ordinary regular closures have infinite fundamental group. A different genuine full-colour cap eliminates three-primary regular homology while retaining the source and ramification; same-colour crossings obey an explicit determinant obstruction. No general intermediate recognition or new Poincaré proof.
 
 ### Topology: common-kernel systoles
 
