@@ -1,0 +1,23 @@
+# The actual late six-turn branch volumes per sheet strictly grow with degree from two onward
+
+Fix one actual sufficiently late positive six-turn power \(j\) with genuine native knot \(K\subset U_j\), actual exterior \(E_j\), and actual full degree-\(m\) branched caps \(W_{j,m}\). For every \(m\ge2\), all those genuine branch fillings lie over one continuous hyperbolic cone deformation of the fixed marked pair \((U_j,K)\) at cone angle \(2\pi/m\). Their actual normalized volumes satisfy
+\[
+0<\frac{\operatorname{Vol}(W_{j,2})}{2}
+<\frac{\operatorname{Vol}(W_{j,3})}{3}
+<\cdots<\operatorname{Vol}(E_j),\qquad
+\lim_{m\to\infty}\frac{\operatorname{Vol}(W_{j,m})}{m}
+=\operatorname{Vol}(E_j).
+\]
+In particular actual total volumes strictly grow with degree and these genuine closed recipients are pairwise nonhomeomorphic at that fixed \(j\), in either orientation. No assertion is made at cone angle larger than \(\pi\), at \(m=1\), or about comparing different \(j\).
+
+## Proof
+
+The [actual order-two branch action](poincare-r03-the-actual-six-turn-degree-two-branch-actions-are-isometric-over-marked-hyperbolic-orbifolds.md) gives the actual compact orientable hyperbolic cone-manifold \((U_j,K;\pi)\) with a single embedded geodesic as its true singular locus. It is this marked example, not an auxiliary unmarked quotient, to which [Kojima, *Deformations of hyperbolic 3-cone-manifolds*, main theorem, physical p.1, and §7.5, physical p.33](https://arxiv.org/pdf/math/9809034#page=1) applies. All its initial cone angles are at most \(\pi\). Kojima gives the full angle-decreasing deformation to the genuine complete smooth complement, with constant topological pair type at positive angles; in §7.5 the positive-angle path is continued with its prescribed angles and no topology-changing degeneration. With one singular component it is parameterized by its real angle \(\theta\in(0,\pi]\). At zero the genuine smooth complete complement is \(E_j\) in the inherited marking. Equivalently near zero the latter is the small genuine generalized meridian filling germ on \(E_j\), as in Kojima's small-angle construction and matching in §7.5. The native meridian remains that of the actual disk neighborhood of the retained \(K\): Kojima also explicitly assigns the original meridional elements to the angle-zero complement in §1.2 (physical p.6). Positive-angle members can be pulled to the supplied pair by its pair identifications; even a change of a pair identification preserves the meridian slope and, for this integral-homology-sphere knot, the primitive character up to sign, hence preserves the actual cyclic cover.
+
+At \(\theta=2\pi/m\) the resulting cone structure is an orbifold structure on the actual index-\(m\) pair, and its metric pulls back smoothly in the genuine local disk map \(z\mapsto z^m\) and degree-one covering on the core. This is the actual full meridional branch cap: away from the core its cover is the usual primitive native degree modulo \(m\), and the true \(\mu_m=m\mu\) is the added meridional disk. For \(m\ge3\) this is the same pair as in the [independent actual higher-order orbifold theorem](poincare-r03-every-actual-late-six-turn-native-branched-cover-of-degree-at-least-three-is-hyperbolic.md); Kojima's global rigidity (Corollary 1, physical p.2) identifies the index-\(m\) cone metrics on that pair. Alternatively smooth Mostow uniqueness identifies the pulled-back metric on the actual \(W_{j,m}\). The true covering has degree \(m\) away from its measure-zero locus, so the cone volume \(v(\theta)\) at that angle equals \(\operatorname{Vol}(W_{j,m})/m\).
+
+For the actual angle parameter, the [Schläfli variation in Kojima §7.3, Lemma 7.3.1, physical p.31](https://arxiv.org/pdf/math/9809034#page=31) is
+\[
+                       v'(\theta)=-\tfrac12\,l(\theta)
+\]
+on its positive-angle smooth local charts, with \(l(\theta)>0\) the actual length of the genuine singular geodesic. The local angle parametrizations, including at the starting angle, give strict decrease on the whole positive interval. The near-zero generalized meridional filling of the actual complete \(E_j\) gives \(v(\theta)\to\operatorname{Vol}(E_j)\): the genuine complete deformation and its marked local Schläfli formula (or the usual Neumann–Zagier volume asymptotic in this germ) give precisely this volume limit. Thus the discrete normalized volumes strictly increase as stated. Since they are positive, multiplying each by its increasing positive degree preserves strict increase of the total volumes. Mostow rigidity yields the claimed distinction of the genuine closed manifolds. ∎

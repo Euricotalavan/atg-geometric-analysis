@@ -1,0 +1,44 @@
+# Every genuine toroidal finite SU(2)-cyclic surgery is an actual marked winding-two cable with one JSJ torus
+
+## 1. Exact classification and remaining actual input
+
+Let \(Y\) be an oriented SU(2)-cyclic integral homology sphere and \(K\subset Y\) a genuine positive-genus knot with actual irreducible toroidal exterior. Suppose that a genuine reduced nonzero preferred surgery \(r\) has finite fundamental group and is SU(2)-cyclic. In the mirror with positive \(r\), there are a genuine positive-genus companion \(J\subset Y\) and a marked integer \(m\ge1\) with \(\eta=\pm1\) such that
+\[
+       K=C_{\,2m+\eta,\,2}(J),\qquad
+       r=p=4m+\eta,\qquad
+       Y_p(K)\cong Y_{(4m+\eta)/4}(J)
+\]
+by the actual oriented solid-torus replacement. Here \(C_{A,W}(J)\) denotes the actual cable \(A\mu_J+W\lambda_J\), pushed into the genuine neighbourhood of \(J\). The real cable interface is the unique canonical JSJ torus. Every actual essential torus gives this marked single-split geometry, with both actual capped daughter exteriors terminal.
+
+There are two cases for the genuine companion. If \(J\) has Seifert exterior, then the actual old \(Y\) is the standard sphere and \(J\) is a genuine positive torus knot \(T(R,S)\), \(m=RS\), with coprime \(R,S>1\). These are the classical examples. Otherwise the actual companion exterior is hyperbolic; its genuine stable-degeneracy slope is \(m\mu_J+\lambda_J\), and its indicated denominator-four filling is itself finite and SU(2)-cyclic. This is a reduction to the actual denominator-four companion input, not a claim that a hyperbolic companion row occurs or that the original \(Y\) is recognized in this case.
+
+## 2. The actual one-bridge alternative cannot meet the companion mark
+
+By [actual integrality and inner depth one](poincare-r03-every-actual-toroidal-finite-su-two-cyclic-surgery-over-su-two-cyclic-is-integral-and-has-inner-depth-one.md), \(r=p\) is integral and the actual inner daughter of any essential torus split is atoroidal. The [two actual pattern caps](poincare-r03-both-actual-compressible-pattern-caps-of-finite-su-two-cyclic-surgery-are-genuine-solid-tori.md) make the old pattern ambient \(Q\) a genuine solid torus containing the original \(K\), its old companion \(J\) the core in the same actual \(Y\), and the new \(Q\) a genuine solid torus as well. Write \(W\ge2\) for the true winding. The companion's actual new slope is \(p/W^2\) in lowest terms, with actual recipient orientation-preservingly homeomorphic to \(Y_p(K)\). This is the marked homeomorphism coming from the genuine solid torus filling, not just a surjection on groups. The true companion remains of positive genus and irreducible; it is hyperbolic or Seifert by the atoroidal compact-fibre dichotomy in the genuine cap descent.
+
+In the hyperbolic case, Section 1 of the actual integrality proof applied to this genuine companion, with \(Q=W^2\), gives a primitive marked degeneracy slope \(m\mu_J+\lambda_J\) and
+\[
+                              |p-mW^2|=1 .
+\]
+In the Seifert case, [actual Seifert recognition over SU(2)-cyclic](poincare-r03-an-actual-seifert-knot-exterior-over-su-two-cyclic-is-an-actual-marked-torus-knot-exterior-in-the-standard-sphere.md) identifies the actual marked \(J\) in the actual standard old \(Y\), and gives the genuine torus-knot finite SU(2)-cyclic lens row at distance one from its actual regular fibre \(m\mu_J+\lambda_J\), where \(m\) is the signed product of the actual two orders. Thus the same equation holds, with \(m\) positive because \(p>0\), \(W^2\ge4\) and \(m\) is nonzero. In either case \(p\equiv \pm1\pmod{W^2}\) in the true preferred framing.
+
+Use the actual zero- or one-bridge alternative for knots with a nonmeridional solid-torus surgery in their genuine solid torus, as in the [previous braid theorem](poincare-r03-genuine-finite-su-two-cyclic-toroidal-cap-descent-has-inner-depth-at-most-two-and-nonintegral-surgery-is-a-single-cable.md). For a genuine nonzero-bridge presentation, use [Ni, Lemma 3.1 proof, physical p. 10](https://arxiv.org/pdf/1001.5242#page=10), citing Gabai 1990 Lemma 3.2, and [Hom–Lidman–Vafaee, §1 and Lemma 2.1, printed pp. 3746, 3751, physical pp. 2, 7](https://msp.org/agt/2014/14-6/agt-v14-n6-p21-s.pdf#page=7). In the standard-sphere cap framing their width \(B\), twist \(t\), and slope parameter \(d\) satisfy
+\[
+  1\le B\le W-2,\qquad d\in\{B,B+1\},\qquad
+  p=\pm(tW+d),\qquad 1\le t\bmod W\le W-2.
+\]
+The overall sign accommodates the opposite oriented meridian convention in Gabai and a possible mirror. The true zero framing here is obtained by the actual \(\lambda_J\)-meridian cap of \(Q\) in the known sphere, so the primitive null longitude at \(\partial N(K)\) agrees with the actual one in \(Y\), as checked in the preceding genuine braid theorem. An actual full disk twist of the pattern changes \(t\) by \(W\) and the displayed standard preferred surgery coefficient by \(W^2\) (Hom–Lidman–Vafaee Proposition 2.2), preserving the obstruction. The excluded twist residues can also be seen directly in their closed braid: with \(\beta=\sigma_B\cdots\sigma_1\), \(\tau=\sigma_{W-1}\cdots\sigma_1\), the braid is \(\beta\tau^t\). For residue zero its strand permutation fixes a strand; for residue \(-1\), the permutation is that of \(\beta\tau^{-1}=\sigma_{B+1}^{-1}\cdots\sigma_{W-1}^{-1}\), again fixing a strand. Since \(W\ge3\) here, either residue would make the closure have more than one component, not the actual knot.
+
+If \(tW+d\equiv1\pmod{W^2}\), then \(1\le d\le W-1\) forces \(d=1\) and \(t\equiv0\pmod W\). If \(tW+d\equiv-1\pmod{W^2}\), it forces \(d=W-1\) and \(t\equiv-1\pmod W\). Both residues are forbidden. Thus this genuine pattern is zero-bridge: it is an actual ordinary cable in \(Q\).
+
+## 3. Winding, signs, canonical torus, and converse
+
+Write the genuine cable as \(A\mu_J+W\lambda_J\) with \(\gcd(A,W)=1\). Distance one from the real cable-space fibre on the knot port is necessary and sufficient for its actual new cap to be a solid torus. The true regular fibre on that port is \(AW\mu_K+\lambda_K\), so \(p=AW+\epsilon\), \(\epsilon=\pm1\). Put \(\eta=p-mW^2=\pm1\). Then
+\[
+                       W(A-mW)=\eta-\epsilon .
+\]
+Coprimality makes \(A-mW\ne0\); hence \(W=2\), \(\epsilon=-\eta\), and \(A=2m+\eta\), proving the signed formulas in Section 1. This also proves the equations in the Seifert case without invoking an unmarked recognition of finite cyclic closed manifolds.
+
+The actual cable space is Seifert over an annulus with one cone of order two, with incompressible boundary, and is atoroidal. The genuine inner exterior is atoroidal. In the hyperbolic case a Seifert fibration cannot extend into that genuine hyperbolic piece. In the Seifert case the actual regular fibres at the common torus are \(A\mu_J+2\lambda_J\) and \(m\mu_J+\lambda_J\); their distance is \(|A-2m|=1\). Both actual Seifert pieces have negative orbifold Euler characteristic and neither is a product or a twisted interval bundle with a second fibre slope. Hence these fibrations cannot merge across their actual interface. By the canonical decomposition theorem, as proved for compact irreducible orientable manifolds in [Hatcher, Theorem 1.9 and uniqueness proof](https://pi.math.cornell.edu/~hatcher/3M/3Mfds.pdf#page=29), the singleton is the minimal torus system and therefore the unique canonical JSJ torus up to isotopy. This proof started with any actual essential torus; it makes that torus the singleton canonical system. The genuine outer capped daughter is the positive torus knot \(T(2,2m+\eta)\) in its real standard sphere, and the genuine inner daughter was already atoroidal. In particular the genuine cap descent has exactly one split.
+
+Conversely, take a supplied genuine positive-genus hyperbolic companion in an actual SU(2)-cyclic integral homology sphere with a genuine finite SU(2)-cyclic marked filling \((4m+\eta)/4\), \(m\ge1\), \(\eta=\pm1\), or take the genuine known-sphere torus companion with \(m=RS\). Its actual \(C_{2m+\eta,2}\) cable is a positive-genus knot with irreducible toroidal exterior: its real cable-space and companion boundaries are incompressible; gluing the irreducible pieces keeps them incompressible and the old interface is not boundary-parallel through a cable space with a genuine cone. On the real knot port \(p=4m+\eta\) lies at distance one from the actual cabling fibre, and the new solid torus has actual companion meridian \(p\mu_J+4\lambda_J\). Thus the resulting filled manifold is genuinely the stated finite SU(2)-cyclic companion recipient, with the same orientation. This converse assumes the actual hyperbolic input and does not construct one. ∎

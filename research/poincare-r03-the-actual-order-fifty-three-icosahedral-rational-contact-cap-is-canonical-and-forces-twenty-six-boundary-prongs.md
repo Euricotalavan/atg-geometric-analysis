@@ -1,0 +1,42 @@
+# The actual order-fifty-three icosahedral rational contact cap is canonical and forces twenty-six boundary prongs
+
+## 1. Actual oriented marked recipient and canonical contact (R564)
+
+Assume the genuine order-\(53\) row of the [actual eight-row T/I theorem](poincare-r03-a-genuine-half-integer-tetrahedral-or-icosahedral-filling-over-su-two-cyclic-has-only-eight-hyperbolic-slope-rows-without-finite-old-group.md): the actual old \(Y\) is SU(2)-cyclic integral homology sphere, the actual hyperbolic fibre \(K\) has genus eight, and the actual positive \(53/2\) cap \(M\) is the genuine oriented I-type comparator \(S^3_{53/8}(T(2,3))\) for the right-handed trefoil. We do not assume \(Y\cong S^3\) or that its group is finite.
+
+Use normalized Seifert surgery notation \(M(e_0;\beta_i/\alpha_i)\) in the genuine orientation. [Doig, *Obstructing finite surgery*, Proposition 6, physical p.5](https://arxiv.org/pdf/1302.6130#page=5) gives the genuine oriented right-trefoil Seifert surgery presentation
+\[
+    (-1;(2,1),(3,1),(6\cdot8-53,8))
+     =(-1;(2,1),(3,1),(-5,8)).
+\]
+Changing the last pair simultaneously in sign and then normalizing its fraction \(-8/5=-2+2/5\) gives
+\[
+                      M(-3;1/2,1/3,2/5).
+\]
+Thus its actual orientation is the negative-definite star-plumbing boundary with central weight \(-3\), arms \(-2\), \(-3\), and \((-3,-2)\) respectively, since \(-5/2=[-3,-2]\). Use the orientations of the sphere generators and their meridian classes giving adjacent linking \(+1\) throughout this tree. Let \(h\) be the central meridian class. There is a direct linking-form way to transfer this actual plumbing mark to the actual known trefoil surgery, avoiding any assumption that a comparator diffeomorphism preserves a Seifert marking. The inverse central entry of the integral plumbing intersection matrix is the inverse of its rational Schur complement, \(1/e=-30/53\). In the common orientation convention for surgery linking, the boundary linking on surgery meridians is minus the inverse of the surgery matrix. Thus \(\ell(h,h)=30/53\) and the genuine trefoil meridian has \(\ell(\mu_T,\mu_T)=-8/53\); reversing the common overall linking convention changes both signs but not the argument. Since the actual cap first homology has prime order 53, write \(h=u[\mu_T]\). Then \(-8u^2\equiv30\pmod{53}\), whence \(u^2\equiv36\) and \(u=\pm6\). This proves exactly the marked class \(h=\pm6[\mu_T]\) regardless of the choice of orientation-preserving comparator. It also agrees with the actual Seifert interpretation of the central meridian as the regular fibre (whose genuine right-handed trefoil slope is \(6\mu_T+\lambda_T\)).
+
+The actual canonical Milnor fillable contact structure of this negative plumbing comes from consistently signed stabilizations of its Legendrian surgery diagram, as recalled with the original canonical identification in [Etnyre–Ozbagci–Tosun, *Symplectic rational homology ball fillings of Seifert fibered spaces*, physical pp.3–4](https://etnyre.math.gatech.edu/preprints/papers/sfsfillings.pdf#page=4). Equivalently, in the oriented plumbing basis used here its canonical first Chern numbers on the spheres are, up to simultaneous sign, \(2+\)weight, the adjunction values for the complex resolution. For weights \(-3\) they are \(-1\), and for weights \(-2\) they are zero. Write \(x_3\) for the meridian of the order-three arm, \(x_5,y_5\) for the two meridians of the last arm. The actual integral homology relations from the plumbing matrix give
+\[
+      3x_3=h,\qquad 3x_5=h+y_5,\qquad 2y_5=x_5.
+\]
+Thus \(x_3=3^{-1}h,\ x_5=2\cdot5^{-1}h\), with inverses in the actual order-\(53\) group. The first Chern class of the canonical boundary contact has Poincaré dual, up to sign,
+\[
+                   h+x_3+x_5=(1+3^{-1}+2\cdot5^{-1})h .
+\]
+This is the boundary restriction of the actual characteristic covector (equivalently, the rotation-vector class in the surgery meridians from the standard Legendrian Chern formula). With \(h=\pm6[\mu_T]\) it is precisely \(\pm21[\mu_T]\) modulo \(53\): \(1+1/3+2/5=26/15\) and \(6(26/15)=52/5\equiv21\).
+
+On the other hand the actual supported rational open-book contact of \(K\) has first Chern Poincaré dual \(\pm11[\mu]\) by [the marked Chern formula](poincare-r03-the-genuine-rational-open-book-cap-has-an-exact-marked-first-chern-class-and-a-tight-contact-transfer.md), since \(g=8,p=53\). The old true generator \([\mu]\) maps to \(s[\mu_T]\) under the actual orientation-preserving comparator, for some unit \(s\) mod \(53\). Preserve the true surgery linking forms: the self-pairings of the two old meridians are \(2/53\) and \(8/53\), up to the same overall linking sign convention. This gives \(8s^2=2\pmod{53}\). Since 53 is prime, \(s=\pm2^{-1}=\pm27=\pm26\) modulo 53, and \(11s=\pm21\). Consequently the genuine open-book contact class equals one of the canonical Chern signs. By the actual tight isotopy classification of the [genuine cap contact theorem](poincare-r03-all-eight-actual-half-integer-t-i-rational-contact-caps-are-stein-fillable-but-the-marked-reverse-is-not-legendrian-surgery.md), the actual rational open-book contact is isotopic to the canonical Milnor contact or its opposite coorientation. Both are universally tight by [Lekili–Ozbagci, *Milnor fillable contact structures are universally tight*, Theorem 2.1, physical p.3](https://arxiv.org/pdf/1005.2385#page=3).
+
+## 2. The actual unbranched lifted open book forces one prong choice
+
+Take the genuine ordinary cyclic cover \(M_{53}\to M\) given by its integral first homology. The actual exterior part is the 53-fold base cover \(E_{53}\) of the genuine fibre bundle, with the same connected once-bordered page and the exterior peripheral basis \((\mu_{53},\lambda)\) projecting to \((53\mu,\lambda)\). The actual cap core generates \(H_1(M)\), so its cover in \(M_{53}\) is a connected solid torus of degree 53 on the core and its actual meridian is \(\nu=\mu_{53}+2\lambda\); this follows directly by lifting the actual \(53\mu+2\lambda\) attaching curve. Its genuine page rim now has longitudinal multiplicity one in that lifted solid torus, since \(\Delta(\nu,\lambda)=1\). Thus the pullback of the supplied rational open book is the actual integral open book of \(M_{53}\) with the same page: the original fibration lifts by the connected cyclic base cover, the lifted rational pages meet the lifted core once, and the lifted contact form still has positive binding and positive page area. It remains tight because the actual downstairs contact is universally tight. The genuine lifted monodromy is freely isotopic to the 53rd iterate of the old pseudo-Anosov, with its boundary twist now prescribed by \(\nu\).
+
+In the actual eight-row theorem the original primitive boundary-degeneracy curve has class \(\delta=N\mu+\lambda\), with one boundary-prong orbit and \(N\in\{26,27\}\) the actual prong number. Its one genuine lift to this cover has projection degree 53 because \((N,53)=1\). In the actual lifted peripheral basis it is
+\[
+             N\mu_{53}+53\lambda=N\nu+(53-2N)\lambda .
+\]
+The positive meridional and page-boundary orientations are unchanged in this basis (its determinant is one). By the precise degeneration–fractional-twist convention in [Boyer–Gordon–Hu, *Recalibrating R-order trees and Homeo\(_+(S^1)\)-representations of link groups*, equation (2.3.1), physical p.8](https://arxiv.org/pdf/2306.10357#page=8), the actual lifted monodromy's fractional Dehn twist coefficient is \((53-2N)/N\). This uses the actual marked meridian \(\nu\), not the framing of the branched cover of the old knot. Finally [Honda–Kazez–Matič, *Right-veering diffeomorphisms I*, Theorem 1.1 and Proposition 3.1, physical pp.1,6](https://arxiv.org/pdf/math/0510639#page=6) give that the genuine tight lifted integral open book has right-veering monodromy, and for this pseudo-Anosov monodromy its coefficient is positive. Hence \(53-2N>0\), forcing
+\[
+                        \boxed{N=26,\qquad c_{\mathrm{FDTC}}(K)=1/26}.
+\]
+The alternative 27-prong genuine geometry is excluded in this one order-53 row. This does not eliminate the 26-prong row, assert that it occurs, or infer any topology of the unknown old closed source. ∎
