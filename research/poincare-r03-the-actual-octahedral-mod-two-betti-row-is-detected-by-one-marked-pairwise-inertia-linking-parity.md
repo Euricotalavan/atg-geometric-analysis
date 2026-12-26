@@ -1,0 +1,21 @@
+# The actual octahedral mod-two Betti row is detected by one marked pairwise inertia linking parity
+
+## 1. Genuine mod-two linking mark and the two rows
+
+Retain the actual normalized simple threefold covering of an integral homology sphere source Q with disk-bounding ramification, its actual regular S3 closure N with three inertia circles F_1,F_2,F_3, and its octahedral regular closure Y. By the preceding actual intermediate and rank theorems, [physical intermediates](poincare-r03-the-actual-octahedral-closure-has-three-marked-double-branch-intermediate-covers-of-mod-two-betti-one.md) and [exact rank dichotomy](poincare-r03-the-actual-octahedral-regular-closure-has-mod-two-betti-one-or-three-detected-by-each-intermediate-branch-pair.md), N is a mod-two homology sphere; each U_i→N is the genuine connected double branch along the other two inertia circles, and the two true degree-one lifts of F_i are its actual branch link for Y→U_i. Also dim H1(U_i;F2)=1.
+
+For disjoint marked inertia circles in N, define their mod-two linking as intersection of a mod-two two-chain spanning one circle with the other, after ordinary transverse general position. The chain exists because H1(N;F2)=0, and independence follows from H2(N;F2)=0 and the fact that the other circle is closed. The actual S3 action permutes the three inertia circles as the three transposition types and acts transitively on their ordered distinct pairs. Thus all their pairwise mod-two linking numbers are the same bit ε∈F2.
+
+**Theorem.** The actual mod-two first homology of Y has dimension exactly one when ε=1 and exactly three when ε=0. Equivalently the actual two Klein-module possibilities in the rank dichotomy are detected by this marked pairwise linking parity; the rank-one module is the odd-linking row. No conclusion concerning occurrence, or link deformation across arbitrary moves, is implicit.
+
+## 2. Proof using the genuine intermediate characters
+
+Fix i and write the two other indices j,k. Let G_i be the orbifold fundamental group of the actual N labeled two on F_j and F_k, equivalently the ordinary complement group of that two-component link with its true meridian-square relations imposed. Its mod-two abelianization is F2² with the two actual meridians as basis, by the actual pair/excision calculation in the mod-two homology sphere N. The actual connected manifold orbifold cover U_i→N gives
+```
+                        1 → π1(U_i) → G_i --χ--> C2 → 1,
+```
+where χ sends both meridians to 1. In particular this is the actual meridional branching character, not an arbitrary double cover.
+
+Let λ_j:G_i→C2 send the meridian of F_j to 1 and that of F_k to 0. This homomorphism exists by the two-dimensional mod-two abelianization, and its restriction to π1(U_i) is nontrivial: if it vanished there, it would factor through χ, so be either zero or χ, neither compatible with the true two meridian values. As H1(U_i;F2) is one dimensional, this genuine restriction is its unique nonzero dual linear functional.
+
+Each of the two actual degree-one lifts of F_i lies away from the branch link, and represents in the actual group inclusion π1(U_i)→G_i a class whose projection is F_i (with basepoint paths changing only conjugacy). The value of λ_j there is therefore exactly the mod-two linking of F_i with F_j. Indeed in the ordinary two-component exterior of the mod-two homology sphere, the homomorphism taking value 1 on the j-meridian and 0 on the k-meridian is the mod-two intersection with a spanning chain for F_j, or equivalently the j-meridian coordinate under the pair/excision homology isomorphism. Imposing meridian squares leaves that coordinate unchanged. By the actual action symmetry this value is ε. Thus both degree-one lifts of F_i have zero class in H1(U_i;F2) if ε=0, and nonzero class if ε=1 (the nonzero functional detects all nonzero vectors in dimension one). The rank r_i used in the preceding exact dichotomy is precisely ε. Substitution gives the claimed b1(Y)=3 when ε=0 and b1(Y)=1 when ε=1. This argument uses only the mod-two linking invariant in the genuine mod-two sphere N; no integral or rational linking convention or unspecified auxiliary ambient manifold changes its parity. 
