@@ -1,0 +1,32 @@
+# Survival in even one actual reciprocal cap forces the two-bank genus budget
+
+**R570 — one true reciprocal cap suffices.** Let \(Q=H_-\cup_\Sigma H_+\) be an actual oriented integral homology-sphere Heegaard splitting and \(\gamma\) an actual essential separating level knot with irreducible exterior \(X\). Assume both true individual curve-graph distances \(d_i=d_{\mathcal C(\Sigma)}(\gamma,\mathcal D(H_i))\), \(i\in\{-,+\}\), are at least \(3\). Let \(S\subset\operatorname{int}X\) be an actual connected closed orientable surface of positive genus. If \(S\) is incompressible in **one** genuine \(X(\mu+q\lambda)\), \(q\in\mathbf Z\), where \((\mu,\lambda)\) are the true meridian and preferred longitude, then
+\[
+                d_-+d_+\ \le\ 2g(S)+2,
+       \qquad   g(S)\ \ge\ \left\lceil\frac{d_-+d_+-2}{2}\right\rceil.
+\]
+This includes the old meridional cap (\(q=0\)), and does not require either long twisting or that the recipient be irreducible. It does not assert the analogous result for nonunit numerator or preferred-zero caps.
+
+## 1. The genuine cut and the one-bank factorization test
+
+Cut the actual knot exterior on both true once-bordered faces \(F_1,F_2\) of \(\Sigma\setminus\gamma\). The genuine two cut banks \(U_\pm\) are collar-shaved copies of \(H_\pm\), and their full boundaries \(\Sigma_\pm\) are identified with the marked old \(\Sigma\) after rounding/restoring collars. The two faces in either bank are the marked complementary subsurfaces, separated there by the true half-cusp annulus. No true meridian disk can have boundary entirely in one of the faces since its rim would be disjoint from \(\gamma\). The relative Loop Theorem therefore gives injection of each \(\pi_1F_j\) in each actual bank, and graph-of-spaces van Kampen gives injection in \(X\). In particular a circle essential in a face is essential in the corresponding full marked surface \(\Sigma_\pm\); the faces are subsurfaces with essential cuff.
+
+Fix the actual reciprocal cap in which \(S\) is incompressible. Its inclusion into \(X\) is already \(\pi_1\)-injective, since the inclusion into the cap factors through \(X\). Minimize intersection with the true face union after making \(S\) transverse. The intersection circles can be taken essential on both surfaces, by the innermost disk isotopy for two-sided incompressible surfaces in the irreducible \(X\), relative to the boundary of \(X\). There must be an intersection: otherwise \(S\) itself would inject through the free group of just one cut handlebody. Cutting \(S\) on the essential circles gives connected pieces with nonempty boundary and nonpositive Euler characteristic. Each piece \(R\) is \(\pi_1\)-injective in \(S\) by normal form for the surface cut along essential circles. Hence its inclusion in its actual bank is \(\pi_1\)-injective as well, because its composite into \(X\) is injective.
+
+There is at least one such piece in **each** actual bank that is not parallel into the **full** boundary of that bank. To see this, choose smaller genuine core handlebodies \(J_i\) in the interiors of the actual \(U_i\). The closure between them in \(Q\) is a real level product \(\Sigma\times[-1,1]\). Removing the same actual knot tube gives its drilled part \(P\subset X\), containing both full cut boundaries \(\Sigma_i\). In the local framing of the separating level, the parallel of \(\gamma\) is exactly \(\lambda\), because the true separating face spans the knot. Thus filling the genuine tube of \(P\) along \(\mu+q\lambda\) gives an actual product of the two full outer levels, with one marking changed by the real \(q\)-fold annular twist, up to the fixed orientation sign. This is the local annular cut-and-reglue calculation: the perturbed meridian adds \(q\) copies of the annular rim to the original transverse disk; see [Feller–Sisto–Viaggi §2.3, physical pp. 4–5](https://arxiv.org/pdf/2304.05990#page=5). It is supported in the actual product and uses neither old bank topology nor a large \(|q|\) assumption. In particular \(J_{-i}\cup P(\mu+q\lambda)\) is a handlebody, since this operation only gives \(J_{-i}\) a genuine product collar.
+
+If every piece of \(S\) in \(U_i\) were parallel into \(\Sigma_i\), homotope each such piece into that actual boundary, fixing its existing boundary circles. A boundary-parallelism to a subsurface supplies this relative homotopy by its product region and the vertical boundary strips in \(\Sigma_i\). The homotopies agree with the unchanged pieces of \(S\) at the true seam, so define a homotopy of the whole map of \(S\); no simultaneous isotopy or disjointness of the parallelism regions is needed. The resulting map of \(S\) into the reciprocal cap factors through \(J_{-i}\cup P(\mu+q\lambda)\). Its free fundamental group cannot contain an injected closed positive-genus orientable surface group. This contradicts the original injection of \(S\) into the true cap and proves the claim in either bank.
+
+## 2. Actual boundary distance and Euler count
+
+Choose a connected nonparallel piece \(R_i\) in each actual bank. It is genuinely essential in that bank in the incompressible, non-boundary-parallel sense of [Scharlemann, *Proximity in the curve complex*, Definition 2.2 and Proposition 2.5, printed pp. 327–329](https://msp.org/pjm/2006/228-2/pjm-v228-n2-p07-s.pdf#page=5). It has boundary on the compressible component \(\Sigma_i\), no disk component, and is itself not a boundary-parallel annulus, so the exception in Proposition 2.5 does not apply. For a true boundary component \(b_i\) of \(R_i\) it gives
+\[
+                   d(b_i,\mathcal D(H_i))\ \le\ 1-\chi(R_i).
+\]
+The curves \(b_i,\gamma\) are essential and disjoint in the actual old level (possibly isotopic). Hence \(d_i\le 2-\chi(R_i)\). All other pieces of the closed \(S\) have nonpositive Euler characteristic, and gluing along the intersection circles adds none. It follows that
+\[
+d_-+d_+\ \le\ 4-\chi(R_-)-\chi(R_+)
+            \ \le\ 4-\chi(S)
+            \ =\ 2g(S)+2 .
+\]
+This proof is valid for the one reciprocal in the hypothesis, even if \(S\) compresses in all others. In particular a persistent CGLS surface in this actual chart satisfies the bound without any curve-graph twisting estimate; that application's separate non-Haken and meridional-boundary-slope hypotheses are not used here. ∎
