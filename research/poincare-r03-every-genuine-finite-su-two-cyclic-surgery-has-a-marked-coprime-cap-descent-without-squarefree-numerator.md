@@ -1,0 +1,38 @@
+# Every genuine finite SU(2)-cyclic surgery has a marked coprime cap descent without square-free numerator
+
+Supply an actual positive-genus knot in an oriented SU(2)-cyclic integral homology sphere, with genuine irreducible exterior and an actual reduced nonzero preferred slope \(r=p/q\), \(q>0\), whose filling has finite group and is SU(2)-cyclic. The integer \(p\) is arbitrary. At every actual essential torus in the current genuine exterior, replace it by the true outer and true inner capped comparison knots with their marked rational slopes. Continue only at genuine essential tori in the resulting actual exteriors. Every such chosen descent terminates; every true intermediate and terminal actual knot has genuine positive genus, irreducible fibred exterior, old SU(2)-cyclic integral homology sphere, and finite SU(2)-cyclic recipient. At each genuine split its winding is at least two and is coprime to the original numerator.
+
+For every terminal actual knot \(j\), let \(g_j\) be its genuine genus and \(W_j\) its actual product of inner-step windings (outer steps have weight one). Then
+\[
+  g=\sum_j W_jg_j,\qquad D_E(t)=\prod_jD_j(t^{W_j}),\qquad
+  r_j=\frac{p}{qW_j^2}\quad\text{in lowest terms}.
+\tag{1}
+\]
+The full original \(\pi_1\) is isomorphic to the group of the actual unique all-inner terminal cap, through the successive inclusions of the real inner capped sides. Every cap at a path that has ever taken an outer step has actual cyclic group of order \(|p|\), even if that actual closed cap is not assumed standard. Every terminal satisfies the exact necessary bounds
+\[
+                  5W_j^2\le |r|\le W_j^2(4g_j+3).
+\tag{2}
+\]
+If an actual terminal path takes \(k\ge1\) inner-side steps, the necessary genus inequality
+\[
+                     g\ge 2^{k-1}\left(5\cdot2^k-3\right)
+\tag{3}
+\]
+holds without a square-free or prime-power hypothesis. In particular two inner steps in fact require genus at least forty-one, and at genus forty-one the exact necessary marked row remains \(r=95\) up to mirroring, with three terminal leaves of weights \(1,2,4\) and respective genera \(23,7,1\). There is no assertion that this necessary row is attained, or about survival of any specific old torus through the actual caps.
+
+## Proof
+
+The genus-independent [true finite recipient rank and fibre argument](poincare-r03-an-actual-knot-of-genus-at-most-five-with-a-finite-su-two-cyclic-filling-has-atoroidal-exterior.md) applies to the genuine source. At a real split the [actual torus transfer, §§1–2](poincare-r03-a-single-actual-nonzero-su-two-cyclic-filling-in-genus-at-most-three-excludes-every-essential-exterior-torus.md) gives the two actual comparison exteriors and old marked ambients by physical fibre cutting and capping, its true positive absolute winding \(w\), the genus \(g_X\ge1\) of the actual inner comparison, and the genuine identities
+\[
+                         g_{\rm cur}=g_P+w g_X,\qquad
+             D_{\rm cur}(t)=D_P(t)D_X(t^w).
+\]
+The actual outer mark is the current slope. The [finite splice compression theorem](poincare-r03-an-actual-finite-splice-filling-forces-a-genuine-companion-compression-and-coprime-winding-over-su-two-cyclic.md) applies to the current genuine finite recipient. It gives \(\gcd(|p_{\rm cur}|,w)=1\), the actual marked inner slope \(p_{\rm cur}/(q_{\rm cur} w^2)\) already in lowest terms, the actual inner filling group isomorphic to the actual current group, and the true outer filling group cyclic of order \(|p_{\rm cur}|\). Both actual closed groups are therefore finite and SU(2)-cyclic. The old ambients on both sides are SU(2)-cyclic integral homology spheres by that actual torus transfer, and the actual capped fibres are genuine once-bordered bundle fibres. In particular the genuine inner cap induction was not obtained merely by a representation extension or an assumed unmarked filling. The two groups may be cyclic without any general recognition of those closed manifolds as lens spaces.
+
+As in the [genuine previous finite descent proof, §1](poincare-r03-a-genuine-squarefree-finite-su-two-cyclic-surgery-has-a-finite-weighted-actual-cap-descent-with-an-exponential-depth-bound.md#1-genuine-square-free-inheritance-slopes-and-generational-weights), the actual winding-one cases are impossible: the genuine genus-zero capped pattern would give a true product on the two-boundary pattern side, contradicting essentiality, and if its genus is positive the actual two rank-minimal top-next coefficients \(-1,-1\) would make their genuine product's next coefficient \(-2\). For \(w\ge2\) a genus-zero pattern instead leaves \(D_P(t)=1\) and forces zero next coefficient of the real product, again impossible. These coefficient properties are the genuine arbitrary-IHS rank-minimal fibre conclusions in the cited proofs, now applicable because both actual descendant groups are finite SU(2)-cyclic. Thus \(w\ge2\), both genuine daughter genera are positive and strictly less than the current genus, and every chosen split can be iterated only finitely. The continued genuine numerator never changes, so the true winding products are coprime to \(p\) and the real marked slopes, genus, and Alexander identities in (1) follow by iteration. The group claims follow along each step from the actual compression theorem; a cyclic group stays cyclic along an inner step and all outer steps give the stated cyclic group.
+
+Every terminal is genuinely atoroidal, hence hyperbolic or Seifert by the same actual compact-fibre hyperbolization used in the prior descent. In a hyperbolic terminal the [actual finite prong bound](poincare-r03-an-actual-hyperbolic-rank-minimal-fibre-over-su-two-cyclic-has-a-genus-bound-on-every-finite-surgery-slope.md) gives upper bound \(4g_j-1\). In a Seifert terminal the [actual old Seifert recognition](poincare-r03-an-actual-seifert-knot-exterior-over-su-two-cyclic-is-an-actual-marked-torus-knot-exterior-in-the-standard-sphere.md) gives the genuine signed standard torus knot of coprime absolute orders \(A,B>1\); its actual finite SU(2)-cyclic caps occur only in the lens rows and have slope absolute value at most \(AB+1\le4g_j+3\). For the lower bound, true genus one/two have minimum absolute finite slope five/nine respectively by their genuine rosters, while true genus at least three has the actual lower rank threshold \(2g_j-1\ge5\). This proves (2).
+
+At a path with \(k\) genuine inner steps, take its \(k\) distinct divergent outer leaves by following only outer steps after each divergence. Their actual weights \(U_i\), \(0\le i<k\), satisfy \(U_i\ge2^i\), \(W/U_i\ge2^{k-i}\) for the chosen terminal weight \(W\). By (2) each such true outer leaf has genus at least \(5\cdot4^{k-i-1}\), since \(4g_i+3\ge5(W/U_i)^2\); the chosen leaf has weight at least \(2^k\) and positive genus. This gives (3) by the geometric sum, exactly as before but now using the actual all-numerator cap theorem.
+
+For the stronger depth-two claim, the proof of the [actual depth-two equality row](poincare-r03-an-actual-squarefree-finite-cap-descent-with-two-inner-steps-needs-genus-forty-one-and-has-one-slope-at-equality.md) uses square-freeness only to bound below the actual reduced tail denominator by eight once the two consecutive chosen windings are both two. Here its actual tail denominator is \(16q\) by (1), so the required lower bound is stronger. All those finite actual slope and genus inequalities, including the positive \(T(2,47)\) outer and trefoil inner slope intersection, apply unchanged. Hence the same necessary genus and exact equality row follow without any square-free hypothesis. This imports only the actual arithmetic and genuine terminal roster already proved there, not a converse. ∎
