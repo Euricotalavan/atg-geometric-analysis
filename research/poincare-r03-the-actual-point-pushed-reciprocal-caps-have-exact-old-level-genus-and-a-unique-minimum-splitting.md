@@ -1,0 +1,21 @@
+# The actual point-pushed reciprocal caps have exact old-level genus and a unique minimum splitting
+
+**R571, degree one.** Keep the actual fixed-zero point-push family \(X_n\), true marked separating rim \(\gamma\), and the genuine two old bank distances \(d_-,d_+\) from [the uniform point-push theorem](poincare-r03-one-actual-fixed-zero-cap-admits-point-pushed-knot-exteriors-with-no-exceptional-fillings.md). If the supplied old level genus is \(g\), then for all sufficiently large \(|n|\), simultaneously for every integer \(q\), the true reciprocal cap
+\[
+                          Y_{n,q}=X_n(\mu_n+q\lambda_n)
+\]
+has exact Heegaard genus \(g\), and its genuine displayed level is its unique minimum-genus Heegaard surface up to unoriented ambient isotopy. In fact the Hempel distance \(d_{n,q}\) of this actual displayed level satisfies
+\[
+                       d_-+d_+-2\ \le\ d_{n,q}\ \le\ d_-+d_+ .
+\]
+In particular the actual changed old caps \(Q_n=Y_{n,0}\) have this exact genus and uniqueness. This makes no assertion that the supplied original old cap equals any \(Q_n\), or that the same result holds in an ordinary degree greater than one.
+
+## Proof
+
+The actual gluing in \(Y_{n,q}\) is the coherent power of the framed point push on the genuine incident punctured face \(W\), with the additional actual rim twist. Its two physical handlebody banks are unchanged, and the two distances from the real rim \(\gamma\) to them are still \(d_\pm\), because the two gluing maps preserve its class. Let \(\mathcal D_\pm^{(n,q)}\) be these true disk sets in the shared face coordinate. The projection estimate in §2 of the point-push theorem gives a lower bound tending linearly to infinity for **every** cross-pair in projection to this \(W\), uniform over \(q\). It is not an estimate applying only to a favorable disk pair.
+
+Consider a true curve-graph geodesic from any actual disk in \(\mathcal D_-^{(n,q)}\) to any actual disk in \(\mathcal D_+^{(n,q)}\). If every vertex had nonempty \(W\)-projection, [Masur–Minsky, *Geometry of the complex of curves II*, Theorem 3.1, physical p. 19](https://arxiv.org/pdf/math/9807150#page=19) would bound the projected diameter independently of this geodesic. The theorem can be used in the ordinary closed-curve projection graph: every essential arc in the actual once-bordered \(W\) is disjoint from the nonperipheral curve made by the usual cuff-neighborhood surgery, so this bound on the ordinary projection gives the same upper bound plus a uniform additive constant in the arc-and-curve projection convention of the point-push estimate. Conversely nonempty here is the same in both conventions. For sufficiently large \(|n|\) the cross-pair lower bound exceeds this constant for all \(q\). Hence every such genuine geodesic contains a vertex \(v\) with empty \(W\)-projection.
+
+If this actual vertex crossed the cuff \(\gamma\), its arc entering the actual \(W\) in minimal position would be essential (a peripheral returning arc would cut off a bigon with the cuff), giving a nonempty projection. Thus \(v\) is disjoint from \(\gamma\) or represents \(\gamma\) itself, so \(d(v,\gamma)\le1\). The two portions of the geodesic then have lengths at least \(d_--1\) and \(d_+-1\). Taking the minimum over the actual two disk sets gives the stated lower bound on \(d_{n,q}\); concatenating paths through the genuine \(\gamma\) gives the upper bound.
+
+The supplied family has \(\min(d_-,d_+)>2g+4\), so in particular \(d_{n,q}>2g\). Apply [Scharlemann–Tomova, *Alternate Heegaard genus bounds distance*, closed Corollary 4.5, arXiv physical p. 20](https://arxiv.org/pdf/math/0501140#page=20) to the actual displayed genus-\(g\) level and any minimum level of this true closed recipient. The recipient is genuine hyperbolic for these \(n,q\) by the preceding point-push theorem, so in particular irreducible. A minimum level has genus at most \(g\), so the small-distance alternative of Corollary 4.5 is impossible. It must be isotopic to the displayed level or its stabilization, and a nontrivial stabilization would have genus greater than \(g\). This proves the two asserted exact consequences. No minimal-surface filling theorem is needed. ∎

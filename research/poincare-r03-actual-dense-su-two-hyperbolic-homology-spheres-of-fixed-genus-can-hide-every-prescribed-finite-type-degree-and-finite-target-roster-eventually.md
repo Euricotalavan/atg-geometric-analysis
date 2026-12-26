@@ -1,0 +1,22 @@
+# Actual dense SU(2) hyperbolic homology spheres of fixed genus can hide every prescribed finite-type degree and finite target roster eventually
+
+**R571 — actual dense compact witnesses in a diagonal sequence, not a fixed-zero assertion.** Supply any actually simply connected oriented closed \(Q\) with an actual genus-\(g\ge3\) Heegaard level (not necessarily minimal). There is a sequence of actual hyperbolic integral homology spheres \(M_i\) such that:
+\[
+ \begin{split}
+ &g_H(M_i)=g,\quad\text{its actual minimum level is unique up to unoriented isotopy},\\
+ &\text{its unique actual minimum-level distances tend to infinity},\\
+ &\pi_1(M_i)\text{ admits a dense-image }SU(2)\text{ representation},\\
+ &\nu_0(\pi_1(M_i))\longrightarrow\infty,
+ \end{split}
+\]
+where the smallest nontrivial finite quotient orders \(\nu_0\) are strictly increasing, so the actual profinite completions are pairwise nonisomorphic. Every fixed finite-type degree eventually agrees with \(Q\) in the precise \(Y_{d+1}\)-equivalence sense, and every fixed finite target eventually has only trivial representations. In particular this holds with \(Q\) the known \(S^3\) and its stabilized genus-\(g\) level. The chosen actual genus-one level seed exteriors and their true zero caps may vary with \(i\); no equality of those cap manifolds or a common exact distance across this sequence is asserted.
+
+## Proof
+
+Use at each stage the [actual deep Torelli genus-one reciprocal construction](poincare-r03-actual-deep-torelli-genus-one-level-knots-yield-dense-hyperbolic-reciprocal-caps-with-any-fixed-finite-type-degree-and-target-roster-hidden.md), on the same supplied actual source \(Q\) and its original level. This source satisfies the \(SU(2)\)-cyclic hypothesis because it is actually simply connected. For each \(i\), choose the finite-type degree \(d=i+2\), and an integer \(N_i\ge i\) at least as large as every earlier \(\nu_0\). Include in the finite target roster all isomorphism classes of groups of order at most \(N_i\), a finite list.
+
+Choose the actual seed as supplied by that theorem, with both cuff-to-disk distances large enough that its exact stable genuine long-twist distance \(R_i\) is \(>2g+i\), and larger than every earlier such distance if desired. In this seed all genuine reciprocal caps are \(Y_{i+3}\)-equivalent to the same original \(Q\), and all their finite-target comparisons in the roster coincide with those of that actual \(Q\). Choose any sufficiently long genuine nonzero reciprocal \(q_i\) so its actual cap \(M_i\) is hyperbolic with the exact displayed distance \(R_i\). The deep reciprocal theorem gives its exact genuine minimum genus \(g\), unique minimum level, and actual dense compact representation. Every nontrivial finite target image of order at most \(N_i\) is excluded by the finite comparison with the original true trivial group.
+
+There is a nontrivial finite quotient of the actual new group: its given dense \(SU(2)\) image is a finitely generated linear subgroup of \(\operatorname{GL}_2(\mathbb C)\) and is nonabelian (otherwise its closure would commute). Separate a nonidentity commutator in this very image by [Mal'cev, Theorem VII](https://www.mathnet.ru/eng/sm6037), and compose the map onto that finite nonabelian quotient with the actual representation of \(\pi_1(M_i)\). Therefore \(\nu_0\) is finite and \(>N_i\), which justifies the next stage's finite threshold and the strict increase at every stage. The invariant is determined by the genuine profinite completion, since continuous finite quotients there and finite quotients of the dense original input group are exactly the same.
+
+For each prescribed finite-type degree \(d\), all sufficiently large stages have \(i+3\ge d+1\), so the actual \(Y_{i+3}\)-equivalence implies \(Y_{d+1}\)-equivalence with the same supplied \(Q\) by the nested lower central series. The conclusion then follows for every finite-type invariant in that fixed degree, and similarly every fixed finite roster is eventually covered by the increasing \(N_i\). The one exact minimum-level distance of each actual \(M_i\) tends to infinity by construction. This demonstrates finite-depth indistinguishability even for genuine hyperbolic spheres with explicit dense compact witnesses, not an indistinguishability of their complete character spaces or of all their finite quotients. \(\square\)
