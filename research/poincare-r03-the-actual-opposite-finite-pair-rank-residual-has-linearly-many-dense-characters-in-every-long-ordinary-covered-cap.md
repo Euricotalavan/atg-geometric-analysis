@@ -1,0 +1,30 @@
+# The actual opposite finite-pair rank residual has linearly many dense characters in every long ordinary covered cap
+
+**R573 — exact composition, no occurrence assertion.** Supply the genuine nondisk residual of the [actual opposite finite-pair signed rank theorem](poincare-r03-an-actual-opposite-finite-pair-over-su-two-cyclic-has-a-rank-three-prime-recipient-register-and-an-exact-signed-rank-law.md), over an actual \(SU(2)\)-cyclic ambient integral homology sphere. Let \(X_0\) be the supplied genuine hyperbolic compact prime exterior, \(Q_0=X_0(\mu)\) its genuine old meridional cap, and \(X_{0,m}\) the genuine connected ordinary meridional cyclic degree-\(m\) exterior. Keep its actual preferred lift basis \((\mu_m,\lambda_m)\mapsto(m\mu,\lambda)\). There exist constants \(\eta>0\) and \(0\le a<\pi\) from **one actual fixed compact character path in this prime exterior**, independently of all the following slope parameters, such that for every \(m\ge1\) and every actual primitive slope \(p\mu_m+q\lambda_m\), the true covered cap has at least
+\[
+                 \boxed{\quad
+                 \max\left(0,\left\lfloor
+                 \frac{|q|\eta-|mp|a}{2\pi}\right\rfloor\right)
+                 \quad}
+\]
+pairwise nonconjugate dense \(SU(2)\) representations.
+
+In particular for any fixed actual degree \(m\) and nonzero numerator \(p\), every sufficiently long primitive reciprocal-denominator direction in either sign has dense image, with a genuine linear lower bound on the number of distinct dense characters. No Alexander root regularity, finite-image residue restriction, or parity condition on the numerator is needed here. No positive conclusion is asserted when the displayed lower bound is zero; in particular the expression gives no meridional or preferred-zero existence claim. The constants are for the one supplied residual, not uniform over all knots or hypothetical finite pairs.
+
+## 1. Genuine rank law supplies the actual compact path
+
+The cited genuine rank theorem gives an actual hyperbolic \(X_0\) with two actual unit finite slopes, genuine integral homology sphere \(Q_0\) which is \(SU(2)\)-cyclic (by its genuine free-factor inclusion in the original group), and the actual reciprocal ranks, for every positive integer \(k\),
+\[
+                   \dim I^\#(X_0(\mu+k\lambda))=1+2k>1 .
+\]
+The actual reciprocals are integral homology spheres. [Baldwin–Sivek, Theorem 4.2, physical p.31](https://arxiv.org/pdf/1611.05629#page=31) therefore gives a nontrivial actual compact representation of each. Such a representation must be irreducible because the true cap group has trivial abelianization. Thus the hypothesis of [the actual reciprocal compact-character path theorem, §§1–2](poincare-r03-an-actual-knot-with-cofinally-many-reciprocal-su-two-characters-has-linearly-many-distinct-compact-characters-in-every-long-reciprocal-cap.md) holds with progression \(L=1\) on the actual marked \(X_0\subset Q_0\). This supplies a genuine continuous path of irreducible representations with noncentral meridional matrix and nonconstant relative longitude angle. Its proof uses the old SU(2)-cyclic meridian exclusion (valid for this \(Q_0\)) and actual semialgebraic compact-character cells; we have supplied every one of its hypotheses, including true unperturbed irreducibles in the genuine positive reciprocal sequence. Nothing about the two originally given finite images constrains the rest of this path.
+
+## 2. Apply the actual all-degree dense-path transfer
+
+Use that very path in [the actual all-ordinary-degree dense-path theorem](poincare-r03-an-actual-varying-longitude-character-arc-gives-the-full-marked-dense-lower-count-in-every-ordinary-cyclic-cover.md). Its §1 proves that the proper irreducible compact conjugacy roster of the actual IHS knot exterior is finite, including all torus-normalizer images by the genuine odd nonzero determinant module at \(t=-1\). Its §2 trims a genuine compact arc to one open longitude half-circle avoiding all those finitely many phases, retaining \(\eta=|\beta_1-\beta_0|>0\) and \(a=|\alpha_1-\alpha_0|<\pi\) for the two endpoint angle differences. Every point there is dense already on the actual original prime exterior.
+
+On this supplied path the actual covered slope is killed precisely when \(mp\alpha+q\beta\in2\pi\mathbb Z\). This is the true projected attaching **word**, which need not have primitive image in the original peripheral lattice. The endpoint variation has absolute value at least \(|q|\eta-|mp|a\), giving the displayed lower count. Each point restricts densely to the finite-index actual \(\pi_1X_{0,m}\), and then factors through the genuine covered cap by van Kampen. The same theorem distinguishes the restrictions: if two became conjugate on that genuine finite-index normal subgroup, their ratio on the full group would be a central sign character factoring its cyclic quotient. In the only nontrivial case \(m\) even, the unique nontrivial sign reverses the relative longitude angle while leaving the actual longitude matrix unchanged, so would move between opposite half-circle charts, contrary to the chosen single chart. Thus no division of the displayed count is needed.
+
+These conclusions also apply to the groups of corresponding actual covered caps of the original compact exterior when it has discarded closed summands. Indeed the genuine prime decomposition attaches only punctured integral homology spheres with trivial fundamental groups (by the opposite-pair theorem). Its meridional cyclic degree character is the same character on \(\pi_1X_0\) under the genuine free-product group identification; the finite-index subgroups and the lifted marked peripheral words identify. In the actual caps their quotient fundamental groups are therefore the same groups. This is a group conclusion, not an identification of the underlying original covered manifolds with the prime-piece covered manifolds.
+
+The theorem produces neither a nondisk finite-pair example nor density at an arbitrary short covered slope. It supplies an actual quantitative long-slope constraint on any such genuine residual. \(\square\)
