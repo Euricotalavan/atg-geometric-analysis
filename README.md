@@ -6,7 +6,7 @@ Which metric spaces admit one compatible system of tensor spectral prices? This 
 
 [English manuscripts, PDFs and verification programs](#manuscripts)
 
-**Latest topology research update (R603):** [Exact splice obstructions, ordinary cyclic covers and marked cap geometry](research/R603-exact-splice-obstructions-ordinary-cyclic-covers-and-marked-cap-geometry.md) — 43 independently reviewed source files. The supplied fibre–meridian splice excludes every actual injected toroidal step; exact Alexander and Casson–Walker filters eliminate 371 of 483 tested labelled mirror-orbit parameter rows, with 286 formal marks remaining. Every nontrivial ordinary cyclic cover of the supplied splice has dense-image SU(2) characters. Exact marked cap, cut-interval-bundle and same-port annular obstructions remain scoped. No general new Poincaré proof is claimed.
+**Latest topology research update (R604):** [Density-zero splice registers, degeneration bands and actual marked annular normalization](research/R604-density-zero-splice-registers-degeneration-bands-and-marked-annular-normalization.md) — 44 independently reviewed source files. Actual supplied splice-surgery labels have density zero even when ordered by homology order; genuine toroidal surface-bundle fillings have degeneration distance at most two, and the supplied splice's toroidal original exterior is an integral cable of winding 2 or 3. The real marked bank comparisons, arbitrary-winding annular constructions and cap spin obstructions remain scoped. No general new Poincaré proof is claimed.
 
 ### Topology: common-kernel systoles
 
