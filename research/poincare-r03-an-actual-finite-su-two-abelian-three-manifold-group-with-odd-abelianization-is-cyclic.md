@@ -1,0 +1,23 @@
+# An actual finite SU(2)-abelian three-manifold group with odd abelianization is cyclic
+
+## Theorem
+
+Let \(P\) be any actual connected closed oriented three-manifold with finite fundamental group \(G\), odd \(|H_1(P;\mathbb Z)|\), and only abelian ordinary \(SU(2)\) representations. Then \(G\) is cyclic of odd order. This conclusion is about the actual group, not recognition of \(P\) as a lens space. In particular, no prior recognition of its simply connected universal cover is assumed.
+
+## Proof
+
+The actual finite ordinary universal cover \(\widetilde P\) is closed orientable and simply connected. Integral Poincaré duality, not geometrization, gives its integral homology equal to that of \(S^3\). The free, positive deck action of \(G\) acts trivially on \(H_0\) and \(H_3\). Lift a finite three-dimensional CW decomposition of \(P\) to obtain finite free \(\mathbb ZG\) chain groups. The augmented chain sequence is exact:
+\[
+0\longrightarrow\mathbb Z\longrightarrow C_3(\widetilde P)\longrightarrow C_2(\widetilde P)\longrightarrow C_1(\widetilde P)\longrightarrow C_0(\widetilde P)\longrightarrow\mathbb Z\longrightarrow0 .
+\]
+Splice copies by the composite of augmentation and the orientation-cycle inclusion. This gives an exact four-periodic free resolution of the trivial module, so the finite group's cohomological period divides four. In particular \(G\) is a periodic-cohomology group (Wall's \(\mathcal P\)-group), with cyclic odd Sylows and cyclic or generalized quaternion Sylow 2-subgroup.
+
+Use C. T. C. Wall, *On the structure of finite groups with periodic cohomology*: [Theorem 4.5 and the paragraph immediately beneath, printed p. 391, physical 400](https://www.ms.u-tokyo.ac.jp/~toshi/texpdf/tk99-10.1007_978-1-4614-7193-6.pdf#page=400). There is a quotient \(G_1\) with kernel of odd order, of coprime order to \(G_1\), and the six quotient types are cyclic 2-group, generalized quaternion 2-group, \(T_v^*\), \(O_v^*\), \(SL_2(\ell)\), \(TL_2(\ell)\) for \(\ell\ge5\) prime. Since \(G_1^{ab}\) is a quotient of the odd group \(G^{ab}\cong H_1(P;\mathbb Z)\), its order is odd. Wall's explicit abelianization list directly rules out the nontrivial cyclic 2-group, quaternion, \(O_v^*\), and \(TL_2(\ell)\) types.
+
+For type III, Wall's actual [presentation, printed p. 390, physical 399](https://www.ms.u-tokyo.ac.jp/~toshi/texpdf/tk99-10.1007_978-1-4614-7193-6.pdf#page=399), gives a quotient \(T_v^*\twoheadrightarrow T_1^*=SL_2(3)\), the binary tetrahedral group. This group embeds in the unit quaternions \(SU(2)\) (the quaternion group together with an order-three element cyclically permuting the three imaginary axes). Composing gives a prohibited nonabelian representation of \(G\).
+
+For type V use Wall's [Corollary 5.6, printed p. 396, physical 405](https://www.ms.u-tokyo.ac.jp/~toshi/texpdf/tk99-10.1007_978-1-4614-7193-6.pdf#page=405): writing the period as \(2P(G)\), type V has \(P(G)=\frac{\ell-1}{2}d\) or \(P(G)=(\ell-1)d\), with \(d\) a positive integer. Thus \(P(G)\le2\) forces \(\ell=5\). Wall's [notation, printed p. 384, physical 393](https://www.ms.u-tokyo.ac.jp/~toshi/texpdf/tk99-10.1007_978-1-4614-7193-6.pdf#page=393), explicitly identifies \(SL_2(5)\) with the binary icosahedral group \(I^*\). Its defining binary-polyhedral embedding in \(SU(2)\) again gives a prohibited nonabelian representation of \(G\).
+
+Consequently \(G_1=1\), and \(G\) has odd order. It is of type I. Wall's [Lemma 4.1 and presentation immediately following, printed p. 389, physical 398](https://www.ms.u-tokyo.ac.jp/~toshi/texpdf/tk99-10.1007_978-1-4614-7193-6.pdf#page=398), give a split metacyclic presentation on \(u,v\) with orders \(m,n\) coprime and \(v^{-1}uv=u^r\), where \(d=\operatorname{ord}_m(r)\mid n\). Corollary 5.6 gives \(P(G)=d\). The odd order of \(n\) and \(d\mid2\) imply \(d=1\), so conjugation is trivial. The coprime product of the two cyclic groups is cyclic, as claimed (the trivial group is immediate).
+
+As a scoped application, if an actual \(SU(2)\)-abelian surgery from an integral homology sphere has odd numerator and its recipient has finite fundamental group, then the actual recipient group is finite cyclic of order equal to the numerator's absolute value. Finite covers of that recipient are rational homology spheres by finite fundamental group and duality; in particular every actual finite adjoint-character cover is rational-homology-spherical. This does not assert that the recipient has finite fundamental group in the first place, that it is a known lens, or recognition of an arbitrary source. Wall's group-theory classification and period table, rather than a geometric classification of finite three-manifold groups, are sufficient.
