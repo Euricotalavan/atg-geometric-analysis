@@ -1,0 +1,32 @@
+# An actual cuff-page rim of small coprime bridge contact cannot occur on a minimal crossing torus
+
+**R563 — actual one-page guard on the genuine same-corner crossing.** Keep the actual size-three same-corner \(W\) with the genuine deep boundary \(\Sigma\), actual two cuff pages \(Q_i\) and real bridge rims \(d_i\). Suppose a proper incompressible annulus in this true \(W\) has a boundary class carried by the interior of one actual page \(Q_i\), with genuine bridge contact \(k\) satisfying \(1\le k<j\) and \(\gcd(k,j)=1\), where \(j\) is the genuine Far order. Then the annulus is boundary-parallel, even without any page assumption on its second actual rim. In particular such an actual rim cannot occur even once on a minimum-position injected torus crossing the genuine deep surface of the cuff exterior or an actual \(|p|\ge2\) recipient.
+
+## 1. Exact homology preserves the whole contact allocation in this range
+
+Use the [actual opposite-page lattice theorem](poincare-r03-an-actual-same-corner-W-annulus-between-opposite-cuff-pages-has-bridge-contact-divisible-by-the-far-order.md): in the genuine \(W\)-mark the actual \(f_i,l_i\) page basis maps to \((jp,b_ip+s)\), the true \(s\)-coordinate counts passage across the bridge, and \(\gcd(j,b_+-b_-)=1\). Since the two real punctured pages meet only at the genuine separating \(c\)-collar, the actual \(H_1(\Sigma)\) is the direct sum of their two page homologies. If a curve has homology coordinates \((a_i,k_i)\) on these true pages, \(k_i\) is the algebraic count of its crossings of \(d_i\), with local sign calibrated by the real \(l_i\). Thus its total geometric bridge contact is at least \(|k_+|+|k_-|\), and its stable coordinate in \(W\) equals \(k_++k_-\).
+
+Orient the supplied first actual rim \(\gamma\) so that its true page coordinate is \((a,k)\), \(k>0\), with zero other page coordinate. Its actual bridge contact is \(k\) by the genuine punctured-torus slope pairing. Orient the other actual rim \(\gamma'\) by the genuine annular span. Their group classes are conjugate with these orientations, and therefore have equal stable coordinate and equal true total bridge contact by [the genuine W-tree length theorem](poincare-r03-the-actual-same-corner-boundary-tree-embeds-and-reads-its-two-bridge-contact-number.md). Both equal \(k\). Writing the page coordinates of \(\gamma'\) as \((a'_+,k'_+),(a'_-,k'_-)\), we obtain
+\[
+              k=k'_++k'_-\le |k'_+|+|k'_-|
+                  \le i_\Sigma(\gamma',d_+\cup d_-)=k.
+\]
+Every inequality is equality. In particular the actual algebraic counts are nonnegative and equal the individual geometric counts: simultaneously minimal representatives with the disjoint two-rim multicurve exist, and each geometric count bounds its absolute algebraic count.
+
+Writing \(o\) for the page other than \(i\), compare their actual \(p\)-coordinate modulo \(j\). The \(a\)-terms drop, and the result is
+\[
+                         k'_o(b_o-b_i)\equiv0\pmod j .
+\]
+The true difference is a unit modulo \(j\). Since \(0\le k'_o\le k<j\), this gives \(k'_o=0\). Consequently the real second rim can be isotoped off the opposite bridge circle \(d_o\), even when it is not carried by any one cuff page.
+
+## 2. Same actual isotopy class and true annular parallelism
+
+Place the two real disjoint rims simultaneously off \(d_o\), using geodesic representatives if they are distinct classes and two collar copies if they are already parallel. The genuine surface cut on the single nonseparating \(d_o\) is a genus-one surface with two boundary circles, the two true copies of \(d_o\). Both rims are nonseparating there: their actual algebraic intersection with the surviving \(d_i\) circle is \(k>0\); a separating curve in this cut surface pairs to zero with every closed curve. If the two actual disjoint rims were nonparallel there, cutting on the first produces a genuine four-holed sphere. The second cannot be parallel to one of its boundaries, and it must separate the two copies of the first (otherwise it would be separating before the cut as well). The only resulting partition places one copy of the actual \(d_o\) on each side, producing two true pairs of pants. Either pants boundary relation on the original \(\Sigma\) would give
+\[
+                         [\gamma']-[\gamma]=\pm[d_o].
+\]
+The relative minus sign follows by pairing with \(d_i\), since the two oriented curves have the same nonzero pairing \(k\). But in genuine \(W\) their homology classes agree, whereas \([d_o]=jp\ne0\). This contradiction leaves the two real annular rims parallel on the closed boundary.
+
+The homology vector \((ja+b_i k,k)\) of \(\gamma\) in \(W\) is primitive: the actual simple page coordinates satisfy \(\gcd(a,k)=1\) and we assumed \(\gcd(j,k)=1\). Therefore \(\gamma\) is not a proper power in the actual \(W\)-group. It acts hyperbolically on the genuine \(W\)-tree, of positive length \(k\). Its centralizer preserves its axis and acts by translations; the kernel fixes that axis pointwise and is trivial because [every real two-edge segment has trivial stabilizer](poincare-r03-the-actual-same-corner-three-track-bridge-fibre-is-malnormal-in-its-sutured-side.md#2-the-true-bridge-tree-and-actual-boundary-transports). The resulting subgroup of integral translations is cyclic, and its generator is \(\gamma\) up to sign by the true nonpower condition. There is no inversion conjugator, already by the nonzero integral homology. Consequently the actual annulus and a proper collar push of the intervening boundary strip have spanning paths differing only by a rim power. Reparametrize by the corresponding annular twist fixing both actual boundary circles, extend the span homotopy over the remaining two-cell using \(\pi_2(W)=0\), and apply [the genuine relative-annulus isotopy using Waldhausen Corollary 5.5](poincare-r03-an-actual-same-corner-sutured-annulus-with-a-bridge-rim-is-bridge-parallel-or-boundary-parallel.md#2-recover-a-relative-isotopy-of-the-genuine-embeddings). This proves actual boundary-parallelism.
+
+A minimum-position crossing torus has no boundary-parallel cut annulus, by [the actual nested-product argument](poincare-r03-an-actual-minimal-bridge-rim-only-crossing-torus-forces-two-proper-powers-and-composite-near-order.md#2-minimal-position-and-the-two-marked-annulus-types), so even one rim as stated is impossible. In particular this includes true contact one, with no additional restriction on the other rim or the actual page determinant.
