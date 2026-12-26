@@ -6,7 +6,7 @@ Which metric spaces admit one compatible system of tensor spectral prices? This 
 
 [English manuscripts, PDFs and verification programs](#manuscripts)
 
-**Latest topology research update (R583):** [Split four-component ramification and source-retaining homology reduction](research/R583-split-four-ramification-and-source-retaining-homology-reduction.md) — 36 independently reviewed notes. Actual degree-nine wreath presentations admit a split four-component ramification unlink and exact marked ordinary erasure on both cusps, but the ordinary regular closures have infinite fundamental group. A different genuine full-colour cap eliminates three-primary regular homology while retaining the source and ramification; same-colour crossings obey an explicit determinant obstruction. No general intermediate recognition or new Poincaré proof.
+**Latest topology research update (R584):** [Ramification-preserving determinant-three presentations and uniform symplectic congruence](research/R584-ramification-preserving-determinant-three-and-uniform-symplectic-congruence.md) — 25 independently reviewed notes and 2 exact arithmetic replays. Every supplied simple threefold presentation of an integral homology sphere over the known sphere admits a presentation retaining its actual ramification and source with integral-homology-sphere regular closure, hence determinant three. The marked-level kernel contains explicit principal congruence level 2^37·3^5. Both individual regular closures in a suitable degree-nine presentation can be integral homology spheres. No general source recognition or new Poincaré proof.
 
 ### Topology: common-kernel systoles
 

@@ -1,0 +1,48 @@
+# Every actual homotopy sphere has a degree-nine wreath presentation whose two individual regular closures are integral homology spheres
+
+**R584 — actual simultaneous determinant-three normalization of the two covering maps, not ramified-knot normalization.** For each supplied actual closed oriented simply connected three-manifold \(\Sigma\), there are genuine connected simple threefold knot coverings
+\[
+    S^3_{\rm known}\xrightarrow{r}\Sigma\xrightarrow{f}S^3_{\rm known},
+\]
+whose actual sixfold regular closures \(N_r,N_f\) are **both integral homology spheres**. Let \(D\subset\Sigma\) be the actual branch knot of \(r\), and \(K\subset S^3_{\rm known}\) that of \(f\). Both actual individual ordinary double branches have first homology \(C_3\). In particular
+\[
+  |\Delta_K(-1)|=|\Delta_D(-1)|=3,
+\]
+where the second is the genuine integral-homology-sphere knot determinant in \(\Sigma\).
+
+The maps can moreover be chosen so that \(L=f(D)\) is an embedded unknot disjoint from \(K\), the actual composite has exact marked degree-nine monodromy \(S_3\wr S_3=(S_3)^3\rtimes S_3\), and the two actual preferred longitudes of \(K\cup L\) both have identity full monodromy. Writing \(B,J\subset\Sigma\) for the actual ramified and singleton elevations of \(K\), the true reverse colours of \(B,J\) are identity, with signed \(\operatorname{lk}(D,B)=\operatorname{lk}(D,J)=0\). The two actual inactive ordinary elevations \(E_1,E_2\) of \(L\) may both have identity reverse colour and signed \(\operatorname{lk}(D,E_i)=0\). The downstairs signed linking is zero as well.
+
+This does not assert that either ramified knot bounds a disk, that the actual compound regular closure is an integral homology sphere, that either individual regular closure has trivial fundamental group, or that either genuine ordinary erasure retains the old intermediate.
+
+## 1. First reduce the two actual maps separately, retaining the same closed manifolds
+
+Poincaré duality gives that the actual simply connected \(\Sigma\) is an integral homology sphere. Use the [actual forward and reverse degree-nine existence theorem, §1](poincare-r03-every-actual-homotopy-three-sphere-is-the-intermediate-of-a-degree-nine-sphere-cover-with-an-exact-two-component-wreath-monodromy.md) to obtain the two supplied actual simple threefold knot coverings. In particular the genuine reverse covering has the independently known sphere as its source, and the supplied \(\Sigma\) as target; it is not obtained merely by reversing an abstract homomorphism.
+
+Now apply the [portable both-IHS integral regular closure reduction, §2](poincare-r03-every-actual-simple-threefold-cover-between-two-integral-homology-spheres-admits-integral-homology-sphere-regular-closure-after-local-caps.md) independently to each genuine map. For the forward map this preserves the actual source \(\Sigma\) and the actual base known sphere. For the reverse one it preserves the actual source known sphere and the actual base \(\Sigma\). The genuine full-colour cap replacements are identified back with the corresponding actual old balls by the true boundary-sphere extensions. Hence after these independent operations we have actual maps on the same oriented closed manifolds, not merely two homological models of them. Their branch knots may have changed, and there is no ramification marking constraint across these cap operations.
+
+At termination both actual groups \(H_1(N_f;\mathbb Z)\) and \(H_1(N_r;\mathbb Z)\) vanish. Their ordinary free cyclic degree-three quotients are their genuine ordinary double branches
+\[
+    W_f=N_f/A_3,\qquad W_r=N_r/A_3.
+\]
+The actual both-IHS homology sequence from that theorem gives \(H_1(W_f;\mathbb Z)=H_1(W_r;\mathbb Z)=C_3\). The actual Seifert-matrix determinant order formula there applies to knots in the supplied IHS base, so it gives both stated determinant equalities. No geometric or simple-connectivity conclusion for either \(N_i\) follows merely from its homology.
+
+## 2. All subsequent knot-position repairs preserve the individual closed regular covers
+
+Keep the reduced forward map \(f\) fixed, with its actual two forward cores \(B,J\). For the reduced reverse map \(r\), use ordinary one-dimensional general position in the actual intermediate to isotope its genuine branch \(D\) off the two forward cores and make its projection embedded. This is the genuine ordinary access construction of the degree-nine theorem. Then apply [the genuine projected-unknot theorem, §§1–3](poincare-r03-every-actual-degree-nine-homotopy-sphere-reduction-can-take-the-reverse-projected-branch-to-be-an-unknot.md), making its actual embedded projection \(L\) an unknot, with no required disk hypothesis on the forward ramification.
+
+Here and in all subsequent branch-position changes, the genuine reverse map is transported by postcomposition with the actual terminal ambient isotope \(H:\Sigma\to\Sigma\). This operation preserves the independently supplied source of \(r\). It also preserves the oriented homeomorphism type of its genuine regular closure: on the drilled base complement \(H\) carries the genuine reverse monodromy to the new one, with the same regular kernel under the induced isomorphism. The corresponding true ordinary regular covers are identified by the unique based lift, and the identification extends over the actual branched solid tori by the carried true meridian and longitude charts. Equivalently \(H\) simply postcomposes the genuine closed regular covering map itself. Thus \(N_r\) stays an integral homology sphere, and \(W_r\) stays its actual double branch with \(H_1=C_3\). The fixed \(N_f,W_f\) are literally unchanged.
+
+Use [the actual reverse-core colour prescription, §§1–2](poincare-r03-the-actual-degree-nine-unknot-axis-can-preserve-its-naked-type-while-prescribing-both-reverse-core-colours.md) to attain the simultaneous choices
+\[
+    \operatorname{lk}(D,B)=\operatorname{lk}(D,J)=0,\qquad
+    [\rho_r(B)]=[\rho_r(J)]=[1].
+\]
+These choices satisfy precisely the required signs; every repair is such an ambient isotope of the reverse branch with the map carried, and the embedded projection remains of its actual naked unknot type. The true outer cusp colour register therefore gives \(\rho(\lambda_K)=1\). Here \(\rho\) is the actual nine-sheet monodromy, and \(\lambda_K\) is the genuine preferred longitude in the actual two-component exterior.
+
+Now apply [the actual inactive-longitude parity correction](poincare-r03-every-actual-even-active-degree-nine-wreath-presentation-can-make-both-inactive-longitudes-even-without-changing-its-reverse-branch-type.md) when necessary and [the actual full inactive-colour correction](poincare-r03-every-actual-even-active-degree-nine-wreath-presentation-can-kill-both-inactive-longitude-colours-by-nugatory-crossing-choices.md), retaining the prescribed two original core colours and linkings. These genuine repairs isotope the active reverse branch relative to the two actual forward cores and preserve the naked projected unknot. The actual active longitude colour is trivial by the marked shear-parity formula because both prescribed linkings are zero. The two inactive colours become identity, so the full \(\lambda_L\) is trivial. In particular the two actual inactive signed linkings with \(D\) are even by the genuine reverse sign character. Apply [the independent two-unit repair, §§1–2](poincare-r03-the-actual-degree-nine-wreath-knot-lifts-admit-independent-two-unit-active-passive-linking-repairs-preserving-all-reverse-colours.md) finitely many times to make each zero, preserving all already selected colours and the two other original linkings. Each such actual map transport again preserves \(N_r,W_r\), regardless of the passive geometric knot-type changes.
+
+In the final true diagram the embedded ordinary core \(D\) projects degree one onto \(L\), disjoint from the forward branch inverse set. The full degree-nine group is therefore still exactly \(S_3\wr S_3\) by the actual degree-nine theorem: small genuine meridians are one pure outer swap and one supported single-block reflection; actual restricted block stabilizer surjects onto the genuine connected reverse \(S_3\), forcing the whole wreath kernel. The genuine forward character identity \(f^*\phi_K=2\phi_B+\phi_J\) gives \(\operatorname{lk}(K,L)=0\). Both individual regular closures are still integral homology spheres by the actual transport argument above.
+
+As in [the exact even-numerator erasure register](poincare-r03-one-actual-unknotted-degree-nine-wreath-axis-presentation-has-the-exact-even-numerator-ordinary-erasure-grid-on-both-cusps.md), the true meridians at both cusps retain their order-two monodromies and both preferred longitudes are identity. Thus their exact ordinary erasure slopes are precisely the primitive \(p\mu+q\lambda\) with \(p\) even, **on this one actual simultaneously tightened chart**. The actual filled manifolds are not the original diagram and have the separate infinite-group conclusion of the indicated register. In particular neither this erasure nor the integral homology of the two individual pre-erasure regular closures proves known-sphere recognition.
+
+The actual intermediate before those erasures is exactly the supplied \(\Sigma\). Thus known-sphere recognition for all genuine degree-nine sphere-to-sphere diagrams of the displayed strengthened class would imply the original recognition problem. Conversely the original recognition assertion includes their simply connected intermediates when supplied as here. The present construction only gives the restricted actual class of presentations. \(\square\)
