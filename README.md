@@ -6,7 +6,7 @@ Which metric spaces admit one compatible system of tensor spectral prices? This 
 
 [English manuscripts, PDFs and verification programs](#manuscripts)
 
-**Latest topology research update (R590):** [Annular disk recognition, actual six-disk protection and three-adic closure](research/R590-annular-disk-recognition-actual-six-disk-protection-and-three-adic-closure.md) — 38 independently reviewed notes. Every ordinary elevation can individually bound an inertia-avoiding disk; genuine two-contact annular cores recognize the source, and the actual ordinary pro-three closure has a marked central Heisenberg or abelian form. Discrete residual-three remains conditional; no independent Poincaré proof is claimed.
+**Latest topology research update (R591):** [Full-inertia partner nullhomotopies and actual nilpotent lattice reductions](research/R591-full-inertia-partner-nullhomotopies-and-actual-nilpotent-lattice-reductions.md) — 38 independently reviewed notes. In the supplied wreath diagrams the six ordinary elevations can simultaneously have individual inertia-avoiding disks and all thirty ordered single-partner nullhomotopies, but not a proved split link. Actual integral maximal residual-three lattice and affine degree reductions, cofinite-prime comparison and scoped minimal-eight exclusions sharpen the remaining global forcing gap; no independent Poincaré proof is claimed.
 
 ### Topology: common-kernel systoles
 
