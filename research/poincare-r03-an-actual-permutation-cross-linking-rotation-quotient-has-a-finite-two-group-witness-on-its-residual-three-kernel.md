@@ -1,0 +1,23 @@
+# An actual permutation-cross-linking rotation quotient has a finite two-group witness on its residual-three kernel
+
+**R592 — explicit different residual kernels in the actual same manifold.** Supply the actual two-unlink integral homology sphere pullback in the genuine permutation cross-linking row modulo two, with ordinary rotation quotient \(W\), actual \(\Pi=\pi_1W\), its actual residual-three kernel \(L\), and the genuine integral lattice epimorphism \(\varphi:\Pi\to G=\Pi/L\) of integral bracket \([u,v]=z^e\). Then some genuine finite two-group quotient of \(\Pi\) detects an element of \(L\). If \(e\) is odd, a quotient of order two suffices; if \(e\) is even, a quotient onto the genuine upper-unitriangular group \(U_3(\mathbb F_2)\) of order eight suffices, and a corresponding element of \(L\) can be written in terms of the actual marked lifts of \(u,v,z\) as below. Consequently the intersection of the actual residual-two and residual-three kernels is strictly smaller than \(L\), and \(\Pi\) has a finite-primary quotient that does not factor through its maximal residual-three lattice. This holds without assuming \(\Pi\) aspherical or either kernel trivial.
+
+## Proof
+
+The genuine \(\mathbb F_2\)-first Betti number of \(W\) is three in this permutation row, as computed from the actual double-double cover. Its two independent true axis characters \(\bar\chi_x,\bar\chi_y\) have zero cup with every degree-one character, by [the actual permutation cup-radical theorem](poincare-r03-an-actual-permutation-cross-linking-two-unlink-rotation-quotient-has-a-two-axis-cup-radical-and-a-golod-shafarevich-pro-two-group.md). In particular their cup vanishes both in actual ordinary manifold cohomology and in ordinary group cohomology of \(\Pi\): the latter maps injectively into the former by attaching cells of degree at least three for a classifying space, as in that theorem. These are the actual integral rotation-axis characters reduced modulo two, not arbitrary choices of rational basis.
+
+If \(e\) is odd, the actual \(G\) has abelianization \(\mathbb Z^2\oplus\mathbb Z/(e)\) by its integral presentation. Thus every homomorphism of \(G\) to \(C_2\) is a linear combination of its two axis characters. Any of the actual third characters of \(\Pi\) independent of their pullbacks cannot vanish on \(L\): if it did, the actual lattice epimorphism would make it factor through one of those characters of \(G\), a contradiction. Its genuine order-two quotient detects an element of \(L\).
+
+If \(e\) is even, including zero, use the actual finite group \(U_3(k)\) with \(k=\mathbb F_2\), written in coordinates
+\[
+ (a,b,c)(a',b',c')=(a+a',b+b',c+c'+ab').
+\]
+Its natural projection to \(k^2\) has the true central kernel \(\{(0,0,c)\}\) of exponent two. The actual extension class pulled back along \((\bar\chi_x,\bar\chi_y)\) is their cup, by its displayed discrepancy \(ab'\). That cup is zero, so the pulled-back extension splits and gives an actual homomorphism \(\rho:\Pi\to U_3(k)\) whose first two coordinates are exactly these prescribed characters. To verify this without a classifying ambiguity, a coboundary correcting the product discrepancy defines the third coordinate of the genuine homomorphism. It is onto: choose actual lifts \(\tilde u,\tilde v,\tilde z\in\Pi\) of the prescribed integer lattice generators. Their respective first two image coordinates are \((1,0),(0,1),(0,0)\). In the displayed group law the commutator of the first two is exactly \((0,0,1)\); combining those generators with their commutator gives all eight elements, regardless of their third-coordinate choices.
+
+Now the genuine word
+\[
+                            r=[\tilde u,\tilde v]\tilde z^{-e}
+\]
+belongs to \(L\), since its image in the actual \(G\) is \([u,v]z^{-e}=1\). But the image of \(\tilde z\) under \(\rho\) lies in the central kernel of exponent two (its first two coordinates vanish), so \(\rho(\tilde z^{-e})=1\) because \(e\) is even. The commutator contributes the nonidentity \((0,0,1)\). Thus \(\rho(r)\ne1\), as asserted. Equivalently this finite action cannot factor through the actual integral lattice quotient, and the word \(r\) provides the promised genuine kernel witness for every choice of its actual lifts.
+
+Write \(L_2\) for the actual residual-two kernel, the intersection of kernels of all homomorphisms of \(\Pi\) into finite two-groups. The constructed element of \(L\) survives in one such quotient, so it does not lie in \(L_2\). Hence \(L\cap L_2\subsetneq L\). No reverse inclusion between the two entire kernels, and no assertion of residual finiteness of \(\Pi\), is made. \(\square\)

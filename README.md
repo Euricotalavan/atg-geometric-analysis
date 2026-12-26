@@ -6,7 +6,7 @@ Which metric spaces admit one compatible system of tensor spectral prices? This 
 
 [English manuscripts, PDFs and verification programs](#manuscripts)
 
-**Latest topology research update (R591):** [Full-inertia partner nullhomotopies and actual nilpotent lattice reductions](research/R591-full-inertia-partner-nullhomotopies-and-actual-nilpotent-lattice-reductions.md) — 38 independently reviewed notes. In the supplied wreath diagrams the six ordinary elevations can simultaneously have individual inertia-avoiding disks and all thirty ordered single-partner nullhomotopies, but not a proved split link. Actual integral maximal residual-three lattice and affine degree reductions, cofinite-prime comparison and scoped minimal-eight exclusions sharpen the remaining global forcing gap; no independent Poincaré proof is claimed.
+**Latest topology research update (R592):** [Reverse-knot contact obstructions, actual six-point pruning and primary group geometry](research/R592-reverse-knot-contact-obstructions-actual-six-point-pruning-and-primary-group-geometry.md) — 40 independently reviewed notes. Known-sphere countercontrols obstruct splitness even with all pairwise nulls; actual partner contact/genus lower bounds, one-label six-hit rational pruning, and distinct pro-two/pro-three structures sharpen the remaining geometric forcing problem. A selected two-partner word has been killed in the supplied marked geometry, not the full union complement. No independent Poincaré proof is claimed.
 
 ### Topology: common-kernel systoles
 
