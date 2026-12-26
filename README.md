@@ -6,7 +6,7 @@ Which metric spaces admit one compatible system of tensor spectral prices? This 
 
 [English manuscripts, PDFs and verification programs](#manuscripts)
 
-**Latest topology research update (R586):** [Passive-link controls and actual topological recognition obstructions](research/R586-passive-link-controls-and-actual-topological-recognition-obstructions.md) — 38 independently reviewed notes. The genuine full split-four both-IHS degree-nine presentation can also have its two passive elevations a split unlink while retaining the specified original marks. Compound Betti/GS tower obstructions, genuine residual locality, conditional hyperbolic closure equality recognition and special-cover compression criteria separate geometric forcing from homology. No general sphere recognition or new Poincaré proof.
+**Latest topology research update (R587):** [Pseudobranch nonsplitting, regular-closure asphericity and two-lift control](research/R587-pseudobranch-nonsplitting-regular-closure-asphericity-and-two-lift-control.md) — 32 independently reviewed notes. Genuine split-pseudobranch recognition now works without terminal geometry restrictions; the regular closure over a hypothetical nonstandard simply connected prime is irreducible and aspherical. Exact prime-graph, contact, two-lift ribbon, and peripheral obstructions sharpen the remaining forcing problem. No general sphere recognition or new Poincaré proof.
 
 ### Topology: common-kernel systoles
 
