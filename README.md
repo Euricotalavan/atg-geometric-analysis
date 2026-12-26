@@ -6,7 +6,7 @@ Which metric spaces admit one compatible system of tensor spectral prices? This 
 
 [English manuscripts, PDFs and verification programs](#manuscripts)
 
-**Latest topology research update (R604):** [Density-zero splice registers, degeneration bands and actual marked annular normalization](research/R604-density-zero-splice-registers-degeneration-bands-and-marked-annular-normalization.md) — 44 independently reviewed source files. Actual supplied splice-surgery labels have density zero even when ordered by homology order; genuine toroidal surface-bundle fillings have degeneration distance at most two, and the supplied splice's toroidal original exterior is an integral cable of winding 2 or 3. The real marked bank comparisons, arbitrary-winding annular constructions and cap spin obstructions remain scoped. No general new Poincaré proof is claimed.
+**Latest topology research update (R605):** [Actual high-leaf central homology products, bounded relative caps and character/flow restrictions](research/R605-actual-high-leaf-central-homology-products-bounded-relative-caps-and-character-flow-restrictions.md) — 41 independently reviewed source files. The supplied actual high-leaf central bank is an irreducible homology product with both boundary maps injective, admitting an actual source-retaining known-sphere two-port comparison and one genuine handlebody leaf. Genuine relative nonrational cap constructions give bounded marked ranks under retained compression. Actual small-splice canonical curves, ordinary/branched orientation covers and rank-three representations satisfy exact structural restrictions. All remain scoped; no general new Poincaré proof is claimed.
 
 ### Topology: common-kernel systoles
 
