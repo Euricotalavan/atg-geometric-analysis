@@ -1,0 +1,23 @@
+# The actual meridian anchors distance-degenerate slope bounds and gives exact high-distance filling rays
+
+## 1. An actual distance-degeneration anchor
+
+Let \(M=U\cup_\Sigma V\) be a supplied closed orientable 3-manifold with an actual genus-\(g\ge3\) Heegaard level of distance \(d_0\). Let \(X\) be one of the actual one-core exteriors in the [arbitrarily-high inherited distance construction](poincare-r03-every-actual-strongly-irreducible-heegaard-bank-has-core-knots-of-arbitrarily-high-inherited-distance.md). Assume the old guard \(d_0\ge2\); choose \(X\) late enough so that its actual unaltered level has distance
+\[
+                            d>\max(d_0,2g).
+\]
+Write \(\mu\) for the genuine ordinary meridian of that core and choose a true complementary longitude \(\lambda\) on \(\partial X\) (the preferred longitude when \(M\) is an integral homology sphere). Use the actual Farey distance \(d_F\) on unoriented primitive boundary slopes, with determinant-one adjacency.
+
+There is a genuine radius \(R_X<\infty\) such that every actual filling slope \(\alpha\) with \(d_F(\alpha,\mu)>R_X\) keeps the inherited level at **exactly \(d\)**. In the old marking filling along \(\mu\) genuinely restores the old chosen bank and the very same level, so its exact distance is \(d_0<d\), not merely a bound on another splitting. In every other cap the two actual disk sets can only enlarge, so distance cannot increase. In [Zou, *An upper bound on distance degenerate handle additions*, Theorem 1.1 and §2](https://arxiv.org/pdf/1707.05053#page=3), the positive boundary of either actual compression body gives this marked level, the filled torus is on its actual negative boundary, and at distance at least three all strictly distance-decreasing slopes lie in one finite-radius ball about some \(c\). The paper includes torus attachments and precisely this determinant-one Farey convention (§2, physical p. 4). Since the true \(\mu\) is one of these decreasing slopes, the whole ball of candidates lies within twice its radius of \(\mu\). This proves the statement. Alternatively, when \(d\ge\kappa(g)+2\), [Ma–Qiu Theorem 1.1](https://arxiv.org/pdf/0907.4419#page=2) gives the uniform genus-dependent pair bound \(R_X=3\mathfrak M(g)+2\) directly; its opposite bank is an actual handlebody here. We use their pair bound, not the wording of their separate cone statement.
+
+## 2. Actual fixed-numerator rays and sharp scope
+
+Choose a genuine slope \(\alpha_0=p\mu+q_0\lambda\) whose Farey distance from \(\lambda\) is greater than \(R_X+1\). Such slopes exist by infinite diameter of the torus Farey graph. Moreover \(|p|\) can be made arbitrarily large: for a fixed bound on \(|p|\) there are, up to the slope sign and twists about \(\lambda\), only finitely many representatives, since the twist replaces \(q_0\) by \(q_0+p\) and the \(p=0\) primitive slope is \(\lambda\). Each of those twist orbits has constant distance from \(\lambda\). After selecting a true \(\alpha_0\), the entire primitive progression
+\[
+                   \alpha_k=p\mu+(q_0+kp)\lambda,\qquad k\in\mathbb Z,
+\]
+stays at the same distance from \(\lambda\), so every member is farther than \(R_X\) from \(\mu\) because \(d_F(\mu,\lambda)=1\). Every such cap has the actual inherited splitting at exact distance \(d\).
+
+The actual \(X\) is hyperbolic by its inherited compact distance guard. The true normalized slope lengths along this progression tend to infinity as \(|k|\to\infty\), since \(p\ne0\). Classical hyperbolic Dehn filling (or the explicit [Hodgson–Kerckhoff Theorem 5.11](https://msp.org/gt/2008/12-2/gt-v12-n2-p09-s.pdf#page=54)) therefore gives actual closed hyperbolic manifolds for all sufficiently large \(|k|\). Closed [Scharlemann–Tomova Corollary 4.5](https://msp.org/gt/2006/10-1/gt-v10-n1-p16-p.pdf#page=20) makes the actual inherited genus-\(g\) level their only minimum level up to isotopy, since \(d>2g\) and equal genus allows no positive stabilization. If \(M\) is an integral homology sphere, its true preferred basis gives \(H_1(X)=\mathbb Z[\mu]\) and \([\lambda]=0\); hence every cap in this progression has \(H_1=\mathbb Z/|p|\). Thus for each chosen actual \(X\) there are arbitrarily large choices of a **fixed** numerator and corresponding infinite actual filled rays with exact preserved distance, not just a lower bound on a different level.
+
+There is no numerator-one recognition consequence from this Farey argument. Every primitive slope \(\pm\mu+q\lambda\) is adjacent to \(\lambda\), and so lies at distance at most two from \(\mu\). A bounded Farey ball is not a finite slope list, and the genuinely different compute-and-exclude register for cofinite genus control does not assert cofinite preservation of the actual distance.

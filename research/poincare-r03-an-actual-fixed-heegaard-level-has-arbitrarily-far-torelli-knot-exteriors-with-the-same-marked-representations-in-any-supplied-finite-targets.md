@@ -1,0 +1,39 @@
+# An actual fixed Heegaard level has arbitrarily far Torelli knot exteriors with the same marked representations in any supplied finite targets
+
+**R568 — finite-target shielding on the actual fixed level.** Let \(Q=H_-\cup_\Sigma H_+\) be a genuine genus-\(g\ge3\) splitting of an oriented integral homology sphere, let \(\gamma_0\) be an actual essential separating level curve, and supply a finite list of finite groups \(G\). There are true embedded \(K_n=\gamma_n\subset\Sigma\) whose distances to **both unchanged disk sets** tend to infinity. Their two oriented true faces are Torelli images of the old faces. The actual knot exteriors \(X_n\) are hyperbolic and nonfibred for all sufficiently late \(n\). For each supplied \(G\) there is an image- and peripheral-preserving bijection
+\[
+ \operatorname{Hom}(\pi_1(X_0),G)/G
+       \ \longleftrightarrow\
+ \operatorname{Hom}(\pi_1(X_n),G)/G .
+\]
+Here the ordered pair of images of the **actual** meridian and preferred longitude is preserved up to the same conjugacy as the full image. In particular every true \(p/q\)-filling on \(X_n\) has exactly the same \(G\)-representation data as the correspondingly marked filling on \(X_0\). This does not assert a bijection for all finite targets at once, an isomorphism of exteriors, or a change of \(Q\) or its splitting.
+
+## 1. A finite-index guard for the actual two-point level groupoid
+
+Choose a genuine closed annular collar \(A_0\) of \(\gamma_0\), and mark one point \(x_i\) on its \(i\)-th rim. Its two complementary faces \(F_{1,0},F_{2,0}\) each have one rim, containing its own \(x_i\). Fix a genuine orientation-preserving Torelli mapping class \(f\) with both invariant projective laminations outside the two actual disk limits, as in [the actual Torelli far selector, §2](poincare-r03-every-actual-genus-at-least-three-homology-sphere-level-realizes-any-genus-one-seifert-form-arbitrarily-far-from-its-disk-sets.md). Take a genuine representative fixing the two marked points: starting with any representative, isotope their ordered pair of images back to their positions along disjoint motions of points, using local disks and isotopy extension. This changes neither the ordinary mapping class nor its curve-graph action.
+
+For a finite \(G\), regard \(G\) as a one-object groupoid. There are finitely many functors
+\[
+ \operatorname{Fun}\big(\Pi_1(\Sigma;\{x_1,x_2\}),G\big).
+\]
+Indeed the based loops at \(x_1\) have the usual finite generating set for a closed surface, and one fixed path from \(x_1\) to \(x_2\) generates all other morphisms with them. Thus the actual point-fixing \(f\), by precomposition, permutes this finite set. Pass to one positive power \(h=f^N\) that kills all these permutations simultaneously, for precisely the supplied finite list. Then **for every** such functor \(R\) and every level path \(\alpha\) with its endpoints in the two marked points,
+\[
+                    R(h^n\alpha)=R(\alpha).
+\]
+This is equality of actual group elements, not just conjugacy of separately based loops. The power is still Torelli and has the same two laminations, so the two genuine linear disk-distance bounds of the [far-selector proof, §1](poincare-r03-every-actual-minimal-simply-connected-residual-admits-arbitrarily-far-separating-genus-one-level-knots.md) apply to \(\gamma_n=h^n\gamma_0\). Put \(A_n=h^nA_0\) and \(F_{i,n}=h^nF_{i,0}\) in the original physical surface. Once the two distances are at least three, actual hyperbolicity and nonfibration follow from the [two pared-bank separating exterior theorem](poincare-r03-a-genuine-separating-central-heegaard-vertex-forces-a-hyperbolic-nonfibred-low-genus-knot.md); its arguments use those individual distances, not a shortest path. The actual Seifert form of either supplied oriented face is unchanged under this Torelli orbit, because the genuine positive-push linking form is a bilinear function of its level homology, as in the cited Torelli selector §1.
+
+## 2. Equality of the actual representation tuples, including the peripheral pair
+
+The **actual drill** shaves the annulus collar from the two banks. In a genuine product neighborhood of \(\Sigma\), its exterior is homotopy equivalent, with the indicated peripheral paths tracked, to the double mapping cylinder of
+\[
+ H_-\ \longleftarrow\ F_{1,n}\sqcup F_{2,n}\ \longrightarrow\ H_+.
+\]
+Indeed, remove the solid torus \(A_n\times[-\epsilon,\epsilon]\) near the level, and move each whole bank back to the level along its outer product collar. The only pieces joining the banks left in this product region are the two actual face products, and the horizontal copies of \(A_n\) on the banks and the two rim strips are its genuine peripheral torus. In particular all face maps are the real boundary inclusions into the two fixed handlebodies; no incompressibility of the seed is required. Let \(e_i\) be the genuine joining path at \(x_i\) through the \(i\)-th face cylinder, from the copy in \(H_-\) to the copy in \(H_+\). This gives four bank basepoints, two on each bank.
+
+The fundamental-groupoid van Kampen presentation has the two bank groupoids, the two paths \(e_i\), and one family of relations for the actual loops of each \(F_{i,n}\) based at \(x_i\): the two bank values of the same loop are intertwined by the value of \(e_i\). For example, using left-to-right path products, the relation is \(i_-(c)e_i=e_i i_+(c)\). One can also see this by picking a path between marked points in each bank and a spanning edge \(e_1\); the other edge yields the graph stable letter. Thus a \(G\)-functor on the full groupoid is exactly a tuple \((R_-,R_+,u_1,u_2)\) of two **actual bank** functors and two edge values \(u_i\in G\), subject to those equations. The pullbacks of the bank functors to the level are among the finitely many functors in §1. Since \(h^n:F_{i,0}\to F_{i,n}\) really preserves each face basepoint, the equation for \(h^n c\) is exactly the equation for \(c\). The identical tuples are therefore valid at \(n\) and at zero, and the identical four-object basepoint gauges act on them. On a connected groupoid these gauge classes identify with based-group homomorphisms modulo conjugation, by choosing paths from one fixed object to the other three. The full images agree up to conjugation: for these transport paths use the same actual level path from \(x_1\) to \(x_2\) inside each of the fixed banks, and \(e_1\). Their values are independent of \(n\); the resulting based loop images are generated by the same two transported bank images and the same transported \(e_2\).
+
+To check the **physical slopes**, take a true transverse spanning arc \(\alpha_0\) of \(A_0\) from \(x_1\) to \(x_2\) and use \(\alpha_n=h^n\alpha_0\). On the tube boundary an actual meridian is
+\[
+                 i_-(\alpha_n)e_2 i_+(\alpha_n)^{-1}e_1^{-1}.
+\]
+It bounds the transverse rectangle \(\alpha_n\times[-\epsilon,\epsilon]\) in the removed tube, meeting the true core once. The rim of \(F_{1,n}\) based at \(x_1\), read in the minus bank, is the actual preferred longitude: the genuine separating face is a one-boundary spanning surface with the real radial collar attached. Orient the rim consistently and take the meridian sign from the true linking number; the orientation-preserving level homeomorphism carries the arc and rim signs coherently in the fixed ambient collar. The value of the rim and the two values of \(\alpha_n\) equal their old values by §1. The \(u_i\) are unchanged, so both marked peripheral values are unchanged in the **same** tuple and based gauge. Imposing the actual cap relation \(\mu^p\lambda^q=1\) then gives the asserted image-preserving filling correspondence for every primitive \((p,q)\). ∎

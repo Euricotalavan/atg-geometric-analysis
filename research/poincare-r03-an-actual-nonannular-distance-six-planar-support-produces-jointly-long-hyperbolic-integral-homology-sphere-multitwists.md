@@ -1,0 +1,53 @@
+# An actual nonannular distance-six planar support produces jointly-long hyperbolic integral homology-sphere multitwists
+
+**R568 — genuine supplied planar distance-six central pair, with an actual planar component having at least three rims.** Let \(M\) be the supplied integral homology sphere and let \(x_0,\ldots,x_6\) be an actual shortest Heegaard disk-set path. Suppose the real central-pair complement of \(x_2\cup x_4\) is planar as in [the actual distance-six residual](poincare-r03-an-actual-distance-six-heegaard-level-has-an-exact-planar-central-pair-residual.md), and at least one of its components has three or more actual boundary rims. There are three genuine pairwise disjoint nonparallel central replacement curves, each itself giving a shortest path, and an integral family of actual multitwists on this same triple with the following properties:
+* Each of the three absolute twist exponents tends to infinity. All can be required divisible by any prescribed integer \(L>0\).
+* The actual closed recipients are integral homology spheres. For all sufficiently far parameters they are hyperbolic, with Hempel distance exactly six on the supplied level. Each of the three marked geodesic lengths tends to zero, and the family contains infinitely many pairwise nonhomeomorphic recipients.
+* If the old genus is three, their minimum Heegaard genus is exactly three. For any finite target group whose order divides \(L\), the actual two-bank description gives the same based compatible pairs of homomorphisms, with the same image subgroups, before and after twisting. Thus a supplied simply connected \(M\) yields genuine finite-target hiding at every prescribed finite roster, not actual simply connected new recipients.
+
+In genus three the geometric hypothesis holds in the planar types \((1;3),(0;4),(0;3,2)\). Nothing here asserts those types or a hypothetical simply connected original occur.
+
+## 1. Actual triple, graph distances, and the signed linking form
+
+Partition the actual set of rims of the chosen planar component into three disjoint nonempty blocks. Physically gather the rims of each block by the disjoint-tree construction of the [actual signed framing register, §1](poincare-r03-an-actual-distance-six-planar-central-support-has-an-exact-signed-level-framing-register.md#1-the-geometric-finite-test). Do this successively in the connected planar region outside the previously gathered collars: each joining arc runs between two different remaining same-block boundary circles, so the remainder stays connected. After smoothing, the three exterior circles of the three gathered regions bound an actual central pair of pants, since the connected planar remainder has just those three boundaries. Denote them by \(\gamma_1,\gamma_2,\gamma_3\), oriented as boundaries of that real pants. Each is a genuine common neighbour of \(x_2,x_4\), so each separately replaces \(x_3\) and has distance exactly three to both old disk sets. Each is nonseparating on \(\Sigma\) by the actual planar routing. Their homology classes \(v_i=[\gamma_i]\) sum to zero. Any two are linearly independent: in the free span of the actual boundary classes of this face, with its single boundary-sum relation (the genuine dual loops of the register), the three disjoint nonempty blocks give three indicator sums modulo the total sum; any two indicators are independent since the missing block is nonempty. Thus the triple really consists of pairwise nonparallel actual level curves.
+
+In the genuine integral \(L_-\oplus L_+\) decomposition of \(H_1(\Sigma)\) the signed linking of one level cycle \(x\) with the positive-collar push-off of another \(y\) is \(\omega(P_-y,P_+x)\) by the same register. On the isotropic span of the actual disjoint \(\gamma_i\) it is symmetric, and its off-diagonal entries are their actual pairwise linkings, since the small push-off of a component misses each other component. The diagonal entries \(a_i\) are their genuine level self-linkings. Therefore the actual level-linking matrix \(C\) is symmetric integral and has all row sums zero because \(v_1+v_2+v_3=0\). All its principal two-by-two minors agree, say with common value \(\delta\): if the upper-left block is \(\begin{psmallmatrix}a_1&e\\e&a_2\end{psmallmatrix}\), the other entries are forced by the row sums, and each minor is \(a_1a_2-e^2\). Equivalently \(C\) is the pullback of that two-by-two form under \((u_1,u_2,u_3)\mapsto(u_1-u_3,u_2-u_3)\). In particular \(\det C=0\).
+
+Use the genuine signed slope exponents \(k_i\) defined by \(\mu_i+k_i\nu_i\), with \(\nu_i\) the actual level push-off; these are the actual integer gluing twists up to the fixed local convention. By [the genuine multitwist filling marks, §3](poincare-r03-long-multitwists-on-an-actual-diskbusting-family-stabilize-at-the-exact-joint-avoiding-path-cost.md#3-the-true-simultaneous-framing-matrix) the new first homology is presented by \(I+C\operatorname{diag}(k_i)\). Thus its exact determinant is
+\[
+                     1+a_1k_1+a_2k_2+a_3k_3+
+                              \delta(k_1k_2+k_1k_3+k_2k_3).
+\]
+All terms and signs are computed in the real old marked link, not in an arbitrarily prescribed algebraic surgery link.
+
+## 2. A genuine jointly-long integer determinant-one family
+
+Write \(q_0(x)=x_1x_2+x_1x_3+x_2x_3\) and \(B_0(x,y)=q_0(x+y)-q_0(x)-q_0(y)\), whose matrix has zero diagonal and all off-diagonal entries one. If \(\delta=0\), the real symmetric matrix \(C\) has rank at most one. If it is nonzero, a real symmetric rank-one factorization shows that at least two of its diagonal entries are nonzero: having just one would give one nonzero row and contradict its zero row sum. (Having none would make it zero.) Hence the rational kernel of \(a\cdot k=0\) is not contained in any coordinate hyperplane. Choose in it an integer vector all of whose coordinates are nonzero; if \(C=0\) choose any such vector. Its \(L\)-divisible multiples give the required family.
+
+For \(\delta\ne0\), \(B_0\) is nondegenerate, so choose the unique \(z\in\mathbb Q^3\) with \(\delta B_0(k,z)=a\cdot k\) identically. The determinant is one exactly when
+\[
+                              q_0(k+z)=q_0(z).
+\]
+For \(z=0\) take arbitrarily large \(L\)-divisible multiples of the actual integer isotropic vector \((2,2,-1)\). Otherwise choose an integer isotropic vector \(n\) with all coordinates nonzero and \(B_0(z,n)\ne0\). The vectors
+\[
+                    n=(r(r+s),\,s(r+s),\,-rs),\qquad r,s\in\mathbb Z_{>0},
+\]
+are all isotropic with no zero coordinate and span \(\mathbb Q^3\): the coefficients of \(r^2,s^2,rs\) in the displayed expression are independent, so a functional vanishing at every positive integer choice is zero. Hence some such \(n\) has the desired nonzero pairing. Choose an integral \(u\in n^\perp\) with \(q_0(u)\ne0\), which is possible because the radical of \(B_0\) restricted to \(n^\perp\) is exactly the line \(\mathbb Q n\).
+
+For integer \(t\) use the explicit integral isometry
+\[
+ U_t(y)=y+t\bigl(B_0(y,n)u-B_0(y,u)n\bigr)
+                     -t^2 q_0(u)B_0(y,n)n .
+\]
+Expanding \(q_0(U_t(y))\), the order-\(t\) polar terms cancel, the square of the linear correction contributes \(t^2 B_0(y,n)^2q_0(u)\), and the pair of \(y\) with the last correction contributes its negative. All other terms vanish by \(q_0(n)=B_0(n,u)=0\). This proves isometry and, since it preserves a nondegenerate rational form and has integral entries, its determinant is \(\pm1\). Choose a positive integer \(b\) clearing the denominators of \(z\), put \(y_0=bz\), and let
+\[
+                  k(t)=\frac{U_t(y_0)-y_0}{b},
+                   \qquad t\in bL\mathbb Z .
+\]
+All coordinates of \(k(t)\) are integers divisible by \(L\), since every correction entry is divisible by \(bL\). The isometry gives \(q_0(k(t)+z)=q_0(z)\). The quadratic leading vector is \(-q_0(u)B_0(y_0,n)n/b\), with every coordinate nonzero. Thus all three absolute exponents really tend to infinity. This proves the actual determinant-one family, including prescribed divisibility.
+
+## 3. Topology, hyperbolicity, and bounded finite targets
+
+Apply the [actual jointly-long twist theorem](poincare-r03-long-multitwists-on-an-actual-diskbusting-family-stabilize-at-the-exact-joint-avoiding-path-cost.md) to the three genuine rims. They are disjoint and each gives a shortest opposite-disk path; on the path through \(\gamma_1\) that actual vertex lies in all three avoiding sets. Thus the joint avoiding cost is the genuine distance six. Their two disk-set distances are three, so their corresponding actual annular coefficients diverge independently on the exhibited ray, and the Feller–Sisto–Viaggi hyperbolization applies to the true closed recipients. The geodesic lengths in the three actual free homotopy classes tend to zero; only individual classes in the unique hyperbolic metric are asserted, not that arbitrary curve representatives are simultaneous geodesics before tightening. If only finitely many homeomorphism types occurred, the corresponding finitely many closed hyperbolic metrics would have a positive minimum systole by Mostow rigidity, contradicting these lengths. The actual determinant-one calculation made each of these caps an integral homology sphere. If the supplied genus is three, a genuine smaller Heegaard splitting would have genus at most two, and [Scharlemann–Tomova, Corollary 4.7, printed p. 613 / physical p. 21](https://msp.org/gt/2006/10-1/gt-v10-n1-p16-p.pdf#page=21) would put its actual distance-six level at distance at most four, since the smaller splitting cannot be a stabilization of the genus-three level. Thus in this case the actual minimum genus is three.
+
+For bounded finite targets take a common actual basepoint on the level off the disjoint twist collars. A true homomorphism of the level into a finite group \(F\) of order dividing \(L\) is unchanged by precomposition with each stated twist: in any crossing segment the twist inserts a conjugate of the \(k_i\)-th power of its own actual rim, which maps to the identity because the exponent is divisible by \(|F|\). The actual gluing twists fix the basepoint. By van Kampen the compatible pair of based bank homomorphisms before twisting is therefore exactly the same after twisting, and the image subgroup is the same subgroup generated by the two actual bank images. This applies simultaneously to any finite roster of orders dividing \(L\), on precisely these genuine hyperbolic recipients. If the supplied old group is trivial, every such homomorphism is trivial. The new hyperbolic groups are not asserted to be trivial or to lack finite quotients of unbounded orders. ∎
