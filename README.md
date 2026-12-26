@@ -6,7 +6,7 @@ Which metric spaces admit one compatible system of tensor spectral prices? This 
 
 [English manuscripts, PDFs and verification programs](#manuscripts)
 
-**Latest topology research update (R587):** [Pseudobranch nonsplitting, regular-closure asphericity and two-lift control](research/R587-pseudobranch-nonsplitting-regular-closure-asphericity-and-two-lift-control.md) — 32 independently reviewed notes. Genuine split-pseudobranch recognition now works without terminal geometry restrictions; the regular closure over a hypothetical nonstandard simply connected prime is irreducible and aspherical. Exact prime-graph, contact, two-lift ribbon, and peripheral obstructions sharpen the remaining forcing problem. No general sphere recognition or new Poincaré proof.
+**Latest topology research update (R588):** [Complete two-parallel-pair recognition, graph-closure obstruction and equivariant linking](research/R588-complete-two-parallel-pair-recognition-graph-closure-obstruction-and-equivariant-linking.md) — 42 independently reviewed notes. Supplied complete two-parallel-pair pseudobranch configurations and every actual special two-annular slit cover of a simply connected prime source yield sphere recognition; actual graph-only regular closures are excluded. True two-unlink disk contacts satisfy max≥4 and sum≥7; actual six-lift equivariant linking can be erased even while geometric splitting remains obstructed. General forcing is still open in this independent programme.
 
 ### Topology: common-kernel systoles
 

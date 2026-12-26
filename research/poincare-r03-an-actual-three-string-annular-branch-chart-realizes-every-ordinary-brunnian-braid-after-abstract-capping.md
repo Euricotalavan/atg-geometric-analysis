@@ -1,0 +1,49 @@
+# An actual three-string annular branch chart realizes every ordinary Brunnian braid after abstract capping
+
+**R588 — exact analytic local control, with a physical boundary comparison.** Supply any genuine connected simple threefold cover of a transverse three-point disk, extended to the actual three-string product ball. Its true upper transverse surface is an annulus, with an outer degree-two boundary and an inner degree-one boundary in the model below. After identifying the old chart by an actual boundary-preserving chart map, every ordinary geometric Brunnian pure three-strand braid is the projection of some actual Brunnian braid of the three singleton strands in the upper annulus, where the projection attaches an **abstract unmarked disk** on the degree-one boundary and forgets the ramified tracks. These annular braids are realized by real replacements in the supplied lower ball, keeping its original exterior and the exact old upper source and old exterior. All three genuine endpoints are retained. The abstract disk is only for measuring the braid class; no physical cap, arbitrary upper ordinary delta move, or global link splitting is asserted.
+
+## 1. Actual rational covering charts and their boundary comparison
+
+For \(\xi\in\Xi=\mathbb C\setminus\{0,-1,1,-2,-1/2\}\), put
+\[
+ b=-(\xi^2+\xi+1),\qquad d=-\xi^2(\xi+1)^2/4,qquad p_\xi(z)=z^2+bz+d/z .
+\]
+As \(d\ne0\), this is a genuine degree-three rational map of spheres, with pole orders one at \(0\) and two at \(\infty\). The three finite actual critical points and the three corresponding singleton points in their fibres are
+\[
+ (r_1,r_2,r_3)=((\xi+1),\xi(\xi+1),-\xi)/2,\qquad
+ (s_1,s_2,s_3)=(\xi^2,1,(\xi+1)^2).
+\]
+Indeed \(2z^3+bz^2-d=2\prod_i(z-r_i)\), so the derivative has three distinct finite simple zeros, none at zero, precisely on the indicated parameter range. Multiplying the equation in the critical fibre by \(z\) gives a monic cubic with double root \(r_i\), and its third root is \(-b-2r_i=s_i\). The critical values are distinct: a single finite fibre cannot contain two distinct double roots of a cubic. There is exactly one additional ramified point, the true pole of order two at infinity; it lies over the outside of the chosen finite disk.
+
+For the two fixed parameter loops used below, choose one sufficiently large lower disk \(|w|\le R\) containing the genuine finite critical values of both loops. The old and moving inverse surfaces \(A_\xi=p_\xi^{-1}(|w|\le R)\) are genuine annuli with one ordinary inner ring and a degree-two outer ring. To see the precise markings, on the compact parameter image the expansions near the two ends are uniform:
+\[
+ p_\xi(z)=z^2(1+O(|z|^{-1}))\quad (|z|\text{ large}),\qquad
+ p_\xi(z)=(d/z)(1+O(|z|^2))\quad (|z|\text{ small}).
+\]
+Taking radial derivatives of these rational expressions shows that \(\log|p_\xi|\) is strictly radially increasing near infinity and decreasing near zero, uniformly. Thus the selected outer and inner boundaries are smooth radial graphs if \(R\) is large; the intervening fixed compact part maps strictly inside the disk. Each ring maps as its genuine unbranched circle cover, with the stated degrees from the two expansions.
+
+Here is why the product comparison is physical, not merely equality of an abstract braid class. For a loop with \(\operatorname{wind}(d)=0\), take actual radial identifications from the original annulus to the moving annuli, identity on a common compact middle containing every \(r_i,s_i\) along the loop, and identity at the two endpoint times. The angular maps on the radial outer and inner rings have real lifts of the forms
+\[
+    2\theta+\epsilon_+(t,\theta),\qquad
+   -\theta+\arg d(t)+\epsilon_-(t,\theta),
+\]
+respectively, where the error terms are the continuous small arguments obtained from the two displayed expansions. The maps are strictly monotone on each ring since they are the genuine smooth circle covering maps with no ramification. The angular lifts return exactly at the endpoint time: the leading outer coefficient is fixed, and the inner argument of \(d\) has zero winding. Invert these real angular maps against their original time-zero values to reparametrize each actual ring so that its map equals the original ring map throughout. Interpolate these lifted real reparametrizations through disjoint actual collars to the identity on the middle. The interpolation is a genuine isotopy of collar coordinates (convex interpolation of increasing circle reparametrizations in their lifts). It too is identity at both endpoint times. The resulting family on the single original annulus has exactly its original map on **both** side rings and on both end annuli, throughout the right parts of the product boundary. On the protected compact middle its three singleton points are the displayed \(s_i(t)\). Thus \((z,t)\mapsto(p_t(z),t)\), with these precise moving-domain identifications, defines a real replacement of the old product branch map with its exact original boundary identification. Near the moving simple critical points the actual local charts are disk squaring, by factoring \(p_t(z)-p_t(r_i(t))\) as \((z-r_i(t))^2\) times a nonvanishing local factor and taking a local square root of that factor. Both old exteriors are unchanged. This is not obtained by equating topology from monodromy alone.
+
+This model applies to any supplied connected three-point product chart. Its ordinary monodromy tuple consists of three transpositions generating \(S_3\); ordinary half-twist changes of the lower access system act by \((a,b)\mapsto(b,bab)\) on adjacent entries. Up to this genuine disk action fixed on the outer rim and simultaneous relabelling of three sheets, all generating triples have one orbit. An alternating two-label triple becomes all distinct by one first-pair move; an all-distinct triple becomes a triple with its last two equal by one first-pair move; and \((b,c,c)\) with \(b\ne c\) becomes \((c,c,b)\) by successive first- then last-pair moves (the intermediate triple is \((c,cbc,c)\)). A first-two-equal generating tuple is unique up to relabelling. Ordinary path lifting now gives the real chart isomorphism over the actual access change; fill the transverse disk-square charts at each puncture. Extending along the given product coordinate identifies its true singleton points, branch strands and original boundary maps with the chosen model, on which the replacements of the preceding paragraph are relative to that exact old boundary map.
+
+## 2. Two genuine zero-winding loops and the whole Brunnian projection
+
+For ordinary capped three-point configurations, use the affine normalization with first two knots to retain the coordinate
+\[
+                 x=(s_3-s_1)/(s_2-s_1)=(2\xi+1)/(1-\xi^2).
+\]
+This degree-two rational function has exactly the preimages \(\{-1/2,\infty\}\), \(\{0,-2\}\), \(\{-1,1\}\) over \(0,1,\infty\), respectively, all unramified there. Its branch points solve \(\xi^2+\xi+1=0\), and their two branch values are away from \(0,1,\infty\). Choose a regular basepoint and a pair of ordinary based free generators about \(x=0,1\) avoiding the branch values. We can choose their lifting accesses to reach the preimages \(\xi=-1/2,-2\), respectively: if the first lift of the access reaches the wrong sheet, first run a based meridian around one branch value, which exchanges the sheets and is nullhomotopic in the thrice-punctured target. A small final true meridian lifts near the specified unramified preimage to one meridian, and reversing the chosen stem returns to the starting sheet. Thus the exact two based parameter loops are the conjugated local meridians about \(-1/2,-2\), and their projected based classes are the chosen ordinary free generators. Each has zero winding of \(d\), since \(d\) has its finite zeros only at \(0,-1\). The source-retaining comparison of §1 applies to each and to any word in the two actual loops.
+
+Near \(-1/2\) the genuine singleton collision is \(s_1=s_3\), and near \(-2\) it is \(s_2=s_3\); the two collision coordinates are simple and their centers are nonzero. On a sufficiently small local meridian loop the two moving points are confined to their own tiny disk in the actual annulus, and the third point is in a disjoint tiny disk. On forgetting either participant this local braid contracts as a product of one-point paths in disjoint disks. Transport by the actual conjugating access shows the same erasure for its based braid. Thus every commutator word in the two based annular braids is genuinely erased by deleting any singleton point.
+
+Finally ordinary ordered configurations of three distinct plane points have coordinates
+\[
+ (z_1,z_2,z_3)\ \longmapsto \big(z_1,z_2-z_1,(z_3-z_1)/(z_2-z_1)\big)
+ \in\mathbb C\times\mathbb C^*\times(\mathbb C-\{0,1\}),
+\]
+an actual homeomorphism. Their pure braid group is \(\mathbb Z\times F_2\), in which deleting to each pair records their difference winding. The three difference windings are the \(\mathbb C^*\) winding and its sums with the two windings in the thrice-punctured-sphere factor. Therefore the ordinary Brunnian subgroup is exactly \(\{0\}\times F_2'\). The two explicit annular braids above project to arbitrary lifts of a free basis of the \(F_2\) factor; their derived subgroup projects onto exactly \(\{0\}\times F_2'\), because every commutator has zero central coordinate. This proves exact surjectivity onto all ordinary Brunnian classes after the abstract degree-one cap, with genuine Brunnian representatives before capping. The proof never turns this auxiliary cap into a genuine disk in an arbitrary source, and provides no general prescribed ordinary crossing replacement there. \(\square\)

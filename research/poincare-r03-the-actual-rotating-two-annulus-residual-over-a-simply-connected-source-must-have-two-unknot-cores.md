@@ -1,0 +1,23 @@
+# The actual rotating two-annulus residual over a simply connected source must have two unknot cores
+
+**Scope.** Use the genuine rotating canonical two-pair residual of [the exact preceding theorem](poincare-r03-an-actual-canonical-two-pair-double-either-recognizes-its-source-or-reduces-to-a-special-two-annulus-cover.md), §3, over an actual oriented simply connected prime source \(Q\). In particular \(W\) is the true exterior of oriented cores \(A,B\) in the independently known sphere; the actual assembly is \(Q=W(\mu_A)\cup_{\rho_B}W\cup_{\rho_A}W(\mu_B)\), with genuine reflected port markings \(\rho_i=\operatorname{diag}(-1,+1)\) in \((\mu_i,\lambda_i+k_i\mu_i)\). At least one of \(A,B\) is an actual unknot by that theorem. Then either \(Q\) is the known sphere or **both actual core knots are unknots**. No claim of occurrence or recognition of the latter subrow is made here.
+
+## Proof
+
+Swap the letters if necessary so \(A\) is the actual unknot. The right bank \(W(\mu_B)=E_{S^3}(A)\) is an actual solid torus whose genuine meridian \(\lambda_A\) becomes \(a\mu_A+\lambda_A\), \(a=2k_A\), in the middle \(W\). Thus
+\[
+ M=W(a\mu_A+\lambda_A)
+\]
+is both the partly assembled middle bank and the genuine exterior of \(B\) in oriented \(a\)-surgery on the known unknot \(A\), i.e. \(L(a,1)\) for \(a\ne0\) and \(S^2\times S^1\) for \(a=0\).
+
+The left bank is the actual known-sphere exterior of \(B\), with \(H_1=\mathbb Z\mu'_B\) and preferred longitude \(\lambda'_B=0\) in homology, regardless of whether \(B\) is an unknot. Its actual reflected attachment sends \(\mu'_B\mapsto-\mu_B\) and \(\lambda'_B\mapsto\lambda_B+b\mu_B\), \(b=2k_B\). The left meridian identification eliminates its sole generator in Mayer–Vietoris; the left longitude imposes precisely the second relation. Therefore, writing \(L=\operatorname{lk}_{S^3}(A,B)\), the actual homology presentation for \(Q\) has matrix
+\[
+ \begin{pmatrix}a&L\\L&b\end{pmatrix}.
+\]
+Since \(H_1(Q)=0\) and both \(a,b\) are even, \(L\) is odd and \(ab-L^2=-1\). This calculation did not suppose that \(B\) is an unknot.
+
+The genuine \(B\) in the \(a\)-filled known manifold has homology class \(L\) times the original meridian of \(A\) (from its actual signed linking in the known sphere). For \(a\ne0\), this is nonzero in \(\mathbb Z/|a|\) because \(L\) is odd and \(a\) even. An embedded sphere in \(M\) bounds an actual ball in the known irreducible lens space, and the ball cannot contain this homologically nonzero knot. Hence \(M\) is irreducible. For \(a=0\), the determinant equality gives \(L=\pm1\), and \(B\) represents a primitive generator in \(H_1(S^2\times S^1;\mathbb Z)\). A sphere disjoint from \(B\) must separate: otherwise it has primitive nonzero integral Poincaré dual, evaluating nontrivially on this generator. A separating sphere bounds a ball in the known prime \(S^2\times S^1\); again the ball cannot contain \(B\). This proves irreducibility in both cases without using any recognition of an unknown simply connected manifold.
+
+If \(B\) is nontrivial in the known sphere, the left exterior is irreducible with incompressible boundary. The genuine union \(Q=E_{S^3}(B)\cup_{\rho_B} M\) has trivial fundamental group. If the boundary of \(M\) were incompressible, ordinary amalgamation along the actual torus would inject its group \(\mathbb Z^2\) into \(\pi_1Q\). Thus \(M\) has compressible torus boundary; its established irreducibility makes it a true solid torus. Consequently \(Q\) is an actual \(p\mu'_B+q\lambda'_B\) filling of the ordinary known-sphere \(B\) exterior in its genuine preferred meridian/longitude marking. Its integral homology gives \(|p|=1\). If \(q=0\) this is the actual meridional filling, so \(Q\) is the known sphere. Otherwise both actual endpoint integral homology spheres \(S^3_{\rm known}\) and \(Q\) are SU(2)-cyclic, since both have trivial fundamental group. The [previous genuine unit reciprocal cap recognition theorem](poincare-r03-a-genuine-unit-reciprocal-cap-between-two-su-two-cyclic-integral-homology-spheres-forces-the-actual-knot-to-bound-a-disk.md) applies to this **actual** nonmeridional unit slope: \(B\) bounds a disk in the known sphere, contradicting its assumed nontriviality. Hence a nonstandard hypothetical source has both actual base cores unknotted, as asserted. \(\square\)
+
+This is a recognition of the one-nontrivial-core subrow only; no geometrical Hopf-link or general two-component surgery claim is made.
