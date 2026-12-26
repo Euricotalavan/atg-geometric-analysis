@@ -1,0 +1,33 @@
+# The actual defining-characteristic PSL-two deck module has a sharp Frobenius-orbit dimension lower bound
+
+## 1. Exact minimum for an arbitrary nontrivial projective-group module (R566)
+
+Let \(q=p^f\ge4\) be a prime power and \(S=\operatorname{PSL}_2(\mathbb F_q)\). Every nontrivial representation of \(S\) on a finite-dimensional vector space over \(\mathbb F_p\), without requiring semisimplicity, has dimension at least
+\[
+                  b(p,f)=\begin{cases}
+                   2f,&p=2\text{ or }f\text{ even},\\
+                   3f,&p\text{ odd and }f\text{ odd}.
+                  \end{cases}
+\]
+The bound is an actual minimum in the algebraic representation category. No assertion of a free manifold action attaining it is made.
+
+For the defining-characteristic classification and the exact field descent use [Braun–Nebe, *Orthogonal representations of SL2(q) in defining characteristic*, Fact 3.2 and Remark 3.3, physical p.5](https://www.math.rwth-aachen.de/~Gabriele.Nebe/papers/sl2mod.pdf#page=5). The genuine splitting field \(\mathbb F_q\) for \(\operatorname{SL}_2(\mathbb F_q)\) has pairwise nonisomorphic absolutely irreducible modules
+\[
+ L(k)=\bigotimes_{i=0}^{f-1}\operatorname{Sym}^{k_i}(V^{[i]}),
+ \quad
+ k=(k_0,\ldots,k_{f-1})\in\{0,\ldots,p-1\}^f,\quad
+ \dim L(k)=\prod_i(k_i+1).
+\]
+Here \(V^{[i]}\) is the actual standard two-dimensional module with action twisted by \(i\) successive field Frobenius maps. The Frobenius action cyclically permutes the digits \(k_i\); the smallest field of definition is precisely \(\mathbb F_{p^d}\) if \(d\) is the minimal cyclic-shift period of the tuple. For the projective group these modules are exactly the ones on which the centre of the special-linear group acts trivially. In characteristic two the centre is already trivial. In odd characteristic, \(-I\) acts on the displayed factors by \((-1)^{k_i}\), unaffected by Frobenius, so the projective condition is \(\sum k_i\) even.
+
+Take any nontrivial \(S\)-module over \(\mathbb F_p\) and extend scalars to this actual splitting field. It has a nontrivial composition factor: if all factors were trivial, a composition basis would make the entire image upper triangular unipotent and hence solvable; but \(S\) is perfect by the elementary upper/lower-unipotent commutator argument in the [earlier actual finite-field theorem, §3](poincare-r03-the-actual-finite-field-psl-two-deck-action-has-an-exact-nontriviality-threshold-and-homology-rank-bound.md#3-true-three-manifold-quotient-and-the-dimension-bound), so such an image is trivial. Triviality after field extension would imply triviality over the original field.
+
+Choose one nontrivial composition factor \(L(k)\). The actual Frobenius action on the splitting-field extension of an \(\mathbb F_p\)-module permutes composition-factor multiplicities, by applying the scalar semilinear automorphism to a composition series and using Jordan–Holder uniqueness. Hence the whole orbit of \(L(k)\) occurs, each at least once. If \(d\mid f\) is the minimal digit period and \(j=f/d\), the nonzero tuple is \(j\) repeats of a block of length \(d\). Let \(u\) be the product of \(k_i+1\) over this block. The orbit contributes \(d u^j\) to the actual dimension, with \(u\ge2\).
+
+In characteristic two this already gives \(d2^j\ge2dj=2f\), using \(2^j\ge2j\) for \(j\ge1\) by induction. If \(p\) is odd and \(j\) is odd, the projective parity of the entire tuple forces even sum within the repeated block. As this block is nonzero, its product \(u\ge3\) (either at least one digit is at least two, or at least two digits equal one). Now \(d3^j\ge3dj=3f\). If \(p\) is odd and \(j\) is even, the original \(d2^j\ge2f\) bound applies. When \(f\) itself is odd all its repetition factors \(j\) are odd. This proves the claimed minimum lower bound in every case, using actual composition multiplicities, not an assumption that the actual module is irreducible over the prime field.
+
+For algebraic sharpness choose the following specific tuples. If \(p=2\), put one digit equal to one and all others zero. This has period \(f\), is defined over \(\mathbb F_q\) and has dimension two there. Restriction of scalars to \(\mathbb F_p\) gives a nontrivial \(2f\)-dimensional module. If \(p\) is odd and \(f\) is odd, put one digit equal to two (allowed even at \(p=3\)), all others zero. This is projective by parity, has period \(f\) and dimension three over \(\mathbb F_q\); restriction of scalars gives \(3f\). If \(p\) is odd and \(f\) is even, put two digits equal to one at the positions zero and \(f/2\), others zero. Its exact period is \(f/2\) (also when \(f=2\)). It is projective and has dimension four over its field of definition \(\mathbb F_{p^{f/2}}\) by Braun–Nebe Remark 3.3. Restriction of scalars to the prime field gives \(4(f/2)=2f\). These are genuine algebraic representations; no claim is made that their homology modules arise from an actual three-manifold cover.
+
+## 2. Application to the actual regular cover
+
+Let \(V\to M\) be a genuine connected regular finite cover of closed connected oriented three-manifolds with actual deck group containing \(S\). Whenever the preceding genuinely topological [Borel cohomology degree theorem](poincare-r03-the-actual-finite-field-psl-two-deck-action-has-an-exact-nontriviality-threshold-and-homology-rank-bound.md) forces the actual action on \(H^1(V;\mathbb F_p)\) to be nontrivial, its \(\mathbb F_p\)-dimension is therefore at least \(b(p,f)\). The same holds under the [full-projective actual IHS invariant theorem](poincare-r03-an-actual-integral-homology-sphere-with-full-psl-two-deck-quotient-has-a-precise-defining-prime-invariant-module.md) if its conditions hold and it gives nonzero invariant-free homology. Explicitly the first genuine geometric criterion is \(f\ge5\) for \(p=2\), or \(f(p-2)\ge5\) for odd \(p\); the stronger full-deck IHS criterion applies at every \(q\ge4\) other than \(q=4,5,9\). In those ranges this improves the earlier elementary bound \(\max(3,f)\), except when the two agree. For an actual rational-homology-sphere \(V\), its true finite \(H_1(V;\mathbb Z)\) then has order divisible by \(p^{b(p,f)}\). If \(p\) is odd, this combines with the [actual mod-two cover obstruction](poincare-r03-every-actual-psl-two-finite-field-deck-subgroup-forces-mod-two-first-homology-of-its-cover.md) to give divisibility by \(2p^{b(p,f)}\). No representation-theoretic occurrence of an actual deck group is inferred. ∎

@@ -1,0 +1,31 @@
+# Every actual divisor branched cover of a hyperbolic nonintegral finite SU(2)-cyclic surgery source is an integral homology sphere
+
+## 1. Genuine ordinary and branched covers with the same page exterior (R566)
+
+Let \(Y\) be an actual closed oriented SU(2)-cyclic integral homology sphere, \(J\subset Y\) a genuine positive-genus knot with actual hyperbolic exterior \(X\), and \(p/q\) a true reduced nonzero preferred surgery, \(q\ge2\), with finite fundamental group and only cyclic SU(2) images. Mirror the actual pair to take \(p>0\). For each \(d\mid p\), \(d\ge1\), write \(W_d\) for the genuine meridional \(d\)-fold cyclic **branched** cover of \(Y\) along \(J\), and \(V_d\) for the actual degree-\(d\) **ordinary** cyclic cover of \(Y_{p/q}(J)\). Then \(W_d\) is an integral homology sphere for every such \(d\); \(V_d\) has actual fundamental group \(C_{p/d}\), in particular \(V_p\) is simply connected. There is an integer \(m\ge2\) coming from the actual primitive stable-degeneracy slope of \(J\) such that
+\[
+ p=qm\pm1,\qquad
+ \operatorname{FDTC}(W_d,\text{its genuine lifted binding/page})=d/m .
+\]
+For every \(d\mid p\) with \(d\ge m\), the actual \(W_d\) admits a coorientable taut foliation, has infinite fundamental group, and admits an irreducible SU(2) representation. In particular this holds for \(W_p\), even though the actual distinct \(V_p\) is simply connected. Neither cap is identified topologically by the group of the other.
+
+The actual finite group is \(C_p\) by the [finite SU(2)-cyclic group theorem](poincare-r03-an-actual-finite-three-manifold-group-with-only-cyclic-su-two-images-is-cyclic-without-any-homology-parity-guard.md). Actual finite rank minimality and the [genuine rational rank-ray theorem](poincare-r03-a-nonzero-rational-instanton-l-space-surgery-over-rank-one-determines-the-entire-signed-rank-ray-and-alexander-threshold.md) give the true once-bordered fibre of genus \(g\) and \(p/q\ge2g-1\). Its actual monodromy \(\varphi\) is pseudo-Anosov in the punctured surface and the boundary-relative positive open book has \(0<c<1\), with \(c\) its fractional Dehn twist coefficient, as in the [actual stable-degeneracy theorem](poincare-r03-an-actual-hyperbolic-rank-minimal-fibre-over-su-two-cyclic-has-a-genus-bound-on-every-finite-surgery-slope.md). That theorem supplies the actual primitive slope \(a\mu+b\lambda\), \(|c|=|b|/a\), \(1\le |b|<a\le4g-2\), and \(|qa-pb|\le1\). The signs give \(b>0\). If \(b\ge3\), then \(pb-qa\ge q(2g-1)>1\); if \(b=2\), primitivity gives \(a\le4g-3\) and then \(2p-qa\ge q>1\). Thus \(b=1,\ a=m\ge2,\ c=1/m\), and reduction of the actual slope gives \(p=qm\pm1\).
+
+Write \(X_d\) for the actual connected degree-\(d\) ordinary time cover of the fibre exterior. Its connected actual boundary has basis \((\mu_d,\lambda)\), mapping to \((d\mu,\lambda)\), because the genuine boundary time character sends \(\mu\) to one and \(\lambda\) to zero. The two actual caps of \(X_d\) are distinct:
+\[
+       W_d=X_d(\mu_d),\qquad
+       V_d=X_d\big((p/d)\mu_d+q\lambda\big).
+\]
+The first is the genuine branched meridian cap on the cover of the old knot (new meridian wraps \(d\) times around the old meridian). The second is the genuine unbranched cap of the cyclic cover of the actual new recipient. For the latter cap the actual surgery core maps onto \(C_d\), since \(py-qx=\pm1\) for its dual basis curve \(x\mu+y\lambda\) and \(d\mid p\). Therefore its inverse image is one actual solid torus; its genuine meridian has the marked slope displayed here, already primitive as \(\gcd(p,q)=1\). By the actual degree-\(d\) cyclic cover of the genuine group \(C_p\), its fundamental group is the claimed subgroup \(C_{p/d}\).
+
+Let \(H=\varphi_*\) on the actual integral first homology of the true page. The genuine mapping-torus sequence for \(X_d\) gives free time quotient \(\mathbb Z\) and torsion or free part \(\operatorname{coker}(H^d-I)\) from the page. The genuine longitude \(\lambda\) bounds a page, and \(\mu_d\) projects once to the actual time quotient. Therefore \(H_1(W_d;\mathbb Z)=\operatorname{coker}(H^d-I)\). In the \(d=p\) ordinary cap the slope \(\mu_p+q\lambda\) also kills exactly the time generator; simply connectivity of the actual \(V_p\) gives \(\det(H^p-I)=\pm1\). For each \(d\mid p\) the integral matrix identity
+\[
+ H^p-I=(H^d-I)(I+H^d+\cdots+H^{p-d})
+\]
+makes \(\det(H^d-I)\) a unit. This proves the actual integral homology claim by Poincaré duality. In particular no claim about a nontrivial regular **unbranched** cover of the old \(Y\) is used here.
+
+## 2. The marked fractional twist and actual taut-foliation transfer
+
+The genuine integral open book on \(W_d\) has the same actual single-boundary page and monodromy \(\varphi^d\) with its inherited boundary-fixed lift. The genuine fractional boundary rotation scales by \(d\): the lift of the periodic rotation of the marked prong circle is iterated \(d\) times, including its integral twist, so the rotation number is \(dc=d/m\). See [Honda–Kazez–Matić I, Proposition 3.1 and its boundary rotation definition](https://arxiv.org/pdf/math/0510639#page=6). No independently chosen boundary trivialization at \(V_d\) is used in computing the contact datum of \(W_d\).
+
+For \(d\ge m\), the actual monodromy has the connected boundary and pseudo-Anosov representative of [Honda–Kazez–Matić II, Theorem 1.2, physical p. 2](https://arxiv.org/pdf/math/0603626#page=2), with fractional boundary twist at least one. Its actual \(W_d\) therefore admits a coorientable taut foliation. Such an actual foliation is an essential lamination here, so [Gabai–Oertel](https://annals.math.princeton.edu/1989/130-1/p02) excludes finite fundamental group. Also if this actual integral homology sphere were SU(2)-cyclic, all its homomorphisms to SU(2) would be trivial by perfectness, and in particular its group would be cyclically finite in [Baldwin–Sivek, Corollary 4.5, physical p. 11](https://arxiv.org/pdf/2309.09780#page=11): its only relevant adjoint cyclic cover would be itself. That corollary prohibits a coorientable taut foliation for such a manifold. Thus the actual \(W_d\) has a noncyclic, equivalently irreducible, SU(2) representation. Finally \(p=qm\pm1>m\) because \(q,m\ge2\), so the full branched cover always satisfies the asserted strict separation from the ordinary finite cap. ∎
