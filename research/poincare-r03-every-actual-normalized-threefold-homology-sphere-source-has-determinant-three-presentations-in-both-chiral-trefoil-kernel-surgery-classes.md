@@ -1,0 +1,61 @@
+# Every actual normalized threefold homology sphere source has determinant-three presentations in both chiral trefoil kernel-surgery classes
+
+**R585 — genuine marked chirality-class control.** Supply any actual simple irregular threefold knot presentation of the known sphere with oriented integral homology sphere source \(Q\) and actual ramification \(B\). There are two genuine presentations of this same oriented \(Q\), each retaining its very same marked \(B\), each with actual regular integral homology sphere closure and hence actual ordinary double homology \(C_3\) and base determinant three, whose Moskovich coloured untying invariants are the two opposite nonzero values. Equivalently one is kernel-surgery equivalent as a coloured knot to each of the two chiral trefoils. If the old \(B\) was disk-bounding, its actual normalization is retained in both. This is not a symmetry identifying those two presentations, an assertion that the underlying \(Q\) is a known sphere, or a claim that the two presentations are kernel-surgery equivalent to each other.
+
+## 1. Two genuinely ramified-identity tuning families
+
+First prepare a true normalized determinant-three presentation of the supplied \(Q,B\) by the actual marked integral reduction @10:43:25.918027 UTC. Thus the current actual regular closure \(N\) is IHS and the actual ordinary double branch \(W\) has \(H_1(W)=C_3\). Fix one genuine full-colour port as in [the actual all-three-coloured-invariants cap theorem](poincare-r03-every-actual-ramification-preserving-determinant-three-presentation-can-realize-all-three-coloured-untying-values-by-compatible-caps.md) @11:05:34.650180 UTC, with actual exterior coordinate \(t\) in the lower \(W\) cap-exterior homology, \(\mu=3t,\lambda=ct,\ 3\nmid c\). Its actual colour \(\chi(t)\) is a unit. For any genuine compatible primitive lower cap slope \((p,q)\) in this actual lattice, \(3\mid q\), its true ordinary homology is \(C_{|3\delta|}\), \(\delta=p+cq/3\). The preceding cohomological and rational linking calculation gives
+\[
+                   \operatorname{cu}=\sigma\,\delta c p^{-1}\pmod3
+\]
+with one fixed orientation sign \(\sigma=\pm1\) at this whole marked port; in particular this determines relative signs without assuming which oriented lens convention is positive.
+
+Use two actual local based ramified-identity words, not arbitrary slope replacements: the actual \(h=U_2(x^3)^{-1}\) of the marked integral reduction and the actual \(g=BC\) of the three-primary elimination. Their genuine downstairs matrices \(G,G_0\) and their actual restrictions \(H,H_0\) in the upper regular lattice \((1,0),(0,3)\) are respectively
+\[
+ G=\begin{pmatrix}-11&28\\-24&61\end{pmatrix},\quad
+ H=\begin{pmatrix}-11&84\\-8&61\end{pmatrix},\qquad
+ G_0=\begin{pmatrix}5&-8\\12&-19\end{pmatrix},\quad
+ H_0=\begin{pmatrix}5&-24\\4&-19\end{pmatrix}.
+\]
+These are the actual pure pillowcase word matrices from the independently established local Hurwitz registers. In particular both words have actual ramified lift identity and preserve the old colour and endpoint pairing. Choose the two genuine cap families \(h^j\) and \(h^j g\) on the same fixed port. Their actual upper meridians are \(H^j v_+\) and \(H^j v_-\), with \(v_+=(1,0)^t\) and \(v_-=(5,4)^t=H_0(1,0)^t\). Both start vectors are congruent to the first coordinate vector modulo four. Their corresponding actual lower first coordinates \(p_j\) are respectively \(+1\) and \(-1\) modulo three: \(G\bmod3\) is upper triangular unipotent with diagonal one, \(G_0\bmod3\) has diagonal \(-1\), and both preserve the colour-kernel line.
+
+For either start vector \(v=(v_1,v_2)^t\) put \(\delta_j=(1,c)H^jv\). Both have \(\delta_j\equiv1\bmod4\). The exact two-/three-adic power identities of the marked integral reduction give, for \(k\ge0\),
+\[
+ H^{2^k}\equiv I+2^{k+2}C\pmod{2^{k+3}},\qquad
+ C=\begin{pmatrix}-3&21\\-2&15\end{pmatrix}.
+\]
+Since \(v\equiv(1,0)^t\bmod2\) and \(H^j\equiv I\bmod2\), each increment \(j\mapsto j+2^k\) changes \(\delta_j\) by \(2^{k+2}\) modulo \(2^{k+3}\), from the odd coefficient \((1,c)C(1,0)^t=-3-2c\). Hence its binary digits beyond the fixed residue modulo four can be chosen arbitrarily, with the value modulo \(2^A\) periodic in \(j\) with period dividing \(2^{A-2}\). At three,
+\[
+ H\equiv I+E_{21}\pmod3,\qquad
+ H^{3^k}\equiv I-3^kE_{21}\pmod{3^{k+1}}\quad(k\ge1).
+\]
+The first gives \(\delta_j\equiv v_1+c(v_2+jv_1)\bmod3\), and each \(j\mapsto j+3^k\) gives increment \(-3^kc v_1\bmod3^{k+1}\) since \(H^j\bmod3\) fixes the second basis vector. Here \(v_1=1\) or \(5\) is a unit modulo three, so all ternary digits can be chosen freely, with periodicity modulo \(3^E\) dividing \(3^E\). The ordinary CRT on \(j\) proves that in **each** family, for any prescribed \(A\ge2,\ E\ge1\), we can arrange
+\[
+                            \delta_j\equiv1\pmod{2^A3^E}.
+\]
+Consequently either family can have actual \(W_j\) with 3-primary exactly \(C_3\), and ordinary determinant \(D_j=3|\delta_j|\) congruent in absolute orientation sign to three at any desired such modulus times three. At the same time their actual coloured untying values are opposite and nonzero, since \(\delta_j\equiv1\pmod3\) while \(p_j\equiv+1\) or \(-1\). All these are actual local caps retaining \(Q,B\).
+
+## 2. An actual double Heegaard linking comparison at modulus nine
+
+We need to retain the coloured invariant when changing the genuine double determinant from \(3|\delta_j|\) to three. Consider an actual double Heegaard level from a supplied bridge presentation. Give its actual integral symplectic lattice coordinates with the first true primitive disk Lagrangian \(A_0\) spanned by \(a_i\) and complementary \(b_i\) with \(\omega(a_i,b_j)=\delta_{ij}\). Write the other genuine disk lattice basis in columns \(Z=\binom X Y\). The closed actual double has \(H_1(W)=\operatorname{coker}Y\) by the two genuine handlebody inclusions; classes are the \(b\)-directions. For a finite determinant its actual torsion linking pairing is represented on these coordinates by
+\[
+                        \tau X Y^{-1}\quad\bmod\mathbb Z
+\]
+with a single orientation sign \(\tau=\pm1\). To verify the formula using the real banks, for a column \(x\) of \(b\)-coordinates choose \(m\ne0\) such that \(v=mY^{-1}x\) is integral. The indicated integral combination of the **actual** second-bank meridian disks has boundary \(Xv\) in the \(a\)-directions and \(mx\) in the \(b\)-directions. Subtract the corresponding integral combination of the actual first-bank meridian disks to get a chain bounding \(mx\), with the usual small boundary collar chains to take the represented \(b\)-cycle inside the first bank. Intersect against a small inward representative of a \(b\)-cycle \(y\): the second-bank disks miss it, and the first-bank disks evaluate \(y^t Xv\) with the fixed boundary orientation sign; collar portions avoid an inward push of the test cycle. Dividing by \(m\) gives the claimed rational linking value. The standard isotropy equality \(X^tY=Y^tX\) makes this matrix symmetric, and replacing a coordinate by an element of \(\operatorname{im}Y\) changes the pairing by an integer. Thus this is the genuine linking form with this common orientation convention.
+
+Suppose now an actual second marked gluing transports \(Z\) to \(Z'=\binom{X'}{Y'}\) congruent to \(Z\bmod9\) in the **same** actual symplectic coordinates. Suppose also that both actual closed double first homologies have 3-primary \(C_3\). Work over \(R=\mathbb Z_{(3)}\). Then \(3R^g\subseteq YR^g,Y'R^g\), since both cokernels over \(R\) are killed by three; their mod-three images coincide, hence these submodules of \(R^g\) are equal. The identity of the \(b\)-coordinates consequently identifies the two actual primary groups. In addition \(3Y^{-1},3Y'^{-1}\) have entries in \(R\) by the same annihilator assertion. The displayed mod-nine congruence gives
+\[
+              Y'^{-1}-Y^{-1}=Y'^{-1}(Y-Y')Y^{-1}
+                                          \in \operatorname{Mat}_g(R).
+\]
+Since \(X'-X\) is divisible by nine, \(X'Y'^{-1}-XY^{-1}\) also has all entries in \(R\). Thus the actual 3-primary linking forms, evaluated in \(\mathbb Q/R\) (the primary projection of rational linking), are identical under that coordinate identification, with orientation sign unchanged.
+
+The true double-level colour character is defined by the actual liftable sphere cover and factors through the actual two disk-lattice quotient for every compatible gluing. For a genuine pure liftable map congruent to identity on this ordinary double homology modulo three, its actual level colour line is unchanged (and the two possible nonzero choices differ only by a sign). In the identified mod-three \(b\)-coordinates the two quotient characters therefore agree up to that sign. This follows directly by restriction from the same level character, not by choosing an arbitrary generator of the resulting closed homology. The coloured untying invariant is determined by this character and the actual 3-primary linking form: the Poincaré dual of its integral Bockstein pairs with any torsion class \(z\) by \(\pm\chi(z)/3\), as in the actual cochain-chain computation of the all-three-values theorem. The corresponding order-three dual class is determined uniquely by the nonsingular primary linking form. Evaluating the colour on it is the cup invariant, unchanged if the colour is negated. Thus the genuine mod-nine congruent replacement above preserves the actual coloured untying value.
+
+## 3. A common finite colouring level and the final genuine determinant-three gluing
+
+As in the proved marked integral reduction, all caps in the two families of §1 have one fixed actual outside tangle and a genuine trivial two-arc rational cap. Hence the same actual Morse and bridge-position construction there gives a common finite bridge bound for both families. Choose one sufficiently large common actual bridge count by genuine perturbations. At this bridge count there are finitely many actual level monodromy types, determined by the images of finitely many punctured-sphere generators as actual transpositions, up to sheet conjugacy. The exact prime-support ramified-marked kernel theorem applies to each actual such type; take the maximum of their two and three exponents. We obtain a **single** \(M_0=2^A3^B\), \(A,B\ge2\), with \(\Gamma(M_0)\) in every corresponding genuine level image. This choice is made before selecting \(j\) in either family (the bridge bound used only the fixed outside and triviality of every cap, not its word length).
+
+Choose \(j\) in each family using §1 with \(E=B-1\), so that \(\delta_j\equiv1\bmod2^A3^{B-1}\). The actual corresponding ordinary determinant \(D_j=3|\delta_j|\) is congruent to \(3\) or \(-3\bmod M_0\), and its actual three-primary is \(C_3\). The two actual cu values are opposite. Apply the independently established exact cyclic Lagrangian re-gluing theorem at each of its actual bridge levels, with signed target \(3\) or \(-3\) congruent to this \(D_j\) and the genuine subgroup \(\Gamma(M_0)\). Its algebraic construction produces the new ordinary disk lattice in exactly the old coordinates congruent by a genuine integral symplectic matrix in \(\Gamma(M_0)\). The actual ramified-marked identity kernel realizes that gluing while preserving the oriented \(Q,B\). The actual output \(W_*\) has first integral homology \(C_3\), and the exact ordinary-cover homology sequence gives trivial \(H_1(N_*)\), so the new actual regular closure is IHS.
+
+Since \(9\mid M_0\), both these actual new lattice comparisons satisfy §2 and therefore retain their respective opposite nonzero coloured invariants. The classification of Moskovich gives their two distinct chiral trefoil kernel-surgery classes. We have obtained the claimed pair of actual normalized determinant-three presentations with the same marked source, not merely opposite signs of a basis determinant or an orientation reversal of a supplied source. No conclusion about finite regular fundamental group, actual source symmetry, or recognition of the old oriented \(Q\) follows.
