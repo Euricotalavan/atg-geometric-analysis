@@ -1,0 +1,42 @@
+# The actual free positive bank quotient has a torus-tree level and one fractional linked core pair
+
+**R573 — actual quotient of a supplied free action only.** Supply the true late paired full-core marked construction over an actual oriented integral homology sphere \(Q=U\cup_\Sigma V\) of genus \(g\ge3\), under the actual free-positive symmetry and fixed-pair hypotheses of the [sharp integral meridian-module theorem](poincare-r03-the-actual-bank-preserving-positive-isometries-have-one-fixed-linked-pair-and-an-exact-integral-meridian-module.md). Let its actual positive bank-preserving isometry group have order \(d>1\). Use the [single coherent marked level-and-core action](poincare-r03-the-entire-actual-paired-exterior-isometry-group-admits-one-smooth-realization-on-the-old-source-preserving-both-core-link-and-level.md) to realize this group \(A\) freely on the same actual \(Q\). These guards hold, in particular, in the preceding genuine finite-source nonstandard row where every nonidentity positive finite-order action is free. Then \(A=C_d\), \(d\mid(g-1)\), and the genuine quotient \(R=Q/A\) has
+\[
+  H_1(R;\mathbb Z)=C_d,\qquad h=1+(g-1)/d
+\]
+as the genus of its genuine quotient Heegaard level. Its quotient full-drilled banks are actual torus-tree compression bodies with \(h\) genuine torus-product leaves each. Exactly one linked pair of their quotient cores generates \(H_1(R)\) componentwise, each of its two original core circles covering the corresponding quotient circle in degree \(d\). Every other quotient core is nullhomologous and has \(d\) original degree-one core lifts. In suitable genuine oriented pairs the rational linking matrix between the two actual quotient banks' core lists is exactly
+\[
+                              \operatorname{diag}(1/d,1,\ldots,1).
+\]
+Within either quotient bank the distinct quotient cores have zero rational linking, as expected from the actual original paired linking register. This is a marked quotient structure, not a minimum-genus or closed-source recognition claim, and no occurrence of \(d>1\) is asserted.
+
+## 1. The actual quotient level and genuine drilled and undrilled banks
+
+The preceding fixed-pair theorem gives one actual singleton linked pair with both its original core labels preserved and their orientations preserved, and all other linked-pair orbits free of size \(d\). It identifies \(A\cong C_d\) by the faithful free rotation action on each fixed circle. We use the coherent action of the entire boundary group constructed there and in the simultaneous theorem, restricted to this subgroup; it really preserves both banks, both actual full core collections and the level. The assumed freeness applies to this action on the same actual \(Q\).
+
+On the actual level \(A\) is free and orientation-preserving, so the genuine quotient surface has Euler characteristic \((2-2g)/d\), hence genus \(h\). Each actual full-drilled bank has \(g\) ordinary negative tori, one for each of the true core circles in that bank. Their orbits are the singleton and \((g-1)/d\) free orbits, so there are precisely \(h\) quotient negative tori in each bank.
+
+Use the very actual invariant complete meridian systems and the product-collar/2-handle/ball/product construction of the simultaneous theorem. After restricting to \(A\), each orbit of 2-handles has trivial stabilizer: already its actual central disk is preserved by a stabilizer, which would have a fixed point by the Brouwer fixed point theorem. Each genuine ball's stabilizer is likewise trivial by that theorem. Their quotients along such free orbits are actual ordinary 2-handles and the actual ordinary balls, with no ramification. The remaining ordinary torus products have group action a product with the interval coordinate, by the very construction. For a stabilized such product the action on the genuine torus slice is free and orientation preserving (the action on the whole bank is orientation preserving and the normal interval is unchanged). The quotient is therefore an actual torus product. The same physical handle description descends to the actual quotient pieces: from the quotient positive collar attach its actual orbit 2-handles, cap sphere boundaries by the ordinary balls and append torus products. These are genuine connected compression bodies with the asserted boundary components. Their positive genus \(h\) equals the sum of the negative torus genera, so their genuine usual 1-handle joining graph has no cycle: starting from the real torus products and ball vertices, each edge joining different components combines genera, and each cycle edge would increase total genus. Thus each is an actual torus-tree bank. Filling each actual quotient core tube by the corresponding original ordinary quotient solid torus gives actual handlebodies: the solid-torus core tube quotient is genuine since the free action preserves it in the affine model. In an unramified finite cover of solid tori the downstairs meridian lifts homeomorphically, so the actual meridional capping is indeed the quotient of the original marked meridional capping. This proves the genuine quotient Heegaard splitting (genus \(h\), not asserted minimal).
+
+## 2. Exact homological and rational-linking register
+
+The actual free regular covering \(Q\to R\) has fundamental-group sequence
+\[
+         1\longrightarrow\pi_1Q\longrightarrow\pi_1R\longrightarrow A
+         \longrightarrow1 .
+\]
+The first group is perfect by the actual integral homology sphere hypothesis, so the actual abelianization of the middle group is exactly \(A^{\rm ab}=C_d\): the kernel maps to zero in any abelian quotient and the displayed surjection factors through the abelianization. In particular the true orientable quotient is a rational homology sphere by Poincaré duality.
+
+The two fixed core components \(a_0,b_0\) each cover their quotient circle in degree \(d\): the free group acts on the entire genuine circle by rotations, faithfully. For each other component the stabilizer is trivial and it covers its quotient circle in degree one, with \(d\) such lifts. The finite covering monodromy of a loop once around a fixed quotient core therefore generates \(A\), since the lifted preimage circle is connected of degree \(d\); the monodromy around a free-orbit quotient core is identity. With the genuine abelianization just proved, this gives the asserted full core homology classes.
+
+Orient the fixed circles compatibly with the original pair orientation making their genuine linking \(+1\). Orient the two actual representatives of each free paired orbit likewise and propagate by the true positive action, which is consistent because the stabilizers are trivial. The genuine original signed linking is diagonal with diagonal \(+1\), all other components mutually unlinked (the original paired construction's physically marked link register). Write \(\bar a,\bar b\) for any two distinct quotient cores, choose one actual oriented lift \(a\) of \(\bar a\), and let its genuine covering degree be \(r_a\in\{1,d\}\). In the true \(Q\), the actual \(a\) is nullhomologous and has an oriented spanning 2-chain \(S_a\), transverse to all the lifts \(b'\) of \(\bar b\). Its actual pushforward under \(p:Q\to R\) satisfies
+\[
+  \partial p_*S_a = r_a\bar a,\qquad
+  (p_*S_a)\cdot\bar b=\sum_{b'\subset p^{-1}\bar b} S_a\cdot b'.
+\]
+One may use a smooth spanning surface and its pushed 2-chain here; the second equality follows by the genuine oriented local covering charts and counts all preimages of the actual transverse intersections. Dividing by the first boundary multiplicity gives the rational linking number
+\[
+   \operatorname{lk}_{R}(\bar a,\bar b)
+     ={1\over r_a}\sum_{b'\subset p^{-1}\bar b}\operatorname{lk}_{Q}(a,b').
+\]
+For the fixed pair, precisely its other fixed component contributes \(+1\), and \(r_a=d\). For every free linked pair, exactly one of the \(d\) opposite lifts is linked to the chosen actual \(a\) with linking \(+1\), and \(r_a=1\). For every other distinct pair all contributions vanish, including all same-bank pairings and mixed fixed/free pairs. This proves the exact rational matrix with the actual orientation choices. In particular the actual torsion linking form on \(C_d\) has a pair of generator classes paired as \(1/d\bmod\mathbb Z\); the conclusion is stronger than knowledge of its abstract rank alone but does not identify the quotient manifold. \(\square\)
