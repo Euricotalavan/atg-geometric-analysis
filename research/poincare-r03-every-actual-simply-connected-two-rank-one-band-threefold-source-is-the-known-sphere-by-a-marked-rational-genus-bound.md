@@ -1,0 +1,50 @@
+# Every actual simply connected two-rank-one-band threefold source is the known sphere by a marked rational-genus bound
+
+**R593 — actual recognition for annular or Möbius rank-one slit pairs, including the two-Möbius row.** Supply a genuine simple threefold cover of the independently known sphere represented by two actual disjoint embedded distinctly transposition-labelled bands, each an annulus or a Möbius band, with the literal crossing-word marking and no additional branch of [the true two-band theorem](poincare-r03-an-actual-mobius-or-annular-special-slit-has-an-exact-two-port-double-bank-and-partial-two-band-recognition.md). If its actual closed oriented irreducible source \(Q\) is simply connected, \(Q\) is the independently known sphere. The new recognition is for the actual determinant-\(+1\) two-unknot residual with both coefficients odd; together with [the even-coefficient theorem](poincare-r03-every-actual-simply-connected-mobius-annulus-two-band-source-is-the-known-sphere-by-its-even-lens-dual.md) and the previous true nontrivial-core and negative-determinant cases, it covers all genuine pairs of such bands. The argument for a sufficiently large actual coefficient below does not require parity, a Floer-simple dual, or a strict integer L-space slope threshold. There is no assertion that a general chart admits two actual rank-one bands.
+
+## 1. A genuine homology-sphere cap, a true lens, and its physical rational Seifert surface
+
+In the remaining actual row the true surgery link comprises two unknots with signed coefficients \(a,b\) and actual signed linking \(\ell\) satisfying \(ab-\ell^2=1\), by the ordinary three-bank assembly of the true two-band theorem. Simultaneously reverse orientation if necessary so that both coefficients are positive. Choose either coefficient \(p\) as the first genuine unknot filling and let \(q\) be the other one. Let \(A\) be the \(p\)-framed unknot, \(P=S^3_p(A)\) the genuine oriented \(+p\) surgery on that unknot, \(J\subset P\) the actual image of the other component, and \(C\subset Q\) the actual core of the other solid-torus filling. The true one-filled exterior \(M\) is the common ordinary exterior of \(J\) and \(C\).
+
+In the actual old marks \(\mu_B,\lambda_B\) of the second component, ordinary \(H_1(M;\mathbb Z)=\mathbb Z h\) with \([\mu_B]=ph\), \([\lambda_B]=-\ell^2h\), using \([\mu_A]=-\ell h\). This follows by the real first filling relation and \(\gcd(p,\ell)=1\). The actual \(Q\)-cap meridian and longitude are
+\[
+       \mu_C=q\mu_B+\lambda_B,\qquad
+       \lambda_C=-\mu_B+p\mu_C.
+\]
+Indeed the first curve is the actual filling slope and has image \(h\); the second is null-homologous and gives the genuine orientation-preserving primitive basis with \(\mu_C\). Thus the actual restoring \(J\)-meridian is \(\mu_B=p\mu_C-\lambda_C\), so the actual surgery on \(C\) returning the oriented \(P\) has signed coefficient \(-p\). In \(P\) the actual class of \(J\) is \(\ell[\mu_A]\) by the original signed linking, where \(\mu_A\) is the true old unknot meridian, not an unspecified unit multiple of a generator. If \(p>1\), this class is nonzero by \(\gcd(p,\ell)=1\); a sphere in \(M\) bounds a genuine ball in the irreducible lens \(P\), and that ball cannot contain \(J\). If \(p=1\), \(P\) is the known sphere and its knot exterior is irreducible by Schoenflies. Thus \(M\) is irreducible in every row.
+
+The actual simply connected \(Q\) has framed instanton rank one, by the ordinary instanton vanishing and Scaduto comparison cited in [the true two-unknot residual note, §2](poincare-r03-the-actual-rotating-two-annulus-residual-with-two-unknot-cores-recognizes-its-simply-connected-source.md#2-the-nonzero-row-the-true-casson--walker-cancellation), and \(P\) is a genuine instanton L-space. If the true minimum Seifert genus \(g\) of \(C\) is positive, [the actual arbitrary rank-one IHS integral surgery theorem](poincare-r03-an-actual-integral-instanton-l-space-surgery-over-rank-one-forces-the-alternating-alexander-bound-and-the-sharp-degree-threshold.md) applies to the real \(-p\) surgery and the actual irreducible \(M\), giving
+\[
+                              2g-1\le p.                 \tag{1}
+\]
+The genuine once-longitudinal genus-\(g\) Seifert surface of \(C\), trimmed to the common \(M\), has its **actual single boundary** \(\lambda_C\). Viewed on the \(J\)-side it is a real rational Seifert surface \(F\): orient \(J\) compatibly with this boundary, whose real longitudinal winding in the actual \(J\) tube has absolute value \(|\Delta(\lambda_C,\mu_B)|=p\). Thus \(-\chi(F)=2g-1\) and \(|[\partial F]\cdot[\mu_J]|=p\). This is a physical surface in the same exterior, not a use of a formal genus attached to the diagram.
+
+## 2. The marked correction-term difference in the actual positive unknot surgery
+
+For the actual \(P=S^3_p(A)=L(p,1)\) of \(+p\)-surgery, use the real surgery-trace affine labels on \(\mathrm{Spin}^c(P)\) from [Ni–Wu, §5.2, Eq. (16), physical pp.16–17](https://arxiv.org/pdf/1205.7053#page=16) (and [Ozsváth–Szabó, Proposition 4.8 and the formula before Theorem 7.2, physical pp.25 and 36](https://arxiv.org/pdf/math/0110170#page=36)). In these labels,
+\[
+            d(P,i)=\frac{(2i-p)^2-p}{4p},
+                         \qquad 0\le i<p .             \tag{2}
+\]
+In particular the coordinate in (2) is not chosen anew by homology order. Here is the physical generator check. In the genuine single-2-handle surgery trace on the unknot, the genuine capped unknot disk generates \(H_2\) and has absolute self-intersection \(p\). The actual handle cocore crosses that capped disk just once. Its Poincaré–Lefschetz dual is therefore an integral \(H^2\) generator; it restricts on \(P\), up to orientation, to the dual of the actual boundary of that cocore, the real surgery core. The old \(\mu_A\) has geometric intersection one with the true attached meridian \(\lambda_A+p\mu_A\). Accordingly in the actual new solid torus it is longitudinal of degree one, and represents exactly that real core class up to sign. Thus adding \(\operatorname{PD}[\mu_A]\) changes the trace restriction label by \(+1\) or \(-1\): the first Chern evaluation changes by \(2\) or \(-2\) on the genuine capped generator, while the defining label uses \(2i-p\). This identifies the actual translation, not just its order. Using the oppositely oriented version of the surgery trace in the reference only changes the simultaneous sign convention.
+
+Let \(p>1\) and let \(1\le k<p\) represent the signed residue \(\ell\bmod p\) in the chosen actual generator. Since \([J]=\pm\ell[\mu_A]\) after any orientation choice for \(F\), adding \(\operatorname{PD}[J]\) shifts (2) by \(+k\) or \(-k\). In the first case choose \(i=p-k\); in the second choose \(i=k\). In each case the new index is \(0\), and the exact actual correction-term difference realized by this one structure is
+\[
+          d(P,0)-d(P,i)=\frac{p^2-(p-2k)^2}{4p}
+                         =\frac{k(p-k)}p .             \tag{3}
+\]
+Equivalently, if the orientation-reversed lens convention is used throughout, choose the starting index \(0\) and the shift to \(\pm k\), since then all correction terms are negated. The computed lower bound is unchanged.
+
+Apply [Ni–Wu, *Heegaard Floer correction terms and rational genus bounds*, Theorem 1.1, physical p.2](https://arxiv.org/pdf/1205.7053#page=2), to the actual \(J,F\) of §1. This theorem bounds \(1-\chi(F)/|[\partial F]\cdot[\mu_J]|\) from below by the maximum over all genuine \(\mathrm{Spin}^c(P)\) structures of \(d(P,\mathfrak s+\operatorname{PD}[J])-d(P,\mathfrak s)\). The true \(F\) above is connected and its one boundary orientation is coherent with \(J\) (so it meets the stated rational-Seifert hypothesis). Evaluating at the actual structure of (3) gives
+\[
+             1+\frac{2g-1}{p}\ \ge\ \frac{k(p-k)}p,
+             \qquad
+             2g\ \ge\ (k-1)(p-k-1).                   \tag{4}
+\]
+There is no rational-genus normalization comparison to another knot in (4), no branch double cover, and no hypothesis on the order of \(H_1(P)\) other than the actual lens here.
+
+## 3. Exact arithmetic and recognition in the remaining actual band rows
+
+If either actual coefficient is at least ten, take that one as \(p\). The real determinant relation gives \(k^2\equiv-1\bmod p\). The residues \(1,p-1\) would force \(p\mid2\); \(2,p-2\) would force \(p\mid5\). Consequently \(3\le k\le p-3\), and (4) forces \(2g\ge2(p-4)>p+1\), contrary to (1). Thus no positive-genus \(C\) occurs in this actual row. If \(g=0\), its true disk yields a longitude compression of the irreducible actual \(M\), hence \(M\) is a genuine solid torus. The actual homology-sphere cap \(Q\) is then a genus-one meridian-distance-one gluing, the independently known sphere.
+
+If some coefficient is even, its entire actual determinant-positive row is already covered by the separate even-lens-dual theorem. It remains to check both odd when each is less than ten. From \(p\mid\ell^2+1\), any odd prime divisor must be \(1\bmod4\), since \(\ell\) has multiplicative order four modulo it. The only positive odd values less than ten allowed for either coefficient are therefore \(1,5\). Two coefficients equal to five would force \(\ell^2=24\), impossible. Choose a coefficient \(p=1\). Then the actual \(P\) is the known sphere. In this genuine \(J\)-exterior, \(\mu_J=\mu_C-\lambda_C\) has homology \(h\) and \(\lambda_C\) is its genuine oriented preferred longitude (determinant one with \(\mu_J\)). The actual filling slope giving \(Q\) is \(\mu_C=\mu_J+\lambda_C\), a true unit integer slope on the known-sphere \(J\). If \(J\) were nontrivial, the actual unit Property P theorem [Kronheimer–Mrowka, Theorem 2, physical p.1](https://people.math.harvard.edu/~kronheim/wittenp.pdf#page=1) contradicts simple connectivity of this recipient; if \(J\) is the unknot the genuine filling is the known sphere. This handles the last small case. All recognition is on supplied actual two-band banks and genuine integer fillings, not arbitrary source or branch topology. \(\square\)

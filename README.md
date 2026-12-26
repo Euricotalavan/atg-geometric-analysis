@@ -6,7 +6,7 @@ Which metric spaces admit one compatible system of tensor spectral prices? This 
 
 [English manuscripts, PDFs and verification programs](#manuscripts)
 
-**Latest topology research update (R592):** [Reverse-knot contact obstructions, actual six-point pruning and primary group geometry](research/R592-reverse-knot-contact-obstructions-actual-six-point-pruning-and-primary-group-geometry.md) — 40 independently reviewed notes. Known-sphere countercontrols obstruct splitness even with all pairwise nulls; actual partner contact/genus lower bounds, one-label six-hit rational pruning, and distinct pro-two/pro-three structures sharpen the remaining geometric forcing problem. A selected two-partner word has been killed in the supplied marked geometry, not the full union complement. No independent Poincaré proof is claimed.
+**Latest topology research update (R593):** [Rational unit-denominator lens recognition, actual geometric pruning and equivariant triple registers](research/R593-rational-unit-lens-recognition-actual-pruning-and-equivariant-triple-registers.md) — 39 independently reviewed files. Any actual nonzero rational knot surgery from a closed simply connected source to either orientation of the corresponding L(p,1) recognizes the known sphere; the actual two-component unknot-cap criterion, genuine unfavorable contact obstructions, and vanishing full equivariant pair/triple registers sharpen the scope. No general Poincaré proof or arbitrary surgery-presentation forcing is claimed.
 
 ### Topology: common-kernel systoles
 

@@ -1,0 +1,57 @@
+# An actual simply connected source with any rational unit-denominator lens recipient is the known sphere
+
+**R593 — portable actual rational surgery recognition, independent of the sign and denominator of the actual slope.** Supply an actual closed oriented simply connected three-manifold \(Q\), an actual knot \(C\subset Q\), and a genuine nonzero rational preferred surgery slope \(r\). Write \(p>0\) for the absolute reduced numerator of \(r\). Suppose the actual closed recipient \(Q_r(C)\) is homeomorphic to either orientation of the independently known unknot's **integer** \(+p\)-surgery \(S^3_p(U)\), i.e. the unit-denominator lens type of order \(p\). Then \(Q\) is the independently known sphere. The input slope itself is not assumed integral, to have the same orientation as that lens, or to be the unknot's rational slope. This extends [the actual integral unknot-lens theorem](poincare-r03-an-actual-simply-connected-source-with-an-integral-unknot-lens-surgery-is-the-known-sphere.md); it does not cover arbitrary lens parameters other than the supplied unit-denominator type.
+
+## 1. The actual signed torsion-mark and rational genus bounds
+
+Reverse both actual manifold orientations if necessary so that the supplied recipient identification is orientation-preserving to \(P=S^3_p(U)\). Write the true resulting preferred slope on \(C\) as \(a/q\), where \(a=s p\), \(q>0\), \(s\in\{1,-1\}\) and \(\gcd(p,q)=1\). Let \(J\subset P\) be the actual surgery core and \(M\) the genuine common exterior. Thus the actual \(J\)-meridian, up to orientation, is \(\mu_J=a\mu_C+q\lambda_C\); choose its genuine complementary longitude \(\lambda_J=u\mu_C+v\lambda_C\) with
+\[
+                              av-qu=1 .
+\]
+The true ordinary exterior homology is \(\mathbb Z[\mu_C]\) and the actual new core class is represented there by \(u[\mu_C]\) modulo \(p\). In particular \(J\) is primitive for \(p>1\). A genuine sphere in its exterior bounds a ball in the known lens that misses the knot of nonzero homology; for \(p=1\) choose the actual sphere ball side disjoint from the knot in the known sphere. The actual common exterior \(M\) is therefore irreducible. If the true minimum Seifert genus \(g\) of \(C\) is zero, a genuine longitude compression makes this actual irreducible torus-boundary exterior a solid torus; the original meridian fills it to the genuine homology-sphere genus-one gluing, the known sphere. Assume henceforth \(g>0\).
+
+The actual simply connected \(Q\) has framed instanton rank one by the ordinary instanton vanishing and Scaduto comparison recalled in [the actual two-unknot residual theorem, §2](poincare-r03-the-actual-rotating-two-annulus-residual-with-two-unknot-cores-recognizes-its-simply-connected-source.md#2-the-nonzero-row-the-true-casson--walker-cancellation). The actual lens recipient is an instanton L-space. The [exact arbitrary-IHS rational instanton L-space ray theorem](poincare-r03-an-actual-positive-genus-knot-in-a-rank-one-homology-sphere-has-an-exact-rational-instanton-l-space-ray.md) therefore applies to this actual positive-genus knot and irreducible exterior. It gives
+\[
+                            q(2g-1)\le p .                    \tag{1}
+\]
+If \(q=1\) use the already established actual integral unknot-lens recognition theorem. If \(q\ge2\), equation (1) and the primitive numerator-denominator pair give \(2\le q<p\); in particular \(p=1,2\) cannot occur in the present positive-genus nonintegral row.
+
+Work now in the marked actual positive unknot lens \(P\), and write \([J]=k[\mu_U]\) where \(1\le k<p\) and \(\mu_U\) is its true original unknot meridian. The actual torsion self-linking of the old meridian \(\mu_C\) in surgery at \(a/q\) is \(\varepsilon q/a\pmod{\mathbb Z}\) with one fixed global convention sign \(\varepsilon\). This follows exactly as in the integer proof: the genuine attached meridian disk minus \(q\) copies of an actual trimmed Seifert surface, with the appropriate old boundary-torus chain, has boundary \(a\mu_C\); the pushed-in meridian intersects the \(q\) real Seifert surfaces algebraically \(\pm q\), with that fixed convention sign. In the independently known +p unknot surgery generator its self-linking is \(\varepsilon/p\) with the same convention. The actual new core \(J\) has selflink \(\varepsilon u^2q/a=\varepsilon s u^2q/p\), since its true boundary longitude is represented by \(u\mu_C\) in the common exterior. Now \(-qu\equiv1\pmod p\) so equality of these actual oriented torsion pairings gives
+\[
+                            q k^2\equiv s\pmod p .             \tag{2}
+\]
+This is the marking of the actual core, not an equivalence between arbitrary abstract cyclic linking forms.
+
+The actual once-longitudinal minimum-genus Seifert surface of \(C\) trimmed in \(M\) is a genuine rational Seifert surface of \(J\) with one real boundary \(\lambda_C\), and its real degree around the new knot tube is \(|\Delta(\lambda_C,\mu_J)|=|a|=p\), independently of \(q\). Thus its true negative Euler characteristic is \(2g-1\), and its degree in the Ni–Wu denominator is \(p\). Apply the actual marked correction-term argument of [the all-parity two-band theorem, §2](poincare-r03-every-actual-simply-connected-two-rank-one-band-threefold-source-is-the-known-sphere-by-a-marked-rational-genus-bound.md). That section identifies the actual positive lens trace labels with translation by \(\pm\operatorname{PD}[\mu_U]\), not an unspecified unit; [Ni–Wu, Theorem 1.1 and Eq. (16), physical pp.2 and 17](https://arxiv.org/pdf/1205.7053#page=2) evaluated at a single actual structure in those labels gives correction difference \(k(p-k)/p\). Consequently
+\[
+                                 (k-1)(p-k-1)\le 2g.          \tag{3}
+\]
+This bound uses the actual supplied rational Seifert surface and does not yet assert Floer simplicity.
+
+## 2. Exact elimination of the nonstrict arithmetic rows
+
+For \(p\ge9\), if \(k\ne1,p-1\), the left of (3) is at least \(p-3\), while (1) and \(q\ge2\) give \(2g\le p/2+1<p-3\). Thus only \(k=1,p-1\) remains. Equation (2) then forces \(q\equiv s\pmod p\), hence \(q=p-1\), \(s=-1\), because \(2\le q<p\). Equation (1) implies \(g=1\), and the actual absolute slope \(p/(p-1)>1=2g-1\) is strict.
+
+For \(2\le p\le 8\) the exact finite test is recorded in the reference-free [integer replay](poincare-r03-actual-rational-unknot-lens-small-positive-genus-rows-replay.js). It loops over exactly \(2\le q<p\), \(1\le k<p\), \(s=\pm1\), \(g\ge1\), the two coprimalities, and inequalities (1), (3), congruence (2). All tests use integers. There are sixteen oriented rows, of which twelve have \(k=1,p-1\) and four do not. There is **no nonstrict equality row**. Grouping only the harmless two residues \(k,p-k\), the complete result is:
+  
+| \(p\) | \(q\) | \(s\) | \(k\) | \(g\) |
+|---|---|---|---|---|
+| 3,4,5,6,7,8 | \(p-1\) | −1 | 1 or \(p-1\) | 1 |
+| 5 | 4 | +1 | 2 or 3 | 1 |
+| 7 | 2 | +1 | 2 or 5 | 2 |
+
+Thus all actual surviving positive-genus rational possibilities satisfy the **strict** inequality \(p/q>2g-1\). In the core-class row the old simple comparison knot is a known lens Heegaard core; in the two noncore rows the real small-genus bounds are exactly \(g\le (p+1)/4\).
+
+## 3. Actual Floer simplicity by genuine strict slope transport, and recognition
+
+For every actual strict row the exact rational ray theorem makes every same-sign rational slope in a genuine open interval about \(a/q\) on \(C\) an L-space. In the true complementary marked \(J\)-basis of §1, an actual rational slope \(m/n\) on \(J\) is the actual primitive curve
+\[
+ m\mu_J+n\lambda_J=(am+un)\mu_C+(qm+vn)\lambda_C .
+\]
+Its original \(C\)-slope tends to \(a/q\) as \(|m/n|\to\infty\), on both sides of the real infinite-slope puncture, because \(q>0\) and \(av-qu=1\). More explicitly it is \((a+u/(m/n))/(q+v/(m/n))\), so for every sufficiently large absolute rational \(m/n\) the denominator is nonzero and the actual slope lies in that open interval. Therefore every such actual \(J\)-cap is an instanton L-space. The actual common exterior homology is \(\mathbb Z\); the basis is genuinely meridian-induced. [Li–Ye, Theorem 1.17, physical p.6 and proof p.52](https://arxiv.org/pdf/2107.11005#page=6) yields \(\dim KHI(P,J)=p\). By [Baldwin–Li–Sivek–Ye, Theorem 5.1 and pp.15–17](https://arxiv.org/pdf/2110.02874#page=15), this actual primitive lens knot has the same exterior symmetrized Alexander polynomial and rational-surface genus as the genuine simple knot in its actual class. The relevant genus convention is the ordinary genus of a once-boundary generator rational Seifert surface as in that paper's physical pp.16–17; our actual \(F_C\) has exactly that single primitive boundary of degree \(p\).
+
+When \(k=1,p-1\), the genuine simple torus-curve comparison of [the actual even-lens proof, §3](poincare-r03-every-actual-simply-connected-mobius-annulus-two-band-source-is-the-known-sphere-by-its-even-lens-dual.md#3-the-actual-simple-comparison-knot-and-its-integral-alexander-breadth) is a real Heegaard core with Alexander polynomial 1. The original actual \(C\) shares the ordinary exterior with \(J\), so it has breadth zero, whereas the actual R554 integer-cap genus theorem (available by the rational-ray proof) gives breadth \(2g>0\). Thus this row is impossible for positive genus.
+
+For the two remaining noncore rows the supplied actual rational Seifert surface gives true \(g(J)\le g\le(p+1)/4\). The **last** conclusion of the same Theorem 5.1 therefore implies that the actual \(J\) is isotopic to the simple knot in its own real marked lens, rather than just having the same genus. As in the genuine actual simple construction of the preceding integral theorem, the two real Heegaard meridian circles are \(\alpha=(1,0)\), \(\beta=(1,p)\) in the old preferred unknot marks. Choosing complementary disk arc boundary intervals gives the actual embedded torus curve of slope \((1,k)\) isotopic to this simple knot. Its ordinary exterior is the union of the real two solid-torus banks along the genuine vertical annulus remaining after drilling the actual thickened torus curve. Choosing their fibre directions along that curve gives a real Seifert fibration over a disk with exceptional orders \(k,p-k\), here \(\{2,3\}\) or \(\{2,5\}\). The genuine annulus fibre gluing identifies their real circle fibrations, exactly as in the integral unknot-lens theorem's \(p=5\) row.
+
+Transport the actual old \(C\)-meridian filling to this genuine Seifert exterior via the actual obtained exterior homeomorphism. Filling the true regular-fibre slope yields a group surjecting onto \(C_2*C_j\) for \(j=3\) or 5, so cannot be simply connected. A cap at distance \(d\ge2\) from the actual fibre extends the genuine fibration over a sphere with exceptional orders \(2,j,d\); quotient by the global fibre maps onto the nontrivial triangle group with those orders (the standard spherical, Euclidean or hyperbolic triangle rotations give nontrivial order-two rotation). This too contradicts actual simple connectivity. Thus the actual filling slope has distance one from the true fibre, extends with only the two original singular fibres, and the genuine two disk-side fibration banks over the base sphere are solid tori. Their actual homology-sphere gluing has distance one and yields the independently known sphere. This proves recognition in all rational rows without invoking general Poincaré recognition or arbitrary lens surgeries. \(\square\)
