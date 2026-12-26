@@ -6,7 +6,7 @@ Which metric spaces admit one compatible system of tensor spectral prices? This 
 
 [English manuscripts, PDFs and verification programs](#manuscripts)
 
-**Latest topology research update (R593):** [Rational unit-denominator lens recognition, actual geometric pruning and equivariant triple registers](research/R593-rational-unit-lens-recognition-actual-pruning-and-equivariant-triple-registers.md) — 39 independently reviewed files. Any actual nonzero rational knot surgery from a closed simply connected source to either orientation of the corresponding L(p,1) recognizes the known sphere; the actual two-component unknot-cap criterion, genuine unfavorable contact obstructions, and vanishing full equivariant pair/triple registers sharpen the scope. No general Poincaré proof or arbitrary surgery-presentation forcing is claimed.
+**Latest topology research update (R594):** [Arbitrary nonintegral lens recognition, equivariant descent and actual genus-two banks](research/R594-arbitrary-nonintegral-lens-recognition-equivariant-descent-and-actual-genus-two-banks.md) — 37 independently reviewed files. Arbitrary nonintegral lens surgery and integral lens surgery with p≥4g−1 recognize a supplied simply connected source. Actual equivariant Loop separators give strict marked descent when the inside active bank compresses, and the unfavorable annular chart reduces to an atoroidal genus-two bank with explicit residual exclusions. No arbitrary source-forcing theorem or new general Poincaré proof is claimed.
 
 ### Topology: common-kernel systoles
 
