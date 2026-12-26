@@ -6,7 +6,7 @@ Which metric spaces admit one compatible system of tensor spectral prices? This 
 
 [English manuscripts, PDFs and verification programs](#manuscripts)
 
-**Latest topology research update (R602):** [Two-step companion descent, metric bounds and exact branch incidence](research/R602-two-step-companion-descent-metric-bounds-and-branch-incidence.md) — 35 independently reviewed notes. Genuine same-recipient atoroidal companion descent takes at most two steps; the two-step row has a marked winding-two outer cable. Exact quadratic genus, terminal negative/hyperbolic metric and supplied symmetry bounds follow. Compact Smith theory rules out closed branch components of the actual marked separate-exterior integral-homology-sphere bank; its mod-two arc incidence determines an exact cutspace, and the specified weighted multiport minimum excludes the two-contact annular quotient. Explicit known-sphere comparison families show unit-winding data alone do not bound relative norm. No general new Poincaré proof is claimed.
+**Latest topology research update (R603):** [Exact splice obstructions, ordinary cyclic covers and marked cap geometry](research/R603-exact-splice-obstructions-ordinary-cyclic-covers-and-marked-cap-geometry.md) — 43 independently reviewed source files. The supplied fibre–meridian splice excludes every actual injected toroidal step; exact Alexander and Casson–Walker filters eliminate 371 of 483 tested labelled mirror-orbit parameter rows, with 286 formal marks remaining. Every nontrivial ordinary cyclic cover of the supplied splice has dense-image SU(2) characters. Exact marked cap, cut-interval-bundle and same-port annular obstructions remain scoped. No general new Poincaré proof is claimed.
 
 ### Topology: common-kernel systoles
 
