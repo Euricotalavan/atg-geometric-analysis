@@ -1,0 +1,20 @@
+# A genuine involutive swap of the two known-sphere factors recognizes a simply connected prime pullback source
+
+Supply an actual Piergallini disjoint-branch degree-nine pullback presentation from the genuine two known-sphere simple degree-three coordinate covers
+\[
+ p_i:P_i=S^3_{\rm known}\longrightarrow S^3_{\rm known},\quad i=1,2,\qquad
+ Q=P_1\times_{S^3}P_2.
+\]
+Write \(K_1,K_2\) for their disjoint actual branch links. Suppose in addition there is a **single supplied genuine positive smooth involution** \(h\) of the common lower known sphere, with nonempty fixed locus, exchanging the two actual covers: there is an actual orientation-preserving covering-compatible diffeomorphism \(u:P_1\to P_2\) satisfying \(p_2u=hp_1\). All these maps are to respect the actual meridional branch charts so that the induced pullback action is smooth. This is a simultaneous exchange of the two actual maps over a single actual base involution, not independent equivalence of each coordinate covering to some reference cover.
+
+Define on the genuine fibre product
+\[
+                         \iota(x,y)=(u^{-1}y,u x).
+\]
+Since \(h^2=1\), \(p_1u^{-1}=hp_2\), and the equality \(p_1(x)=p_2(y)\) implies \(p_1(u^{-1}y)=p_2(u x)\). Hence this is an actual self-map of the pullback, of order two, covering \(h\). It is nonidentity because \(h\) is. In the ordinary sheet region it is positive, since it covers a genuine positive base map under the oriented ordinary degree-nine projection. Smoothness and orientation extend in the disjoint local branch charts: near a point on one branch locus, the other coordinate map is a local diffeomorphism, so the pullback identifies with the genuinely branched coordinate chart, and exchange is the supplied compatible smooth coordinate diffeomorphism or its inverse. There is no mixed-branch singularity.
+
+Crucially any fixed base point \(z\) of \(h\) is disjoint from both branch links, since \(h(K_1)=K_2\), \(h(K_2)=K_1\) and the actual links are disjoint. Its true ordinary fibre is the product of two three-element sets. The map \(u\) is a genuine bijection from \(p_1^{-1}(z)\) to \(p_2^{-1}(z)\). The actual fixed points of \(\iota\) in this fibre are precisely the three pairs \((x,u x)\). Thus the actual positive order-two action on \(Q\) has a nonempty fixed locus; this is not merely an action on an abstract fibre group.
+
+If the supplied source \(Q\) is irreducible simply connected, the pre-Poincaré actual positive cyclic fixed-action recognition criterion applies (the published Boileau–Porti cyclic-stabilizer geometrization conclusion for a genuine finite action with nonempty cyclic ramification, followed by the actual finite-group/spherical possibilities). It recognizes this \(Q\) as the independently known sphere. Equivalently a hypothetical nonstandard simply connected prime source admits no such supplied positive fixed-axis exchange of its actual disjoint-branch pullback pair.
+
+In particular one may choose both coordinate covers of genuine same-chirality trefoils using the actual Piergallini flexibility. For these fixed known-sphere factor covers any genuine positive base exchange respecting the branch charts gives the coordinate equivalence \(u\) when it respects the actual onto colour, by ordinary punctured-cover classification and the genuine order-two local completions. In the trefoil case the onto colour is unique up to conjugacy, so no further choice of colour line obstructs it. Likewise for two prescribed connected simple unlink factor covers with the two distinct transpositions, any exchange of their two-component branch links preserving the genuine local charts aligns the two colours by sheet relabelling. The substantial remaining hypothesis is the *actual simultaneous involutive exchange of the disjoint pair in one common lower sphere*. Piergallini's equivalence theorem only supplies independent factor equivalences and does not by itself supply this symmetry, a fixed locus for a hypothetical exchange, or any procedure making one while preserving the pullback source. The criterion is therefore conditional and gives no global source recognition.

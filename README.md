@@ -6,7 +6,7 @@ Which metric spaces admit one compatible system of tensor spectral prices? This 
 
 [English manuscripts, PDFs and verification programs](#manuscripts)
 
-**Latest topology research update (R585):** [Portable ramification-preserving reduction and split-four both-IHS regular closures](research/R585-portable-ramification-preserving-reduction-and-split-four-both-regular-homology-spheres.md) — 33 independently reviewed notes. Given an actual simple threefold knot cover between integral homology spheres, the positive-genus weighted Prym construction retains both manifolds and ramification while making the regular closure an integral homology sphere. The simultaneous degree-nine presentation has full split-four unknot ramification and both individual regular closures integral homology spheres. Actual group and geometric recognition guards, kernel-surgery colour distinctions and classical pullback consequences are developed; no general recognition theorem or new Poincaré proof.
+**Latest topology research update (R586):** [Passive-link controls and actual topological recognition obstructions](research/R586-passive-link-controls-and-actual-topological-recognition-obstructions.md) — 38 independently reviewed notes. The genuine full split-four both-IHS degree-nine presentation can also have its two passive elevations a split unlink while retaining the specified original marks. Compound Betti/GS tower obstructions, genuine residual locality, conditional hyperbolic closure equality recognition and special-cover compression criteria separate geometric forcing from homology. No general sphere recognition or new Poincaré proof.
 
 ### Topology: common-kernel systoles
 

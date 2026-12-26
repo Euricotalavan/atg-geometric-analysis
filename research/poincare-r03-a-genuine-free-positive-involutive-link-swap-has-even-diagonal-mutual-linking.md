@@ -1,0 +1,17 @@
+# A genuine free positive involutive link swap has even diagonal mutual linking
+
+Supply an actual smooth orientation-preserving free involution \(h\) of the independently known \(S^3\) and an oriented actual smooth knot \(L\) disjoint from its actual image \(h(L)\). Give \(h(L)\) the transported orientation. Then
+\[
+                            \operatorname{lk}(L,h(L))\equiv0\pmod2.
+\]
+
+To prove this, choose a genuine oriented Seifert surface \(F\) for \(L\), and perturb its interior to be transverse to \(h(F)\), with \(F\) transverse to \(h(L)\) and \(h(F)\) transverse to \(L\). This is genuine relative general position: the two evaluated surface points \(x,h(x)\) are distinct since \(h\) acts freely, so the two local interior surface variations can be made independently before taking its translated surface; the fixed boundary collars of \(L,h(L)\) are disjoint and can be kept transverse to the other surface. The resulting actual intersection \(F\cap h(F)\) is a compact one-manifold, consisting of circles and arcs with endpoints in the disjoint actual sets \(F\cap h(L)\) and \(h(F)\cap L\). The involution maps this one-manifold to itself, interchanging the two endpoint sets. No arc component can be mapped to itself because every continuous involution of a closed interval has a fixed point, contrary to freeness. Thus its arcs occur in pairs. For each pair, if one arc's endpoints are both on the same one of the two boundary knots, its mate has both endpoints on the other; if one arc has one endpoint on each knot, so does its mate. In either case the total number of pair endpoints on \(h(L)\) is two. Circle components contribute none. Therefore the unsigned number of true contacts \(F\cap h(L)\) is even. Its parity is the linking number of the actual two knots by its genuine intersection definition, proving the claim.
+
+More generally, if \(h\) exchanges actual disjoint links with oriented components \(L_i\) and \(L_i'=h(L_i)\) under the chosen genuine bijection, the mutual linking array satisfies
+\[
+             \operatorname{lk}(L_i,L_i')\equiv0\pmod2,\qquad
+             \operatorname{lk}(L_i,L_j')=\operatorname{lk}(L_j,L_i').
+\]
+The offdiagonal symmetry is actual positive deck equivariance and ordinary linking symmetry. No converse existence of an exchange from these numbers is asserted.
+
+In the actual disjoint-branch pullback swap criterion @11:10:26.879271 UTC, suppose a genuine positive involutive exchange of the two actual coordinate covers is supplied but freeness is not known. For two actual same-chirality trefoil factor knots with odd mutual linking, the just-proved result excludes a free base exchange. More generally a supplied component exchange with a non-even diagonal cannot be free. Thus under those actual hypotheses the exchange has a fixed point off the disjoint branch links, its genuine degree-nine pullback involution has fixed pairs, and if the actual source is irreducible simply connected the cited cyclic fixed-action recognition gives the known sphere. This is only a test on a supplied simultaneous exchange: neither odd mutual linking nor independent equivalence of the factor covers produces the actual base swap. No procedure forcing either from simple connectivity is established.
