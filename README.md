@@ -6,7 +6,7 @@ Which metric spaces admit one compatible system of tensor spectral prices? This 
 
 [English manuscripts, PDFs and verification programs](#manuscripts)
 
-**Latest topology research update (R588):** [Complete two-parallel-pair recognition, graph-closure obstruction and equivariant linking](research/R588-complete-two-parallel-pair-recognition-graph-closure-obstruction-and-equivariant-linking.md) — 42 independently reviewed notes. Supplied complete two-parallel-pair pseudobranch configurations and every actual special two-annular slit cover of a simply connected prime source yield sphere recognition; actual graph-only regular closures are excluded. True two-unlink disk contacts satisfy max≥4 and sum≥7; actual six-lift equivariant linking can be erased even while geometric splitting remains obstructed. General forcing is still open in this independent programme.
+**Latest topology research update (R589):** [Even contact bound, actual slit matrices and nonabelian pair controls](research/R589-even-contact-bound-actual-slit-matrices-and-nonabelian-pair-controls.md) — 37 independently reviewed notes and replays. Genuine two-unlink disk totals are even and at least eight on a hypothetical nonstandard simply connected prime; marked matrix, cap and contact controls sharpen the (3,5)/(4,4) cases. Actual active regular knots can be made mutually complement-nullhomotopic without splitting. General forcing remains open; no independent Poincaré proof is claimed.
 
 ### Topology: common-kernel systoles
 

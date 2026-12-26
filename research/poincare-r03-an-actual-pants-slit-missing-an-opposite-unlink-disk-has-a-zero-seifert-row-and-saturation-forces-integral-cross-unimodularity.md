@@ -1,0 +1,42 @@
+# An actual pants slit missing an opposite unlink disk has a zero Seifert row, and saturation forces integral cross unimodularity
+
+**Scope.** Supply the actual two-unlink pullback and both genuine disjoint transverse disk systems of [the exact dihedral winding roster](poincare-r03-actual-paired-unlink-disk-systems-have-an-exact-dihedral-winding-bound-and-a-minimal-eight-rotation-roster.md). Assume its actual source \(Q\) is an integral homology sphere. Work with the actual special slit presentation \(Q\to P_1\) over the independently known first coordinate sphere, extracted from the true opposite disks \(D_t\) as in the previous special-slit extraction theorem. Suppose one actual inverse disk surface \(F'_t\) is a pair of pants (in particular the relevant \(D_t\) has four contacts and actual identity boundary monodromy).
+
+* If its lower \(K_{2,t}\) misses one of the two actual supplied \(K_1\) splitting disks \(E_s\), then one of the three actual pants boundary circles in \(P_1\) is a genuinely split unknot relative to the other two. In an actual pants homology basis containing that boundary class, its genuine Seifert matrix has a zero row and column. The corresponding actual row of the inter-surface linking matrix is integral primitive (its coefficients have greatest common divisor one).
+* If \(K_{2,t}\) misses both actual disks \(E_s\), its three actual pants boundary circles form a genuine split unlink in \(P_1\), and its actual Seifert matrix is zero. If the other slit has homology rank two, its actual \(2\times2\) cross-linking matrix \(L\) consequently has \(|\det L|=1\), not just nonsingularity modulo two.
+
+In particular in the actual simultaneous total-eight roster, with a \(4,4\) system consisting of pants and punctured-torus slits, if its genuine winding magnitudes are respectively \(0,4\), the second conclusion necessarily holds. These split-unknot statements concern only the three actual boundary circles of the specified pants, not their splitting from the other slit or any protected spanning disks. No actual occurrence of this saturated row is asserted.
+
+## Proof
+
+The genuine \(p_1\) is itself the simple special two-disk cover of the known sphere, with its two branch labels distinct transpositions represented by the two actual disjoint unlink spanning disks \(E_1,E_2\). If the actual \(K_{2,t}\) misses one such disk, say \(E_s\), choose its genuine small thickened disk ball \(B_s\) disjoint from this actual curve (compactness and the actual disjointness include its boundary; the branch links are disjoint). The true complement of \(B_s\) in the independently known lower sphere is an ordinary ball containing the other true first unlink component, with its own genuine spanning disk disjoint from \(B_s\). Restrict the actual simple threefold map to this actual ball. Its one remaining transposition acts on just two sheets, so the genuine restriction is one singleton ball projecting homeomorphically and the connected actual double branch of this ball along its other unknot. The latter is the standard genuine slit sphere-product with two boundary spheres. Indeed this ordinary branch chart and the trivial covering of the complement of the other true disk specify precisely that actual decomposition, which also follows from the earlier general two-disk special model.
+
+The actual \(K_{2,t}\) lies entirely in this lower closed ball away from its boundary. Since the specified pants has identity boundary monodromy, its three true boundary circles are the three degree-one ordinary elevations of that lower component: one in the genuine singleton ball and the other two in the genuine active double piece. Thus the boundary of the actual singleton ball in the independently known \(P_1\) separates its corresponding genuine elevation from the other two, not merely its homology class. The singleton elevation is an actual unknot there, because its projection is the genuine lower unknot in the specified ball, and an unknot lying in a genuine ball of the known sphere bounds a disk in that ball: take its actual ordinary spanning disk in the sphere, and remove intersections with the ball boundary by the sphere disk replacement argument keeping the knot fixed. The resulting actual disk transports by the degree-one ball marking. This establishes the first split-unknot assertion without requiring the other inverse slit to avoid that ball or disk.
+
+If the actual \(K_{2,t}\) misses both true disks, choose both actual disjoint thickened disk balls disjoint from it. Their genuine common exterior downstairs is \(S^2\times I\), with its three trivial ordinary copies upstairs because the actual \(p_1\) slit monodromy is trivial there. Each of the three genuine boundary elevations is in a different actual copy. The source of this actual simple two-disk cover is precisely the genuine three-bank assembly with two sphere collars and its singleton ball caps; its underlying physical graph is a path. Thus cutting the genuine two product sphere collars separates the three true copies into distinct components. Each copy's true contained knot is an unknot (an ordinary spanning disk for the lower unknot can be chosen to miss both small balls by the same sphere disk replacement, then transported through its own degree-one copy). The three genuine knots therefore form a split unlink of these three components in \(P_1\).
+
+For the integral calculation orient the three actual boundary circles \(c_1,c_2,c_3\) of the pants by its genuine surface orientation, so their sum is zero in the actual surface first homology and any two form a basis. In its true Seifert form a pair of distinct boundary curves has entries
+\[
+                       M_{ij}=\operatorname{lk}(c_i,c_j^+)
+                                     =\operatorname{lk}(c_i,c_j)
+                     \qquad (i\ne j),
+\]
+since the true shallow push-off is an isotope off the other disjoint actual boundary circle. Also
+\[
+             M_{ii}=-\sum_{j\ne i}M_{ij} .
+\]
+Indeed their three genuine positive push-offs together bound a copy of the actual oriented surface disjoint from every original boundary circle, giving zero linking with their sum. These identities hold on actual cycle classes using the relation; restrict to either two-curve basis to obtain the ordinary Seifert matrix. Thus if one \(c_i\) is split from the rest, its true row and column are zero in a basis containing it. If all three are split, the whole actual pants block is zero. This argument does not assert arbitrary control of a basis of the other slit.
+
+Use [the actual coupled special-cover homology calculation, §2](poincare-r03-every-actual-integral-homology-sphere-has-a-two-surface-special-cover-cut-and-an-exact-symmetric-coupled-seifert-matrix.md) in its genuine arbitrary-boundary-count form. The actual source homology is the cokernel of
+\[
+               S=\begin{pmatrix}M_1+M_1^{\mathsf T}&L\\
+                            L^{\mathsf T}&M_2+M_2^{\mathsf T}\end{pmatrix}.
+\]
+It is an integral unimodular matrix because the actual source is an integral homology sphere. When a pants basis row has its diagonal block zero there, that row's entire nonzero contribution is in the actual cross linking row. Every row of an integral unimodular matrix is primitive, proving the stated gcd-one assertion (or its column version if the slit labels were reversed). In the split-unlink pants case and rank-two other slit, after putting the pants first we have
+\[
+                   S=\begin{pmatrix}0&L\\L^{\mathsf T}&B\end{pmatrix},
+             \qquad L\in M_2(\mathbb Z).
+\]
+Swapping the two column-blocks has sign \((-1)^{2\cdot2}=+1\); the resulting block triangular determinant is \((\det L)^2\). Unimodularity therefore gives \(|\det L|=1\).
+
+Finally the true \(0,4\) pants/punctured-torus rotation magnitudes saturate the exact actual \(2\sum|u_t|\le\sum k_s=8\) bound. The actual word for the zero exponent must have length zero, by the proved physical saturation statement; thus its original \(K_{2,t}\) really misses both original supplied \(E_s\), not just their algebraic intersections. Its true four-contact inverse is the specified pants, and the genuine other four-contact surface has rank two. This is exactly the split-unlink case of the above integral computation. It does not supply a protected compressing or spanning disk disjoint from the other genuine slit. \(\square\)
