@@ -1,0 +1,24 @@
+# The actual fixed-source threefold branch families have unique minimum bridge spheres and unbounded tunnel genus
+
+**R575/R576 — exact downstairs consequences of the actual fixed-level family, not a statement about the minimal upstairs genus.** Fix any supplied closed connected oriented \(3\)-manifold \(Q\), with its supplied Heegaard level of genus \(g\ge1\). Take the genuine family of simple threefold knot presentations of this same source and upstairs splitting in [the unbounded bridge distance theorem](poincare-r03-every-actual-positive-genus-heegaard-level-has-fixed-source-simple-threefold-knot-presentations-of-unbounded-bridge-distance.md). Write \(K_n\subset S^3\) for the actual branch knot, \(P_n\) for its actual \(b=g+2\) bridge sphere, \(X_n\) for its compact exterior, and \(d_n=d(K_n,P_n)\). For every sufficiently large \(n\) the actual bridge number is exactly \(b\), and \(P_n\) is its unique minimal bridge sphere up to isotopy through homeomorphisms of \((S^3,K_n)\) starting at the identity. Moreover,
+\[
+                g_H(X_n)\ \ge\ \left\lceil d_n/2\right\rceil,\qquad
+                t(K_n)\ \ge\ \left\lceil d_n/2\right\rceil-1 .
+\]
+In particular, the actual exterior Heegaard genus and tunnel number are unbounded while the actual lifted Heegaard level and exact downstairs bridge number are fixed. There is an infinite subsequence of pairwise nonhomeomorphic (even as unoriented pairs) branch knot pairs \((S^3,K_n)\), all with the same supplied source and lifted splitting. No disk normalization is asserted.
+
+## 1. Exact comparison at the actual bridge sphere
+
+Use [Tomova, *Multiple bridge surfaces restrict knot distance*, Definition 3.2, physical p.7; Definition 10.1, physical p.43; and Theorem 10.3, physical p.44](https://msp.org/agt/2007/7-2/agt-v7-n2-p15-s.pdf#page=44). Its genuine distance is the curve-graph distance between the two compressing-disk sets of the punctured bridge surface, the same convention as above. The actual known ambient \(S^3\) is orientable and irreducible, the actual \(K_n\) is eventually hyperbolic and nontrivial, and \(P_n\) has \(2b\ge6\) punctures. If an actual competing bridge surface \(C\) of genus \(h\) with \(2c\) punctures is not equivalent to \(P_n\) in the precise sense of Definition 10.1, the theorem yields
+\[
+                 d_n \le 2-\chi(C-\operatorname{int}\nu K_n)=2h+2c .
+\]
+In that definition, equivalence means that \(C\) is isotopic in the pair to a copy of \(P_n\) subjected to ordinary stabilization, meridional stabilization and/or perturbation. Either stabilization strictly increases the genus, while perturbation preserves genus and strictly increases the bridge number. The operations in this definition go only from \(P_n\) to a possibly higher-complexity copy, not to an arbitrary common stabilization.
+
+Now take a genuine competing bridge *sphere* with \(c\le b\), and suppose \(d_n>2b\), as holds for every sufficiently large \(n\). The inequality excludes nonequivalence. Equivalence from the preceding paragraph permits neither kind of stabilization because the competitor is a sphere, and no perturbation because \(c\le b\). Therefore \(c=b\) and the competitor is genuinely isotopic as a bridge sphere in the knot pair. This proves both the exact bridge number and uniqueness.
+
+## 2. Exterior genus and distinguishing the genuine knot pairs
+
+Theorem 10.3 explicitly also applies to every genuine Heegaard surface of the compact knot exterior: its proof treats a compression-body/handlebody splitting of that exterior, without assuming the surface intersects the knot. Such a Heegaard surface is closed and disjoint from the actual knot, so its Euler characteristic is \(2-2h\). Thus \(d_n\le2h\) for every such surface. Minimize \(h\) to obtain the first displayed bound. For a single knot in \(S^3\), the tunnel number is \(g_H(X_n)-1\): adjoining a tunnel system gives a handlebody complement and a regular neighborhood of the knot with the tunnels as the other handlebody, and conversely the \(h-1\) dual core arcs of the torus-negative compression body of an exterior genus-\(h\) splitting are a tunnel system. This gives the second inequality.
+
+The integer \(d_n\) tends to infinity by the original actual construction. Choose a subsequence on which it is strictly increasing and already exceeds \(2b\). A homeomorphism of two genuine knot pairs would carry one minimum bridge sphere to another, and then uniqueness in the target pair makes that image isotopic to the target's genuine \(P_n\). Both the pair map and the isotopy preserve the true disk sets and the curve-graph metric, so the two distances would agree. This contradicts strict increase. Thus these are infinitely many distinct actual branch knot pairs, not merely infinitely many gluing words or bridge markings of one knot. \(\square\)
