@@ -1,0 +1,83 @@
+# The actual minimal commensurator of every sufficiently long reciprocal axis filling has a perfect second derived subgroup and simply connected ordinary drilled and filled underliers
+
+**R620 — reciprocal integral homology sphere row of the actual hidden-commensurator reduction.** Retain the genuine sufficiently long reciprocal upper fillings \(W_q=\widetilde M(\widetilde\mu+q\widetilde\lambda)\) of the fixed hyperbolic dihedral-axis parent associated to the hypothetical nonstandard simply connected prime \(Q\), and the actual selected reflection \(\sigma\) with ordinary quotient \(Q\). Write \(\Gamma=\pi_1(W_q)\) in the genuine hyperbolic metric invariant under that actual reflection, \(C=\operatorname{Comm}^+(\Gamma)\), and \(\Delta=\pi_1^{\rm orb}(\mathcal B_q)\) for the genuine drilled orbifold in [the actual hidden-commensurator extension theorem](poincare-r03-the-actual-commensurator-of-every-sufficiently-long-dihedral-axis-filling-drills-to-one-of-finitely-many-flexible-cusp-parent-group-extensions.md). Thus \(C\) is a genuine lattice, \(\Gamma\le C\) has uniformly bounded finite index, and \(\mathcal B_q\) is a true compact good orientable orbifold finitely covered by the actual unchanged marked parent manifold.
+
+Then:
+
+* The second derived subgroup \(C''=[C',C']\) is perfect and is exactly the normal closure of \(\Gamma\) in \(C\). It has finite index at most \([C:\Gamma]\). The actual quotient \(C/C''\) is a quotient of a finite generalized dihedral group on a translation group of rank at most two, and \(C_{\rm ab}\) is an elementary abelian two-group of rank at most three (allowing the trivial group).
+* The actual ordinary underlying closed manifold of the genuine minimal orbifold \(\mathbb H^3/C\) is simply connected.
+* The actual ordinary underlying compact manifold of the genuine topological drilled orbifold \(\mathcal B_q\) is simply connected, and its boundary is the sphere underlying its very own four-order-two pillow.
+
+Neither the ordinary underlier recognition as \(S^3\) or a ball, nor normality of \(\Gamma\) in \(C\), nor disappearance of hidden symmetries is inferred. The perfect-group statement uses the genuine integral homology sphere hypothesis on these reciprocal recipients; no analogous perfectness assertion for arbitrary nonreciprocal primitive slopes is made. The drilled assertion refers to the actual topological orbifold, not an assumed homeomorphism to the geometric realization of its group.
+
+## 1. Actual axis stabilizer and the solvable quotient
+
+In the hidden-commensurator theorem the genuine embedded short core \(c\) has an actual lift \(\mathcal L\subset\mathbb H^3\) with stabilizers
+\[
+ J=\operatorname{Stab}_{C}(\mathcal L),\qquad
+ \Gamma_{\mathcal L}=\Gamma\cap J=\langle\gamma\rangle,
+ \qquad
+ C\mathcal L=\Gamma\mathcal L,\quad C=\Gamma J.
+\]
+Here \(\gamma\) is the true primitive oriented core holonomy, and \(\Gamma_{\mathcal L}\) is normal in \(J\) by the actual affine cylinder action with linear parts \(I,-I\). Its quotient \(J/\Gamma_{\mathcal L}\) is the actual finite affine deck group of the boundary covering of the genuine drilled \(\mathcal B_q\). The orientation-preserving actual filling action of the selected \(\sigma\) is an isometry in our metric by [the genuine long-isometry theorem](poincare-r03-all-sufficiently-long-actual-reciprocal-dihedral-axis-fillings-have-the-full-parent-positive-isometry-group-and-are-chiral.md). It preserves the unique short geodesic and reverses its circle orientation: it reverses the original attached core in the actual simultaneous-conjugation product cap, and its free homotopy class is that of the true primitive short geodesic. An orientation-preserving traversal and its inverse cannot be freely homotopic in this torsion-free hyperbolic manifold group, since conjugating a loxodromic element to its inverse preserves its axis and reverses the oriented line, which would fix a point on that line and contradict freeness of the manifold deck action. Therefore the affine cylinder group in this case really has the reversing linear part \(-I\).
+
+More explicitly \(\sigma\) of the actual closed manifold restricts to a reflection of the geodesic circle, so fixes a point of the circle. Choose the lift of this fixed point on \(\mathcal L\), and take the actual lift \(s\) of \(\sigma\) fixing that point. Its square fixes that point and is a manifold deck transformation, hence is the identity. It belongs to \(J\) and reverses the orientation of \(\mathcal L\). Its genuine conjugation action on the oriented-axis stabilizer is inversion: in signed arclength and normal-angle cylinder coordinates the latter elements are translations and \(s\) has linear part \(-I\). These actual actions are faithful on the cylinder, so the equality there is the equality in \(J\).
+
+The subgroup of translations in \(J/\Gamma_{\mathcal L}\) is a finite subgroup \(A\) of the two-dimensional torus of actual boundary translations. It is generated by at most two elements (it is the quotient of a containing rank-two lattice in the plane by the original torus lattice). Its group with the lift of the reversing half-turn is precisely
+\[
+                  J/\Gamma_{\mathcal L}=A\rtimes C_2
+\]
+with inversion action. The reversing lift has order two, is not a translation, and every orientation-reversing-on-axis element differs from that lift by a translation in these genuine cylinder coordinates. No assertion about the parity of \(|A|\) is needed.
+
+The reciprocal \(W_q\) is an integral homology sphere, hence \(\Gamma\) is perfect. Let
+\[
+                    L=\langle\!\langle\Gamma\rangle\!\rangle_C
+\]
+be its normal closure. All the conjugates of \(\Gamma\) in \(C\) are perfect; a group generated by perfect subgroups is perfect because its commutator contains every such generating subgroup. Thus \(L=[L,L]\). Since \(C=\Gamma J\), the projection \(J\to C/L\) is surjective and kills \(\Gamma_{\mathcal L}\). It gives the claimed quotient of the actual generalized dihedral finite group, which is metabelian. In particular \(C''\subset L\). Conversely \(L\) is perfect, so \(L\subset C'\) and \(L=[L,L]\subset[C',C']=C''\). Thus \(L=C''\), with
+\[
+                  [C:C'']\le [C:\Gamma].
+\]
+The abelianization of a finite generalized dihedral group on \(A\) is \(A/2A\times C_2\). The finite group \(A/2A\) is elementary abelian of rank at most two. Since \(C_{\rm ab}\) is a quotient of this group (the actual normal closure of \(\Gamma\) dies under abelianization), it is elementary abelian of rank at most three as required.
+
+## 2. Genuine point inertia kills the closed ordinary underlier group
+
+Use Armstrong's orbit-space theorem, *The fundamental group of the orbit space of a discontinuous group*, Proc. Cambridge Philos. Soc. 64 (1968), 299–301, [primary DOI](https://doi.org/10.1017/S0305004100042845), or his explicit triangulable version, *Basic Topology*, [Theorem (6.18), printed p.147 / physical p.157](https://math.mit.edu/~hrm/palestine/armstrong-basic-topology.pdf#page=157). For the properly discontinuous action on a simply connected manifold universal orbifold cover here it identifies the ordinary quotient fundamental group with the acting group modulo the normal subgroup generated by elements fixing actual points. All local stabilizers in our good orientable orbifolds are finite, and there are local orbifold slices; the genuine actions on their manifold universal covers satisfy precisely the discontinuity conditions. In particular this statement uses actual point inertia, not arbitrary finite-order formal presentations.
+
+First apply it to the subgroup \(C_\sigma=\langle\Gamma,s\rangle\) of \(C\), which is the genuine lift group of the selected \(\sigma\)-action on \(W_q\). Its ordinary quotient is the actual simply connected \(Q=W_q/\langle\sigma\rangle\), by the actual reflected-ball extension. Thus \(C_\sigma\) is generated normally in itself by its genuine point inertia. Let \(I\) be the normal subgroup of \(C\) generated by all its genuine point-inertia elements. Every element fixing a point in the action of \(C_\sigma\) fixes the same point in the action of \(C\). Hence \(I\) contains \(C_\sigma\), in particular \(\Gamma\).
+
+We show it contains \(J\) as well. Every element of \(J\) that reverses the orientation of the axis acts on the genuine complete line as an orientation-reversing isometry of \(\mathbb R\), and necessarily fixes an actual point of that line. Those elements are in \(I\). Every element \(a\) in the oriented-axis subgroup of \(J\) is the product \(s(sa)\), where both factors reverse the orientation of the line, hence each fixes an actual point of the line (the points need not be the same). Such \(a\) also belongs to \(I\). Therefore \(J\subset I\), and the exact set product \(C=\Gamma J\) gives \(I=C\). Armstrong now yields
+\[
+                    \pi_1(|\mathbb H^3/C|)=1.
+\]
+The ordinary closed underlier is indeed a topological orientable three-manifold. Each genuine local finite stabilizer is a positive three-dimensional orthogonal group in its invariant geometric ball chart. Its sphere quotient is an ordinary oriented closed surface, and that surface is a sphere: the finite rotation group on the sphere has local cyclic rotational disk charts, with positive Euler characteristic of the quotient by the surface branched-cover Euler formula. The ordinary cone on this sphere is a ball. These local charts give the manifold claim without imposing anything about the global topology of the ordinary closed quotient.
+
+## 3. Genuine drilled ball chart, pillow and simply connected ordinary drilled underlier
+
+In the actual invariant metric a genuine sufficiently small tube \(V\) around the short geodesic \(c\) is invariant under the actual \(\sigma\). Its quotient by that very reflection is a genuine known ball even if the original core isotope was not chosen equivariantly. Indeed, on the universal metric tube, choose signed arclength \(t\) along \(\mathcal L\) with zero at the genuine fixed point of \(s\), and a parallel normal disk coordinate \(z\). The real deck generator \(\gamma\) acts as
+\[
+       (z,t)\longmapsto(e^{i\theta}z,t+\ell),\qquad
+       s(z,t)=(e^{i\phi}\bar z,-t)
+\]
+for actual angular phases \(\theta,\phi\) and the actual primitive length \(\ell>0\). The true quotient solid-torus coordinates
+\[
+ w=e^{-i\theta t/\ell}z,\qquad \omega=e^{2\pi i t/\ell}
+\]
+untwist the meridian disk bundle, and the reflection acts as \((w,\omega)\mapsto(e^{i\phi}\bar w,\bar\omega)\). Rotating the disk coordinate by \(-\phi/2\) gives ordinary simultaneous conjugation. To see the known ball explicitly, identify the disk equivariantly with a rectangle with coordinates \((x,y)\) on which this conjugation acts by \((x,-y)\). On the other two coordinates the annulus \(I_y\times S^1_\omega\) has the orientation-preserving involution \((y,\omega)\mapsto(-y,\bar\omega)\), with exactly two isolated fixed points and exchanged boundary circles. Its ordinary quotient is an oriented surface with one boundary and Euler characteristic one by the genuine twofold branched-surface formula, hence a disk by surface classification. Thus \(V/\sigma\) is the product \(I_x\times D^2\), a genuine known ball. This calculation uses only the actual tube coordinates and the elementary surface theorem.
+
+Consequently the actual compact drilled manifold \(W_q\smallsetminus\operatorname{int}V\), with its true preserved reflection, has ordinary reflection quotient
+\[
+ E_\sigma= Q\smallsetminus \operatorname{int}(V/\sigma).
+\]
+This is simply connected: it is a connected compact manifold with an actual sphere boundary, reattaching the indicated known ball gives \(Q\), and ordinary van Kampen for a collar of that sphere identifies its fundamental group with \(\pi_1(Q)=1\). The ball is this geometric tube quotient in the same actual \(Q\), not an assumed new cap identification.
+
+Retain the connected actual \(U\) and the actual orbifold group epimorphism \(f:\Delta\to C\) from the hidden-commensurator theorem, where \(G=f^{-1}(\Gamma)\) is the genuine parent manifold subgroup and the true boundary subgroup \(P_\Delta\le\Delta\) is an injected Euclidean orbifold group of the actual boundary. The real intermediate drilled orbifold associated with \(f^{-1}(C_\sigma)\) is precisely the quotient of \(W_q\smallsetminus\operatorname{int}V=U/\Gamma\) by the actual preserved \(\sigma\), with ordinary underlier \(E_\sigma\) just proved simply connected. Its genuine covering description follows from the actual regular orbifold cover \(U\to U/C\) and the lift group \(C_\sigma\), or by restricting the same cover of the true closed geometric orbifold to the saturated actual tube complement. In particular the intermediate group contains \(G\), with no normality of \(G\) in \(\Delta\) required.
+
+Let \(I_\Delta\) be the normal subgroup of \(\Delta\) generated by genuine point-inertia elements of its own good topological orbifold universal cover. Armstrong for the intermediate drilled orbifold (or its interior, using the genuine boundary collar) shows that its actual group is normally generated in itself by its genuine local point-inertia elements: its ordinary underlier is \(E_\sigma\). They are also actual point inertias of the ambient cover, so \(G\subset f^{-1}(C_\sigma)\subset I_\Delta\).
+
+There is just one actual boundary component upstairs in the degree-finite covering \(\widetilde M\to\mathcal B_q\), and exactly one downstairs. On a fixed actual lift of the latter boundary component to the universal orbifold cover, \(P_\Delta\) is the stabilizer and the genuine double-coset set \(G\backslash\Delta/P_\Delta\) indexes the components of its inverse image in the genuine manifold cover with group \(G\). This set therefore has one element, which says \(\Delta=G P_\Delta\) as a set. The actual boundary quotient of the cylinder in §1 includes the genuine reversing isometry \(s\) of linear part \(-I\), so the actual sole boundary of \(\mathcal B_q\) is a four-order-two pillow, not a torus. Its genuine Euclidean orbifold group \(P_\Delta\) is generated by its translation subgroup and a half-turn \(s_\partial\); its genuine planar half-turn and every translated half-turn fix actual points in the universal boundary plane. These are true local inertia elements of the same good ambient orbifold, through the actual injective peripheral inclusion of the hidden-commensurator theorem. For completeness a boundary fixed point is indeed an ambient local fixed point, since the genuine finite stabilizer acts in a half-ball chart preserving its boundary and inward normal collar. Every boundary translation \(a\) is the product \((a s_\partial)s_\partial\), i.e. a product of actual half-turn inertia elements. Thus \(P_\Delta\subset I_\Delta\). Together with \(G\subset I_\Delta\) and \(\Delta=GP_\Delta\), this proves \(I_\Delta=\Delta\).
+
+Finally the same Armstrong formula gives
+\[
+                  \pi_1(|\mathcal B_q|)=1.
+\]
+The ordinary underlying compact manifold is orientable by the actual positive finite local ball and half-ball charts; boundary stabilizers act by planar rotations and preserve the inward normal. Its one boundary is the ordinary sphere underlying the very actual pillow just identified. No simply connected compact three-manifold recognition is invoked. This proof works with the genuine topological drilled orbifold, whether or not a separate proof identifies it topologically with the finite-volume geometric realization of its lattice group. \(\square\)

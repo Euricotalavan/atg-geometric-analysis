@@ -1,0 +1,40 @@
+# An actual negative dihedral-axis parent has paired rational Alexander elementary divisors and a square polynomial
+
+**R620 — portable strong-positive symmetry in an actual integral homology sphere, applied to the true upper parent.** Let \(K\subset W\) be an actual oriented knot in an oriented integral homology sphere. Suppose a genuine smooth orientation-reversing involution of the pair preserves the orientation of \(K\) and has a fixed point in its exterior. Then every rational Alexander elementary divisor of the actual knot occurs with even multiplicity. In particular its Alexander polynomial is a square up to a Laurent unit, its breadth is divisible by four, and a nonzero rational Alexander module cannot be cyclic. If its actual exterior fibres over a circle in the meridional class, the fibre genus is even.
+
+In the genuine hyperbolic dihedral-axis parent of the actual negative-parent row this applies to the literal upper core in the invariant reciprocal IHS \(W_{q_0}\). Consequently the **fixed actual upper exterior** has this paired-module and square-polynomial property for the true common meridional character of every reciprocal recipient. This does not assume \(3\mid q_0\), does not identify the IHS with \(S^3\), and makes no claim that any negative parent exists.
+
+## 1. Actual exterior pairing and its negative sign
+
+Set \(X=W\smallsetminus\operatorname{int}\nu K\), with a genuine invariant tube, \(\Lambda=\mathbb Q[t,t^{-1}]\), \(L=\mathbb Q(t)\), involution \(\overline t=t^{-1}\), and \(A=H_1(\widehat X;\mathbb Q)\) for the actual infinite cyclic cover in the oriented meridional class. Its \(\Lambda\)-module is finitely generated torsion, by the genuine Seifert-surface presentation in an IHS (whose determinant at \(t=1\) is the unimodular surface intersection determinant). Its rational order is the usual Alexander polynomial up to units. The actual exterior has the nonsingular Hermitian rational Blanchfield pairing
+\[
+                           B:A\times A\longrightarrow L/\Lambda
+\]
+linear in its first argument and conjugate-linear in its second. This is the genuine \(3\)-manifold pairing of [Friedl–Powell, §2, PDF pp. 7–8](https://www.maths.gla.ac.uk/~mpowell/blanchfield-pairing-for-knots_053116-untwisted-submit.pdf#page=8), not a use of a knot theorem requiring the ambient \(S^3\). To check nonsingularity here, the boundary infinite cyclic cover is a cylinder on the genuine preferred longitude. Its \(H_1\) maps to zero because that longitude bounds a lifted genuine Seifert surface; the boundary-to-exterior \(H_0\) map is an isomorphism since both covers are connected. Thus the actual \(H_1(X;\Lambda)\to H_1(X,\partial X;\Lambda)\) is an isomorphism. Over \(L\) the exterior is acyclic, since \(H_0,H_1\) vanish, \(H_3\) vanishes by boundary, and the Euler characteristic is zero. The Bockstein inverse and Poincaré duality in the pairing are hence isomorphisms. Evaluation is an isomorphism since \(L/\Lambda\) is divisible, hence injective over this PID, so the universal-coefficient extension term vanishes.
+
+Let \(E\) denote the action on \(A\) of the genuine lift of the involution fixing a chosen lift of its actual exterior fixed point. The ambient orientation is reversed and the knot orientation preserved; therefore the actual meridian coordinate is negated. Hence \(E(t x)=t^{-1}E(x)\), and \(E^2=1\) since its square is a deck map fixing a point. The pairing has exact sign
+\[
+                         B(Ex,Ey)=-\overline{B(x,y)}.
+\]
+Indeed in the genuine equivariant linking description, reversing the ambient orientation negates every signed chain intersection and the actual deck reversal replaces all powers of \(t\) by their inverses. Equivalently in the duality definition the genuine orientation sign enters in the cap product, and changing the meridional character acts by coefficient conjugation. This is precisely the sign calculation of the primary Hartley–Kawauchi proof [printed pp. 66–67](https://gdz.sub.uni-goettingen.de/download/pdf/PPN235181684_0243/PPN235181684_0243.pdf#page=73), whose local argument applies in the above actual IHS pairing without assuming any sphere recognition.
+
+## 2. Alternating link form and exact elementary-divisor pairing
+
+Define \(B'(x,y)=B(x,Ey)\). The two conjugations in the second argument cancel, so this is a nonsingular \(\Lambda\)-bilinear form. Hermitian symmetry, the negative sign above, and \(E^2=1\) give
+\[
+ B'(y,x)=\overline{B(Ex,y)}
+         =-\;B(x,Ey)=-B'(x,y).
+\]
+The values are in characteristic zero, so it is alternating. Its primary summands for the distinct irreducibles \(p\in\Lambda\) are mutually orthogonal, as follows by relatively prime annihilators and **bilinearity**. On a nonzero \(p\)-primary module choose \(x\) of maximal order ideal \((p^d)\). Nonsingularity gives \(y\) with \(B'(x,y)\) of exact order \(p^d\): otherwise the pairing of \(p^{d-1}x\) with everything would vanish. Thus \(y\) also has order \(p^d\). Pairing a linear relation with \(x,y\) shows that their span is a direct sum \((\Lambda/(p^d))^2\). Its pairing matrix is alternating and invertible onto its dual, since \(B'(x,y)\) generates the torsion in \(L/\Lambda\) killed by \(p^d\). Consequently any element of the primary module has its pairings with \(x,y\) matched by a unique element of this true span, and subtracting it gives an orthogonal complement. Its pairing is again nonsingular. Induction splits all elementary divisors in equal pairs, including their individual powers, not just their product.
+
+The usual knot Alexander polynomial has primitive integral coefficients and value \(\pm1\) at one. The rational square of its order therefore gives an integral square up to \(\pm t^j\), by Gauss's lemma. To see the breadth claim, shift to a polynomial with nonzero constant coefficient, normalize its value at one to \(1\), and write it \(f(t)^2\) with \(f\in\mathbb Z[t]\), \(f(1)=\pm1\). Ordinary reciprocity gives \(f(t)=t^{\deg f}f(t^{-1})\) (the alternative negative sign is excluded by the value at one). Since \(\Delta(-1)\equiv\Delta(1)\pmod2\), \(f(-1)\ne0\). A reciprocal polynomial of odd degree vanishes at \(-1\); therefore \(\deg f\) is even and the original breadth is divisible by four. A nonzero cyclic torsion module has each primary elementary divisor only once, so is excluded. In the fibre case the genuine meridional deck action is the monodromy on first homology of a one-boundary-component fibre, with Alexander breadth twice its genus, hence that genus is even.
+
+## 3. The genuine negative-parent application
+
+In the true \(q_0\) reciprocal cap the verified exterior-point involution is
+\[
+                 \eta_e(z,\omega)=(-\overline z,-\omega)
+\]
+in the actual tube, positive on its oriented core and negative on the ambient manifold. In the original complete parent it has exactly two genuine isolated fixed points by the actual negative-parent allocation. These are in the actual exterior of the carried \(K_{q_0}\); the cap core and its preferred coordinates are not replaced. The actual \(W_{q_0}\) is an integral homology sphere by the reciprocal theorem. All hypotheses just proved apply. Finally every actual reciprocal \(W_q\) takes the same \(\widetilde M\) as this core exterior, and each actual oriented reciprocal meridian \(\widetilde\mu+q\widetilde\lambda\) gives the same primitive free coordinate in \(H_1(\widetilde M)=\mathbb Z\); the longitude has coordinate zero. Hence the actual infinite cyclic cover, its rational module and Alexander polynomial are identical throughout. No claim that the involution extends to a noninvariant slope is needed. \(\square\)
+
+Exact application dependencies: [actual negative reciprocal marking and opposite fixed-point allocation](/agent_notes/poincare-r03-the-actual-negative-axis-parent-has-a-rectangular-marked-cusp-a-two-dihedral-product-and-opposite-isolated-point-allocations.md), [actual reciprocal IHS caps](/agent_notes/poincare-r03-the-actual-nonfree-dihedral-axis-realizes-all-reciprocal-integral-fillings-and-a-hyperbolic-cap-gives-infinite-signed-families.md).
