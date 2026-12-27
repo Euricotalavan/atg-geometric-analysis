@@ -1,0 +1,41 @@
+# An actual \(5,1,0\) theta meridian has a finite marked Alexander roster and detects the unknot at unit polynomial
+
+**R610 — an exact finite group-word constraint on a genuine six-contact bank.** Let \(U\) be an actual genus-two handlebody with its actual independently known-sphere complementary theta handlebody, three named cuffs, and true single-cuff knot-exterior caps as in [the actual theta theorem](poincare-r03-every-actual-one-rim-four-sector-bank-has-a-known-sphere-theta-handlebody-cap-with-the-same-three-rail-meridians.md). Suppose an actual proper meridian disk meets the three genuine cuffs in the geometric counts \(5,1,0\), on \(r_a,r_b,r_c\) respectively. The true \(b,c\) single-cuff constituents are unknots, with an actual jointly dual disk pair. The true \(a\)-constituent has normalized Alexander polynomial, up to a Laurent monomial, in
+\[
+                   1,\quad T^2-T+1,\quad -T^2+3T-1,\quad
+                   T^4-T^3+T^2-T+1,\quad T^4-T^2+1.
+\]
+In this actual chart, polynomial \(1\) implies that the genuine \(a\)-constituent is the unknot. These are necessary polynomials, not a claim of occurrence or a complete knot-type classification for each nonunit. In particular a determinant of one alone does not eliminate the last nonconstant possibility by this test.
+
+## 1. True dual disks and an actual bounded attaching word
+
+The supplied actual disk \(D\) is nonseparating because one genuine cuff crosses it once. The true cut is a solid torus \(V\) with its two genuine disk scars. The missed \(r_c\) is an actual longitudinal primitive curve there: its genuine class in \(H_1(U)\) belongs to the direct summand \(H_1(V)\) and is primitive by the known-sphere theta basis (restoring the genuine one-handle adds the other rank-one summand). The single \(r_b\)-arc joins the two real scar disks. A genuine small boundary regular neighborhood of these two disks and their joining \(r_b\)-arc is an actual disk \(B_*\), disjoint from \(r_c\). Its band can be taken disjoint from the finite genuine \(r_a\) proper arcs except their indicated small scar end collars; hence after trimming, the five \(r_a\) portions outside \(B_*\) are five true disjoint proper return arcs. This is the identical real disk-and-band setup of [the \(3,1,0\) dual-disk construction, §1](poincare-r03-an-actual-three-one-zero-four-contact-theta-meridian-forces-two-unknot-constituents-and-at-most-a-trefoil-third.md), now with exactly five \(r_a\)-arcs.
+
+Cut \(\partial V\) on its actual \(r_c\). This gives a genuine annulus with the disk \(B_*\) away from its two edges, so removing the disk gives a true pair of pants. Its five actual return arcs are all on its \(B_*\) cuff. Cutting a planar component along one such embedded proper arc separates it into two actual components. Thus the real dual graph of cutting these disjoint arcs is a tree. A path following the tree between the components adjacent to the two \(r_c\) copies crosses each return arc at most once; it can be embedded by choosing one genuine segment in each successive distinct component, with the two genuine endpoints taken at the two copies of the same point of \(r_c\). After regluing this gives a real curve meeting \(r_c\) once and the five indicated arcs at most five times, disjoint from both scar disks and the \(r_b\) band. Twist its boundary slope inside a tiny annular collar of the actual \(r_c\) to make it the genuine meridian of \(V\): it meets \(r_c\) once, and \(r_c\) has longitudinal winding one, so the meridian differs from that oriented transverse slope by an integer multiple of \(r_c\) (after choosing its sign). This torus collar is disjoint from the other cuff arcs and the two scars. No crossing count there is changed, and this is only the choice of an actual meridian **rim**, not the extension of a nonmeridional twist into the solid torus.
+
+Take its true meridian disk \(E\) in the actual \(V\) and restore the original real handle. The two actual disks \(D,E\) are a complete cut-to-ball pair, with \(D\) dual to \(r_b\) and missing \(r_c\), and \(E\) dual to \(r_c\) and missing \(r_b\). Thus both actual corresponding single caps are genuine solid tori. The authentic cut-ball free basis \(x,t\), oriented by the true \(r_c,r_b\) cuffs respectively, makes their conjugacy classes \(x,t\); the true \(r_a\) word has at most five occurrences of each letter kind \(x,t\), regardless of sign, by reading the actual crossings through this complete disk pair. Choose the directed cuffs as the boundary of one genuine pants. Basing the actual peripheral relation in that pants, with the access to the \(x\)-loop fixed and a genuine conjugator for the other loop, gives the actual \(r_a\) conjugacy class as
+\[
+                           x^{-1}w\,t^{-1}w^{-1}.
+\]
+No supposition that the pants group surjects is involved. Choose a shortest \(w\) in the genuine double coset \(\langle x\rangle w\langle t\rangle\): modifying on the left conjugates this displayed word and on the right leaves it unchanged. Either \(w\) is empty, or its first letter has \(t\)-kind and last \(x\)-kind, in which case the displayed full relator is cyclically reduced. Each kind then occurs exactly \(1+2\,(\text{its count in }w)\). The genuine geometric cut counts, before possible word reductions, are each at most five. Therefore \(|w|\le4\) and each letter kind occurs at most twice. These are actual constraints on the relator of the supplied known-sphere \(a\)-constituent, which is obtained by attaching the real \(r_a\)-handle.
+
+## 2. Exact enumerated residues and what they imply
+
+In the word table write \(X,T\) for \(x^{-1},t^{-1}\), respectively, as in the replay. Throughout the polynomial calculation below \(q\) denotes the Alexander variable, called \(T\) in the opening display.
+
+The actual knot abelianization takes \(x\mapsto q,\ t\mapsto q^{-1}\). Its reduced Laurent cellular boundary is \(d_1=(q-1,q^{-1}-1)\), whose kernel is generated by \((1,q)\). Thus the ordinary Alexander module is presented by the single evaluated Fox \(x\)-derivative of \(x^{-1}wt^{-1}w^{-1}\); Fox's identity supplies the second component as \(q\) times the first. This computation is valid for the actual group presentation because first homology of the cyclic kernel is unchanged by using its corresponding presentation complex. To evaluate, scan the letters with current prefix exponent \(e\), add \(q^e\) at \(x\) or \(-q^{e-1}\) at \(X\), and then update \(e\) by \(1,-1,-1,1\) respectively at \(x,X,t,T\). Normalize by moving the first nonzero exponent to zero and choosing value \(+1\) at \(q=1\).
+
+Enumerate the empty word and all freely reduced words of length at most four whose first letter is \(t\) or \(T\), last \(x\) or \(X\), and with at most two of each kind. There are \(33\) words. Reciprocity for the **actual known-sphere knot** leaves exactly these nine (a common row gives the same polynomial):
+\[
+\begin{array}{c|l}
+ w&\Delta(q)\\ \hline
+ 1&1\\
+ tX,\ Tx&q^2-q+1\\
+ txTX,\ TXtx&-q^2+3q-1\\
+ tXtX,\ TxTx&q^4-q^3+q^2-q+1\\
+ ttXX,\ TTxx&q^4-q^2+1 .
+\end{array}
+\]
+For an independent literal calculation use [the attached finite replay](poincare-r03-actual-five-one-zero-theta-four-letter-double-coset-alexander-replay.js): load its source as \(\texttt{raw}\), run \(\texttt{const m=\{exports:\{\}\}; Function("module",raw)(m); m.exports.run()}\). This returns all \(33\) checked words and their detected reciprocity, including the whole nine-row output. The finite algorithm just implements the above exponent sum on the indicated finite free-word set. It does not test knot realization: a surviving polynomial or word need not occur in the actual geometric chart.
+
+A unit polynomial is possible only for the actual empty-conjugator word, whose cap relator \(x^{-1}t^{-1}\) gives infinite cyclic group. In the genuine known-sphere knot exterior an injective peripheral torus cannot occur with this group, so the knot is the unknot (a true exterior compression in the irreducible known knot exterior gives a solid torus). This use of the actual word is stronger than a bare assertion about a knot of unit Alexander polynomial. The type of an arbitrary nonunit row is not inferred from its polynomial. \(\square\)
