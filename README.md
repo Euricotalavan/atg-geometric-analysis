@@ -6,7 +6,7 @@ Which metric spaces admit one compatible system of tensor spectral prices? This 
 
 [English manuscripts, PDFs and verification programs](#manuscripts)
 
-**Latest topology research update (R635):** [Complete four-pair fixed-projection recognition and two-contact hyperbolic source theory](research/R635-complete-four-pair-fixed-projection-recognition-and-two-contact-hyperbolic-source-theory.md) — 41 independently reviewed source files. Complete actual no-triple four-pair recognition in the fixed hyperbolic lower projection (129/129 marked, 77/77 original), including the restricted-minimum extension. Actual zero-contact (all known lower knots) and two-contact (hyperbolic lower) sources are recognized; the supplied nonstandard four-contact row would force a genuine incompressible genus-two separating surface. No arbitrary-source forcing or new general Poincaré proof is claimed.
+**Latest topology research update (R636):** [Unbounded no-triple path recognition and same-source high-distance hyperbolic normalization](research/R636-unbounded-no-triple-path-recognition-and-same-source-high-distance-hyperbolic-normalization.md) — 39 independently reviewed source files. Unbounded actual no-triple path recognition, complete at-most-four no-triple recognition for any lower known-sphere knot, actual planar triangular through elimination; same-source arbitrarily high minimal lower bridge distance with genuine hyperbolic doubles for nonstandard candidates. General branching, triple removal and arbitrary-source forcing remain open.
 
 ### Topology: common-kernel systoles
 
