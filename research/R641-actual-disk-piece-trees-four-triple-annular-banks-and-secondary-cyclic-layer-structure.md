@@ -1,0 +1,51 @@
+# R641 — Actual disk-piece trees, four-triple annular banks, and secondary cyclic-layer structure
+
+## Status and scope
+
+This round collects exact conditional, independently checked results in the supplied genuine marked simple-threefold and regular-cover settings. It does not establish that an arbitrary hypothetical counterexample has the required chart, nor a general independent proof of the Poincaré conjecture. Finite ribbon enumerations are reproducible necessities, not standalone realization proofs. No Lean claim is made for the full geometric results.
+
+## Main advances
+
+* A supplied actual abstract paired disk at the fixed contact minimum has no isolated-circle seams: its genuine pieces are disks and the incidence graph is a tree. The exact contact/corner formula classifies the four-hit piece-tree types and connected geometric smoothing gives a genuine cutting disk.
+* The actual four-contact, four-triple ribbon has four necessary normalized cyclic phases. The five standalone replays distinguish reference and physical incidence, establish marked cut-bank placements, and beyond the exact unit-linking result obtain a genuine core and a two-hit spanning disk, an incompressible target torus and (with the explicit hyperbolic guard) essential pants and distance bound.
+* Actual secondary solid-torus minima admit two-sided ordinary and orbifold boundary injection under their exact hypotheses. The partly drilled cyclic branch layers carry closed essential surfaces with the stated genus; actual sufficiently high cyclic degrees have explicit uniform hyperbolic filling estimates.
+* A genuine strong-inversion tangle gives a portable counterexample to unconditional simultaneous single-arc spanning-disk normalization. The earlier positive result retains its supplied hypotheses.
+* Marked reciprocal pencils, cyclic drilled parents, integral meridian-orbit decision, finite quotient certificates, and the exact nilpotent obstruction remain scoped to the indicated actual constructions.
+
+## Source and replay register
+
+- [every actual chosen subset of the regular reflection axis link in a hyperbolic ordinary double tower has a complete hyperbolic drilling](poincare-r03-every-actual-chosen-subset-of-the-regular-reflection-axis-link-in-a-hyperbolic-ordinary-double-tower-has-a-complete-hyperbolic-drilling.md)
+- [every integral homology sphere has same source hyperbolic knot pencils realizing every sufficiently large odd determinant with arbitrarily large genus determinant ratio](poincare-r03-every-integral-homology-sphere-has-same-source-hyperbolic-knot-pencils-realizing-every-sufficiently-large-odd-determinant-with-arbitrarily-large-genus-determinant-ratio.md)
+- [actual four triple extreme branch source ribbon census replay](poincare-r03-actual-four-triple-extreme-branch-source-ribbon-census-replay.js)
+- [actual four triple extreme branch source ribbon census replay output](poincare-r03-actual-four-triple-extreme-branch-source-ribbon-census-replay-output.jsonl)
+- [a genuine known solid torus below the original ramified unknot ball contact minimum admits a secondary minimum with both punctured sides injective](poincare-r03-a-genuine-known-solid-torus-below-the-original-ramified-unknot-ball-contact-minimum-admits-a-secondary-minimum-with-both-punctured-sides-injective.md)
+- [every actual reciprocal ramified twist in an integral regular layer has cyclic double cover homology and an exact dihedral regular completion](poincare-r03-every-actual-reciprocal-ramified-twist-in-an-integral-regular-layer-has-cyclic-double-cover-homology-and-an-exact-dihedral-regular-completion.md)
+- [the actual four triple four contact source ribbon forces the connected cyclic three high square and has four normalized phase rows](poincare-r03-the-actual-four-triple-four-contact-source-ribbon-forces-the-connected-cyclic-three-high-square-and-has-four-normalized-phase-rows.md)
+- [the actual secondary known solid torus minimum gives an essential all meridional genus one surface and a marked distance budget](poincare-r03-the-actual-secondary-known-solid-torus-minimum-gives-an-essential-all-meridional-genus-one-surface-and-a-marked-distance-budget.md)
+- [the two actual unit linking dihedral completions of each odd determinant are distance one fillings of the same marked cyclic drilled parent](poincare-r03-the-two-actual-unit-linking-dihedral-completions-of-each-odd-determinant-are-distance-one-fillings-of-the-same-marked-cyclic-drilled-parent.md)
+- [the actual four triple train resolves to two disjoint two hit disks with mixed quadrant support and marked ramified leaf balls](poincare-r03-the-actual-four-triple-train-resolves-to-two-disjoint-two-hit-disks-with-mixed-quadrant-support-and-marked-ramified-leaf-balls.md)
+- [actual four triple paired disk train and physical collision replay](poincare-r03-actual-four-triple-paired-disk-train-and-physical-collision-replay.js)
+- [actual four triple paired disk train and physical collision replay output](poincare-r03-actual-four-triple-paired-disk-train-and-physical-collision-replay-output.jsonl)
+- [the actual relative singleton meridian orbit has an exact integral decision and a degree twenty noncongruence permutation obstruction](poincare-r03-the-actual-relative-singleton-meridian-orbit-has-an-exact-integral-decision-and-a-degree-twenty-noncongruence-permutation-obstruction.md)
+- [the actual fixed hyperbolic reciprocal knot and double cover pencils have eventually pairwise distinct oriented types and at most one signed reflection offset](poincare-r03-the-actual-fixed-hyperbolic-reciprocal-knot-and-double-cover-pencils-have-eventually-pairwise-distinct-oriented-types-and-at-most-one-signed-reflection-offset.md)
+- [the actual secondary low contact solid torus has injective orbifold boundary on both sides and an essential closed lift in the partly drilled regular layer](poincare-r03-the-actual-secondary-low-contact-solid-torus-has-injective-orbifold-boundary-on-both-sides-and-an-essential-closed-lift-in-the-partly-drilled-regular-layer.md)
+- [two genuine disjoint two hit cutting disks in a known ramified unknot ball need not admit a simultaneous single arc spanning disk](poincare-r03-two-genuine-disjoint-two-hit-cutting-disks-in-a-known-ramified-unknot-ball-need-not-admit-a-simultaneous-single-arc-spanning-disk.md)
+- [both actual singleton cylinders lie in the middle bank of the four triple mixed resolution](poincare-r03-both-actual-singleton-cylinders-lie-in-the-middle-bank-of-the-four-triple-mixed-resolution.md)
+- [actual four triple smoothed disk old sphere bank placement replay](poincare-r03-actual-four-triple-smoothed-disk-old-sphere-bank-placement-replay.js)
+- [actual four triple smoothed disk old sphere bank placement replay output](poincare-r03-actual-four-triple-smoothed-disk-old-sphere-bank-placement-replay-output.jsonl)
+- [every actual forbidden integral pure singleton meridian image has a constructive finite permutation certificate](poincare-r03-every-actual-forbidden-integral-pure-singleton-meridian-image-has-a-constructive-finite-permutation-certificate.md)
+- [the actual secondary low contact torus lifts to a closed essential surface in every finite cyclic singleton branched layer after drilling ramified lifts](poincare-r03-the-actual-secondary-low-contact-torus-lifts-to-a-closed-essential-surface-in-every-finite-cyclic-singleton-branched-layer-after-drilling-ramified-lifts.md)
+- [the actual four triple four contact annular bank forces unit common regular axis linking](poincare-r03-the-actual-four-triple-four-contact-annular-bank-forces-unit-common-regular-axis-linking.md)
+- [actual four triple annular bank and unit linking replay](poincare-r03-actual-four-triple-annular-bank-and-unit-linking-replay.js)
+- [actual four triple annular bank and unit linking replay output](poincare-r03-actual-four-triple-annular-bank-and-unit-linking-replay-output.jsonl)
+- [the actual pure ramified lift kernel has quaternion normal closure and an exact full nilpotent orbit obstruction](poincare-r03-the-actual-pure-ramified-lift-kernel-has-quaternion-normal-closure-and-an-exact-full-nilpotent-orbit-obstruction.md)
+- [every actual forbidden integral singleton meridian has a finite solvable certificate with only two three prime order](poincare-r03-every-actual-forbidden-integral-singleton-meridian-has-a-finite-solvable-certificate-with-only-two-three-prime-order.md)
+- [the actual unit linking upper dihedral pairs are eventually oriented distinct and any negative equivalence descends to the fixed regular drilled parent](poincare-r03-the-actual-unit-linking-upper-dihedral-pairs-are-eventually-oriented-distinct-and-any-negative-equivalence-descends-to-the-fixed-regular-drilled-parent.md)
+- [every actual abstract paired disk at the contact minimum is a tree of disk pieces with no isolated rims and has a genuine embedded cutting disk](poincare-r03-every-actual-abstract-paired-disk-at-the-contact-minimum-is-a-tree-of-disk-pieces-with-no-isolated-rims-and-has-a-genuine-embedded-cutting-disk.md)
+- [the actual four triple annular bank has a marked core ramified unknot and an exact two hit spanning disk](poincare-r03-the-actual-four-triple-annular-bank-has-a-marked-core-ramified-unknot-and-an-exact-two-hit-spanning-disk.md)
+- [the actual four triple annulus projects to an incompressible target torus and forces two essential pants in the hyperbolic source exterior](poincare-r03-the-actual-four-triple-annulus-projects-to-an-incompressible-target-torus-and-forces-two-essential-pants-in-the-hyperbolic-source-exterior.md)
+- [actual four triple target torus annulus pairing replay](poincare-r03-actual-four-triple-target-torus-annulus-pairing-replay.js)
+- [actual four triple target torus annulus pairing replay output](poincare-r03-actual-four-triple-target-torus-annulus-pairing-replay-output.jsonl)
+- [every actual high degree singleton cyclic branch layer drilled along ramified lifts is hyperbolic with a uniform short core and volume register](poincare-r03-every-actual-high-degree-singleton-cyclic-branch-layer-drilled-along-ramified-lifts-is-hyperbolic-with-a-uniform-short-core-and-volume-register.md)
+
+The remaining general forcing statement and possible complexity reduction are open in this independent route. No unverified overarching recognition conclusion is implied.

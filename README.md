@@ -6,7 +6,7 @@ Which metric spaces admit one compatible system of tensor spectral prices? This 
 
 [English manuscripts, PDFs and verification programs](#manuscripts)
 
-**Latest topology research update (R640):** [Intrinsic contact curvature, genuine disjoint two-hit cuts and marked finite orbit obstructions](research/R640-intrinsic-contact-curvature-genuine-disjoint-two-hit-cuts-and-marked-finite-orbit-obstructions.md) — 37 independently reviewed source files. Componentwise abstract curvature excludes every ramification-free disk without physical embedding guards; genuine two-hit disks can be simultaneously resolved, and actual four-contact minima cannot carry isolated double circles. Marked genus-two residual width, finite congruence images and exterior invariants are developed separately. General source forcing and triple elimination remain open.
+**Latest topology research update (R641):** [Actual disk-piece trees, four-triple annular banks and secondary cyclic-layer structure](research/R641-actual-disk-piece-trees-four-triple-annular-banks-and-secondary-cyclic-layer-structure.md) — 33 independently reviewed source files. Supplied intrinsic paired disks have tree decompositions and actual embedded resolutions; the four-contact four-triple chart forces unit linking, geometric width two, and (with the hyperbolic guard) essential pants. Secondary cyclic-layer essential surfaces and marked finite-orbit obstructions remain conditional. General source forcing and triple elimination remain open.
 
 ### Topology: common-kernel systoles
 
