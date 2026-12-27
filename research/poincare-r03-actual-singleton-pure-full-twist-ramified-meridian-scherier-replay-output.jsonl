@@ -1,0 +1,1 @@
+{"eligibleOrderedPairs":24,"markedDegreeThreeBases":72,"closedSingleFullTwistWitnesses":96,"singleCounts":{"-1,0,-1":24,"-1,2,-1":24,"1,0,1":24,"1,1,1":24},"nonzeroTwistZeroCoefficientWitnesses":48,"canonicalZeroCoefficientRows":{"0":[{"k":0,"m":0}],"2":[{"k":0,"m":0},{"k":-2,"m":1}],"3":[{"k":0,"m":0},{"k":2,"m":2}]}}

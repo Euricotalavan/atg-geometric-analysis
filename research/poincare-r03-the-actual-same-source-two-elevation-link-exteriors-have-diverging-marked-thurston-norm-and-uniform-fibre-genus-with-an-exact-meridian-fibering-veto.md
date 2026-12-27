@@ -1,0 +1,98 @@
+# The actual same-source two-elevation link exteriors have diverging marked Thurston norm and uniform fibre genus, with an exact meridian fibering veto
+
+R639. Retain the actual same-source, same-ramified-knot, fixed lower bridge number pure pseudo-Anosov normalizations of an oriented integral homology sphere as in the newly proved genuine irregular punctured bridge-distance and essential-surface theorems. The actual two-elevation-link exterior \(E_n\) is eventually hyperbolic, and \(D_n=d_{T,n}(R_n\cup J_n)\to\infty\), the **actual** punctured link bridge distance. Fix the original signed linking \(\ell=\operatorname{lk}(R_n,J_n)=2d\ne0\) across these normalizations; \(d\) is odd by the actual Cappell–Shaneson register. Keep the actual meridian basis of \(H^1(E_n;\mathbb Z)\cong\mathbb Z^2\) as the markings. All the following hold for sufficiently large \(n\) with \(D_n>4\).
+
+1. For every nonzero integral relative two-homology class \(z\in H_2(E_n,\partial E_n;\mathbb Z)\), its true Thurston norm satisfies
+\[
+                 x_n(z)\ \ge\ D_n/4-1\ >0.
+\]
+In particular the minimum of nonzero integral marked norm values tends to infinity, without fixing a direction in the lattice.
+2. For any actual primitive meridian cohomology class \(\phi=(x,y)\) with \(\gcd(x,y)=1\), its Poincaré–Lefschetz dual has a genuine oriented norm-minimizing representative with nonzero-class connected components, each actually essential, and coherently oriented essential meridional-longitudinal boundary slopes on the two actual cusp tori, with exact total boundary counts
+\[
+ r_R=\gcd(|x|,|\ell y|), \qquad
+ r_J=\gcd(|y|,|\ell x|),\qquad r_R+r_J\le|\ell|+1.
+\]
+Every connected component of this representative has genus at least
+\[
+                    D_n/8-|\ell|/2
+\]
+(ceil at integral genus). In particular this holds uniformly over **all** primitive directions. The exact marked norm parity for all integral \(\phi=(x,y)\) is \(x_n(\operatorname{PD}\phi)\equiv x+y\pmod2\).
+3. Every actual fibration \(E_n\to S^1\) with connected orientable compact fibre has the same exact boundary-count register in its primitive meridian cohomology class, and its true fibre genus satisfies the same uniform lower bound. Thus if these exteriors fibre in some primitive classes, even varying with \(n\), their fibre genera diverge. If the original source was simply connected and the genuine marked \(R\) bounds the supplied embedded disk in a known ball, neither pure ramified-meridian class \((\pm1,0)\) can be fibre-induced once \(D_n>4|\ell|\). This last obstruction is a statement about the actual punctured two-knot exterior and an actual fibre extension after the true singleton meridian filling; no conclusion that the original arbitrary closed source is standard is inferred.
+
+## 1. The actual norm and essentializing one component without class cancellation
+
+Write \(E=E_n\), \(D=D_n\). Its true compact orientable irreducible boundary-irreducible hyperbolic two-torus exterior and actual essential-surface inequality
+\[
+                 D\le4(2g(S)+|\partial S|-1)
+\]
+for each actual connected orientable essential surface of nonpositive Euler characteristic are the preceding exact theorem (not just an unmarked existence result). In particular \(D>4\) excludes essential tori and annuli. The relative integral homology group is genuinely dual to the marked \(H^1\) by orientable Poincaré–Lefschetz duality. Use W. P. Thurston, *A norm for the homology of 3-manifolds*, Memoirs AMS 339 (1986), 99–130, primary Theorem 1, Lemma 1 and definition pp.101,103–104:
+https://people.math.harvard.edu/~ctm/home/text/others/thurston/norm/norm.pdf#page=2
+https://people.math.harvard.edu/~ctm/home/text/others/thurston/norm/norm.pdf#page=3
+https://people.math.harvard.edu/~ctm/home/text/others/thurston/norm/norm.pdf#page=4
+These supply an actual embedded oriented proper representative of every integral relative class, the norm as the minimum of \(\chi_-(S)=\sum_i\max(0,-\chi(S_i))\) of such representatives, and the triangle inequality, homogeneity and extension to the real pseudonorm. The integer minimum is attained because it is a minimum over a nonempty subset of nonnegative integers.
+
+Every actual connected orientable proper surface of nonnegative Euler characteristic represents zero in relative homology here. A sphere bounds a ball by actual irreducibility. For a disk, the true boundary curve must be inessential in the ambient incompressible torus boundary, hence the disk joined to an actual boundary disk bounds a sphere and its relative class vanishes. A compressible torus compresses to a sphere (its true essential loop is nonseparating), preserving relative class, so also has class zero. An incompressible torus is either boundary parallel (relative zero) or would violate \(D>4\). For an annulus, a compression along its genuine core separates it into two proper disks, hence preserves the now zero relative class; a boundary compression along an essential proper arc gives a proper disk, likewise. If incompressible and boundary-incompressible, it is either boundary parallel or forbidden by \(D>4\). These actual oriented surgeries preserve relative class by the ordinary surgery cobordism (use two oppositely oriented parallel copies of the cutting disk; for a boundary compression the remaining trace is on the actual boundary, hence zero in relative homology). Thus every orientable connected nonnegative-Euler component is relative-homologically zero, including components that were initially compressible. This proves there are no nonzero integral norm-zero classes and the pseudonorm is genuinely nondegenerate by Thurston's theorem.
+
+Let \(z\ne0\) and choose a genuine embedded norm-minimizer. Remove any null relative-homologous components; this cannot increase norm and preserves \(z\), so it is still a minimizer. In fact no negative-Euler null component could occur in any minimizer, as deleting it strictly improves norm. All remaining components \(S_i\) have nonzero relative classes \(z_i\) and \(\chi(S_i)<0\). Each \(S_i\) independently minimizes the norm of \(z_i\): by the proven Thurston triangle inequality
+\[
+ x(z)\le\sum_i x(z_i)\le\sum_i(-\chi(S_i))=x(z).
+\]
+As every summand has a separate nonnegative gap, equality holds termwise. This isolates a connected actual component's class and avoids having to find any compression disk disjoint from **other** components, or to assume that homology classes in the union do not cancel.
+
+We verify each such actual \(S_i\) is essential. An interior compression of this component alone along an essential loop increases total Euler characteristic by two and preserves its relative class. If the loop is nonseparating, the resulting connected surface has strictly smaller \(\chi_-\) since the original has \(\chi<0\). If it is separating, no resulting sphere can occur (the loop would already bound a disk in the original surface); at most one resulting disk can occur, since two disks would give original \(\chi=0\). Consequently the removal of any positive Euler characteristic term still leaves a strict \(\chi_-\) decrease, of at least one. This contradicts the individual norm minimality just proved. Thus the component is incompressible (ordinary Loop theorem). An essential boundary compression likewise preserves its relative class and increases total Euler characteristic by one. A separating such boundary arc cannot cut off a disk (it would be boundary-parallel in the original surface), and a connected outcome again has a strictly smaller \(\chi_-\). Thus every boundary compression would be a strict norm decrease and is impossible. A boundary-parallel component would have relative class zero, which has been excluded. The scope of the preceding actual essential-surface inequality therefore applies to this **very** embedded component. It gives
+\[
+ -\chi(S_i)=2g(S_i)+|\partial S_i|-2\ \ge D/4-1 .
+\]
+At least one such component exists, so summing proves \(x(z)\ge D/4-1\). This is valid for every nonzero integral \(z\), including nonprimitive classes and disconnected minimizing representatives.
+
+## 2. The actual boundary lattice of primitive norm representatives
+
+The actual link-complement integral homology calculation gives \(H_1(E;\mathbb Z)\) freely generated by its carried oriented meridians \(\mu_R,\mu_J\). With the true preferred longitudes of the two components in the given integral homology sphere, the actual inclusion homology formulas are
+\[
+        [\lambda_R]=\ell[\mu_J],\qquad
+        [\lambda_J]=\ell[\mu_R].
+\]
+They follow by evaluating the two usual oriented linking homomorphisms on these loops: a preferred longitude has self-linking zero and mutual linking \(\ell\). This uses the actual oriented link markings; it is not an identification of an arbitrary lower-lifted longitude with the preferred knot longitude. The meridian cohomology class \(\phi=(x,y)\) has \(\phi(\mu_R)=x,\phi(\mu_J)=y\). Its restriction to the two actual cusp tori is therefore given in their marked \((\mu,\lambda)\)-bases by \((x,\ell y)\) and \((y,\ell x)\).
+
+On each torus the signed boundary homology of an oriented proper representative of \(\operatorname{PD}\phi\) is the torus Poincaré dual of this restriction, up to the fixed boundary-orientation sign. Thus its two nonzero boundary classes have divisibilities
+\(r_R=\gcd(|x|,|\ell y|)\), \(r_J=\gcd(|y|,|\ell x|)\).
+Both are positive because \(\ell\ne0\) and the primitive pair is nonzero. This determines **algebraic** counts; we need actual coherent geometric boundary counts. We may take the actual minimizing representative in §1 with all boundary circles essential in the ambient tori: otherwise choose an innermost inessential boundary circle bounding a disk in its ambient boundary disjoint from the other actual circles, cap that component by a pushed copy of this genuine disk, and round in its product collar. This preserves its relative class, increases Euler characteristic by one, cannot increase norm and removes an actual boundary component. Repeating (or choosing least boundary count among minimizers) eliminates all inessential circles. In fact a cap on a nonzero negative-Euler norm-minimizing component would strictly improve norm, so these cannot persist.
+
+On each torus all the true essential disjoint boundary circles are mutually parallel. If some have opposite orientations, two successive such opposite-oriented circles bound an actual annulus on the torus with no other boundary circles in its interior. Choose genuine product collars of the compact embedded surface at its boundary. Attach that annulus to the two indicated collars and replace their last small strips by a parallel annulus moved slightly into the boundary collar of the exterior, rounding its two real joins. Since the intervening annulus contains no other boundary curves and the rest of the compact surface off its boundary collars is separated from that torus patch, choose the push depth so the new annular part misses every other actual surface piece. Thus the output is embedded oriented and the two actual boundary circles are eliminated. Its relative homology is unchanged (the annulus lay on the boundary), and total Euler characteristic is unchanged by gluing along circles of Euler characteristic zero. The affected connected surfaces had negative Euler characteristic; joining two such components adds their negative Euler characteristics, and joining a component to itself leaves its Euler characteristic unchanged. Thus no positive-Euler term is created, and the exact norm is unchanged. No extra null negative-Euler component can arise, since deleting it would contradict this still minimal value. Repeat at both tori. The eventual actual norm-minimizer has all remaining essential circles coherently oriented on each torus, so their geometric counts are precisely the two divisibilities above. These actual boundary annulus cancellations are also the usual coherent-boundary step in Thurston's primary proof of the relative norm, p.106 (https://people.math.harvard.edu/~ctm/home/text/others/thurston/norm/norm.pdf#page=5); here the geometric construction is explicit.
+
+For a primitive pair \(\gcd(x,y)=1\) we have
+\[
+ r_R=\gcd(|x|,|\ell|),\qquad r_J=\gcd(|y|,|\ell|).
+\]
+This includes coordinate-zero cases, with \(\gcd(0,|\ell|)=|\ell|\) and the other coordinate of absolute value one. Indeed each prime power in the first gcd cannot receive any further prime factor from \(y\) because \(x,y\) are coprime, and conversely. These positive divisors of \(|\ell|\) are coprime, so \(r_Rr_J\le|\ell|\) and
+\[
+ r_R+r_J\le r_Rr_J+1\le|\ell|+1.
+\]
+No actual geometric minimal boundary count was assumed from a linking matrix alone; it was realized by the explicit relative-norm preserving annulus operations.
+
+There is also no closed nonzero-relative component hidden in this representative: \(H_2(E;\mathbb Z)\) is generated by the true peripheral torus classes, whose images in \(H_2(E,\partial E;\mathbb Z)\) are zero. For the generation use the actual long exact homology sequence of \((Q_n,E)\): excision over the two filled tubes gives \(H_3(Q_n,E;\mathbb Z)\cong\mathbb Z^2\) generated by the two genuine relative solid-torus fundamental classes, whose boundaries are exactly those tori, and \(H_2(Q_n;\mathbb Z)=0\). Thus the asserted absolute-to-relative map vanishes. All components of the minimizing representative continue to represent nonzero relative classes (otherwise deleting reduces norm), and hence have actual boundary. There are at most \(r_R+r_J\) of them. Each remains independently essential by §1, applied to this new still minimizing representative, and has at most \(|\ell|+1\) boundary components. The exact actual distance inequality then gives
+\[
+ 2g(S_i)+|\partial S_i|-1\ge D/4,\qquad
+ g(S_i)\ge \frac{D/4-|\ell|}{2}.
+\]
+This is the uniform bound for **every** connected component of this supplied genuinely coherent minimizing representative, not an unsupported claim about arbitrary surfaces meeting fewer boundary curves.
+
+Because orientable negative-Euler surfaces have \(-\chi\equiv|\partial|\pmod2\), the norm value for a primitive pair is congruent to \(r_R+r_J\) modulo two. As \(\ell\) is even, the parity of \(\gcd(|x|,|\ell|)\) agrees with that of \(x\) and similarly for \(y\) (including zero coordinates). Hence the claimed parity \(x_n(\operatorname{PD}\phi)\equiv x+y\pmod2\) follows. For all integral pairs use the norm's homogeneity on their primitive direction (and norm zero for the zero pair). This recovers the exact fixed lattice parity independently of any fibre assumption.
+
+## 3. Actual fibred directions and the pure ramified-meridian veto
+
+Suppose the actual \(E\) admits a fibration over \(S^1\) with connected fibre \(F\). Its cohomology class \(\phi\) is primitive: the projection induces an epimorphism onto \(\mathbb Z\) for a bundle with connected fibre; conversely if initially allowing multiple fibre components, the fibre components are cyclically permuted in the connected total space and the projection image index is their number, so a primitive fibred class has connected fibre. Orient \(F\) using the actual orientable total manifold and base. Its boundary on each real cusp torus is exactly the collection of circles in the restriction of the fibration. Each torus is the mapping torus of one cyclic orbit of these genuine fibre boundary circles; the image of its fundamental group in \(\mathbb Z\) is the subgroup of index equal to the size of that orbit. For the torus-coordinate restriction \((x,\ell y)\) or \((y,\ell x)\), this index is precisely \(r_R\) or \(r_J\) above. Hence the actual fibre's own geometric boundary count satisfies the same \(|\partial F|\le|\ell|+1\), independently of a norm-minimizer comparison.
+
+A fibre is incompressible and boundary-incompressible in its mapping torus: the associated infinite cyclic covering is \(F\times\mathbb R\) with boundary \(\partial F\times\mathbb R\); a compression or boundary-compression disk would lift there, and retraction to \(F\) would contract an essential closed loop or homotope an essential proper arc into \(\partial F\), respectively. The fibre represents the nonzero dual class of its primitive epimorphism and is not boundary-parallel. Its Euler characteristic is negative in our high-distance hyperbolic exterior, as the nonnegative-Euler relative classes were excluded in §1. Consequently the actual essential-surface inequality directly gives
+\[
+                         g(F)\ge D/8-|\ell|/2 .
+\]
+This holds for all genuine fibred directions, even varying with \(n\). No use of virtual fibering or an assumed fibre-face occurrence is made.
+
+Now assume specifically the original closed source is simply connected and the actual carried \(R\) is a genuine unknot with its embedded spanning disk in a known ball \(B\). Suppose \(E\) fibres inducing the pure ramified-meridian class \(\phi=(\pm1,0)\). On the true \(J\)-torus its restriction has value zero on \(\mu_J\) and value \(\pm\ell\ne0\) on \(\lambda_J\), so every one of its \(r_J=|\ell|\) genuine fibre boundary circles is a meridian of \(J\). On the \(R\)-torus it has exactly one fibre boundary circle. Fill the actual \(J\)-torus by its **original meridian**, which recovers \(Q-\operatorname{int}\nu R\), not a different surgery recipient. The fibration extends over this genuine meridian solid torus: cap the \(|\ell|\) boundary circles on each fibre by disks; their monodromy permutes these disks cyclically in the one actual \(J\)-torus orbit, and the corresponding disk homeomorphisms extend over the disks by standard boundary extension. Their mapping torus is one genuine solid torus whose meridian is precisely the indicated old fibre boundary slope \(\mu_J\). It therefore gives the same marked meridian filling up to the actual usual solid-torus collar identification. The capped connected fibre \(\widehat F\) retains genus and has exactly one remaining boundary circle.
+
+The actual exterior \(Q-\operatorname{int}\nu R\) has fundamental group \(\mathbb Z\), independently of any recognition theorem for \(Q\). Indeed cut along the original genuine known ball sphere containing \(R\). The inside knot exterior-with-sphere-boundary is a solid torus with a known open ball removed: cap the known \(B\) by an external known ball, where the genuine \(R\) is an ordinary unknot. The outside punctured actual \(Q\) has trivial fundamental group by ordinary van Kampen gluing the known ball back along its sphere and the stipulated simple connectivity. The actual common sphere has trivial group, so the real exterior has group \(\mathbb Z*1=\mathbb Z\). For its new genuine connected-fibre bundle, the fibration projection surjects onto \(\mathbb Z\), so on this total group it must be an isomorphism. Its kernel is the injected group of \(\widehat F\), hence trivial. The connected orientable \(\widehat F\) with one boundary component is therefore a disk. Since the capping did not change genus, the original \(F\) has genus zero and the actual \(|\ell|+1\) boundary circles. Its actual essential-surface inequality would give
+\[
+                           D\le4|\ell|.
+\]
+For \(D>4|\ell|\) this is impossible. Thus the two true pure ramified-meridian directions do not fibre in these sufficiently high-distance exterior normalizations, even in the known-sphere source row. This obstruction uses only the genuine unknot exterior group with the stipulated simply connected source and an actual assumed fibre; it neither asserts that the exterior always fibres in some other direction nor recognizes an arbitrary closed source. ∎

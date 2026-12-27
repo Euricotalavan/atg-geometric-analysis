@@ -6,7 +6,7 @@ Which metric spaces admit one compatible system of tensor spectral prices? This 
 
 [English manuscripts, PDFs and verification programs](#manuscripts)
 
-**Latest topology research update (R638):** [Actual triple type-tree structure, marked disk gluing and unbounded contact pressure](research/R638-actual-triple-type-tree-structure-marked-disk-gluing-and-unbounded-contact-pressure.md) — 43 independently reviewed source files. Genuine triple type-circle contact flow and channel bounds, marked cut resolution and sphere-product ambient gluing, exact two-triple ribbon replays and branch-bearing contact disk constraints. Canonical same-source high-distance normalizations can force unbounded minimum singleton contacts; arbitrary source forcing and general physical triple elimination remain open.
+**Latest topology research update (R639):** [Actual paired-disk reference cycles, four-contact curvature and marked genus-two bank restoration](research/R639-actual-paired-disk-reference-cycles-four-contact-curvature-and-marked-genus-two-bank-restoration.md) — 39 independently reviewed source files. Actual acyclic marked reference disks admit a strict physical reduction; inward-reference sign, abstract pairing collisions and exact four-contact curvature restrictions remain. Genuine genus-two high-bank restoration and marked cap exclusions, actual circle exchanges, local full-twist restrictions and hyperbolic exterior norm estimates. General source forcing is still open.
 
 ### Topology: common-kernel systoles
 
