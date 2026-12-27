@@ -6,7 +6,9 @@ Which metric spaces admit one compatible system of tensor spectral prices? This 
 
 [English manuscripts, PDFs and verification programs](#manuscripts)
 
-**Latest topology research update (R650):** [Actual slit handlebodies and guarded hyperbolic ribbon exclusions](research/R650-actual-slit-handlebodies-and-guarded-hyperbolic-ribbon-exclusions.md) — 25 dual-reviewed analytic notes and 15 exact replay files. Actual exchanged-only upper handlebody, nonfree nested preserved bank, conditional all-short two-triple width-four hyperbolic exclusion, and compact cone wall action. Arbitrary-source forcing remains open.
+**Latest topology research update (R651):** [Width-four two-triple exclusion and actual marked cap structure](research/R651-width-four-two-triple-exclusion-and-actual-marked-cap-structure.md) — 27 dual-reviewed analytic notes and 18 exact replay files. Every supplied actual width-four minimum with exactly two ordinary projected triples is excluded; independent full and compact replays give zero survivors. Four or more triples and arbitrary-source forcing remain open.
+
+[Previous R650: actual slit handlebodies and guarded hyperbolic ribbon exclusions](research/R650-actual-slit-handlebodies-and-guarded-hyperbolic-ribbon-exclusions.md).
 
 [Previous R649: simultaneous clean pockets and hyperbolic subgroup rigidity](research/R649-simultaneous-clean-pocket-width-descent-and-hyperbolic-subgroup-rigidity.md).
 
