@@ -6,7 +6,9 @@ Which metric spaces admit one compatible system of tensor spectral prices? This 
 
 [English manuscripts, PDFs and verification programs](#manuscripts)
 
-**Latest topology research update (R647):** [Width-four triple-point obstruction and actual marked bank structure](research/R647-width-four-triple-point-obstruction-and-actual-marked-bank-structure.md) — 35 independently reviewed analytic notes. A supplied actual width-four minimum cannot be triple-free and has at least two ordinary triple values; further marked configurations and peripheral obstructions are exact. Arbitrary-source forcing remains open.
+**Latest topology research update (R648):** [Width-four two-triple ribbon census and clean-pocket structure](research/R648-width-four-two-triple-ribbon-census-and-clean-pocket-structure.md) — 15 independently reviewed analytic notes and 10 exact replay/support files. Necessary two-triple ribbon census and exact clean-pocket width reduction; four opposite-endpoint labeled candidates and the general source-forcing gap remain.
+
+[Previous R647: width-four triple-point obstruction](research/R647-width-four-triple-point-obstruction-and-actual-marked-bank-structure.md).
 
 [Previous R646: six-contact deficit frontier](research/R646-six-contact-deficit-frontier-and-marked-genus-bank-structure.md).
 
