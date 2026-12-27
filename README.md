@@ -6,7 +6,9 @@ Which metric spaces admit one compatible system of tensor spectral prices? This 
 
 [English manuscripts, PDFs and verification programs](#manuscripts)
 
-**Latest topology research update (R646):** [Six-contact deficit frontier and marked genus-bank structure](research/R646-six-contact-deficit-frontier-and-marked-genus-bank-structure.md) — 14 independently reviewed analytic notes. Exact curvature, genus and incidence identities sharpen the genuine six-contact residuals; known-ball and marked core comparisons remain explicitly conditional. Arbitrary-source forcing remains open.
+**Latest topology research update (R647):** [Width-four triple-point obstruction and actual marked bank structure](research/R647-width-four-triple-point-obstruction-and-actual-marked-bank-structure.md) — 35 independently reviewed analytic notes. A supplied actual width-four minimum cannot be triple-free and has at least two ordinary triple values; further marked configurations and peripheral obstructions are exact. Arbitrary-source forcing remains open.
+
+[Previous R646: six-contact deficit frontier](research/R646-six-contact-deficit-frontier-and-marked-genus-bank-structure.md).
 
 [Previous R645: six-contact zero-high/middle recognition](research/R645-six-contact-zero-high-middle-recognition-and-marked-contact-majority.md).
 

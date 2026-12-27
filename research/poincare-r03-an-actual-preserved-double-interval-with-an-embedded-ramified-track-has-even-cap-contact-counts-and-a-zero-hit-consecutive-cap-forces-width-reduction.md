@@ -1,0 +1,70 @@
+# An actual preserved double interval with an embedded ramified track has even cap contact counts, and a zero-hit consecutive cap forces width reduction
+
+**R644. Scope.** Retain the actual fixed simple-threefold presentation \(p:Q\to S^3\), its actual oriented ramified unknot \(R\) and singleton knot \(J\), and its genuine embedded oriented spanning disk \(\Delta\), in the integral homology sphere setting of the previous double-interval theorem. Use its actual radial branch preparation and generic ordinary pair normalization. The contact points with \(J\) and all their signs are retained.
+
+Supply one actual preserved-type normalized interval, so that its two genuine point tracks on the disk are \(a_R\) joining the two actual \(R\)-boundary points, and \(a_J\) joining the two actual singleton hits. Their projected paths agree, with the actual normalized interval parameter. Require that \(a_R\) is an embedded proper arc of the genuine disk, with its two distinct endpoints on \(R\) and otherwise in the interior of the disk. This guard in particular holds for a clean preserved interval in the preceding theorem; it also permits triple occurrences provided this true ramified track remains embedded. We do not require the other track to be embedded. Their interiors project into the ordinary locus and miss both carried knots. Write \(i,j\) for the corresponding actual singleton contacts. They have opposite signs by the previous theorem.
+
+Let the true two caps of the disk be \(D_0,D_1\), obtained by cutting along the actual \(a_R\), each bounded by that arc and its corresponding actual subarc of the literal \(R\). Let \(k_0,k_1\) be their numbers of actual singleton hits. Then
+\[
+                         k_0+k_1=w,\qquad
+                         k_0\equiv k_1\equiv0\pmod2 .       \tag{1}
+\]
+Suppose in addition that \(i,j\) are consecutive actual hits along one specified actual oriented subarc of \(J\) (it contains no other old disk contact), and use the cap whose \(R\) boundary subarc is carried to that very same oriented \(K\)-subarc by the genuine longitudinal degree-one maps. If this cap has zero singleton hits, then there exists an actual embedded spanning disk of the **same literal \(R\)** with strictly smaller width, without changing the presentation \(p\) or either actual carried knot. Thus at a genuine width minimum this particular cap has at least two actual singleton hits. When the singleton track and both of its endpoints are on the other cap side, these are at least two other hits.
+
+This is a sufficient conditional reduction. It does not infer the existence of an appropriate preserved interval, consecutive pair, embedded track, or zero-hit cap for an arbitrary source. Even in the clean case no pair-specific cancellation is asserted unless the stronger genuine embedded-shadow bridge-marking test is supplied.
+
+## 1. Exact common-collar paths and cap parity
+
+Take the true common small lower knot tube and its genuine two upper elevation tubes, using the prepared actual radial disk collars. We may make it sufficiently small to leave all ordinary compact middle parts of both interval tracks outside the tube; their only parts inside it are the specified actual radial end pieces. This follows from the true normalized lower curve, whose interior is disjoint from \(K\), by compactness away from its endpoints. Near the endpoints the precise paired radial chart of the preceding theorem applies. The genuine ordinary compact covering is
+\[
+ P=Q-\operatorname{int}\nu(R\cup J)\longrightarrow
+ E_K=S^3-\operatorname{int}\nu K.
+\]
+Its true punctured spanning disk is \(F=\Delta-\operatorname{int}\nu(R\cup J)\). Denote the truncated actual tracks still by \(a_R,a_J\), oriented from the first lower endpoint to the second. Their two different actual initial points \(u_i,x_i\) lie respectively on the ramified and singleton peripheral cuffs of \(F\); likewise their terminal points \(u_j,x_j\). Because the truncation uses the genuine full inverse tube, the two ordinary tracks STILL have exactly equal lower paths with identically marked lower endpoints:
+\[
+                     p(a_R)=p(a_J)=c,\qquad
+                     p(u_i)=p(x_i),\quad p(u_j)=p(x_j).    \tag{2}
+\]
+The two initial points, and the two terminal points, are genuinely distinct ordinary lifts.
+
+For either actual cap, let \(\delta_R:u_i\to u_j\) be the genuine outer-\(R\)-cuff subpath of \(F\) given by the old boundary collar along the indicated \(R\)-subarc of the cap, with its direction chosen to match the orientation of the two paths in (2); either direction along \(R\) is allowed. Its lower projection is a longitudinal peripheral path on the true lower tube torus over the indicated actual \(K\)-subarc. The angular coordinate is the actual old ramified collar marking, not an independently chosen framing. The same lower torus path has a unique lift \(\delta_J\) to the true singleton tube torus, starting at \(x_i\) and ending at \(x_j\), because this genuine ordinary peripheral covering is degree one. In particular \(p(\delta_J)=p(\delta_R)\) exactly and it follows the specified actual longitudinal subarc of the literal \(J\). These paths are all in the true ordinary exteriors and there is no use of a homotopy through a branch circle.
+
+Consider the based lower loop
+\[
+                       g=p(a_R\delta_R^{-1})=
+                         p(a_J\delta_J^{-1}).             \tag{3}
+\]
+Its two expressions are the projections of two genuinely closed upper loops, respectively based at the distinct actual ordinary points \(u_i,x_i\) over its same lower basepoint. Consequently the actual ordinary monodromy permutation of \(g\) fixes these two sheet labels and hence the remaining third. This is a literal covering-path argument, independent of whether the projected cap disk is embedded.
+
+The actual cap, after removing the true common tube portions, is a disk with \(k\) punctures, where \(k\) counts all genuine \(J\)-hits in that cap. Its outer boundary is the loop \(a_R\delta_R^{-1}\), up to orientation and rounding of its two actual ordinary corners. This follows directly from its true proper ramified track, the genuine small radial collar and the transverse singleton meridian-disk pieces of \(\Delta\). Every puncture's boundary is one genuine meridional cuff on the singleton torus; its lower loop is an actual lower meridian to exponent \(+1\) or \(-1\), with actual monodromy a transposition in either case. In the planar punctured cap the outer boundary class is a product of actual based conjugates of those oriented inner cuff classes, up to inversion. Applying the sign character of the true monodromy therefore gives
+\[
+                   \operatorname{sgn}\rho(g)=(-1)^k .
+\]
+The left side is \(+1\) by the two genuinely closed lifts of (3). Thus \(k\) is even, for either cap independently. No assumption about the cap's lower image being injective or about a lower cap spanning a simple loop is needed. Each singleton hit lies in precisely one of the two actual cap interiors, since the actual \(a_R\) interior misses \(J\); hence \(k_0+k_1=w\), proving (1).
+
+If a chosen actual cap has \(k=0\), it is literally an unpunctured true disk after the indicated collar truncation. Thus \(a_R\delta_R^{-1}\) is null in the genuine \(F\), and (3) yields \(g=1\) in the genuine lower knot group. This is stronger than the monodromy equality alone.
+
+## 2. Exact comparison with the actual same-scar return rim
+
+Suppose that the cap with \(k=0\) is the one corresponding to a specified subarc of \(J\) along which the contacts \(i,j\) are consecutive. Since their signs are opposite, this actual outside interval of \(J\) returns to one of the two genuine scars of the actual cut bank. This is the real transverse through-interval chart of the small thickening of \(\Delta\): at the first contact the oriented \(J\) exits one scar, and at the opposite-sign second contact it enters the same scar. If we oriented the specified subarc oppositely, use the reversed return path. The genuine scar is the copy \(F_\varepsilon\) of the literal \(F\) in the actual punctured-disk cut bank of the faithful-cut-bank theorem. Let \(\eta:F\to F_\varepsilon\) denote its real collar copy. Near the singleton cuffs choose the actual through-product adapted to these transverse local contact disks, as in that prior theorem, and use its small peripheral collar tracks
+\[
+                      h_i:x_i\to \eta(x_i),\qquad
+                      h_j:x_j\to \eta(x_j)
+\]
+on the literal \(J\)-tube torus. In particular these are the actual short motions on the indicated genuine side of each contact, not formal paths in an arbitrary other meridian torus.
+
+The genuine scar path \(\beta=\eta(a_J)\) is an allowed arbitrary path between those marked cuff points. A product homotopy of its actual collar identifies it in \(P\), with endpoints fixed on the scar, with \(h_i^{-1}a_Jh_j\). The actual annular return side has a spanning path \(s\) from those same marked points which is homotopic on the true \(J\)-peripheral torus, relative endpoints, to \(h_i^{-1}\delta_Jh_j\). To verify the latter specifically in the genuine outside interval, note that the chosen cap \(R\)-subarc and the stated \(J\)-subarc follow exactly the same actual longitudinal interval of \(K\), by the degree-one longitudinal markings. The path \(\delta_J\) in §1 therefore runs along the true peripheral tube of that interval and no other longitudinal circuit. The two short tracks \(h_i,h_j\) lie in the two real contact through-products. At opposite signs the first scar endpoint is the exit end of the first product and the second is the entry end of the second product, on that genuine outside return interval. Concatenating the short end paths to \(\delta_J\) may backtrack a short longitudinal piece at either end; it remains in the indicated peripheral longitude interval enlarged only by these two little end collars. Cancelling these longitudinal backtracks in that true product torus region gives a path on the actual lateral outside return annulus with the same angular winding. More explicitly lift the chosen longitudinal interval to a real interval coordinate and trivialize its genuine circular meridian fibres. The concatenation has endpoints on the indicated outside-annulus end levels and no full extra longitudinal winding. Its lifted angular displacement, including the two short end paths, determines one integer relative winding. Choose an embedded spanning graph arc on that lateral annulus with that very angular displacement. The two paths are homotopic relative endpoints in the enlarged true product region by interpolation of their real longitudinal and angular lifts. This is the actual annular winding allowed in the marked return test.
+
+The genuine based lower loop of the marked scar path followed by the inverse annular path is now trivial:
+\[
+ [p(\beta s^{-1})]
+       =[p(h_i^{-1}(a_J\delta_J^{-1})h_i)]
+       =1
+\]
+in the genuine lower knot group (with the basepoint moved by the actual \(p(h_i)\)). The last equality is the true unpunctured cap disk of §1, via (3). This argument preserves the actual upper and lower endpoint labels; it does not mistake the ramified outer cuff subarc for an actual arc of the singleton tube without first taking its unique degree-one peripheral lift.
+
+Apply the actual arbitrary-scar-path double-coset theorem. Its hypothesis is precisely such a lower null return word, allowing an arbitrary \(\beta\) with these true endpoint marks and an arbitrary integral winding of the true lateral \(s\). It implies that the genuine scar map has nontrivial kernel, so ordinary compression of the real punctured spanning disk in \(P\) and recapping its true retained meridian and longitude cuffs supplies a genuine embedded spanning disk of the same \(R\) with strictly fewer actual \(J\)-contacts. None of the knots, the original projection, or the source is changed. This need not be the particular pair cancellation by a supplied embedded bridge disk. If the track and additional genuine embedded-shadow markings give the protected simple-rim bridge test, one can separately apply that stronger local construction; we do not infer it solely from the group equality established here.
+
+Thus in a genuine spanning-disk width minimum the chosen consecutive-return cap cannot be unpunctured. Its proven parity then gives \(k\ge2\). If the genuine singleton track has both of its endpoints on the other cap's interior side (for example a clean interval whose singleton track lies on that other side of the proper ramified track), none of the two selected hits belong to this cap, so the required two hits are other actual contacts. No assertion that either actual cap must have this placement, that the consecutive cap must be empty, or that the original projection admits a universally small-width disk is made.
+
+**Dependencies.** The genuine pair normalization, embedded clean tracks and endpoint signs are `poincare-r03-the-actual-projected-ramified-spanning-disk-has-a-normalized-double-interval-pairing-with-exact-contact-sign-and-mixed-access-budget.md`. The genuine cut collar and faithful lower marking are `poincare-r03-the-actual-spanning-disk-width-minimum-has-a-faithful-cut-bank-and-a-global-lower-knot-group-return-rim-veto.md`. The arbitrary path and all-annular-windings width reduction is `poincare-r03-every-actual-same-scar-singleton-return-at-a-spanning-disk-width-minimum-has-a-nontrivial-marked-double-coset-in-the-lower-knot-group.md`; the independent stronger embedded shadow test is `poincare-r03-an-actual-same-scar-singleton-return-arc-has-a-protected-bridge-disk-word-test-that-cancels-two-opposite-spanning-disk-hits.md`. All operations above retain the original branch labels and the actual full lower knot group.
