@@ -6,7 +6,9 @@ Which metric spaces admit one compatible system of tensor spectral prices? This 
 
 [English manuscripts, PDFs and verification programs](#manuscripts)
 
-**Latest topology research update (R644):** [Complete four-contact source recognition and general marked cap structure](research/R644-complete-four-contact-source-recognition-and-general-marked-cap-structure.md) — 22 independently reviewed analytic notes. A supplied actual marked ramified-unknot ball with at most four singleton contacts recognizes an irreducible simply connected source as the known three-sphere, without triple or lower-hyperbolicity restrictions. General saturation gives exact half-contact width; the inward-shrunk marked cap and nonbipartite exterior-bank register extend structurally. Arbitrary-source small-contact forcing remains open.
+**Latest topology research update (R645):** [Six-contact zero-high/middle recognition and marked contact majority](research/R645-six-contact-zero-high-middle-recognition-and-marked-contact-majority.md) — 12 independently reviewed analytic notes. The complete specified six-contact, triple-bearing, no-isolated-double, zero-high/middle-deficit row is excluded for nonknown irreducible sources. More general marked cap topology, contact-majority and secondary solid-torus constraints support future descent; arbitrary-source forcing remains open.
+
+[Previous R644: four-contact source recognition](research/R644-complete-four-contact-source-recognition-and-general-marked-cap-structure.md).
 
 ### Topology: common-kernel systoles
 
