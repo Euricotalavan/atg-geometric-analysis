@@ -6,7 +6,7 @@ Which metric spaces admit one compatible system of tensor spectral prices? This 
 
 [English manuscripts, PDFs and verification programs](#manuscripts)
 
-**Latest topology research update (R621):** [Nonfree involution rigidity, fibre obstructions and marked commensurability](research/R621-nonfree-involution-rigidity-fibre-obstructions-and-marked-commensurability.md) — 51 independently reviewed source files. Conditional on the same hypothetical nonstandard simply connected source, all positive nonfree involutions in a genuine hyperbolic cap are conjugate; every actual hyperbolic upper cap has Heegaard genus at least three and cannot double-branch over the known sphere. The fibred parent must have genus at least three, and the actual rank-two translation case excludes fibre genera three through five. A general contradiction remains open in this independent route.
+**Latest topology research update (R622):** [Folded Heegaard banks, source-retaining handlebody reassembly and finite symmetry](research/R622-folded-heegaard-banks-source-retaining-handlebody-reassembly-and-finite-symmetry.md) — 58 independently reviewed source files. A genuine hyperbolic closed fibre-reversing cap gives two actual handlebody banks for the same simply connected quotient; the genus-three fibred axis case forces a hyperbolic longitude cap and source Heegaard genus three. A genuine low-contact agreeing comparison retains the source through a strictly smaller cap and yields atoroidal two-handlebody banks in both cover signs. The long six-conjugate hidden commensurator row is impossible, and any long hidden row requires a nontrivial perfect finite quotient of fixed peripheral-killed groups. General arbitrary-source forcing remains open.
 
 ### Topology: common-kernel systoles
 

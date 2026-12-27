@@ -1,0 +1,50 @@
+# The actual genus-six rank-two closed longitude cap has a simply connected dihedral quotient through a closed genus-two bundle
+
+**R622 — a second genuine quotient of the same closed cap, not another presumed presentation of the original source.** Retain the precise actual rank-two genus-six positive-genus row \(g=6,n=3,a=2,|\ell|=1\) and its actual hyperbolic upper longitude cap \(W_0\) of [the twice-marked quotient theorem](poincare-r03-the-actual-rank-two-genus-six-dihedral-axis-genus-two-quotient-is-nonorientably-pseudo-anosov-and-has-a-hyperbolic-closed-upper-cap.md). The original true reflection \(\sigma\) extends across this marked cap with actual quotient \(Q\), the supplied simply connected source. Then the actual vertical \(V=C_3\) also extends, with \(\sigma\) conjugating it to its inverse. There is a genuine closed genus-two oriented surface bundle
+\[
+           \overline W=W_0/V,\qquad H_1(\overline W;\mathbb Z)=\mathbb Z,
+\]
+whose inherited involution \(\bar\sigma\) reverses its actual primitive base character. Its ordinary quotient
+\[
+           Q'=|\overline W/\bar\sigma|
+             =|W_0/(V\rtimes\langle\sigma\rangle)|
+\]
+is a genuine closed oriented simply connected three-manifold. These are actual quotient spaces, and the genuine degree-three intermediate map \(Q\to Q'\) is induced from the same dihedral group of order six. The true closed monodromy of \(\overline W\) is either periodic or pseudo-Anosov, and is necessarily pseudo-Anosov in the Salem polynomial row. No identity of \(Q'\) with \(Q\), no irreducibility of \(Q'\), and no recognition of \(Q'\) from simple connectivity alone is asserted.
+
+## 1. The true simultaneous action and actual cap quotient
+
+In the supplied true rank-two chart the genuine positive isometry group of the upper hyperbolic exterior is generalized dihedral, with the original reflection inverting every positive cusp translation, as in [the marked generalized dihedral theorem](poincare-r03-the-actual-hyperbolic-dihedral-axis-parent-has-a-generalized-dihedral-positive-isometry-group-of-odd-translation-order.md). On an invariant horotorus use the genuine meridian and longitude basis \((\widetilde\mu,\widetilde\lambda)\), with primitive fibration character equal to one on \(\widetilde\mu\) and zero on \(\widetilde\lambda\). The true vertical order-three translation is along the longitude in this torus lattice. For precision, if its translation vector in these coordinates is \((c/3,d/3)\) modulo \(\mathbb Z^2\), the actual vertical quotient has base degree one and the primitive fibre character descends to its boundary torus. This character on the enlarged lattice must take the vector \((c/3,d/3)\) to an integer. Hence \(c=0\) modulo three; since the translation is nontrivial, \(d\) is a unit modulo three. The actual positive \(\sigma\) has boundary linear part \(-I\); an origin shift removes its translation term. Thus the two actions on the true filling torus are simultaneously compatible with the actual \(\widetilde\lambda\) meridian.
+
+Attach the genuine marked longitude solid torus in the coordinates \(D^2\times S^1\) with meridian \(\widetilde\lambda\) and longitude \(\widetilde\mu\). Its two true boundary maps extend as
+\[
+            v(z,u)=(e^{2\pi i d/3} z,u), \qquad
+            \sigma(z,u)=(\overline z,\overline u).
+\]
+They are positive three-dimensional rotations in their respective local charts, and satisfy \(v^3=\sigma^2=1,\ \sigma v\sigma^{-1}=v^{-1}\). The reflection attachment is exactly the original positive strong-involution solid torus cap (its ordinary quotient is a ball) with the original retained boundary marking. Thus its quotient is the same \(Q\), as in the earlier actual closed-longitude theorem, not a new filled version of \(Q\). The finite group on the whole actual \(W_0\) is effective, since its restriction to the original exterior was effective. The added core is a true additional degree-three fixed circle, while the original interior inertia circle \(C\) remains fixed and disjoint from it.
+
+The quotient by the disk rotation is an ordinary solid torus, with genuine disk meridian \(\widetilde\lambda/3\) in the enlarged peripheral lattice. This is the primitive boundary class of the actual genus-two fibre of \(D'=P/V\) supplied by the twice-marked quotient theorem. Consequently the underlier \(\overline W\) is the actual fibre-boundary cap of \(D'\), a genuine closed surface bundle with genus-two fibre. This argument identifies the marked cap slope without assuming in advance that an arbitrary finite action on a closed mapping torus is fibre-preserving. The true monodromy on homology is \(A_0^3\), where \(A_0\) is the actual lower vertical-quotient monodromy from that theorem. In particular \(H_1(\overline W;\mathbb Z)=\mathbb Z\) by the actual \(H_1(D')\) calculation, or the same integral determinant \(|\det(I-A_0^3)|=1\). The inherited positive reflection acts by \(-1\) on its primitive base character: this holds on the original boundary meridian by the actual \(-I\) action and that meridian is a primitive base generator, so persists under the true cap attachment.
+
+Every local stabilizer of this finite smooth positive action on \(W_0\) acts by finite positive rotations in a small invariant three-ball, using the exponential chart of an averaged invariant metric. Their sphere quotients are ordinary spheres (finite positive sphere actions have orientable ordinary disk charts and positive Euler characteristic). Thus \(Q'\) is an ordinary oriented closed three-manifold, including the true dihedral vertices if present. The actual intermediate maps use the indicated subgroups; away from their genuinely finite isotropy loci they have the true indices, so \(Q\to Q'\) has degree three. The statement is about these actual underliers; no replacement by independent abstract groups is involved.
+
+## 2. Ordinary fundamental group of the actual quotient
+
+There is a genuine simply connected universal covering space \(X\) of \(W_0\) (in fact the hyperbolic universal cover of the supplied \(W_0\)). Let \(G\) consist of all lifts to \(X\) of elements of the just constructed finite effective dihedral action. It has the actual exact sequence
+\[
+      1\longrightarrow\pi_1(W_0)\longrightarrow G
+        \stackrel{p}{\longrightarrow} V\rtimes\langle\sigma\rangle
+        \longrightarrow 1 .
+\]
+The lift group acts properly discontinuously with finite stabilizers; a small projected metric ball in \(W_0\) is preserved only by its true stabilizer, and it lifts to disjoint tiny covering balls, establishing the required local discontinuity upstairs. It gives the actual ordinary quotient \(X/G=Q'\). Write \(G_\sigma=p^{-1}(\langle\sigma\rangle)\). Its true quotient \(X/G_\sigma=W_0/\langle\sigma\rangle\) is exactly the original simply connected \(Q\).
+
+Use Armstrong's orbit-space fundamental group theorem for the simply connected cover and the true lift action (Armstrong, [*The fundamental group of the orbit space of a discontinuous group*, 1968](https://www.cambridge.org/core/journals/mathematical-proceedings-of-the-cambridge-philosophical-society/article/abs/fundamental-group-of-the-orbit-space-of-a-discontinuous-group/1FA6260959B5A4D710CD876F9FD03491); also the author's [*Basic Topology*, Theorem 5.13 and its orbit-space application](https://math.mit.edu/~hrm/palestine/armstrong-basic-topology.pdf#page=155)). Its hypotheses here are met by the ordinary invariant local balls and the simply connected contractible \(X\). It identifies the ordinary fundamental group with the group of lifts divided by the normal closure of all elements with a fixed point in \(X\).
+
+Since \(Q\) is simply connected, the fixed-point elements of \(G_\sigma\) normally generate \(G_\sigma\) within that subgroup. Every one of these fixed elements is also a fixed element of the full \(G\). Hence the full normal subgroup of such elements contains \(G_\sigma\), in particular its actual kernel \(\pi_1(W_0)\), and projects to a normal subgroup of the dihedral group containing \(\sigma\). A reflection normally generates this group of degree six: for \(v\) of order three the commutator \(v\sigma v^{-1}\sigma^{-1}=v^2\) generates \(V\). The quotient by the full fixed-element closure is therefore trivial. Armstrong's theorem gives \(\pi_1(Q')=1\), as claimed. This computation does not invoke any recognition of arbitrary simply connected manifolds.
+
+## 3. Exact capped quotient dynamical alternative
+
+The genuine closed genus-two monodromy of \(\overline W\) need not inherit the marked downstairs measured foliations when a marked point has one prong. Work instead with its actual topological closed mapping class \(b_0\); its characteristic polynomial is that of \(A_0^3\), one of
+\[
+        t^4-t^3+t^2-t+1,\qquad
+        t^4-7t^3+11t^2-7t+1 .
+\]
+Both are irreducible modulo two (\(\Phi_5\)), hence irreducible over the rationals by monicity; their traces are respectively one and seven. If \(b_0\) preserved an essential multicurve containing a nonseparating circle, the span of the classes of its nonseparating circles would be a genuine nonzero proper rational invariant isotropic subspace of \(H_1(F_2;\mathbb Q)\), impossible by irreducibility. Otherwise any nonempty reducing multicurve on the closed genus-two fibre consists, up to isotopy, of a single genuine separating circle cutting two genus-one surfaces. Preserving its sides gives a nonzero proper invariant rank-two rational summand; interchanging them gives trace zero, since the actual two homology summands exchange. Both are impossible. Thus the genuine closed class is not reducible. The Nielsen–Thurston classification says it is periodic or pseudo-Anosov. In the second polynomial row the real dominant eigenvalue has modulus greater than one, so it cannot be periodic. A genuine pseudo-Anosov closed row yields a hyperbolic \(\overline W\) by the actual surface-bundle hyperbolization theorem already cited in the twice-marked quotient note. The cyclotomic row is not asserted to be hyperbolic, since the new simply connected quotient is \(Q'\), not the original \(Q\). \(\square\)
