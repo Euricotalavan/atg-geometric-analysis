@@ -6,7 +6,7 @@ Which metric spaces admit one compatible system of tensor spectral prices? This 
 
 [English manuscripts, PDFs and verification programs](#manuscripts)
 
-**Latest topology research update (R639):** [Actual paired-disk reference cycles, four-contact curvature and marked genus-two bank restoration](research/R639-actual-paired-disk-reference-cycles-four-contact-curvature-and-marked-genus-two-bank-restoration.md) — 39 independently reviewed source files. Actual acyclic marked reference disks admit a strict physical reduction; inward-reference sign, abstract pairing collisions and exact four-contact curvature restrictions remain. Genuine genus-two high-bank restoration and marked cap exclusions, actual circle exchanges, local full-twist restrictions and hyperbolic exterior norm estimates. General source forcing is still open.
+**Latest topology research update (R640):** [Intrinsic contact curvature, genuine disjoint two-hit cuts and marked finite orbit obstructions](research/R640-intrinsic-contact-curvature-genuine-disjoint-two-hit-cuts-and-marked-finite-orbit-obstructions.md) — 37 independently reviewed source files. Componentwise abstract curvature excludes every ramification-free disk without physical embedding guards; genuine two-hit disks can be simultaneously resolved, and actual four-contact minima cannot carry isolated double circles. Marked genus-two residual width, finite congruence images and exterior invariants are developed separately. General source forcing and triple elimination remain open.
 
 ### Topology: common-kernel systoles
 
