@@ -6,7 +6,7 @@ Which metric spaces admit one compatible system of tensor spectral prices? This 
 
 [English manuscripts, PDFs and verification programs](#manuscripts)
 
-**Latest topology research update (R637):** [General no-triple homology-ball recognition and actual triple digon reduction](research/R637-general-no-triple-homology-ball-recognition-and-actual-triple-digon-reduction.md) — 16 independently reviewed source files. Every supplied at-most-three-sheet actual no-triple integral homology-ball puncture is recognized using a genuine exterior seam disk system, split ordinary bank covers and marked ambient sphere gluings, without pair/genus/minimum bounds. Actual branch-free terminal digon isotopy removes two genuine triples; exact parity, self-ending and spherical-chamber restrictions are proved. Arbitrary-source forcing and general triple removal remain open.
+**Latest topology research update (R638):** [Actual triple type-tree structure, marked disk gluing and unbounded contact pressure](research/R638-actual-triple-type-tree-structure-marked-disk-gluing-and-unbounded-contact-pressure.md) — 43 independently reviewed source files. Genuine triple type-circle contact flow and channel bounds, marked cut resolution and sphere-product ambient gluing, exact two-triple ribbon replays and branch-bearing contact disk constraints. Canonical same-source high-distance normalizations can force unbounded minimum singleton contacts; arbitrary source forcing and general physical triple elimination remain open.
 
 ### Topology: common-kernel systoles
 
