@@ -6,7 +6,9 @@ Which metric spaces admit one compatible system of tensor spectral prices? This 
 
 [English manuscripts, PDFs and verification programs](#manuscripts)
 
-**Latest topology research update (R648):** [Width-four two-triple ribbon census and clean-pocket structure](research/R648-width-four-two-triple-ribbon-census-and-clean-pocket-structure.md) — 15 independently reviewed analytic notes and 10 exact replay/support files. Necessary two-triple ribbon census and exact clean-pocket width reduction; four opposite-endpoint labeled candidates and the general source-forcing gap remain.
+**Latest topology research update (R649):** [Simultaneous clean-pocket width descent and hyperbolic subgroup rigidity](research/R649-simultaneous-clean-pocket-width-descent-and-hyperbolic-subgroup-rigidity.md) — 26 dual-reviewed analytic notes and eight exact replay files. Simultaneous same-source width reduction under supplied clean-short hypotheses; genuine hyperbolic minimum-sphere self-commensurator; four opposite and 24 connected adjacent two-triple labeled rows excluded. Arbitrary-source forcing remains open.
+
+[Previous R648: two-triple ribbon census and clean pockets](research/R648-width-four-two-triple-ribbon-census-and-clean-pocket-structure.md).
 
 [Previous R647: width-four triple-point obstruction](research/R647-width-four-triple-point-obstruction-and-actual-marked-bank-structure.md).
 
