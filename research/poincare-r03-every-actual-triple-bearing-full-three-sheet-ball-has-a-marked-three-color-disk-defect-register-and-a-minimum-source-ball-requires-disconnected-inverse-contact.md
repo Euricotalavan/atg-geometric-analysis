@@ -1,0 +1,58 @@
+# Every actual triple-bearing full-three-sheet ball has a marked three-color disk-defect register, and a minimum source ball requires disconnected inverse contact
+
+Seat 3, R632. Supply an actual simple threefold ramified-unknot projection \(p:Q\to S^3\) over an actual knot \(K\), with its actual ramification/singleton knots \(R,J\) and actual known ball \(B\) containing \(R\) and its spanning disk in the interior. As before \(C=Q-\operatorname{int}B\) has its genuine finite generic transverse boundary-immersion diagram with at most three regular sheets. Supply one actual full-three-sheet chamber closure \(W\) with sphere boundary and at least one actual old triple point. In particular \(W\) is a genuine known target ball, disjoint from \(K\) with its three actual trivial inverse ball sections \(E_1,E_2,E_3\), as verified in [the same-projection physical single-disk reduction](poincare-r03-an-actual-single-disk-inverse-ball-of-a-full-three-sheet-chamber-removes-every-one-of-its-triple-points-from-the-original-ramified-unknot-projection.md). Write \(D_i=E_i\cap B\), the whole actual inverse contact with the old source ball (not merely one selected disk of it).
+
+Let \(t\) be the number of genuine triple points of \(W\)'s boundary; it is a positive even integer. Then every \(D_i\) is a nonempty finite disjoint union of genuine compact planar surfaces with boundary and ordinary rim/corner charts. Their actual contact components correspond to the true face regions of a proper-three-colored graph on the actual sphere \(\partial W\): adjacent regions have different actual inverse-section labels and each true triple vertex has precisely the three different labels. There are exactly \(3t/2\) graph edges with triple endpoints, apart from any actual isolated double circles, and the contact surfaces have the exact integral register
+\[
+\sum_{i=1}^3\chi(D_i)=2+\frac t2 .
+\]
+Along every actual boundary circle of an individual contact surface, the labels of its neighboring faces (the other two actual inverse-section labels) alternate at its successive triple corners. In particular each contact boundary circle has an even number of those corners, counted with their actual incidences.
+
+Let \(d\) be the total number of actual disk components among all the contacts, and for each such disk let \(q\) be its actual number of triple corners. Then the following exact defect formula and inequality hold:
+\[
+ d-\sum_{\substack{F\text{ contact component}\\ |\partial F|\ge3}}(|\partial F|-2)=2+\frac t2,\qquad
+ \sum_{F\text{ disk}}(6-q(F))\ge12.
+\]
+Thus there are at least two genuine disk faces with \(q\le4\), counting distinct disks. If the chamber boundary contains no isolated double circle there are at least three such small disk faces (each has \(q=2\) or \(4\)); if also no disk has two triple corners, there are at least six four-corner disk faces. These are true local low-contact faces, not merely formal planar graph labels, but we do not assert that any arbitrary such small face can already be canceled.
+
+If the original source ball \(B\) is actually lexicographically minimal in \((|\partial B\cap J|,\#\text{triple points})\) for this fixed projection, at least one of the whole genuine \(D_i\)'s must be disconnected. No \(D_i\) is a single disk. If precisely one of the whole contact surfaces is disconnected, all the actual disk faces belong to that one inverse section, with at least \(2+t/2\) distinct disk components. In particular simultaneous connectedness of the three marked inverse contacts is impossible for any triple-bearing spherical full-three chamber at that genuine minimum.
+
+## 1. The actual three-color graph and actual face components
+
+Over the simply connected regular neighborhood of this known target ball, the original \(p\) has the three disjoint actual section charts used to lift \(W\). These give a single fixed label on each inverse ball globally. At a smooth point of the actual boundary of \(W\), the full-three side meets the neighboring ordinary count-two side across exactly one real old boundary germ. Exactly its one label therefore belongs to the contact with \(B\). The other two labels are actual through-interior \(C\)-germs at that point. The interior of each actual smooth face has constant contact label, by continuation in the genuine local inverse charts.
+
+At an open double edge along this full-three chamber, the third actual \(C\)-germ is through, and the actual two boundary germs bound the two facets of its full-three quadrant. The two distinct facets necessarily have two different global inverse-section labels. At a genuine triple vertex of this chamber, its local full-three octant is bounded by the three actual old boundary sheets, each of a different actual section label. Its boundary surface has the ordinary three-ray graph at that vertex, one ray along each pair-of-sheets intersection on the full-three side. These are precisely the three half-arcs with one actual through-interior germ. An open such graph edge remains on the same full-three chamber along its physical quadrant. At a triple, the three indicated half-arcs all belong to its actual unique positive octant. Consequently all graph edges here end at triple points on this same chamber or form their own genuine isolated double circles. The genuine chamber boundary is a sphere, so this is an actual embedded finite trivalent graph there, not a graph with unstated virtual face identifications. Counting its half-edges proves \(3t/2\) edges with triple endpoints and \(t\) even. Loops and parallel edges with their actual endpoint occurrences are allowed, as are isolated circles with their own harmless subdivision points.
+
+For each fixed label \(i\), the compact inverse section carries its whole \(D_i\) to the union of the closures of the faces of that label on the actual \(\partial W\). This follows from the genuine face, edge and triple local charts; there are no additional interior contact points, because all preimages of \(W\) interior are in \(\operatorname{int}C\). At an edge or triple vertex there is only one local contact sector of any given incident label. Thus the closures of different faces carrying the same label do not meet, even at vertices. If a face were incident twice at a vertex, those two different local sectors would carry that same label, which the actual chart excludes. The same is true at an edge. Hence its entire normalized closure is a genuine compact embedded planar subsurface of the sphere, whose boundary is a union of closed circles with ordinary graph corner points, and each such face corresponds exactly to one connected component of the actual \(D_i\). A triple-bearing chamber has all three labels because every one of its real triple vertices has all three distinct incident labels. No contact face is a whole closed sphere: the graph is nonempty, \(\partial W\) is connected, and every open face has actual incident graph boundary. Thus these are genuine compact planar surfaces with nonempty boundary.
+
+## 2. Euler register and true corner parity
+
+At a true triple vertex, fix a particular incident face and traverse its actual boundary. The two immediately adjacent graph edge portions have the two other different global section labels across them, by the actual three-label octant. Therefore at that actual corner the neighboring label changes to the other of the two possibilities. Along a connected open graph edge the neighboring face label is constant by the regular chart continuation. Along an isolated double circle it is constant all the way around. Hence while following any one actual contact boundary circle the neighboring label toggles precisely at its actual triple corners, and returns to its original value. The number of such corners is even. This argument is on the genuine boundary circle of the contact face, with actual visits counted, not an assumption that the abstract graph face always has one boundary cycle.
+
+The genuine graph \(\Gamma\) on the actual sphere has Euler characteristic
+\[
+\chi(\Gamma)=t-3t/2=-t/2
+\]
+since isolated circles and regular edge subdivisions contribute zero. Attach the actual planar face closures along their true boundary rim graphs to this graph, or use the genuine finite cell structure with open faces separately subdivided. The Euler characteristic contribution of each face \(F\) relative to its own entire boundary is \(\chi(F)-\chi(\partial F)=\chi(F)\), since the actual face boundary consists of circles. The disjoint actual face interiors and the actual graph exhaust the sphere, so
+\[
+2=\chi(\partial W)=\chi(\Gamma)+\sum_F\chi(F)
+\quad\Longrightarrow\quad
+\sum_i\chi(D_i)=2+t/2.
+\]
+A planar face with one boundary is a disk of Euler characteristic one, two gives an annulus of characteristic zero, and \(b\ge3\) gives \(2-b\). This proves the exact displayed disk count, in particular \(d\ge 2+t/2\).
+
+Every actual triple vertex lies on precisely three actual contact face corners, of distinct labels, so the total number of corners of all the contact faces is \(3t\). The sum over disk faces only is at most \(3t\). It follows that
+\[
+\sum_{F\text{ disk}}(6-q(F))
+=6d-\sum_{F\text{ disk}}q(F)
+\ge6(2+t/2)-3t=12 .
+\]
+Each \(q(F)\) is a nonnegative even integer by the genuine boundary-circle parity. A positive summand requires \(q=0,2\), or \(4\), and no one summand exceeds six. Hence there are at least two distinct disk faces of these small corner counts. If there is no actual isolated double circle on this boundary sphere, every contact boundary circle follows some graph edge with triple endpoints, so it must contain triple corners. Then the positive summands are only four or two, giving at least three distinct disks with two or four corners. If no disk has two corners either, the only positive summand is two, giving at least six four-corner disks. Negative summands from higher corner counts do not invalidate these lower bounds and are fully included in the inequality.
+
+These actual small disk faces belong to the genuine source contacts in the known inverse balls; their existence is not a claim that their whole inverse-ball contact consists of that disk, that their neighboring regions are disks, or that all low-corner cases are reducible.
+
+## 3. Consequence at the true fixed-projection minimum
+
+If any one of the complete \(D_i\)'s were a single disk, the physical single-disk theorem applies to this whole triple-bearing full-three target ball: adjoining that actual inverse ball to the original source ball and performing the K-free outward rounding eliminates all of the genuine triple points on this chamber, introduces none elsewhere, and leaves every actual \(J\)-contact and the old map, knot and other closed layers unchanged. This contradicts the supplied lexicographic minimum. Hence each of the three nonempty actual complete contacts, when connected, must be a planar non-disk, with Euler characteristic at most zero. If all three were connected, their total Euler characteristic would be nonpositive, contradicting the computed \(2+t/2>0\). Thus at least one full inverse contact really is disconnected.
+
+If precisely one is disconnected, the other two connected contacts are both non-disks and contribute no disk components. All \(d\ge2+t/2\) actual disk faces thus belong to the one disconnected contact. Its actual numerous disjoint disk components are the obstruction to the preceding one-disk whole-ball enlargement. The theorem does not give a source-preserving simultaneous arrangement to join or discard them, nor does it force a spherical full-three chamber in a generic arbitrary source. \(\square\)

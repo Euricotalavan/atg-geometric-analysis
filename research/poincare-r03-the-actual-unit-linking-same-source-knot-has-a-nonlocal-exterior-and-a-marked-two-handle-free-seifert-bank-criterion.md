@@ -1,0 +1,82 @@
+# The actual unit-linking same-source knot has a nonlocal exterior and a marked two-handle free-Seifert-bank criterion
+
+Seat 4, R632. Supply the actual determinant-three ramified-unknot dihedral presentation of an oriented irreducible simply connected closed source \(Q\) over the independently known sphere, with actual regular-axis linking \(d=\pm1\), singleton \(J\), and ramified unknot \(R\). Suppose \(Q\) is not the known sphere. Write \(K\subset S^3\) for the lower actual nontrivial branch knot and \(g=g(K)\). The [actual same-source unit-linking longitude theorem](poincare-r03-in-the-actual-unit-regular-linking-row-the-ordinary-longitude-cap-is-zero-surgery-on-a-same-source-knot-of-exact-threefold-seifert-genus.md), exact R630, constructs a genuine knot \(J'\subset Q\) of genus \(3g-2\) by filling the genuine \(R\)-tube along the carried lower longitude and identifying the actual resulting local known ball. Its zero surgery \(Q_0(J')\) is an irreducible Haken ordinary threefold cover of the actual known-sphere zero surgery \(S^3_0(K)\). All statements below concern that same actual knot and that exact local identification.
+
+First, \(J'\) cannot lie in any embedded ball in \(Q\). Its exterior is irreducible, with incompressible torus boundary. Second, if a supplied actual minimal genus Seifert surface \(F\) for \(K\) is free, meaning that cutting its actual compact exterior along \(F\) leaves a handlebody, the actual cut exterior of \(J'\) along the genuine carried capped lift \(F'\) is obtained from a genus \(6g-2\) handlebody by exactly two ordinary 2-handles. Their disjoint attaching circles are the two actual ramified boundary-annulus cores of the lifted surface cut; no arbitrary substitute relators are used. They span a primitive rank-two summand in the integral first homology, but this does **not** establish geometric primitivity.
+
+This gives an actual Heegaard splitting bound
+\[
+              g_H(Q)\leq6g-2.
+\]
+If the two actual attaching circles have a disjoint geometric dual-disk system, the actual source satisfies \(g_H(Q)\leq6g-4\). In genus \(g=1\), such a geometrically primitive pair is therefore impossible in a nonstandard source, by the classical pre-Poincaré genus-two nonfree-involution recognition. No theorem here forces the lower surface to be free or the actual pair of curves to be geometrically primitive. In particular, the homology assertion is not substituted for that decisive missing disk condition.
+
+## 1. Nonlocality and boundary injection of the actual same-source exterior
+
+If \(J'\) lay in the interior of a genuine known embedded ball \(D\subset Q\), choose its genuine tube inside \(D\). Cutting the actual zero surgery on the unchanged \(\partial D\) exhibits the actual connected sum
+\[
+                  Q_0(J')=Q\#S^3_0(k),
+\]
+where \(k\) is the knot in the independently known sphere obtained by capping the ball \(D\) with a known ball. The surgery framing is the ordinary preferred zero-framing on that capped local knot: its Seifert surface may be chosen in \(D\), and its old longitude-to-core annular collar is carried by the actual ball identification. The complement of \(D\) on the \(Q\)-side cannot be a ball because otherwise two actual known balls glued by a sphere homeomorphism would give the known sphere \(Q\). On the other side, the punctured genuine local zero surgery cannot be a ball because its sphere cap has \(H_1(S^3_0(k);\mathbb Z)=\mathbb Z\), including when \(k\) is an unknot. Thus this actual sphere fails to bound a ball on either side. This contradicts irreducibility of the genuine \(Q_0(J')\), established in the unit-linking theorem from the actual known-sphere Gabai zero-surgery theorem and the classical ordinary-cover irreducibility theorem.
+
+Any embedded sphere in the interior of \(E(J')\) bounds an actual ball in the supplied irreducible \(Q\). The connected tube of \(J'\) is disjoint from the sphere, hence is wholly on one side. The ball side cannot contain it by the above nonlocality. It therefore supplies a genuine bounding ball within \(E(J')\). This proves irreducibility of that particular exterior. If its torus boundary compressed, compressing into the exterior and thickening the disk together with the boundary torus produces a compression collar with other boundary a sphere. Its sphere cap is a ball on the complementary side by irreducibility; the ball supplied by irreducibility cannot contain the original boundary torus of the exterior in its interior. Restoring the one handle shows the exterior is a solid torus. Consequently the actual meridian filling \(Q\) would be a genus-one union of genuine solid tori. Its trivial fundamental group forces meridian intersection one, giving the known sphere by the ordinary gluing classification. Contradiction. This proves torus boundary incompressibility, and the classical Loop Theorem gives actual peripheral injection. We have not concluded hyperbolicity of this exterior: its JSJ and possible Seifert geometry require separate genuine arguments.
+
+## 2. Exact surface and annular cut lift
+
+Assume now that the supplied actual \(F\) is minimal and free as stated. Let \(E_K\) be the actual compact lower knot exterior. Its two-sided cut along a regular collar of \(F\) is an actual handlebody \(B\) with boundary made of the two copies of \(F\) and the one intervening true annular cusp scar, with corners rounded. Since \(\partial B\) is the double of a genus-\(g\) once-bordered surface, its genus is \(2g\). Use the actual ordinary exterior cover \(p:E_Q=Q-\operatorname{int}\nu(J\cup R)\to E_K\) of degree three, before either cap.
+
+The actual closed capped inverse surface in \(Q_0(J')\) is connected and covers the actual capped lower page with degree three by the exact unit-linking theorem, section 2. In the actual filling solid tori its three disk pieces consist of one in the singleton tube and two in the ramified tube. Removing these genuine disjoint disk interiors gives a connected surface \(\widetilde F\) of genus \(3g-2\) with three boundary circles, precisely the actual full inverse of \(F\) in \(E_Q\). One rim lies on \(T_J\); two disjoint parallel rims lie on \(T_R\). The actual carried slopes are respectively
+\[
+              \Gamma_J=\lambda_J-4d\mu_J,\qquad
+              \Gamma_R=\lambda_R-d\mu_R,
+\]
+where the old preferred longitudes and meridians are those in the original \(Q\). In particular the annular rims on the old \(T_R\) have not been replaced by merely homologous curves.
+
+Cutting the actual exterior along the actual full inverse collar of \(F\) gives an ordinary degree-three covering
+\[
+               \widetilde B=E_Q\!\sslash\widetilde F\longrightarrow B.
+\]
+It is connected: the connected actual lifted face \(\widetilde F\) maps onto a face copy of \(F\) on \(\partial B\) with degree three, so the subgroup carried by that face already acts transitively on the actual three sheets; it lies in the image of the actual cut-bank group. Moreover this cut-bank cover is regular cyclic threefold. Indeed every loop of \(B\), pushed slightly into the original exterior off \(F\), has algebraic intersection zero with \(F\), so its lower meridional sign character vanishes. Its actual monodromy image thus lies in \(A_3=C_3\) and is transitive, hence is exactly \(C_3\). This argument uses the genuine ordinary cover before capping, not a separately chosen quotient.
+
+The connected finite cover of the genuine genus-\(2g\) handlebody is a genuine handlebody. One direct proof is to lift a complete disk cut of \(B\); its balls and 1-handles lift to balls and 1-handles, with connected incidence graph, and a spanning tree of that graph collapses known balls connected by ordinary 1-handles to one ball. The exact covering Euler characteristic is \(3(1-2g)\), so
+\[
+                  \widetilde B\cong H_n,\qquad n=6g-2.
+\]
+Its three genuine annular cusp scars correspond to the three boundary circles of \(\widetilde F\); the actual cyclic-three deck group permutes them transitively. Two lie on the cut \(R\)-tube and one on the cut \(J\)-tube. The oriented cores of the three annuli, all oriented as boundary circles of the same chosen face copy of \(\widetilde F\), satisfy the true relation
+\[
+                        [c_0]+[c_1]+[c_2]=0
+                        \quad\text{in }H_1(\widetilde B;\mathbb Z),
+\]
+where \(c_0\) is the actual singleton scar and \(c_1,c_2\) are the ramified scars. This is the oriented boundary chain of that embedded face. The cyclic deck action carries these oriented rims cyclically, since the page orientation was pulled back from the lower page.
+
+## 3. The actual two-handle trace, primitive homology, and geometric criterion
+
+Now perform the genuine same-source \(R\)-filling along \(\Gamma_R\), not the singleton longitude filling. Its actual solid torus has two disjoint meridian disks matching the two real boundary circles of \(\widetilde F\) on \(T_R\). The actual filled surface \(F'\subset E(J')\), obtained by capping these boundaries, has genus \(h=3g-2\) and one singleton boundary. Its true remaining boundary is \(\Gamma_J\), the preferred longitude after precisely this same-source filling, as established by the signed actual framing calculation in the unit-linking theorem.
+
+Cut that actual filling solid torus along collars of its two genuine meridian disks. It gives two genuine 3-balls, each the product of a disk with an interval, with annular side and two disk ends. The annular sides attach to exactly the two old ramified annular scars on \(\partial\widetilde B\); the disk ends cap the two copies of \(\widetilde F\) that are the actual faces of the cut bank. Thus, up to rounding corners, the actual cut exterior of \(J'\) is exactly
+\[
+                 W'= E(J')\!\sslash F'
+                    = H_n\cup_{c_1} (D^2\times I)
+                           \cup_{c_2}(D^2\times I).
+\]
+There are precisely two genuine ordinary 2-handles and no subsequent 3-handle. In particular its boundary is connected: it consists of the two once-bordered genus-\(h\) faces of \(F'\) and the one intervening singleton annular scar, the double of \(F'\), of genus \(2h=n-2\). Both handles compress the boundary without separating it: a separating compression would split the boundary into components, and further compressions cannot rejoin components; a sphere component has not been filled by a 3-handle here. The actual connected boundary just identified would be impossible in that case.
+
+For clarity, the usual Seifert-surface cut gives a genuine decomposition of the same \(Q\)
+\[
+                            Q=W'\cup H_{2h}.
+\]
+To see this with the old framing retained, put back the actual singleton **meridian** tube of \(J'\). Its boundary has the annular cut scar and the annular product collar of the page. Since the true page boundary is a preferred longitude, the meridional disk cross-section decomposes into two disks along a properly embedded arc with endpoints separating these two annuli. Their products in the longitude direction add the respective annular collars to the cut bank and the page thickening. This does not change either homeomorphism type, and their common boundary is precisely the rounded page double. The true regular neighborhood of the once-bordered page \(F'\) in \(Q\), including its longitude-to-core collar, is a handlebody of rank \(2h\). Thus this is the actual same-source decomposition, not the zero-surgery cap decomposition.
+
+Integral Mayer–Vietoris and \(H_1(Q)=H_2(Q)=0\) imply that
+\[
+ H_1(\partial W';\mathbb Z)\ \cong\
+ H_1(W';\mathbb Z)\oplus H_1(H_{2h};\mathbb Z).
+\]
+The left side is free rank \(4h\), the last group free rank \(2h\). It follows that \(H_1(W';\mathbb Z)\cong\mathbb Z^{2h}=\mathbb Z^{n-2}\). The two actual 2-handle attachments quotient \(H_1(H_n;\mathbb Z)\) precisely by the subgroup generated by \([c_1],[c_2]\). Hence this subgroup has rank two and is saturated; its displayed generators are an integral basis. The third scar class is their negative sum. The actual cyclic deck action on \(H_1(H_n)\) shows the analogous assertion for each of the three choices of two of these oriented scar classes (but does not assert the alternative fillings retain \(Q\)).
+
+There is an actual genus-\(n\) Heegaard splitting of \(Q\). Separate off from \(W'\) the ordinary trace of its two genuine 2-handle compressions, using an inner parallel copy of \(\partial H_n\) as the other interface. Viewed from \(\partial W'\), this trace is the genuine product of its connected boundary with an interval plus two ordinary 1-handles. This is the reverse compression trace, with connected negative boundary genus \(n-2\) and connected positive boundary genus \(n\). Attach it to the actual page-thickening handlebody \(H_{2h}\) in the displayed same-source decomposition. The union is an actual genus-\(n\) handlebody (two further boundary 1-handles), opposite the inner copy of \(H_n\). This verifies the claimed bound without incorrectly claiming that a general two-handle quotient of a handlebody is again a handlebody.
+
+Finally suppose a supplied pair of disjoint properly embedded disks \(D_1,D_2\subset H_n\) satisfies the **geometric** dual intersections \(|\partial D_i\cap c_j|=\delta_{ij}\), with all intersections transverse. Attach the actual 2-handle along \(c_1\): its one intersection with \(D_1\), and no intersection with \(D_2\), gives the ordinary 1/2-handle cancellation with the genuine dual disk \(D_1\). The other actual attaching curve \(c_2\) and its actual dual \(D_2\) persist because they are disjoint from the canceled dual disk/attaching curve. Cancel the second pair. This leaves the actual \(W'\) a genus-\((n-2)\) handlebody, so the previous actual decomposition \(Q=W'\cup H_{2h}\) is already a genus-\((6g-4)\) Heegaard splitting. This is a geometric sufficiency theorem only; neither the rank-two primitive homology statement nor the freeness of the lower bank supplies these disks by itself.
+
+In the case \(g=1\), this genuine splitting has genus two. For completeness the classical recognition used here is pre-Perelman and concerns the supplied irreducible source. Birman–Hilden, *Heegaard splittings of branched coverings of \(S^3\)*, Trans. AMS 213 (1975), 315–352, [original Theorem 1.1 and proof of Theorem 5, printed pages 320 and 327](https://www.math.columbia.edu/~jb/hs_of_bcovs.pdf#page=14), show that a closed orientable genus-at-most-two manifold is an actual ordinary double branched cover of the known sphere, and their proof realizes the hyperelliptic handlebody half-turn on both actual banks: the Lickorish generators can be chosen to commute with the half-turn for genus at most two, and the collar isotopy identifies the actual gluing. This yields a nonfree orientation-preserving involution with the usual smooth local half-turn branch charts on \(Q\). We need only that genuine action, not recognition of some purported quotient. The pre-Perelman result of Boileau–Porti, *Geometrization of 3-orbifolds of cyclic type*, Astérisque 272 (2001), [Corollary 1, printed p.2](https://numdam.org/item/AST_2001__272__R1_0.pdf#page=12), applies to a closed orientable irreducible manifold with a finite positive action whose nontrivial stabilizers are cyclic: an invariant essential torus/annulus family splits it into geometric pieces. Here the genuine involution has nonempty fixed locus and cyclic stabilizers; \(Q\) is closed, so no proper essential annulus occurs, and simply connected, so no essential torus occurs. The actual whole \(Q\) is therefore geometric. A closed simply connected geometric 3-manifold is the known spherical model \(S^3\), by the simply connected models of the eight geometries (all other models noncompact). For genus zero/one the ordinary Heegaard gluing already gives recognition. These exact old theorems do not use general Poincaré recognition. Thus the supplied dual-disk pair is impossible in the hypothetical nonstandard prime when \(g=1\).
+
+This is an actual same-source handle-trace reduction, not a theorem on a hypothetical abstract presentation. It does not force a free genus-one lower page, does not prove existence of the geometric dual-disk pair, and does not infer hyperbolicity of \(J'\).
