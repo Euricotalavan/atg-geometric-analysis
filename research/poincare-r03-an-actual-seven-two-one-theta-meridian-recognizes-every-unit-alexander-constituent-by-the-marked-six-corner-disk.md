@@ -1,0 +1,36 @@
+# An actual seven-two-one theta meridian recognizes every unit-Alexander constituent by the marked six-corner disk
+
+**R611 — genuine ten-contact local extension.** Supply the actual genus-two theta-marked handlebody and its three real known-sphere constituent caps, as in [the actual six-corner theorem](poincare-r03-an-actual-five-two-one-theta-meridian-recognizes-every-unit-alexander-constituent-by-a-marked-six-corner-disk-replay.md), but now let a real meridian disk meet the actual cuffs \(A,C,B\) respectively \(7,2,1\) times. If any genuine constituent's Alexander polynomial is one up to a Laurent unit, that actual constituent is the unknot. No contact minimum or occurrence of the supplied actual profile in the original source is asserted.
+
+## 1. The same actual graph, scar map, and necessary chord register
+
+The entire genuine low-cuff geometry of §§1–2 of the cited theorem uses only the true \(B,C\) contacts \(1,2\). The real \(B\) cap is unknotted by its genuine one-hit disk. If the real \(C\) cap is unknotted, the genuine simple-tunnel theorem there makes \(A\) unknotted or two-bridge, and the unit polynomial rules out a nontrivial two-bridge knot. If the actual \(C\) is nontrivial, its two actual signed traversals are coherent (the authentic opposite-sign two-traversal Fox reciprocity makes a cyclic group). Cut the real nonseparating disk to get the actual solid torus with two genuine scars. Choose \(t\) using the genuine \(B\) joining return access and orient \(x\) so the two real \(C\)-arc winding exponents are \(n,1-n\), \(n\in\mathbb Z-\{0,1\}\). The genuine graph of \(B,C_1,C_2\) on the capped cut torus is cellular: its two cycles containing \(B\) are essential primitive torus circles whose respective absolute longitudinal windings \(|n|,|1-n|\) differ, so their surface classes cannot be parallel; their true theta regular neighborhood has genus one and one boundary circle, with complementary disk. Thus exactly the same true six-corner walk has winding potentials
+\[
+ (P_0,P_1,P_2,P_3,P_4,P_5)=(0,0,-n,1-2n,1-2n,1-n),
+\]
+and opposite boundary orientations on the actual scars together with the exchanged \(C\)-endpoints match the corners \((0,1),(2,5),(4,3)\) with each endpoint order reversed. All these comparisons are the actual geometric ones proved in the cited theorem and do not involve the higher cuff.
+
+The only input changed in this proof is the number of actual \(A\) cut arcs: now seven disjoint arcs in that genuine complementary disk. The seven actual endpoints on \(S_+\) distribute in the three genuine gaps with counts \(g_0,g_1,g_2\ge0\), sum seven. Therefore the actual six-corner interval lengths are \((g_2,g_2,g_1,g_0,g_0,g_1)\) and there are 36 possible triples. The fourteen actual ordered endpoints have an ordinary noncrossing perfect matching in that genuine disk, included in the 429 possibilities from the elementary first-endpoint Catalan recursion. All 15,444 combinations are necessary overcounts of the actual geometric charts. Every actual winding of a disk arc from corner \(i\) to \(j\) is \(P_j-P_i\) by the actual disk boundary path. Apply the old mirrored scar map, then an actual cut-arc match and repeat, tracking the true traversal sign by its actual arrival scar, so a genuine cuff is a single alternating cycle using all fourteen endpoints. Direct that real cuff to make net traversal positive. Its true abelian coordinates are \((1,k)\), \(k\in\{1,3\}\), by the actual pants sum of the two fixed other true classes \((0,1),(1,2)\) and the directed \(A\)-class, exactly as in the five-arc proof.
+
+## 2. Both net signs and exact arbitrary integer winding algebra
+
+For either \(k=1\) or \(k=3\) the genuine single-cuff presentation has actual cyclic word \(\prod_{i=0}^6 t^{s_i}x^{a_i}\), total \(x\)-exponent one and total \(t\)-exponent \(k\). Use the actual cyclic homomorphism \(x\mapsto T^k,t\mapsto T^{-1}\). A generator of the kernel of its true Laurent boundary row \((T^k-1,T^{-1}-1)\) has second component \(1+T+\cdots+T^{k-1}\) up to unit. Consequently the true evaluated Fox \(t\)-entry must be a Laurent monomial times this polynomial when the actual Alexander polynomial is a unit. Its value at \(1\) is \(k>0\), so the scalar coefficient is one. The prefix exponent is initialized at zero; a positive traversal contributes the monomial with prefix \(p\), a negative one the negative monomial with prefix \(p+1\). The next prefix is \(p-s_i+ka_i\).
+
+For this polynomial to be a shift of the required \(k\) consecutive positive monomials, every negative occurrence must cancel a distinct positive occurrence at equal exponent (multiple positives at the same exponent are treated as distinct occurrences). The \(k\) remaining positive occurrences must have consecutive exponents in some order. The [standalone exact affine replay](poincare-r03-actual-seven-two-one-marked-theta-six-corner-unit-alexander-replay.js) performs precisely these tests: it uses integer pairs representing \(an+b\), intersects the actual \(x\)-sum condition with the admissible integers \(n\ne0,1\), and tests every injection from negative occurrence indices to positive occurrence indices. For each surviving injection it tries every order of the remaining positive indices and requires that their exponent differences from the first be the exact successive integers \(0,1,\ldots,k-1\). Each constraint is an equality of affine values, either an identity or an exact single linear equation for integer \(n\); thus there is no finite bound or sampling on \(n\).
+
+The exact replay result is
+\[
+\begin{array}{c|r}
+\text{gap triples and chord matchings}&36\cdot429=15444\\
+\text{single cycles}&2376\\
+\text{net }1,\ 3&1980,\ 396\\
+\text{net }1,\ 3\text{ and compatible actual }x\text{ sum}&660,\ 396\\
+\text{unit candidates, net }1,\ 3&622,\ 0\\
+\text{unit candidates surviving for every }n\ne0,1&622\\
+\text{unit candidates reducing by identically zero intervening inverse pairs to a single }t\text{ letter}&622\\
+\text{unit candidates not doing so}&0 .
+\end{array}
+\]
+For the last exact check, repeatedly cyclically start a pair of opposite \(t\)-letters whose intervening power is the affine identity zero. Delete those two letters, add the second letter's following \(x\)-power to the preceding surviving block (the last block after the cyclic start), and repeat. These are ordinary valid free group reductions; the supplied exact word can be checked at every step without choosing a winding value. No geometric disk reduction is inferred. Every actual admitted unit row therefore has a presentation of its same group with just one occurrence of \(t\), which eliminates that generator and makes its knot group cyclic. Its actual true known-sphere exterior is consequently a solid torus by Loop and irreducibility, so the genuine \(A\)-constituent is the unknot.
+
+The actual low-contact \(B,C\) slots with unit polynomial are recognized by the independently proved at-most-three-contact theorem, and the \(C\)-unknot entire row was included in §1. This proves the genuine seven-two-one unit test, not the general ten-contact or original-source recognition. \(\square\)
