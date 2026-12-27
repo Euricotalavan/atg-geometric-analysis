@@ -1,0 +1,33 @@
+# The actual cyclic sixfold branched layer of a unit-linking tower has a single size-two minus-one Jordan block and the full elementary three-cover
+
+**R631 — genuine cyclic branch module and marked maximal elementary abelian cover.** Retain the actual unit-linking hyperbolic determinant-three normalization with genuine lower knot \(K\) in the known sphere and the [actual mod-three Alexander theorem](poincare-r03-the-actual-unit-linking-zero-surgery-cover-forces-an-exact-mod-three-alexander-polynomial-and-doubled-time-module-register.md). Let \(Y_6\) be the genuine cyclic sixfold branched cover over this actual \(K\), with its genuine cyclic deck generator \(t\) induced by the actual oriented lower meridional time. Then
+\[
+                  H_1(Y_6;\mathbb F_3)=\mathbb F_3^2 .
+\]
+Its actual \(t\)-action on that two-dimensional vector space has precisely one Jordan block of size two at \(-1\); the square of \(t\) is a nonidentity unipotent and its cube is minus identity. In particular this is the genuine full elementary abelian three-quotient of \(\pi_1(Y_6)\); whenever the true degree-nine actual derived cover of the fifty-fourfold reverse theorem has the elementary \(C_3^2\) derived group, that actual ordinary cover is precisely the kernel cover of the entire \(H_1(Y_6;\mathbb F_3)\), with the actual marked deck quotient. No additional fibering of \(K\) or of this cyclic recipient is assumed.
+
+## Proof
+
+Let \(E_K\) be the true original knot exterior, with actual primitive meridional-height epimorphism \(\phi\), and its genuine connected infinite cyclic cover \(E^\infty_K\). Write \(A=H_1(E_K^\infty;\mathbb F_3)\), a finite-dimensional vector space with actual invertible time \(t\). The previous exact mod-three theorem gives the monic characteristic polynomial \(A_K(t)\) of this actual map, with multiplicity exactly two at \(-1\) and no root at \(1\), without a fibre premise. We use the actual elementary marked branch-filling description to compute the cyclic closed homology, keeping this genuine time.
+
+For each \(n=2,6\), the actual unbranched cyclic degree-\(n\) exterior cover \(E_n\) is the quotient \(E_K^\infty/\langle t^n\rangle\). Lift a finite cell structure of the genuine old exterior to its infinite cyclic cover. Its actual cellular chain groups over \(\mathbb F_3\) are free finite-rank modules over \(\Lambda=\mathbb F_3[t,t^{-1}]\), with chosen actual single lifts of the downstairs cells; quotient by the genuine time subgroup gives exactly the ordinary cellular chains of \(E_n\). There is therefore the actual exact sequence of chain complexes
+\[
+ 0\longrightarrow C_\ast(E_K^\infty;\mathbb F_3)
+   \xrightarrow{t^n-1}C_\ast(E_K^\infty;\mathbb F_3)
+   \longrightarrow C_\ast(E_n;\mathbb F_3)\longrightarrow0.
+\]
+The map on the first complex is injective because its chain modules are free over the Laurent domain. All maps commute with the genuine time action. Since the real infinite cyclic cover is connected, \(H_0\) is \(\mathbb F_3\) with time identity. Consequently the long exact homology sequence gives
+\[
+ 0\longrightarrow A/(t^n-1)A
+   \longrightarrow H_1(E_n;\mathbb F_3)
+   \xrightarrow{\partial}\mathbb F_3\longrightarrow0 .
+\]
+The true upper meridian of \(E_n\) is precisely the primitive boundary slope carried to \(n\mu_K\) in the actual peripheral subgroup \(\langle n\mu_K,\lambda_K\rangle\). Its lift as a path in the actual infinite cyclic cover travels from a lift of its basepoint to that lift translated by \(t^n\). Thus in this actual chain sequence its connecting class is the generator of \(H_0(E_K^\infty;\mathbb F_3)\), up to choosing its consistent positive orientation: the lifted path has boundary \((t^n-1)\) times the lifted basepoint. Filling the genuine upper meridian constructs the actual cyclic \(n\)-fold branched cover \(Y_n\to S^3\) over this same \(K\), by the real normal power chart. Ordinary filling homology imposes exactly this upper meridian relation. Hence
+\[
+              H_1(Y_n;\mathbb F_3)\cong A/(t^n-1)A
+\]
+compatibly with the actual time/deck action. In this quotient the meridional class was killed as the indicated section of the connecting map; no replacement of the genuine longitude or arbitrary framing has occurred. The meridian relation subgroup is invariant under actual \(t\), since the unique upper boundary torus and its positive local normal meridian are preserved by its actual cyclic deck group.
+
+In characteristic three, \(t^6-1=(t-1)^3(t+1)^3\), while \(t^2-1=(t-1)(t+1)\). The actual finite-dimensional \(A\) has generalized eigenspace at \(-1\) of dimension exactly two from the characteristic root multiplicity proved earlier, and no generalized eigenspace at \(1\). Primary decomposition for a linear automorphism (or the elementary Laurent-PID decomposition already used for the Alexander module) shows \(t^6-1\) acts invertibly on every other primary summand; it vanishes on the whole two-dimensional \(-1\) generalized summand because its nilpotent part has square zero. Hence \(A/(t^6-1)A\) is precisely that two-dimensional summand as an actual \(\mathbb F_3[t,t^{-1}]\)-module. The actual \(Y_2\) is the original determinant-three ordinary double \(Y\) with \(H_1(Y;\mathbb Z)=C_3\). Thus \(H_1(Y_2;\mathbb F_3)\) has dimension one. The just-proved \(n=2\) formula identifies that dimension with the number of Jordan blocks at \(-1\) in \(A\); there is no contribution at \(+1\). Therefore the two-dimensional summand consists of a single size-two block. On it \(t=-I+N\) with \(N\ne0,\ N^2=0\); in characteristic three its square \(I-2N=I+N\) is nonidentity unipotent of order three, and its cube is \(-I\). These are the stated exact marked actions.
+
+Finally the fifty-fourfold reverse construction supplies the actual free derived cover \(\mathcal X\to Y_6\) of degree nine. In its elementary-derived row this genuine deck epimorphism to \(C_3^2\) factors through \(H_1(Y_6;\mathbb F_3)\) (as does every elementary abelian three-quotient of a group). By the just-proved dimension its factor map must be an isomorphism. Thus the actual subgroup defining this cover is precisely the genuine full mod-three abelianization kernel of the cyclic branched recipient, with the actual same deck marking. This conclusion is an exact statement about this actual finite cyclic branch layer; it is not an assertion that the entire pro-three group is elementary or that the arbitrary original integral homology sphere is recognized. \(\square\)

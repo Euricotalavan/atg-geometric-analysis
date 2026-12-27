@@ -1,0 +1,70 @@
+# The actual unit-linking zero-surgery cover forces an exact mod-three Alexander polynomial and doubled-time module register
+
+Seat 3, R631. Retain the genuine supplied unit-linking \(d=\pm1\) ramified-unknot determinant-three normalization of the integral homology sphere \(Q\), with lower true known-sphere knot \(K\), carried actual same-source knot \(J'\), and actual unbranched degree-three zero-surgery covering \(Q_0(J')\to S^3_0(K)\) from [the actual unit longitude-cap theorem](poincare-r03-in-the-actual-unit-regular-linking-row-the-ordinary-longitude-cap-is-zero-surgery-on-a-same-source-knot-of-exact-threefold-seifert-genus.md). The four actual closed zero caps have the integral \(b_1=1\) register of that theorem. No fibering premise is supplied.
+
+For each actual knot \(L=K,J'\), let \(A_L(t)\in\mathbb F_3[t]\) denote the monic characteristic polynomial of true meridional time on the finite-dimensional \(\mathbb F_3\) first homology of its actual infinite cyclic exterior cover. Equivalently it is the normalized monic polynomial representative with nonzero constant term of the reduction of its actual ordinary Alexander polynomial, up to the usual Laurent unit. Put \(r=\deg A_K\). Then there is an exact polynomial identity
+\[
+\boxed{\quad
+ (t^2-1)^2A_{J'}(t)=(-1)^r A_K(t)^2 A_K(-t)
+                     \quad\text{in }\mathbb F_3[t].\quad}
+\]
+In particular \(A_K\) and \(A_{J'}\) each have a zero of multiplicity exactly two at \(t=-1\), neither vanishes at \(t=1\), and
+\[
+                        \deg A_{J'}=3\deg A_K-4.
+\]
+The genuine infinite cyclic covers of \(Q_0(J')\) and \(X_\lambda\) are isomorphic as the actual covers of the common lower infinite cyclic zero-surgery layer, with the latter's genuine primitive time equal to the square of the former's. The genuine infinite cyclic cover of \(Y_\lambda\) is the same actual lower infinite cyclic zero-surgery layer, again with the actual primitive time replaced by its square. These exact module identities do not require any one of the original knots to be fibred. In the fibred row they recover the exact expected genus degree, but in general they are genuine Alexander breadth identities modulo three rather than assertions about actual Seifert genus or source recognition.
+
+## 1. The actual infinite cyclic zero-cap modules are finite-dimensional
+
+Here is a direct cut-space proof for any actual knot \(L\) in a supplied oriented integral homology sphere \(N\). Put \(E=N\setminus\operatorname{int}N(L)\), and take its actual connected oriented once-bordered Seifert surface \(F\) of genus \(h\). The real complement of a small actual \(F\times I\) thickening in \(N\) is connected (its boundary is connected, and no closed component can be separated from that boundary in a connected \(N\)). The thickening is an actual genus-\(2h\) handlebody, with connected closed boundary of genus \(2h\). Ordinary integral Mayer–Vietoris in the actual \(N\) identifies the first homology of this complement as free of rank \(2h\): the boundary first homology maps isomorphically to the sum of the two sides' first homologies, since \(H_2(N)=H_1(N)=0\), and the thickening side has rank \(2h\). Its second homology is zero, since the preceding boundary homology map from the oriented closed fundamental class of \(N\) is onto the common connected boundary's \(H_2=\mathbb Z\), by the true oriented gluing, and \(H_2(N)=0\). The actual cut exterior \(B\) of \(E\) along \(F\) is this same complement up to collars at the boundary annulus, so has these same homology groups. Let \(i_+,i_-:H_1(F;\mathbb Z)\to H_1(B;\mathbb Z)\) be the two genuine inclusion maps in the cut. Recovering \(E\) by the true two-sided gluing, Mayer–Vietoris (or the mapping-cylinder form for gluing the two actual copies) gives
+\[
+ H_1(F)\xrightarrow{i_+-i_-}H_1(B)\longrightarrow H_1(E)
+       \longrightarrow H_0(F)\xrightarrow{\,0\,}H_0(B).
+\]
+Because \(H_1(E)=\mathbb Z\), \(F,B\) are connected, and the displayed map onto \(H_0(F)=\mathbb Z\) is surjective, the cokernel of \(i_+-i_-\) is zero. The two lattices both have rank \(2h\), so the map is unimodular.
+
+Take the genuine actual infinite cyclic cover \(E^\infty\) corresponding to the primitive meridional height. It is the stack of these actual \(B\)-cuts indexed by integer time, glued via their genuine \(F\)-faces: every loop in \(F\) has zero height, by its own positive normal push-off and the algebraic surface intersection definition of that height. Write \(\mathcal R=\mathbb F_3[t,t^{-1}]\), with \(t\) the actual deck generator. The same genuine Mayer–Vietoris sequence on the direct sum of all cuts (locally finite stack with ordinary compactly supported chains, so a direct sum rather than a product) gives the \(\mathcal R\)-module presentation
+\[
+ H_1(E^\infty;\mathbb F_3)
+    =\operatorname{coker}(t i_+-i_- :
+           \mathcal R^{2h}\longrightarrow\mathcal R^{2h}),
+\]
+and \(H_2(E^\infty;\mathbb F_3)=0\). Indeed the actual map in degree zero of the stack is multiplication by \(t-1\) on \(\mathcal R\) and is injective. In degree one the square matrix has determinant a unit at \(t=1\), as just proved integrally. So it is injective over the integral domain \(\mathcal R\), and the second-homology terms of the individual pieces \(B,F\) vanish, giving the claimed \(H_2=0\). The actual higher homology is also zero by this same stack sequence. The first homology is finitely generated torsion over the Laurent PID \(\mathcal R\), and thus finite-dimensional over \(\mathbb F_3\). Its order is the indicated determinant up to Laurent units, equivalently the reduction of the integral Alexander presentation from the same genuine cut. The structure theorem over \(\mathcal R\) identifies the order's monic representative with nonzero constant term as exactly the characteristic polynomial of the invertible actual deck time on this finite-dimensional vector space: on each factor \(\mathcal R/(f)\) with \(f\) monic and nonzero at zero, multiplication by \(t\) has companion characteristic \(f\). In particular \(A_L(1)\ne0\). This establishes the needed finiteness without assuming the knot exterior fibres.
+
+The true infinite cyclic cover of the actual preferred-longitude zero surgery \(N_0(L)\) attaches one genuine \(D^2\times\mathbb R\) along the genuine \(S^1\times\mathbb R\) boundary of \(E^\infty\). The latter's fundamental circle is its actual lifted preferred longitude, which is nullhomologous in \(E^\infty\) because it bounds a genuine lift of the actual \(F\). In the ordinary equivariant Mayer–Vietoris sequence there is only one connected inverse tube and annulus, since their actual height maps onto \(\mathbb Z\). The degree-one homology map from the annulus into \(E^\infty\) is therefore zero, and the degree-zero map injects into the two connected pieces. Using the second-homology vanishing proved above, the actual infinite cyclic zero cap \(N_0(L)^\infty\) consequently has
+\[
+ H_0=\mathbb F_3,\quad H_1=H_1(E^\infty;\mathbb F_3),\quad
+ H_2=\mathbb F_3,\quad H_i=0\ (i\ge3).
+\]
+The actual time is identity on \(H_0\) and \(H_2\): the former by connectedness and the latter by the equivariant isomorphism with the annulus first homology, on which the genuine longitudinal translation of its \(\mathbb R\) direction preserves the oriented normal circle. The displayed isomorphisms are actual meridional-time module identifications, not just equality of orders. Apply this argument separately to the two genuine knots \(K\) and \(J'\), in their genuine integral homology sphere hosts.
+
+## 2. The actual cyclic-three cover and inverse time action
+
+Write \(\Pi=\pi_1(S^3_0(K))\), and let \(\rho:\Pi\twoheadrightarrow S_3\) be the actual regular complement representation after longitude cap. This epimorphism really extends over zero surgery because the genuine lower preferred longitude has trivial full monodromy. The chosen degree-three irregular cap corresponds to \(H=\rho^{-1}(\langle(12)\rangle)\), using the actual sheet stabilizer. Let \(P=\ker\phi\), where \(\phi:\Pi\twoheadrightarrow\mathbb Z\) is the lower primitive integral meridional height. The sign of \(\rho\) is exactly \(\phi\bmod2\), so \(\rho(P)\subseteq C_3\). This image is all of \(C_3\): since \([\Pi,\Pi]\subseteq P\) and the image of a commutator subgroup under the genuine epimorphism to \(S_3\) is precisely \([S_3,S_3]=C_3\). Therefore \(P\cap H=P\cap\ker\rho\) is normal of index three in \(P\). The real primitive height of the irregular cap is the restriction of \(\phi\) to \(H\): the actual singleton meridian/new surgery core maps degree one downstairs. Thus its actual infinite cyclic cover is the ordinary regular \(C_3\)-cover of the genuine lower infinite cyclic zero cap corresponding to this true subgroup. The lower meridional-time generator has an actual lift to this actual irregular infinite cover, represented by its genuine singleton meridian in \(H\); its monodromy is a reflection. Consequently this time lift conjugates the actual cyclic-three deck generator \(z\) to \(z^{-1}\).
+
+The marked actual regular cap group is \(\ker\rho\); its height image is exactly \(2\mathbb Z\) by the genuine meridians in the old longitude theorem. Its primitive height kernel is \(P\cap\ker\rho\), exactly the same subgroup as the irregular infinite cyclic cover. Its primitive time is the square of the irregular one on that common cover: the actual square of the singleton-meridian lift belongs to \(\ker\rho\) and has \(\phi\)-height two, hence represents a generator modulo the common kernel in the regular cap. Similarly the real intermediate double cap corresponds to \(\rho^{-1}(C_3)=\ker(\phi\bmod2)\), with primitive time given by \(\phi/2\); its primitive height kernel is precisely \(P\). This identifies its actual infinite cyclic cover with the original lower zero-surgery infinite cover, time squared. These are genuine subgroups of the given common ambient fundamental group, so the marked identifications do not merely replace the covers by spaces of matching homology.
+
+## 3. The actual augmentation filtration and characteristic identity
+
+Give the actual lower infinite cyclic zero cap a lifted cellular structure from a finite cell structure downstairs, and lift again through the actual ordinary cyclic-three cover of §2. Let \(V_\ast\) be the ordinary \(\mathbb F_3\) cellular chain complex of the resulting actual irregular infinite cyclic zero cap. Its cells form genuine orbits of the deck \(C_3\), giving free chain modules over \(S=\mathbb F_3[C_3]\) with one actual generator per chosen lower cell. Set \(I=(z-1)\) in \(S\); then \(I^3=0\), since \(z^3=1\) and the characteristic is three. The three filtered subcomplexes \(I^j V_\ast\) are preserved under the actual boundary operators (which commute with \(z\)) and the actual meridional-time lift \(T\) (which conjugates \(z\) to \(z^{-1}\)). Their three successive quotients \(I^j V_\ast/I^{j+1}V_\ast\) for \(j=0,1,2\) identify with the ordinary cellular chains of the actual lower infinite cyclic layer, with its genuine time multiplied by \((-1)^j\). Indeed send the genuine chosen lift times \((z-1)^j\) to the underlying actual lower cell. The \(C_3\) action is trivial on every grade, so the boundary coefficients reduce to precisely the genuine lower cellular coefficients, independently of the chosen lifts. When the actual time acts it sends \(z-1\) to \(z^{-1}-1\equiv -(z-1)\pmod{I^2}\); its action on the one-dimensional ring grade is consequently multiplication by \((-1)^j\). Any additional deck element from the choice of cell lifts acts trivially on the grades, so no ambiguity affects this sign register.
+
+The actual homology of the three graded complexes is finite-dimensional by §1, in degrees zero through two only. The long exact sequences of the genuine three filtered complexes therefore show finite-dimensional homology throughout, vanishing in higher degrees. For a finite-dimensional graded homology complex with invertible time, form the alternating product of monic characteristic polynomials of time,
+\[
+                  \mathcal E(t)=\prod_i\det(tI-T_i\mid H_i)^{(-1)^i}.
+\]
+A finite exact sequence of invariant finite-dimensional vector spaces has alternating characteristic product one, by splitting into images and kernels and using multiplicativity in each short exact sequence. Thus the long exact homology sequences give multiplicativity of \(\mathcal E\) for each short exact sequence of the filtered complexes. This argument uses finite-dimensional homology established above, not determinants of infinite-rank cellular chain modules.
+
+For the actual irregular infinite cap, §1 computes \(\mathcal E=(t-1)^2/A_{J'}(t)\). For the even grades \(j=0,2\) the genuine \(\mathcal E\) equals \((t-1)^2/A_K(t)\) each. For the odd grade it equals
+\[
+             \frac{(t+1)^2}{\det(tI+T_K)}
+            =\frac{(t+1)^2}{(-1)^r A_K(-t)} .
+\]
+Multiplicativity therefore yields
+\[
+ \frac{(t-1)^2}{A_{J'}(t)}
+ =\left(\frac{(t-1)^2}{A_K(t)}\right)^2
+              \frac{(t+1)^2}{(-1)^r A_K(-t)}.
+\]
+Rearranging in the rational function field and then in the polynomial ring gives the exact boxed identity with all monic conventions fixed.
+
+Finally at \(t=1\) the two actual Alexander factors \(A_K(t),A_{J'}(t)\) are nonzero. The left side has a zero of multiplicity precisely two (since \(t+1\ne0\) in characteristic three at \(1\)), hence \(A_K(-t)\) has a zero of multiplicity exactly two there. This is the asserted exact multiplicity of \(A_K(-1)\). At \(t=-1\) the right side has multiplicity four and the explicit factor \((t^2-1)^2\) on the left has multiplicity two, leaving multiplicity exactly two for \(A_{J'}(-1)\). Degree comparison of the nonzero monic polynomials gives the stated breadth formula. If the actual tower fibres, the ordinary Alexander homologies are the true compact page first homologies, and the two dimensions are \(2g\) and \(2(3g-2)\); the identity then agrees with the actual fibre genus theorem, but no fibration or genus-minimal surface is inferred here from the polynomial relation alone. \(\square\)

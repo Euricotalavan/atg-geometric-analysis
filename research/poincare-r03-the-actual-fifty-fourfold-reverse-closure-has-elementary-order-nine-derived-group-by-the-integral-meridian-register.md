@@ -1,0 +1,20 @@
+# The actual fifty-fourfold reverse closure has elementary order-nine derived group by the integral meridian register
+
+**R631 — elimination of the cyclic-nine alternative in the genuine marked group.** Retain the genuine simultaneous three-character degree-fifty-four regular closure of [the actual fifty-fourfold reverse theorem](poincare-r03-the-three-actual-unit-linking-reverse-characters-fit-one-fifty-fourfold-closure-with-an-exact-two-case-derived-group-and-marked-mixed-quotients.md), with its actual marked group \(\mathcal G\), old regular exterior group \(\Gamma_X\), genuine lower knot exterior group \(\Gamma_K\), actual \(W=\mathbb F_3^3/\langle(1,1,1)\rangle\), and actual selected meridian \(\mu\in\mathcal G\). Its entire actual commutator subgroup is necessarily
+\[
+                         \mathcal G'\cong C_3^2 ,
+\]
+not \(C_9\). Consequently the genuine group is the marked split extension
+\[
+                \mathcal G=C_3^2\rtimes\langle\mu\rangle,\qquad
+                |\mu|=6,
+\]
+with the actual conjugation of \(\mu\) of minus-unipotent type: its square is a nontrivial order-three unipotent, its cube is inversion. The actual free degree-nine derived cover \(\mathcal X\to Y_6\) of the genuine cyclic sixfold branched layer of the actual known-sphere knot \(K\) is elementary abelian. This does not identify a source or assume occurrence of a new marked manifold.
+
+## Proof in the actual integral old exterior
+
+The old genuine regular degree-six ordinary exterior cover is represented by the actual normal subgroup \(\Gamma_X\lhd\Gamma_K\) with quotient \(S_3\). Its actual first integral homology has the meridian basis \((\mu_0,\mu_1,\mu_2)\) because the old \(X\) is an IHS. The actual old deck action on this lattice is the ordinary permutation of these three positively oriented meridian generators. The actual lower meridian height is a homomorphism \(\phi_K:\Gamma_K\to\mathbb Z\) and on that old genuine lattice has value \(2(a_0+a_1+a_2)\) on the vector \((a_0,a_1,a_2)\), by the true lower meridional push.
+
+By the actual regular quotient \(\Gamma_K\twoheadrightarrow\mathcal G\), every element of \(\mathcal G'\) is the image of some element of the genuine commutator subgroup \(\Gamma_K'\). Choose \(r\in\mathcal G'\) with nontrivial image in the old \(S_3'=C_3\); denote a genuine such representative by \(R\in\Gamma_K'\). Its old deck image is an actual three-cycle, so \(R^3\in\Gamma_X\). Moreover \(R\) commutes with its own cube, so the actual abelianization vector of \(R^3\) in \(H_1(\Gamma_X;\mathbb Z)=\mathbb Z^3\) is fixed by conjugation by \(R\). This conjugation is precisely the actual three-cycle on the three genuine meridian classes (as always, choices of based access alter a deck map by an inner automorphism, which does not affect this integral action). Its only fixed integral vectors are the diagonal ones \((k,k,k)\). But \(\phi_K(R^3)=0\) because \(R\in\Gamma_K'\); on that actual diagonal vector the height is \(6k\). Hence \(k=0\) integrally. Thus \(R^3\) dies already in the genuine old integral abelianization, and in particular in its specified mod-three diagonal-quotient character defining \(W\). Its image in the actual \(\mathcal G\) is therefore trivial. We have proved \(r^3=1\) for every element of \(\mathcal G'\) with nontrivial image in the old rotation \(C_3\). All other elements belong to the actual line \(L=\mathcal G'\cap W\) of order three, so also have cube one.
+
+The genuine \(\mathcal G'\) has order nine and is abelian by the preceding actual group theorem. All its elements have order dividing three, which excludes the cyclic-nine alternative and makes it exactly elementary of rank two. The actual previous split extension by the meridional subgroup of order six, its proved conjugation properties, and its proved free action now give exactly the stated remaining group and marked derived cover. In particular the order-three lift argument was done in the actual old integral exterior group, not by assuming an abstract split extension of a three-group by \(C_3\). \(\square\)
