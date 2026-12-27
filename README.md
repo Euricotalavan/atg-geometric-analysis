@@ -6,7 +6,9 @@ Which metric spaces admit one compatible system of tensor spectral prices? This 
 
 [English manuscripts, PDFs and verification programs](#manuscripts)
 
-**Latest topology research update (R645):** [Six-contact zero-high/middle recognition and marked contact majority](research/R645-six-contact-zero-high-middle-recognition-and-marked-contact-majority.md) — 12 independently reviewed analytic notes. The complete specified six-contact, triple-bearing, no-isolated-double, zero-high/middle-deficit row is excluded for nonknown irreducible sources. More general marked cap topology, contact-majority and secondary solid-torus constraints support future descent; arbitrary-source forcing remains open.
+**Latest topology research update (R646):** [Six-contact deficit frontier and marked genus-bank structure](research/R646-six-contact-deficit-frontier-and-marked-genus-bank-structure.md) — 14 independently reviewed analytic notes. Exact curvature, genus and incidence identities sharpen the genuine six-contact residuals; known-ball and marked core comparisons remain explicitly conditional. Arbitrary-source forcing remains open.
+
+[Previous R645: six-contact zero-high/middle recognition](research/R645-six-contact-zero-high-middle-recognition-and-marked-contact-majority.md).
 
 [Previous R644: four-contact source recognition](research/R644-complete-four-contact-source-recognition-and-general-marked-cap-structure.md).
 

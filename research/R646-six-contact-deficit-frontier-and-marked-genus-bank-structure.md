@@ -1,0 +1,31 @@
+# R646 — Six-contact deficit frontier and marked genus-bank structure
+
+This round contains 14 independent dual-reviewed analytic notes checked against their actual source hypotheses and dependencies. It extends [R645](R645-six-contact-zero-high-middle-recognition-and-marked-contact-majority.md). Classical three-dimensional Poincaré has already been proved by Perelman; no new general proof is claimed.
+
+## Main results
+
+- The actual six-contact deficit frontier includes precise zero-chamber, genus and curvature registers. In the maximal high-middle-deficit, no-isolated row, the exceptional outside bank is a mixed pair of pants assembled from two middle hexagons, and the singleton-containing solid torus carries one actual ramified arc. The natural quad-foot trim has a disk, not a complementary planar-deck footprint; it is a negative control, not source recognition.
+- In the no-isolated zero-high-deficit chart, an exact mod-two outside-crease incidence identity relates the genuine kernel rank to intrinsic bank genera and connected residual double covers. For the specified eight-middle-deficit row, the inside curvature exception and outside piece rosters are exact; the two-contact genus-one outside bank has actual one-three footprint data and a marked ramified genus-two compression.
+- For genuine planar old feet with a complete cut system, true disk-foot selection gives contact-majority or selected-crease descent under the stated hypotheses. A one-genus-one outside interface gives a known-sphere knot exterior or handlebody recipient after the marked cap construction. In specified six-contact once-punctured-torus residuals, its sole old disk has either zero contacts or two contacts and the latter has an exact finite middle-piece and genuine ramified double-bank structure.
+- A genuine two-contact spherical outside bank carries a trivial singleton arc, by inward shrink and actual degree-two inverse in a known ball. A whole pure two-foot singleton cycle forces the contact count to be divisible by four; its disk width is half the contact count.
+
+## Reviewed source notes
+
+- [The actual triple source has at least two contact zero chambers and the six-contact row has an exact deficit, frontier and genus register](poincare-r03-the-actual-triple-source-has-at-least-two-contact-zero-chambers-and-the-six-contact-row-has-an-exact-deficit-frontier-and-genus-register.md)
+- [An actual planar membership foot carrying a complete genus cut system admits a known-ball shrink with contact-majority and selected-crease descent](poincare-r03-an-actual-planar-membership-foot-carrying-a-complete-genus-cut-system-admits-a-known-ball-shrink-with-contact-majority-and-selected-crease-descent.md)
+- [An actual six-contact maximal high-middle-deficit no-isolated minimum forces one mixed pants packet and a singleton solid torus with one ramified arc](poincare-r03-an-actual-six-contact-maximal-high-middle-deficit-no-isolated-minimum-forces-one-mixed-pants-packet-and-a-singleton-solid-torus-with-one-ramified-arc.md)
+- [An actual spherical outside membership bank has a disk-foot contact selection and a two-foot secondary solid-torus margin](poincare-r03-an-actual-spherical-outside-membership-bank-has-a-disk-foot-contact-selection-and-a-two-foot-secondary-solid-torus-margin.md)
+- [The actual six-contact eight-middle-deficit no-isolated row has a unique inside curvature exception and a marked outside footprint register](poincare-r03-the-actual-six-contact-eight-middle-deficit-no-isolated-row-has-a-unique-inside-curvature-exception-and-a-marked-outside-footprint-register.md)
+- [The actual six-contact mixed pants packet consists of two middle hexagons with one genuine self-join each and one cross-join](poincare-r03-the-actual-six-contact-mixed-pants-packet-consists-of-two-middle-hexagons-with-one-genuine-self-join-each-and-one-cross-join.md)
+- [An actual membership bank with one genus-one outside interface has a marked known-sphere knot exterior or handlebody recipient](poincare-r03-an-actual-membership-bank-with-one-genus-one-outside-interface-has-a-marked-known-sphere-knot-exterior-or-handlebody-recipient.md)
+- [The actual no-isolated zero-high-deficit chart has an exact mod-two outside crease incidence and intrinsic bank genus identity](poincare-r03-the-actual-no-isolated-zero-high-deficit-chart-has-an-exact-mod-two-outside-crease-incidence-and-intrinsic-bank-genus-identity.md)
+- [The actual mixed pants quad-foot trim gives a marked ramified core solid torus but its old footprint is a disk](poincare-r03-the-actual-mixed-pants-quad-foot-trim-gives-a-marked-ramified-core-solid-torus-but-its-old-footprint-is-a-disk.md)
+- [An actual six-contact once-punctured-torus membership bank has one old disk foot and an exact branch contact residual](poincare-r03-an-actual-six-contact-once-punctured-torus-membership-bank-has-one-old-disk-foot-and-an-exact-branch-contact-residual.md)
+- [An actual six-contact eight-middle-deficit two-contact torus bank has a one-three footprint and a marked ramified genus-two compression](poincare-r03-an-actual-six-contact-eight-middle-deficit-two-contact-torus-bank-has-a-one-three-footprint-and-a-marked-ramified-genus-two-compression.md)
+- [Every actual two-contact spherical outside membership bank carries a trivial singleton arc by inward-shrunk double inverse](poincare-r03-every-actual-two-contact-spherical-outside-membership-bank-carries-a-trivial-singleton-arc-by-inward-shrunk-double-inverse.md)
+- [Actual two-contact zero packets and two-foot outside balls force a pure singleton cycle and exclude contact two modulo four](poincare-r03-actual-two-contact-zero-packets-and-two-foot-outside-balls-force-a-pure-singleton-cycle-and-exclude-contact-two-modulo-four.md)
+- [The actual six-contact once-punctured-torus residual has a finite middle-piece roster and a marked ramified double bank in its two-hit case](poincare-r03-the-actual-six-contact-once-punctured-torus-residual-has-a-finite-middle-piece-roster-and-a-marked-ramified-double-bank-in-its-two-hit-case.md)
+
+## Unresolved
+
+These are actual supplied configuration restrictions, not an arbitrary-source forcing theorem. Positive-genus and mixed six-contact residuals remain; disk-width reduction under genuine triple-point constraints is a separate active research line.
