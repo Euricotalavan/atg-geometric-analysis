@@ -6,7 +6,7 @@ Which metric spaces admit one compatible system of tensor spectral prices? This 
 
 [English manuscripts, PDFs and verification programs](#manuscripts)
 
-**Latest topology research update (R643):** [Planar deck leaf caps and actual outside-bank homology obstructions](research/R643-planar-deck-leaf-caps-and-actual-outside-bank-homology-obstructions.md) — 9 independently reviewed analytic source notes. Actual planar deck-paired core footprints force a two-leaf cap width bound; four-contact no-isolated zero-high-deficit all-low-disk minima are excluded by a genuine mod-two second-homology obstruction. Low-annular rows require an odd torus core; one specified one-one bank is a known solid torus with primitive old foot. General source forcing remains open.
+**Latest topology research update (R644):** [Complete four-contact source recognition and general marked cap structure](research/R644-complete-four-contact-source-recognition-and-general-marked-cap-structure.md) — 22 independently reviewed analytic notes. A supplied actual marked ramified-unknot ball with at most four singleton contacts recognizes an irreducible simply connected source as the known three-sphere, without triple or lower-hyperbolicity restrictions. General saturation gives exact half-contact width; the inward-shrunk marked cap and nonbipartite exterior-bank register extend structurally. Arbitrary-source small-contact forcing remains open.
 
 ### Topology: common-kernel systoles
 
