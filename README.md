@@ -6,7 +6,9 @@ Which metric spaces admit one compatible system of tensor spectral prices? This 
 
 [English manuscripts, PDFs and verification programs](#manuscripts)
 
-**Latest topology research update (R655):** [Portable physical-component obstructions, projected-disk homology and same-source invariants](research/R655-portable-physical-component-obstructions-projected-disk-homology-and-same-source-invariants.md) — 31 dual-reviewed analytic notes and 2 replay files. At any supplied actual width-four minimum, two- and four-vertex nonroot components are impossible; at six triples both actual graphs are connected. Projected-disk homology gives a primitive signed incidence matrix, with new exact E-zero target and color restrictions. Same-source regluings preserve supplied bounded peripheral censuses and intermediate-cover linking data while achieving high distance. Arbitrary-source forcing remains open.
+**Latest topology research update (R656):** [Old-sphere ellipticity obstruction and zero-exchanged six-triple exclusion](research/R656-elliptic-cone-bank-obstruction-and-zero-exchanged-six-triple-exclusion.md) — 24 dual-reviewed analytic notes and 4 reproducibility files. The supplied marked cone hypotheses exclude old-sphere ellipticity in both other color trees; independent native replays and analytic proofs exclude the entire supplied width-four six-triple E-zero slice. A full branched inverse word model gives a five-generator bound for a cleaned width-four integral-homology-sphere bank with the stated preserved/exchanged count. These are scoped reductions, not a general source-recognition theorem.
+
+[Previous R655: portable physical-component obstructions and same-source invariants](research/R655-portable-physical-component-obstructions-projected-disk-homology-and-same-source-invariants.md).
 
 [Previous R654: six-triple core structure and marked algebraic normalizations](research/R654-six-triple-core-structure-and-marked-algebraic-normalizations.md).
 
