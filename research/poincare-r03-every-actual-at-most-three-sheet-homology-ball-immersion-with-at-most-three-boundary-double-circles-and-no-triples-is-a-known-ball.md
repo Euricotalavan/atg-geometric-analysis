@@ -1,0 +1,54 @@
+# Every actual at-most-three-sheet homology-ball immersion with at most three boundary double circles and no triples is a known ball
+
+**R633 — complete finite three-circle actual recognition.** Let \(C\) be a connected compact oriented smooth three-manifold with one sphere boundary and \(H_1(C;\mathbb Z)=0\). Supply an actual orientation-preserving immersion \(f:C\to S^3\) into the independently known sphere, locally a full-ball or half-ball embedding everywhere. Assume the actual regular sheet count is at most three, and its finite boundary immersion has at most three actual transverse embedded double image circles, exactly two true boundary germs along each, with no triples and no other boundary coincidences. Then \(C\) is a known ball.
+
+For the actual ramified-unknot presentation of an integral homology sphere, the punctured source has sphere boundary and is an integral homology ball, and its given restricted projection has at most three sheets. Consequently, **if** its supplied actual boundary chart has no triples and at most three genuine double image circles, its actual source closed homology sphere is the known sphere, by attaching its actual original puncture ball. Equivalently, a hypothetical nonstandard source in this presentation necessarily has either a triple/higher boundary coincidence or at least four actual double circles in a finite no-triple chart. There is no assertion that these conditions can always be achieved or that the number of circles has any universal upper bound.
+
+The proof combines the already exact finite paired-tree obstruction census (including the geometric side-parity tests, not just a count of words) with all six explicit geometric residual proofs. None of the positive recognition assertions treats an arbitrary abstract paired tree as an actual immersion.
+
+## 1. Exact reduction and finite list
+
+At an actual double image circle, orient it and order the two genuine cooriented projected boundary normals by their sign with its oriented tangent. Along the circle that nonzero sign cannot reverse, so the two true boundary germs cannot exchange. Thus each genuine preimage circle maps degree one onto its actual image circle. On the actual source boundary sphere the \(2n\) genuine preimage circles (\(n\) actual double image circles) separate into \(2n+1\) connected planar faces, with a tree as their dual graph. Pair the two edges at each actual image circle. This is precisely the input of the [actual paired-tree side-parity theorem](poincare-r03-every-actual-no-triple-boundary-immersion-has-an-exact-paired-tree-side-parity-obstruction-from-selected-closed-surfaces.md).
+
+For \(n\le2\), the [complete actual two-double recognition theorem](poincare-r03-an-actual-homology-ball-source-immersion-with-at-most-two-boundary-double-circles-and-no-triples-is-a-known-ball.md) already proves the claim, without requiring the sheet bound. Consider \(n=3\). The genuine [paired-terminal cancellation theorem](poincare-r03-an-actual-paired-terminal-boundary-double-circle-can-be-removed-from-a-punctured-source-immersion-without-changing-its-source-or-maximum-sheet-count.md) deletes a pair of terminal disk edges with their actual common image circle, preserves the actual remaining chart (no new boundary coincidences), produces a source orientation-preservingly homeomorphic to the original \(C\), and does not increase its actual maximum sheet count. Thus every actual reduction state still has the requisite \(H_1=0\), sphere boundary, local embedding property and at-most-three sheet count. In particular a parity obstruction in *any* terminal-deletion state makes the supplied diagram impossible, and recognition in a reduced state genuinely recognizes the original source.
+
+Use the [complete paired-tree census report](poincare-r03-the-actual-no-triple-paired-boundary-tree-side-parity-census-through-four-double-circles-has-an-exact-finite-residual-roster.md), its exact [raw ordinary JavaScript replay](poincare-r03-no-triple-boundary-paired-tree-side-parity-census-through-four-pairs.js), and [recorded stdout with the individual residual representatives](poincare-r03-no-triple-boundary-paired-tree-side-parity-census-through-four-pairs-output.jsonl). This exhaustively generates all unlabeled ordinary trees on seven vertices by successive leaf attachment with exact rooted-centre canonical encoding, every perfect pairing of their six edges, and all pair-color renamings. Hence precisely the desired equivalence of diagrams (tree isomorphism and arbitrary simultaneous circle renaming) is tested. Its actual signed-side obstruction algorithm is exhaustive on every admissible binary selected-face choice and every terminal-deletion state, as proved in that report and the geometric parity theorem. Its exact \(n=3\) rows are:
+\[
+\begin{array}{c|r}
+\text{All paired trees}&71\\
+\text{Impossible by sphere constraints}&23\\
+\text{Further impossible by closed no-four constraints}&2\\
+\text{Further impossible by even constraints}&0\\
+\text{Recognition through reduction to }\ n\le2&39\\
+\text{Strict-consecutive tag}&1\\
+\text{Beyond these tags}&6 .
+\end{array}
+\]
+The columns after the first are disjoint by that report's chosen priority. The 25 obstructed diagrams cannot be the actual boundary of the supplied immersion. The 39 reduction diagrams have a genuine source-preserving cancellation route to \(n\le2\), hence are recognized. The one strict-consecutive tag at \(n=3\), not already reduced to \(\le2\), has an irreducible path whose ordered edge word is \(A,A,B,B,C_0,C_0\) up to the permitted renaming and reversal. The [exact consecutive-path theorem](poincare-r03-every-actual-strictly-consecutive-paired-path-boundary-immersion-has-an-exact-ball-gluing-register-and-homology-ball-recognition.md) gives a true \(k\ge0\) with maximum count \(k+2\) and \(H_1(C)=\mathbb Z^{n-k-1}\). At \(n=3\) this homology hypothesis gives \(k=2\), demanding four sheets, impossible under the supplied bound. More generally it would already recognize such a genuine acyclic consecutive source by its actual disk tree.
+
+## 2. All six remaining exact representatives
+
+The six beyond-tag cases each have one irreducible three-pair residual (multiplicity one in the archived \(n=3\) output). To identify them literally, write \(ij\) for the un-oriented edge joining vertices \(i,j\), and the ordered three bracket groups for the actual A, B, \(C_0\) pair labels. The following is the **complete** six-element residual list from that exact stdout, in its recorded order:
+\[
+\begin{array}{c|l|l}
+&\text{Paired edge list}&\text{Actual geometric result}\\
+1&[(01,13),(12,34),(25,56)]&\text{smooth-tail fork: known ball}\\
+2&[(01,12),(13,34),(25,56)]&\text{same-tail fork: impossible}\\
+3&[(01,06),(12,25),(13,34)]&\text{paired subdivision of 3-star: impossible}\\
+4&[(01,13),(12,34),(45,56)]&\text{opposite-corner fork: known ball}\\
+5&[(01,12),(23,56),(34,45)]&A,A,B,C_0,C_0,B:\text{ known ball}\\
+6&[(01,34),(12,45),(23,56)]&A,B,C_0,A,B,C_0:\text{ known ball}.
+\end{array}
+\]
+The identification is with the actual paired lists, not only the underlying tree shapes. Here are the exact corresponding results with their genuine markings:
+
+* Row 1 is literally the list in the [smooth-tail fork theorem](poincare-r03-an-actual-three-sheet-punctured-homology-ball-immersion-with-the-smooth-tail-fork-boundary-pairing-is-a-known-ball.md). Under the actual supplied bound and acyclic hypothesis its actual sphere-side and through-label geometry gives the true disk-glued known ball.
+* Row 2 is literally the list in the [same-tail fork theorem](poincare-r03-an-actual-three-sheet-punctured-homology-ball-immersion-cannot-have-the-same-tail-fork-boundary-pairing.md). Its exact marked return-annulus and sheet-assembly contradictions exclude this actual row under the same hypotheses.
+* Row 3 has old vertices \(1,4,5,6\) and inserted degree-two vertices \(0,2,3\). Removing the latter subdivisions gives the true star on centre \(1\) and three leaves \(4,5,6\), and its two short edges at each inserted vertex are exactly the indicated genuine pair. Apply the [actual paired-subdivision-tree theorem](poincare-r03-every-actual-paired-subdivision-tree-boundary-immersion-has-the-same-exact-ball-gluing-and-homology-recognition-register.md): its true \(H_1\) formula is again \(\mathbb Z^{n-k-1}\), actual maximum \(k+2\). Thus \(n=3\), \(H_1=0\) forces four sheets, impossible.
+* Row 4 is precisely the [opposite-corner fork theorem](poincare-r03-an-actual-at-most-three-sheet-punctured-homology-ball-immersion-with-the-opposite-corner-fork-boundary-pairing-is-a-known-ball.md). With the actual face order \(D_A,P,D_B,F,G,E,D_C\), its true target chambers and meridional exchanges force the marked counts \(3,2,2,1,0\). The actual interior ball detachment and remaining genuine sphere-product gluing recognize the supplied source. In particular this is not a permutation-only assignment.
+* Row 5 is the ordinary tree path in vertex order \(0,1,2,3,4,5,6\), since its edges are \(01,12,23,34,45,56\). Reading its literal paired labels gives exactly \(A,A,B,C_0,C_0,B\); the [actual AABCCB theorem](poincare-r03-an-actual-at-most-three-sheet-punctured-homology-ball-immersion-with-the-aabccb-boundary-path-is-a-known-ball.md) applies to the actual given source and marks.
+* Row 6 likewise is the literal ordered edge word \(A,B,C_0,A,B,C_0\). The [actual ABCABC recognition theorem](poincare-r03-an-actual-punctured-source-immersion-with-the-three-circle-abcabc-path-has-a-complete-sheet-veto-and-is-a-known-ball.md) recognizes the actual source, even without the acyclic or at-most-three hypotheses.
+
+This exhausts the genuine formal census of 71 when every geometric theorem is applied only to the supplied actual chart. All reachable reductions preserve the required source and sheet hypotheses. Every possible actual diagram either lies in a recognized row or contradicts one of those hypotheses; no formal survivor is assumed realizable. Thus the source \(C\) is a known ball. In the indicated ramified-unknot specialization the ordinary known ball glued back along its sphere gives a known \(S^3\). \(\square\)
+
+For clarity, the finite census contains 25 side-parity-obstructed diagrams, one excluded strict-consecutive tag, and the two excluded residuals here. It does not say that each of the remaining 43 abstract diagrams is realized, even by a known-ball immersion. It says that a supplied actual diagram in the stated complete finite range cannot conceal a nonstandard homology-ball source. The arbitrary-complexity global forcing gap is untouched by the finite bound.
