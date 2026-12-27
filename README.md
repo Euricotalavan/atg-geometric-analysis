@@ -6,7 +6,7 @@ Which metric spaces admit one compatible system of tensor spectral prices? This 
 
 [English manuscripts, PDFs and verification programs](#manuscripts)
 
-**Latest topology research update (R634):** [Actual hyperbolic short-core normalization and marked planar source recognition](research/R634-actual-hyperbolic-short-core-normalization-and-marked-planar-source-recognition.md) — 45 independently reviewed source files. Genuine same-source determinant-three presentations admit direct hyperbolic original singleton exteriors and arbitrarily short actual longitude surgery cores. Marked planar recognitions and actual smoothing advance the four-pair branch, with 63/129 marked rows and 27/77 complete original codes in one sufficient combined test. Full-three marked contacts and equality constraints are tightened; no arbitrary-source forcing or new general Poincaré proof is claimed.
+**Latest topology research update (R635):** [Complete four-pair fixed-projection recognition and two-contact hyperbolic source theory](research/R635-complete-four-pair-fixed-projection-recognition-and-two-contact-hyperbolic-source-theory.md) — 41 independently reviewed source files. Complete actual no-triple four-pair recognition in the fixed hyperbolic lower projection (129/129 marked, 77/77 original), including the restricted-minimum extension. Actual zero-contact (all known lower knots) and two-contact (hyperbolic lower) sources are recognized; the supplied nonstandard four-contact row would force a genuine incompressible genus-two separating surface. No arbitrary-source forcing or new general Poincaré proof is claimed.
 
 ### Topology: common-kernel systoles
 
