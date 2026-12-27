@@ -6,7 +6,7 @@ Which metric spaces admit one compatible system of tensor spectral prices? This 
 
 [English manuscripts, PDFs and verification programs](#manuscripts)
 
-**Latest topology research update (R636):** [Unbounded no-triple path recognition and same-source high-distance hyperbolic normalization](research/R636-unbounded-no-triple-path-recognition-and-same-source-high-distance-hyperbolic-normalization.md) — 39 independently reviewed source files. Unbounded actual no-triple path recognition, complete at-most-four no-triple recognition for any lower known-sphere knot, actual planar triangular through elimination; same-source arbitrarily high minimal lower bridge distance with genuine hyperbolic doubles for nonstandard candidates. General branching, triple removal and arbitrary-source forcing remain open.
+**Latest topology research update (R637):** [General no-triple homology-ball recognition and actual triple digon reduction](research/R637-general-no-triple-homology-ball-recognition-and-actual-triple-digon-reduction.md) — 16 independently reviewed source files. Every supplied at-most-three-sheet actual no-triple integral homology-ball puncture is recognized using a genuine exterior seam disk system, split ordinary bank covers and marked ambient sphere gluings, without pair/genus/minimum bounds. Actual branch-free terminal digon isotopy removes two genuine triples; exact parity, self-ending and spherical-chamber restrictions are proved. Arbitrary-source forcing and general triple removal remain open.
 
 ### Topology: common-kernel systoles
 
