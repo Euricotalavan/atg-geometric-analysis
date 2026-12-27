@@ -6,7 +6,9 @@ Which metric spaces admit one compatible system of tensor spectral prices? This 
 
 [English manuscripts, PDFs and verification programs](#manuscripts)
 
-**Latest topology research update (R649):** [Simultaneous clean-pocket width descent and hyperbolic subgroup rigidity](research/R649-simultaneous-clean-pocket-width-descent-and-hyperbolic-subgroup-rigidity.md) — 26 dual-reviewed analytic notes and eight exact replay files. Simultaneous same-source width reduction under supplied clean-short hypotheses; genuine hyperbolic minimum-sphere self-commensurator; four opposite and 24 connected adjacent two-triple labeled rows excluded. Arbitrary-source forcing remains open.
+**Latest topology research update (R650):** [Actual slit handlebodies and guarded hyperbolic ribbon exclusions](research/R650-actual-slit-handlebodies-and-guarded-hyperbolic-ribbon-exclusions.md) — 25 dual-reviewed analytic notes and 15 exact replay files. Actual exchanged-only upper handlebody, nonfree nested preserved bank, conditional all-short two-triple width-four hyperbolic exclusion, and compact cone wall action. Arbitrary-source forcing remains open.
+
+[Previous R649: simultaneous clean pockets and hyperbolic subgroup rigidity](research/R649-simultaneous-clean-pocket-width-descent-and-hyperbolic-subgroup-rigidity.md).
 
 [Previous R648: two-triple ribbon census and clean pockets](research/R648-width-four-two-triple-ribbon-census-and-clean-pocket-structure.md).
 
