@@ -1,0 +1,53 @@
+# The actual four-triple pants force a six-length bound on the preferred longitude of the hyperbolic lower knot
+
+**R642.** Retain the genuine fixed-projection four-contact four-triple no-isolated-double source minimum, with its [actual target torus and essential source pants](poincare-r03-the-actual-four-triple-annulus-projects-to-an-incompressible-target-torus-and-forces-two-essential-pants-in-the-hyperbolic-source-exterior.md), exact @15:12:01.221566Z, and supplied actual hyperbolic lower knot \(K\). Use the [actual unit-linking result](poincare-r03-the-actual-four-triple-four-contact-annular-bank-forces-unit-common-regular-axis-linking.md), exact @15:06:17.465141Z, and the [integral preferred-longitude pants marking](poincare-r03-an-actual-planar-two-cusp-surface-with-one-ramified-cuff-and-singleton-meridians-has-an-exact-marked-essentialization-and-signed-cuff-budget.md), exact @15:19:56.943671Z. In particular the actual ordinary threefold map of genuine exteriors carries the embedded essential pants to a proper \(\pi_1\)-injective immersed pants in the true one-cusp hyperbolic \(E_K\).
+
+On any actual embedded open lower horocusp let \(u=|\mu_K|\) and \(z=|\lambda_K+\ell\mu_K|\) be the genuine Euclidean lengths of these two primitive slopes, in compatible oriented covering conventions, where \(\ell=\operatorname{lk}_Q(R,J)=2d=\pm2\). Then
+\[
+             u^2\le4,\qquad u z\le4.
+\]
+On the actual maximal horotorus, allowing its self-tangent limiting boundary marking, \(1\le u\le2\), and its genuine preferred longitude satisfies
+\[
+                 |\lambda_K|\le 6,\qquad
+                 L(\lambda_K)\le\frac{6}{\sqrt{\sqrt3/2}},
+\]
+where \(L\) is ordinary normalized length, the Euclidean slope length divided by the square root of horotorus area. The Euclidean bound \(6\) then also holds on every smaller actual embedded horotorus of the fixed knot. Thus a fixed actual lower hyperbolic normalization with its true preferred longitude exceeding this normalized bound, or with Euclidean length exceeding \(6\) on some actual embedded horotorus, cannot realize this four-contact four-triple minimum. This is a cusp geometry obstruction, independent of the irregular bridge-distance criterion and not an occurrence or general source forcing result.
+
+## 1. Exact projection of the three honest primitive cuffs
+
+Orient the actual \(R,J\) by their degree-one maps along the original \(K\), and use positive meridians and the true preferred longitudes. In the marked full link exterior \(P\), the IHS condition gives \(H_1(P;\mathbb Z)=\mathbb Z\mu_R\oplus\mathbb Z\mu_J\), with \([\lambda_R]=\ell[\mu_J]\). The real cyclic transverse degrees at the two actual elevations yield \(p_*(\mu_R)=2\mu_K\) and \(p_*(\mu_J)=\mu_K\) on the actual cusp lattices. The preferred \(R\) longitude maps longitudinally with coefficient one to the preferred \(K\) longitude, because its genuine filled tube map on the oriented ramified core is degree one. Its meridian coefficient is therefore exactly \(\ell\): in \(H_1(E_K)=\mathbb Z[\mu_K]\) its image is precisely \(\ell[\mu_K]\) by the true equality in \(H_1(P)\). Thus
+\[
+                  p_*(\lambda_R)=\lambda_K+\ell\mu_K
+\]
+on the genuine peripheral lattice, not just up to a possible rational meridian correction. The actual two \(J\)-meridians have image \(\mu_K\) individually with degree one. Both marked types are primitive curves in the genuine downstairs cusp lattice (coefficient one for \(\lambda_K\) in the first). The inherited two meridian orientations in the pants have the opposite sign to \(d\) if its \(R\) cuff is oriented as \(\lambda_R\), but only unsigned length is used below. Orientation changes of the whole carried link are handled by the same signed identities. This is the true exterior coming from the peripheral target torus of the four-triple chart, so no unmarked slope association is substituted for the genuine lower knot marking.
+
+The composite inclusion of either actual upstairs embedded essential pants followed by this ordinary covering is \(\pi_1\)-injective and a proper immersion of the genuine compact pants, with precisely the marked primitive cuffs above. Its nontrivial complete hyperbolic holonomies are all parabolic. In particular none of the lengths below is the length of a nonprimitive multiple accidentally obtained from twisting a covering mark.
+
+## 2. Exact parabolic model and the disjoint horoball computation
+
+The elementary normal form is also recorded in Ian Agol, *Pants immersed in hyperbolic 3-manifolds*, Pacific J. Math. 241 (2009), Proposition 2.1 ([primary pp.202–203](https://msp.org/pjm/2009/241-2/pjm-v241-n2-p01-p.pdf#page=4)). Choose the two actual meridian cuff loops as the generators from the ordinary marked pants eyeglass; the third cuff is their product up to inversion and conjugacy. Their genuine hyperbolic image is a free group of rank two by the actual injective immersion. Their fixed points are distinct: two parabolics fixing the same point can be conjugated to translations and would commute. Conjugate the two fixed points to \(\infty,0\). Take determinant-one trace-two lifts of those two parabolics, initially with off-diagonal coefficients \(\alpha,\beta\ne0\); their product has trace \(2+\alpha\beta=\pm2\). Nonvanishing of their product of coefficients forces \(\alpha\beta=-4\). Rescaling by a complex diagonal isometry gives the actual conjugate model
+\[
+          A=\begin{pmatrix}1&2\\0&1\end{pmatrix},\qquad
+          B=\begin{pmatrix}1&0\\-2&1\end{pmatrix},\qquad
+          AB=\begin{pmatrix}-3&2\\-2&1\end{pmatrix}.
+\]
+The three fixed points are respectively \(\infty,0,1\), genuinely distinct. All three are ideal centers of genuine lifts of the same actual \(K\) cusp: this follows because the three marked peripheral elements are actual conjugates in the genuine ambient group of their indicated curves on that one torus. Precisely those three horoballs, with interiors disjoint in \(\mathbb H^3\), will be used. No appeal to a global maximal-pants cusp, or to simultaneous maximality of three different cusp lifts, is needed.
+
+Let the actual lifted horoball at \(\infty\) have height \(Y>0\) in upper half-space. Let the actual Euclidean diameters of the balls centered at \(0\) and \(1\) be \(D_0,D_1\). Disjointness of interiors gives \(D_i\le Y\), including equality at tangency. On the horosphere \(y=Y\) the actual \(A\) translation has length \(2/Y\). For the ball at zero, inversion \(w\mapsto-1/w\) takes its boundary to height \(1/D_0\) and conjugates \(B\) to translation of magnitude two, so the genuine \(B\)-length is \(2D_0\). For the ball at one first translate by \(-1\); the conjugate of \(AB\) in this chart is projectively \(\begin{pmatrix}1&0\\2&1\end{pmatrix}\). Inverting again gives a translation of magnitude two at height \(1/D_1\), of length \(2D_1\). These conjugations are hyperbolic isometries. The actual generated cusp elements are precisely the genuine marked primitive ambient slopes; thus these are their full Euclidean lengths on the actual common cusp torus, not merely lengths of arbitrarily sized projected curves in a plane. Accordingly
+\[
+                  u=2/Y=2D_0,\qquad z=2D_1 .
+\]
+We get \(u^2=4D_0/Y\le4\) and \(uz=4D_1/Y\le4\). This same horoball-product register is stated in Agol's original calculation ([printed p.210](https://msp.org/pjm/2009/241-2/pjm-v241-n2-p01-p.pdf#page=12)); the elementary computation here applies directly to the supplied cuff marks and only to horoballs of the genuine target cusp. In particular no general classification or unproved embedding assertion for the immersed pants is used for this inequality.
+
+## 3. The actual maximal cusp and the longitude bound
+
+For clarity the needed maximal-cusp waist and lower area can be proved in this one-cusp setting. Fix the ideal point \(\infty\) of the actual cusp and a height chart. The horoballs over an initially embedded cusp are its translates by the actual torsion-free discrete group, with interiors disjoint. There is a maximal open cusp, obtained by expanding until a first tangency with a distinct translate. In the usual matrix normalization the horoball diameters of translates of \(\{y\ge h\}\) with finite ideal center have the form \(1/(|c|^2h)\), with \(c\ne0\) the lower-left entry of a determinant-one representative of the translating lattice element. Disjointness at any initially embedded height bounds \(|c|\) below. The infimum of \(|c|\) for \(c\ne0\) is attained: in the compact parallelogram of the rank-two parabolic translation lattice, translate the finite horoball centers there by the actual group. At the initial height, positive diameters bounded below give disjoint Euclidean balls of uniformly positive volume in a fixed bounded region, hence finitely many such distinct balls. Thus the supremum positive diameter is attained and produces the claimed tangency at the maximal expanded height. This also rules out any ambiguity between an open embedded cusp and its possibly tangent closure; all inequalities hold at the latter's horotorus metric by taking limits from inside.
+
+Rescale so that the maximal \(\infty\) horosphere has height \(1\). The touching finite horoball then has diameter \(1\). It and each of its nontrivial parabolic translates have disjoint interiors, with their centers in the same horizontal Euclidean layer and distance equal to the corresponding actual translation length. That distance is at least \(1\). Thus the genuine lattice's Euclidean systole is at least \(1\); its meridian consequently has \(u\ge1\). For the area lower bound take a shortest primitive lattice vector of length \(l\ge1\), complete to a lattice basis, and subtract a multiple of the shortest vector from the second to make its parallel projection have absolute value at most \(l/2\). The reduced second vector has length at least \(l\), so its perpendicular component is at least \(\sqrt3\,l/2\). The actual torus lattice area is therefore at least \(\sqrt3\,l^2/2\ge\sqrt3/2\).
+
+Now \(1\le u\le2\), and the triangle inequality in the genuine Euclidean cusp lattice, together with \(|\ell|=2\), gives
+\[
+              |\lambda_K|\le z+2u
+                    \le 4/u+2u\le6 .
+\]
+For the last inequality multiply by \(u>0\) and use \(2(u-1)(u-2)\le0\). Dividing by the square root of the actual area gives the stated normalized bound; normalized slope length is independent of the horospherical level. A smaller horotorus only scales down absolute length. This treats exactly the supplied actual hyperbolic lower knot and its genuine fixed marked pants, not the upper hyperbolic metrics of different fillings or a universal t4 forcing. \(\square\)

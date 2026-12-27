@@ -6,7 +6,7 @@ Which metric spaces admit one compatible system of tensor spectral prices? This 
 
 [English manuscripts, PDFs and verification programs](#manuscripts)
 
-**Latest topology research update (R641):** [Actual disk-piece trees, four-triple annular banks and secondary cyclic-layer structure](research/R641-actual-disk-piece-trees-four-triple-annular-banks-and-secondary-cyclic-layer-structure.md) — 33 independently reviewed source files. Supplied intrinsic paired disks have tree decompositions and actual embedded resolutions; the four-contact four-triple chart forces unit linking, geometric width two, and (with the hyperbolic guard) essential pants. Secondary cyclic-layer essential surfaces and marked finite-orbit obstructions remain conditional. General source forcing and triple elimination remain open.
+**Latest topology research update (R642):** [Width-two recognition, third-coordinate frontier and marked Conway contact tests](research/R642-width-two-recognition-third-coordinate-frontier-and-marked-conway-contact-tests.md) — 24 independently reviewed source files. An actual two-hit spanning disk of the ramified unknot with nonzero linking in a simply connected simple-threefold source recognizes that source as the known sphere. Third-coordinate embedded frontiers and actual marked contact tests provide new conditional geometric tools. Universal two-hit disk forcing remains open.
 
 ### Topology: common-kernel systoles
 
