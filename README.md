@@ -6,7 +6,9 @@ Which metric spaces admit one compatible system of tensor spectral prices? This 
 
 [English manuscripts, PDFs and verification programs](#manuscripts)
 
-**Latest topology research update (R651):** [Width-four two-triple exclusion and actual marked cap structure](research/R651-width-four-two-triple-exclusion-and-actual-marked-cap-structure.md) — 27 dual-reviewed analytic notes and 18 exact replay files. Every supplied actual width-four minimum with exactly two ordinary projected triples is excluded; independent full and compact replays give zero survivors. Four or more triples and arbitrary-source forcing remain open.
+**Latest topology research update (R652):** [Four-triple physical and target connectedness and marked cone structure](research/R652-four-triple-physical-and-target-connectedness-and-marked-cone-structure.md) — 33 dual-reviewed analytic notes and 23 exact replay files. Both the supplied width-four, four-triple minimum's actual displayed physical graph and its normalized target-incidence graph must be connected. The connected row and arbitrary-source forcing remain open.
+
+[Previous R651: width-four two-triple exclusion and actual marked cap structure](research/R651-width-four-two-triple-exclusion-and-actual-marked-cap-structure.md).
 
 [Previous R650: actual slit handlebodies and guarded hyperbolic ribbon exclusions](research/R650-actual-slit-handlebodies-and-guarded-hyperbolic-ribbon-exclusions.md).
 
