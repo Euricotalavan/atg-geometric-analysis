@@ -1,0 +1,27 @@
+k=3 X=1 Y=1 matrices=0 connected=0 localpass=0 rotations=0 cores=0 evenTracks=0 pairings=0 mateClique=0 parityPass=0 survivors=0
+k=3 X=1 Y=2 matrices=0 connected=0 localpass=0 rotations=0 cores=0 evenTracks=0 pairings=0 mateClique=0 parityPass=0 survivors=0
+k=3 X=2 Y=1 matrices=0 connected=0 localpass=0 rotations=0 cores=0 evenTracks=0 pairings=0 mateClique=0 parityPass=0 survivors=0
+k=3 X=2 Y=2 matrices=1 connected=1 localpass=1 rotations=2 cores=16 evenTracks=16 pairings=16 mateClique=16 parityPass=16 survivors=16
+SHAPE 12 16
+LIVE 12 16
+SAMPLE 12|0 5 2 4 0 4 1 3 1 5 2 3 ;|0 5 2 4 0 4 1 3 1 5 2 3 ;
+k=4 X=1 Y=1 matrices=0 connected=0 localpass=0 rotations=0 cores=0 evenTracks=0 pairings=0 mateClique=0 parityPass=0 survivors=0
+k=4 X=1 Y=2 matrices=0 connected=0 localpass=0 rotations=0 cores=0 evenTracks=0 pairings=0 mateClique=0 parityPass=0 survivors=0
+k=4 X=2 Y=1 matrices=0 connected=0 localpass=0 rotations=0 cores=0 evenTracks=0 pairings=0 mateClique=0 parityPass=0 survivors=0
+k=4 X=2 Y=2 matrices=1 connected=1 localpass=1 rotations=2 cores=16 evenTracks=16 pairings=16 mateClique=0 parityPass=0 survivors=0
+SHAPE 16 16
+k=5 X=1 Y=1 matrices=0 connected=0 localpass=0 rotations=0 cores=0 evenTracks=0 pairings=0 mateClique=0 parityPass=0 survivors=0
+k=5 X=1 Y=2 matrices=0 connected=0 localpass=0 rotations=0 cores=0 evenTracks=0 pairings=0 mateClique=0 parityPass=0 survivors=0
+k=5 X=2 Y=1 matrices=0 connected=0 localpass=0 rotations=0 cores=0 evenTracks=0 pairings=0 mateClique=0 parityPass=0 survivors=0
+k=5 X=2 Y=2 matrices=12 connected=12 localpass=0 rotations=0 cores=0 evenTracks=0 pairings=0 mateClique=0 parityPass=0 survivors=0
+k=6 X=1 Y=1 matrices=5 connected=4 localpass=0 rotations=0 cores=0 evenTracks=0 pairings=0 mateClique=0 parityPass=0 survivors=0
+k=6 X=1 Y=2 matrices=11 connected=11 localpass=0 rotations=0 cores=0 evenTracks=0 pairings=0 mateClique=0 parityPass=0 survivors=0
+k=6 X=2 Y=1 matrices=66 connected=66 localpass=0 rotations=0 cores=0 evenTracks=0 pairings=0 mateClique=0 parityPass=0 survivors=0
+k=6 X=2 Y=2 matrices=333 connected=333 localpass=9 rotations=18 cores=144 evenTracks=144 pairings=576 mateClique=0 parityPass=0 survivors=0
+SHAPE 24 96
+SHAPE 4,10,10 48
+k=7 X=1 Y=1 matrices=51 connected=50 localpass=0 rotations=0 cores=0 evenTracks=0 pairings=0 mateClique=0 parityPass=0 survivors=0
+k=7 X=1 Y=2 matrices=533 connected=533 localpass=0 rotations=0 cores=0 evenTracks=0 pairings=0 mateClique=0 parityPass=0 survivors=0
+k=7 X=2 Y=1 matrices=2740 connected=2740 localpass=0 rotations=0 cores=0 evenTracks=0 pairings=0 mateClique=0 parityPass=0 survivors=0
+k=7 X=2 Y=2 matrices=19941 connected=19940 localpass=24 rotations=48 cores=384 evenTracks=384 pairings=0 mateClique=0 parityPass=0 survivors=0
+SHAPE 28 384

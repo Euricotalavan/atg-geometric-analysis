@@ -6,7 +6,9 @@ Which metric spaces admit one compatible system of tensor spectral prices? This 
 
 [English manuscripts, PDFs and verification programs](#manuscripts)
 
-**Latest topology research update (R653):** [Four-triple exclusion and marked orbifold splitting recognition](research/R653-width-four-four-triple-exclusion-and-orbifold-splitting-recognition.md) — 25 dual-reviewed analytic notes and 11 replay files. The supplied actual width-four minimum must have at least six ordinary projected triple values. A genuinely supplied full ambient marked orbifold amalgam in the connected elliptic special-forest row recognizes the source as a known sphere. Arbitrary-source forcing remains open.
+**Latest topology research update (R654):** [Six-triple core structure and marked algebraic normalizations](research/R654-six-triple-core-structure-and-marked-algebraic-normalizations.md) — 29 dual-reviewed analytic notes and 10 replay files. The supplied width-four six-triple minimum has connected normalized target incidence; six-, ten-, twelve- and fourteen-vertex nonroot physical components are excluded. A marked relative transfer constrains paired strand replacements, and genuine same-source high-distance normalizations retain the lower Alexander and cyclic linking forms. Arbitrary-source forcing remains open.
+
+[Previous R653: four-triple exclusion and marked orbifold splitting recognition](research/R653-width-four-four-triple-exclusion-and-orbifold-splitting-recognition.md).
 
 [Previous R652: four-triple physical and target connectedness and marked cone structure](research/R652-four-triple-physical-and-target-connectedness-and-marked-cone-structure.md).
 
