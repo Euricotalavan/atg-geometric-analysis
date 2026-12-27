@@ -1,0 +1,36 @@
+# A residue-four, -five or -seven prime of the actual perfect hyperbolic closure forces Haken surfaces or an explicit perfect quotient
+
+**Scope.** Work with the genuine determinant-three hyperbolic tower of R617, \(X\to Y\to S^3\), with \(X\) an integral homology sphere, \(H_1(Y;\mathbb Z)\cong C_3\), and \(X\to Y\) ordinary cyclic degree three. Its common invariant quaternion algebra over \(k\) splits at every finite place by the preceding R618 theorem “The actual determinant-three hyperbolic regular closure has no finite ramification in its invariant quaternion algebra.” Use the actual compatible faithful lifts into \(SL_2(k_v)\) established there, and the actual valuation-splitting argument of the R618 residue-two/three theorem. No specified residue-field size is asserted to occur.
+
+## 1. Actual local dichotomy
+
+At any finite place \(v\) with residue cardinality \(q\in\{4,5,7\}\), either:
+
+* the actual groups of both \(X\) and \(Y\) have nonintegral traces at \(v\), and both manifolds contain a closed separating incompressible surface of genus at least two; or
+* the actual \(\pi_1(X)\) admits a surjection onto \(SL_2(\mathbb F_q)\).
+
+These alternatives need not be logically exclusive as assertions about the existence of arbitrary surfaces or arbitrary finite quotients. The decision is specifically whether the given local action of \(\pi_1(X)\) fixes a vertex of its Bruhat–Tits tree.
+
+Write \(\Gamma=\pi_1(X)\). If it does not fix a vertex, the valuation argument already proved in the residue-two/three note applies verbatim: the \(SL_2\) action preserves vertex types, Serre's elliptic-element criterion supplies some nonintegral trace, and the same element belongs to \(\pi_1(Y)\). Each actual nontrivial tree action gives a nontrivial splitting over edge stabilizers, and Culler–Shalen's cited construction gives an actual nonempty incompressible surface system. Hyperbolicity and rational homology sphere conditions give the stated genera and separation.
+
+Otherwise choose an actual fixed vertex. Conjugation by a basis matrix of its underlying lattice places the actual faithful lifted \(\Gamma\) inside \(SL_2(\mathcal O_v)\) and yields the homomorphism
+\[
+r_v:\Gamma\longrightarrow SL_2(\mathbb F_q).
+\]
+Its image is perfect, because \(\Gamma\) is perfect. It is nontrivial: if every element reduced to the identity then the images modulo every power of the maximal ideal would be finite \(p\)-groups ( successive congruence layers inject into the additive matrix group over the residue field, \(p=\operatorname{char}\mathbb F_q\)). A perfect subgroup of a finite \(p\)-group is trivial. Separatedness of the valuation would force \(\Gamma=1\), contrary to its faithful hyperbolic holonomy.
+
+## 2. Exact finite group argument
+
+For the three indicated fields, every proper subgroup of \(P=PSL_2(\mathbb F_q)\) is solvable. Here is a proof without the general classification of finite linear subgroups.
+
+First \(P\) is simple. It acts faithfully and doubly transitively on the projective line: the point stabilizer \(B\) contains all translations of the finite affine line. Thus the action is primitive. Its translation subgroup \(U\) is abelian and normal in \(B\); conjugates of \(U\) generate \(P\), by elementary upper and lower row operations. If \(N\lhd P\) is nontrivial then its orbits form a nontrivial invariant block system unless \(N\) is transitive; the singleton partition would contradict faithfulness. Hence \(P=NB\), so the images of all conjugates of \(U\) in \(P/N\) are the same abelian subgroup, and generate \(P/N\). But \(P\) itself is perfect: choose \(a\in\mathbb F_q^\times\) with \(a^2\ne1\); the commutator of \(\operatorname{diag}(a,a^{-1})\) and the translation of parameter \(t\) is the translation of parameter \((a^2-1)t\). All translations, hence their conjugates, are commutators. Therefore \(P/N=1\).
+
+If \(q=4,5\), then \(|P|=60\). No proper subgroup has index at most four: its transitive coset action would be faithful by simplicity, but \(60\nmid 4!\). Thus every proper subgroup has order at most twelve, with possible divisors \(1,2,3,4,5,6,10,12\). If \(q=7\), then \(|P|=168\), and the same argument excludes indices at most six since \(7\nmid6!\). Every proper subgroup has order at most twenty-four, with possible divisors \(1,2,3,4,6,7,8,12,14,21,24\). These orders are all solvable: the prime powers are solvable, the orders \(6,10,14,21\) have a normal largest-prime Sylow subgroup, and at orders \(12,24\) the number of Sylow three-subgroups is one or four. In the four case their conjugation action has image in solvable \(S_4\); its kernel lies in a Sylow-three normalizer of order three or six respectively and is solvable. This proves the assertion.
+
+The nontrivial perfect image of \(r_v\) therefore projects onto \(P\), since its projective image cannot be trivial (the scalar subgroup is abelian). When \(q=4\) the center of \(SL_2\) is trivial, so the image is already full. When \(q=5,7\), an onto-projective proper image would be a complement to the central subgroup \(\{\pm I\}\). This is impossible: in odd characteristic a determinant-one matrix satisfying \(M^2=I\) is diagonalizable with eigenvalues in \(\{1,-1\}\) and is \(I\) or \(-I\). Thus \(SL_2(\mathbb F_q)\) has just one nonidentity involution, projecting trivially, whereas \(P\) has an involution, for example the image of \(\left(\begin{smallmatrix}0&1\\-1&0\end{smallmatrix}\right)\). The onto-projective perfect image must be the full \(SL_2(\mathbb F_q)\).
+
+The quotient orders are \(60,120,336\), respectively. In the \(q=4\) case the degree-five projective action identifies the group with \(A_5\): it has order sixty and its image in \(S_5\) is even by perfectness. In the \(q=5\) case the quotient \(PSL_2(\mathbb F_5)\) likewise identifies with \(A_5\). For completeness a Sylow-two subgroup is the Klein four generated by the projective images of \(i=\operatorname{diag}(2,-2)\) and \(j=\left(\begin{smallmatrix}0&1\\-1&0\end{smallmatrix}\right)\); \(i^2=j^2=-I\) and \(ij=-ji\). The norm-one quaternion \((I+i+j+ij)/2\) cyclically permutes the three nontrivial projective elements by conjugation, so the normalizer has order divisible by twelve. There are at most five Sylow-two subgroups, and there must be exactly five by simplicity and the exclusion of indices below five. Their faithful permutation action again gives \(A_5\). The full \(SL_2(\mathbb F_5)\) is its familiar binary icosahedral central extension; the conclusion uses the explicit matrix group.
+
+## 3. Consequence and limitation
+
+In particular, if either actual layer is non-Haken, every such residue place produces the corresponding finite quotient of the **actual** regular-closure group. For an arithmetic row its traces are integral, so it lies in the second local branch. A simply connected source \(Q\) is not asserted to have any such quotient. Nor is any particular degree-one or degree-two residue place claimed to exist, any finite-kernel behavior claimed, or non-Hakenness assumed merely from the source being simply connected. The finite group and local-field arguments are classical; this uses them for the normalized determinant-three perfect closure rather than a new finite-group classification.
