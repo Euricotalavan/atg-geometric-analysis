@@ -1,0 +1,9 @@
+// Independent free lower puncture substitution, then genuine ordinary three-sheet graph traversal.
+const red=w=>{let z=[];for(const x of w)z.at(-1)===-x?z.pop():z.push(x);return z},neg=w=>w.slice().reverse().map(x=>-x),cat=(...w)=>red(w.flat()),eq=(x,y)=>JSON.stringify(x)===JSON.stringify(y);
+const trans=[[1,0,2],[0,2,1],[1,0,2],[2,1,0]],unit=[[1],[2],[3],[4]],U=[-2,1,2],V=[-3,2,2,2,3],word=[...U,...V,...neg(U),...neg(V)],sing=trans.map(p=>p.findIndex((x,j)=>x===j));
+function lower(w){let M=unit.map(x=>x.slice()),R=[[],[],[],[]],lab=[0,1,2,3];for(const s of w){let i=Math.abs(s)-1,j=i+1,f=unit.map(x=>x.slice()),r=[[],[],[],[]],l=[0,1,2,3];[l[i],l[j]]=[l[j],l[i]];if(s>0){f[i]=[i+1,j+1,-i-1];f[j]=[i+1];r[i]=[i+1];}else{f[i]=[j+1];f[j]=[-j-1,i+1,j+1];r[j]=[-j-1];}const apply=w=>cat(...w.map(g=>g>0?M[g-1]:neg(M[-g-1])));const nm=f.map(apply),nr=r.map((w,k)=>cat(apply(w),R[l[k]])),nl=l.map(k=>lab[k]);M=nm;R=nr;lab=nl;for(let k=0;k<4;k++)if(!eq(M[k],cat(R[k],[lab[k]+1],neg(R[k]))))throw Error("conjugacy");}return {M,R,lab};}
+function read(w){let p=[],v=[];for(let s=0;s<3;s++){let q=s,z=[];for(const g of w){let i=Math.abs(g)-1;if(g>0){let t=trans[i][q];if(t!==q)z.push(3*i+q+1);q=t;}else{let t=trans[i][q];if(t!==q)z.push(-(3*i+t+1));q=t;}}p.push(q);v.push(red(z));}return {p,v};}
+const pU=lower(U).M.map(read).map(r=>r.p),pV=lower(V).M.map(read).map(r=>r.p),r=lower(word),M=r.M.map(read),R=r.R.map(read),sw=R.map((r,i)=>r.v[sing[i]]);
+if(!eq(pU,trans)||!eq(pV,trans)||!eq(M,unit.map(read))||!eq(r.lab,[0,1,2,3]))throw Error("actual tuple");
+const mat=sw.map(w=>trans.map((p,i)=>{let a=p.map((j,s)=>s===j?null:[3*i+s+1]).filter(x=>x).flat().map(g=>w.filter(x=>x===g).length-w.filter(x=>x===-g).length);if(a[0]!==a[1])throw Error("cycle coefficients");return a[0]}));
+console.log(JSON.stringify({U,V,word,pU,pV,lab:r.lab,M,R,sw,mat}));

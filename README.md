@@ -6,7 +6,9 @@ Which metric spaces admit one compatible system of tensor spectral prices? This 
 
 [English manuscripts, PDFs and verification programs](#manuscripts)
 
-**Latest topology research update (R679):** [Attained marked triple minimum, exact compatible shadow optimization, and portable closed-pair obstructions](research/R679-attained-marked-triple-minimum-exact-compatible-shadow-optimization-and-portable-closed-pair-obstructions.md) — 27 independently reviewed notes and 30 reproducibility files. Actual attained marked triple minimum in the supplied higher cyclic chart, effective compatible partial-inverse shadow optimization, portable closed-pair obstructions. Arbitrary-source forcing and primary contact control remain open.
+**Latest topology research update (R680):** [Simultaneous primary shadow normal form, exact compatible trace optimization, and complete nine-preserved exclusion](research/R680-simultaneous-primary-shadow-normal-form-exact-compatible-trace-optimization-and-complete-nine-preserved-exclusion.md) — 35 independently reviewed notes and 39 reproducibility files. Genuine simultaneous primary shadow-contact normalization, exact local arbitrary trace optimizer, four-cap redistribution, complete supplied nine-preserved and sole four-visit closed exclusions. Arbitrary-source forcing and universal contact decrease remain open.
+
+[Previous R679: attained marked triple minimum, exact compatible shadow optimization and portable closed-pair obstructions](research/R679-attained-marked-triple-minimum-exact-compatible-shadow-optimization-and-portable-closed-pair-obstructions.md).
 
 [Previous R678: exact local width calculus, compatible shadow recognition and complete eight-preserved exclusion](research/R678-exact-local-width-calculus-compatible-shadow-recognition-and-complete-eight-preserved-exclusion.md).
 

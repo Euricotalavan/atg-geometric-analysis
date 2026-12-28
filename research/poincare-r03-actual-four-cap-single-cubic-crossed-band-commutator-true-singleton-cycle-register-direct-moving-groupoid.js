@@ -1,0 +1,8 @@
+// Actual four selected cap spokes; A,B,A,C transported colors (01),(12),(01),(02).
+const red=w=>{let z=[];for(const x of w)z.at(-1)===-x?z.pop():z.push(x);return z},neg=w=>w.slice().reverse().map(x=>-x),id=()=>({p:[0,1,2],v:[[],[],[]]}),eq=(x,y)=>JSON.stringify(x)===JSON.stringify(y);
+const mul=(x,y)=>({p:x.p.map(j=>y.p[j]),v:x.v.map((w,j)=>red(w.concat(y.v[x.p[j]])))}),inv=x=>{let y=id();for(let j=0;j<3;j++){let k=x.p[j];y.p[k]=j;y.v[k]=neg(x.v[j])}return y;};
+const trans=[[1,0,2],[0,2,1],[1,0,2],[2,1,0]],sing=trans.map(p=>p.findIndex((x,j)=>x===j)),M0=trans.map((p,i)=>({p,v:p.map((k,j)=>k===j?[]:[3*i+j+1])})),U=[-2,1,2],V=[-3,2,2,2,3],word=[...U,...V,...neg(U),...neg(V)];
+function evalword(w){let M=M0.slice(),R=M0.map(id),lab=[0,1,2,3];for(let s of w){let i=Math.abs(s)-1,j=i+1,a=M[i],b=M[j],r=R[i],t=R[j];if(s>0){M[i]=mul(mul(a,b),inv(a));M[j]=a;R[i]=mul(a,t);R[j]=r;}else{M[i]=b;M[j]=mul(mul(inv(b),a),b);R[i]=t;R[j]=mul(inv(b),r);}[lab[i],lab[j]]=[lab[j],lab[i]];}return {M,R,lab};}
+const pU=evalword(U).M.map(m=>m.p),pV=evalword(V).M.map(m=>m.p),r=evalword(word);if(!eq(pU,trans)||!eq(pV,trans)||!eq(r.M,M0)||!eq(r.lab,[0,1,2,3]))throw Error("actual tuple");
+const sw=r.R.map((v,i)=>v.v[sing[i]]),mat=sw.map(w=>{let counts=Array(12).fill(0);for(const g of w)counts[Math.abs(g)-1]+=Math.sign(g);return trans.map((p,i)=>{let z=p.map((k,j)=>k===j?null:counts[3*i+j]).filter(x=>x!==null);if(z[0]!==z[1])throw Error("cycle coefficients");return z[0]})});
+console.log(JSON.stringify({U,V,word,pU,pV,lab:r.lab,M:r.M,R:r.R,sw,mat}));
