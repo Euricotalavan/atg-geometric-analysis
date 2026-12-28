@@ -6,7 +6,9 @@ Which metric spaces admit one compatible system of tensor spectral prices? This 
 
 [English manuscripts, PDFs and verification programs](#manuscripts)
 
-**Latest topology research update (R682):** [Actual enclosing-ball reduction, marked exterior obstructions, and further exact four-contact exclusions](research/R682-actual-enclosing-ball-marked-exterior-obstructions-and-closed-roster-exclusions.md) — 22 independently reviewed notes and 20 reproducibility files. Actual protected singleton localization and two-mark encompassing sphere, marked exterior compression constraints, complete supplied sole six-visit and specific ten-preserved 331111 exclusions. General strict decrease and arbitrary-source forcing remain open.
+**Latest topology research update (R683):** [Sharp enclosing-sphere trace bound, canonical equality chart, and all-simple closed-roster exclusion](research/R683-sharp-enclosing-sphere-trace-bound-canonical-equality-chart-and-all-simple-closed-roster-exclusion.md) — 20 independently reviewed analytic notes. Sharp n≥b and actual n=b protected enclosing chart; marked residual handlebody exterior and balanced reciprocal caps; complete supplied all-simple positive closed roster at eight triples. Universal descent remains open.
+
+[Previous R682: actual enclosing-ball reduction, marked exterior obstructions, and further exact four-contact exclusions](research/R682-actual-enclosing-ball-marked-exterior-obstructions-and-closed-roster-exclusions.md).
 
 [Previous R681: marked disk-busting at primary minima, integral arc transfer, and exact support evacuation](research/R681-marked-disk-busting-at-primary-minima-integral-arc-transfer-and-exact-support-evacuation.md).
 
