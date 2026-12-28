@@ -6,7 +6,9 @@ Which metric spaces admit one compatible system of tensor spectral prices? This 
 
 [English manuscripts, PDFs and verification programs](#manuscripts)
 
-**Latest topology research update (R675):** [Same-source signed chart normalization, exact braid and bank extension lattices, and compact cyclic minimal geometry](research/R675-same-source-signed-chart-normalization-exact-braid-and-bank-extension-lattices-and-compact-cyclic-minimal-geometry.md) — 26 independently reviewed analytic notes and 12 reproducibility files. General supplied splitting normalization, exact marked braid and bank extension criteria, complete supplied P7 exclusion and compact cyclic minimal geometry under explicit hypotheses. Arbitrary-source forcing remains open.
+**Latest topology research update (R676):** [Same-source fixed-genus disk-bounding ramification, exact ramified braid image, and portable marked geometric restrictions](research/R676-same-source-fixed-genus-disk-bounding-ramification-exact-ramified-braid-image-and-portable-marked-geometric-restrictions.md) — 31 independently reviewed analytic notes and 25 reproducibility files. General same-source fixed-genus/bridge-number ramified disk normalization for supplied IHS presentations, exact even-total projected ramified braid image and portable geometric obstructions. Arbitrary-source forcing and width control remain open.
+
+[Previous R675: same-source signed chart normalization, exact braid and bank extension lattices, and compact cyclic minimal geometry](research/R675-same-source-signed-chart-normalization-exact-braid-and-bank-extension-lattices-and-compact-cyclic-minimal-geometry.md).
 
 [Previous R674: complete supplied eighteen-crossing genus reduction, genuine extension equivalence, and compact marked minimal limits](research/R674-complete-supplied-eighteen-crossing-genus-reduction-genuine-extension-equivalence-and-compact-marked-minimal-limits.md).
 
