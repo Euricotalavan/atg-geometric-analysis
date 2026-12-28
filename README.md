@@ -6,7 +6,9 @@ Which metric spaces admit one compatible system of tensor spectral prices? This 
 
 [English manuscripts, PDFs and verification programs](#manuscripts)
 
-**Latest topology research update (R662):** [Marked multicut regluing, genus-two prongs, and three-contact companion donors](research/R662-marked-multicut-regluing-genus-two-prongs-and-three-contact-companion-donors.md) — 30 independently reviewed analytic notes and 11 reproducibility files. Actual genus-two marked symmetry has an exact finite-quotient decision and a prong classification with two sufficient marked types. Complete connected transitive multicut regluing obstructions, a new exterior absorption chart and true handle-mixing twists are proved. Portable rank-one four-doubled-target closure and two exact rank-two fourteen-visit profile exclusions are established. Actual three-contact companion donor topology gives a conditional nonmonotone triple-count obstruction. Arbitrary-source forcing remains open.
+**Latest topology research update (R663):** [Exact low-bridge source controls, companion parity, and marked word decisions](research/R663-exact-low-bridge-source-controls-companion-parity-and-marked-word-decisions.md) — 16 independently reviewed analytic notes and 22 reproducibility files. The official through-twelve finite genus-two fibered census yields three actual known-sphere/disk-bounding ramified controls, including one genuine relative-page symmetry instance. Exact retained-exterior semilinear word decisions, actual companion parity and additional scoped eight-triple exclusions are established. Arbitrary-source forcing remains open.
+
+[Previous R662: marked multicut regluing, genus-two prongs, and three-contact companion donors](research/R662-marked-multicut-regluing-genus-two-prongs-and-three-contact-companion-donors.md).
 
 [Previous R661: pointed symmetry obstruction, marked regluing, and sixteen-visit exclusion](research/R661-pointed-symmetry-obstruction-marked-regluing-and-sixteen-visit-exclusion.md).
 
