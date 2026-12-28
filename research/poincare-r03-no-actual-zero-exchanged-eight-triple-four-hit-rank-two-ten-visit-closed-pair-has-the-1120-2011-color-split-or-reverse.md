@@ -1,0 +1,27 @@
+# No actual zero-exchanged eight-triple four-hit rank-two ten-visit closed pair has the 1120|2011 color split or reverse
+
+**R666 — complete exact independent two-engine exclusion of this supplied profile.** Retain the actual marked simple-threefold IHS ramified spanning disk minimizing true width four then actual projected ordinary triples at eight, zero exchanged visits, one positive closed normalized pair of length ten, genuine active signed incidence rank two and homogeneous actual target colors. Supply the exact unordered color split (1120|2011) or reverse. Then this actual supplied profile is impossible. Other actual profiles remain separate.
+
+The exact canonical word and whole signed type register @03:23:47.386281Z gives 14,700 P words and32 C words per actual color assignment, and the sole possible preserved-only contact mode ((s_R,s_J,m)=(2,2,6)). Its complete actual necessary local state/role/sign/word domain is specified by
+`poincare-r03-the-actual-ten-visit-0310-2011-and-1120-2011-closed-pair-profiles-have-exact-closed-first-domains-with-a-deleted-closed-track-euler-test.md` @03:39:22.195298Z, using the preceding exact C-first factor @03:29:25.954706Z. These prove the genuine all-target mask range and actual primitive/return/sign necessities, exact C-first mixed slot grouping with actual ordered roles, and two true P-only physical constraints independent of C-word completion: (i) the actual deleted-C graph is connected with (F=2+q) ordinary ribbon faces where (q) is its actual P/P physical point count, inherited genuine mixed-point P through-turns; (ii) the actual preserved-only stopped-face partial paths with true terminal departure weight and fixed exterior obey the established E-zero bounded face/positive excess necessities. The first actual graph deletes C, and the second merely delays its actual cyclic gluing; neither assumes arbitrary diagram realization. Both are necessary for any actual later full physical state. The prior formal actual adjacent-endpoint reflection @01:10:17.396956Z covers genuine p3 necessary states via p1, retaining actual signed and physical conditions. Both genuine color assignments are directly searched; no claim of direct full p3 execution or actual geometric same-source reflection is made.
+
+## Exact completed independent native evidence
+
+Under /agent_notes/ immutable source stem `poincare-r03-actual-zero-exchanged-eight-triple-rank-two-ten-visit-1120-2011`:
+ 
+- A `-closed-first-factorized-preserved-prefix-face-replay.cpp` @03:37:27.603160Z, 22,928 bytes, SHA256 2cbba812b7deadab4e2cb7d20e0b0e48048d94130961781429b5efdd0cabf641;
+- B `-independent-closed-first-factorized-preserved-component-replay.cpp` @03:37:31.664725Z, 23,756 bytes, SHA256 022225752376566c592ace123671dbe70b619c0d48e79d319f22420544f0af7b.
+ 
+Their exact preceding verify1 archives @03:37:29.746709Z and @03:37:33.781178Z compare 25,934 and51,505 true parity-compatible joined actual signed domains with the full unoptimized direct calculation in the two actual color assignments, including empty. All agree. Their independent actual P-only Euler and stopped-face predicate algorithms are direct successor orbits/paths in A, true dart component DSU in B. Complete range coverage follows from the exact actual domain proof, not extrapolation from pilot data.
+
+Compile each unchanged with g++ -std=c++20 -O3 -march=native replay.cpp -o replay; execute all32 requests per engine `./replay color 1 0 14700 0 zlo zhi`, color0 or1, (zlo=k\,2^{20},zhi=(k+1)\,2^{20},0\le k<16). Every request covers all32 actual canonical C ranks and all14,700 canonical P ranks of its genuine color. The disjoint z intervals exactly partition every (8^8) genuine local orientation mask tuple. Both full queues, all64 native processes, completed exit-zero. Concatenate each in increasing color then zlo: respective source stems plus `-p1-complete-output.txt` @03:43:42.277295Z and @03:43:44.319232Z. Exact complete archives byte-identical,32 lines,10,652B, SHA256 eb86baa20c8b835d747d5734229cdfed097dcf78ac2420c2d11a9c6256bdbb45.
+
+The exact aggregate for either engine:
+- 940,800 distinct canonical P/C word pairs ((2\cdot14700\cdot32)),15,052,800 repeated word/block incidences;
+- 912,384 primitive/contact-compatible genuine orientation tuples,746,496 with nonempty whole signed domains;
+- 23,887,872 closed-word checks,625,536 signed C-side descriptors,15,704,064 determinant slots;
+- 11,069,380 P-side first pattern passes,5,433,606 P-side mode passes;
+- 24,377,336 parity-compatible actual joined domains, all nonempty after signed equations, with517,431,040 determinant slots;
+- **zero domains and zero determinant slots survive the two genuine P-only physical predicates**; zero complete and spherical actual physical states. Neither whole engine reaches the full-root physical prefix search. This is exact exclusion at a necessary partial physical stage, not evidence of testing complete states that did not occur.
+
+Every actual configuration in this supplied profile must give one of these genuine canonical word and orientation states surviving the real signed and both preserved-only physical necessities, in the actual marked p1 state domain or the exact formal p3-reflected state domain. Neither independent complete search contains such a state. Thus the supplied (1120|2011) or reverse profile is impossible. No other actual L10 split, other length, arbitrary-source forcing or general Poincaré proof is concluded. \(\square\)

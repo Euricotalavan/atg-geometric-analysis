@@ -1,0 +1,4 @@
+TOTAL PA 0 MJ 0 k 0 radial 180 sides 420 initial 420 qState 140 qPass 140 wordPass 392000 groups 2590 groupStates 5180 chainfail 1440 full 0 sphere 0 qAttempt 420,420,168, qKeep 420,84,140, groupAttempt 262,80,1440,0,0, groupKeep 262,80,0,0,0,
+TOTAL PA 0 MJ 0 k 1 radial 180 sides 420 initial 420 qState 140 qPass 140 wordPass 392000 groups 2590 groupStates 5180 chainfail 1440 full 0 sphere 0 qAttempt 420,420,168, qKeep 420,84,140, groupAttempt 262,80,1440,0,0, groupKeep 262,80,0,0,0,
+TOTAL PA 2 MJ 4 k 0 radial 180 sides 420 initial 420 qState 140 qPass 140 wordPass 392000 groups 2590 groupStates 5180 chainfail 1440 full 0 sphere 0 qAttempt 420,420,168, qKeep 420,84,140, groupAttempt 262,80,1440,0,0, groupKeep 262,80,0,0,0,
+TOTAL PA 2 MJ 4 k 1 radial 180 sides 420 initial 420 qState 140 qPass 140 wordPass 392000 groups 2590 groupStates 5180 chainfail 1440 full 0 sphere 0 qAttempt 420,420,168, qKeep 420,84,140, groupAttempt 262,80,1440,0,0, groupKeep 262,80,0,0,0,

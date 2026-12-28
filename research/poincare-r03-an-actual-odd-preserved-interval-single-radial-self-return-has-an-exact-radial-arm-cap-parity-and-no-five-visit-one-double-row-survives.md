@@ -1,0 +1,77 @@
+# An actual odd preserved interval single radial self-return has an exact radial-arm cap parity and no five-visit one-double row survives
+
+**R668 — portable radial-arm side identity, with full actual short five-visit non-mutual closure.** Supply an actual connected cleaned four-singleton-contact width/triple-minimizing prepared ramified spanning disk, two positive normalized intervals \(P,E\), no positive-visit closed normalized pair, an even actual triple count, and odd P length \(L\). Supply exactly one doubled P target \(A\) with actual true indices \(a<b\) (zero-based), all remaining P targets distinct. Retain the genuine homogeneous alternating target-color condition forced by the rank-two incidence (equivalently supply it explicitly). Then \(d=b-a\) is even. The following are genuine actual restrictions.
+* If the shared A point is a \(P_J\) selfpoint, the row is impossible, for every even separation \(d\).
+* If it is a \(P_R\) selfpoint, remove the open true return between its two A parameter occurrences to get the genuine proper radial-arm cut \(\alpha\). Write \(T\) for the actual side bit of the whole \(P_J\) relative to \(\alpha\), and \(\ell_c\) for the side bit of the genuine Jordan lobe \(\ell\) cut off by the returning parameter interval. Necessarily
+\[
+                    \boxed{\ell_c+T=1+a\quad\text{in }\mathbb F_2.}
+\tag{1}
+\]
+In particular if the repeated A index parity is even the actual lobe must lie opposite \(P_J\), while if odd it must lie on its side. This is a true side relation, not an assertion of which upper bank is known.
+
+In the actual \(t_\Delta=8,l_P=5,l_E=19\) row, **every** P word with exactly one doubled target and all other labels single is excluded, with no purely finite ribbon enumeration required. Its shared point is either selfpoint as treated fully below, or mutual as in the independent portable odd-L theorem @04:21:11.170131Z. Distinct P5 and two-double/triple multiplicities remain separate.
+
+## 1. A shared singleton selfpoint, all even separations
+
+At the A lower triangle the two P visits share exactly one physical point, and their other two actual points meet the two roles of the sole E occurrence there. If that shared A point is on \(P_J\) itself, then the actual \(P_R\) is embedded proper, disjoint from the entire \(P_J\), and has no physical selfpoint (its two A physical points are distinct, and all other P labels distinct). It has one genuine ordinary E crossing at each of its (L) actual distinct points, including its two actual A points. Apply the actual disjoint-member cap Euler partition @03:33:07.903012Z, which was proved for arbitrary true radial count and allows immersed \(P_J\) as long as it is disjoint from that embedded radial member with no positive closed pair. Both actual E singleton tips then lie in the radial cap opposite the entire \(P_J\).
+
+The actual \(P_J\) subpath from A at index \(a\) to A at \(b\) gives an embedded Jordan lobe (its only selfpoint is A). Its interior parameter contains \(d-1\) actual ordinary mixed P points, distinct true targets, each crossing one actual E member; no E meets the A selfpoint itself. Every actual E cuff endpoint lies on the original outer cuff and outside this lobe, and both E singleton endpoints are in the other genuine radial cap, outside its disk. The lobe disk is indeed in the \(P_J\) cap since the entire lobe misses \(P_R\) and the other open cap reaches the outer cuff. Thus each actual E member meets the Jordan lobe evenly. However the total number of actual intersections is \(d-1\), odd. Contradiction. This argument counts every genuine intermediate ordinary point and does not presume \(d=2\). 
+
+## 2. True radial-arm cut and actual side counts for a radial selfpoint
+
+Suppose now A is on \(P_R\) itself. The actual \(P_R\) has that one selfpoint and no mutual point with \(P_J\). Its subpath A through its \(d-1\) distinct inner P targets to A is a simple Jordan lobe \(\ell\). Its two remaining true terminal arms form a single embedded proper arc \(\alpha\) between the original opposite P cuff marks, meeting \(\ell\) only at A. At the actual transverse selfpoint the two terminal rays at A are adjacent (one from each of the two true through-lines); the two real lobe rays are also adjacent and on one side of \(\alpha\). Hence \(\ell\setminus\{A\}\) is in one actual open cap; its bounded disk lies in that cap except A because the other open cap is connected, misses \(\ell\), and reaches the original cuff. Let \(\ell_c\) denote this actual side. The whole \(P_J\) is connected and disjoint from \(\alpha,\ell\), hence lies in one open cap \(T\). The actual cuff-first E member has its cuff in cap0 and the singleton-first E member has its cuff in cap1 (they are the other two original cuff marks, separated by opposite P ends).
+
+Exactly the P_R points at indices \(i<a\) or \(i>b\) are true crossings of E with \(\alpha\). There are \(m=L-d-1\) of these, even. Each comes from one distinct single P target, with an actual radial E index \(r_q\) and crossing member 0 or1. At the sole A E visit both ordinary points are instead on the actual \(P_J\), with side bits T,T; there is no crossing of \(\alpha\) there. For each inner singleton P target \(a<i<b\), its actual radial P_R point lies on the lobe and hence has cap bit \(\ell_c\); its P_J point has side \(T\). Neither of that target's two E visits crosses \(\alpha\). 
+
+Let \(k\) count \(\alpha\)-crossings on the cuff-first E role 0, \(J=k\bmod2\). Its singleton end lies in cap J; the other E role has initial singleton in cap \(1-J\), since \(m\) even and its end cuff in cap1. Thus the two actual E singleton endpoints lie in opposite radial-arm caps. At each actual \(\alpha\)-crossing \(q\), let \(s_q\) be the side of its other E role (the true shared point of that target's E visits). The true xor discrepancy of the incoming E side bits before index \(i\) is \(d(i)=1+J+\sum_q[r_q<i]\). For the genuine non-\(\alpha\)-crossing E visits, summing over the odd E length \(n=3t_\Delta-L\), then removing the radial indices themselves, gives exactly the elementary identity from the mutually crossing proof:
+\[
+          D_{\rm nr}=1+J+\sum_q r_q+m/2
+                            \quad\text{in }\mathbb F_2.
+\tag{2}
+\]
+Indeed across all n indices the sum is \(1+J+\sum r_q\), and at the radial indices the successive incoming disagreements sum to \(m(1+J)+m(m-1)/2\equiv m/2\). Incoming bits at the actual crossing positions are used only before removal; no cap bit is assigned to a point of \(\alpha\) itself.
+
+The true radial E indices \(r_q\) have the P parity plus one fixed actual color offset. As \(m\) even, these offset terms cancel in their sum. The corresponding P indices are precisely those outside the closed interval of indices \([a,b]\). Their sum modulo two is
+\[
+ \sum_{i<a\text{ or }i>b}i
+       =\frac{L(L-1)}2-\frac{(d+1)(a+b)}2
+       \equiv \frac{L-1}{2}+a+\frac d2 .
+\]
+Here \(a+b=2a+d\), d even and \(d+1\) odd. Adding \(m/2=(L-d-1)/2\) cancels the two half-length contributions except \(a\). Thus (2) is
+\[
+                D_{\rm nr}=1+J+a .
+\tag{3}
+\]
+
+## 3. Exact actual triangle contributions relative to the radial-arm cut
+
+At each \(\alpha\) crossing the noncrossing role side is \(s_q\). Their total over the real m distinct crossings equals \(k(1-J)+k(m-k)\equiv J\): every one of the k role-0 crossings samples the other role's initial side \(1-J\), other crossings sample initial side0, and every unordered pair of crossings of different E roles contributes one earlier noncrossing-role toggle at its later event. This remains valid for m zero (k zero). The other nonradial E visit of each \(\alpha\)-crossed single P target has cap bits \(T,s_q\), because its true physical points are the P_J crossing and that actual shared E point. Its contribution summed over m even such targets is therefore \(J\).
+
+The sole A E visit contributes zero, as both physical points are on the entire \(P_J\), side \(T\). At an inner single P target on \(\ell\) both E visits are nonradial relative to \(\alpha\). Let the actual shared E point have bit \(s\), allowed to be either value. Its two E visits pair the shared point respectively with the actual P_R point of \(\ell\) and actual P_J point; their total discrepancy is \((\ell_c+s)+(T+s)=\ell_c+T\). There are \(d-1\) inner single targets, odd. Finally every full-E target contributes zero: its three pair visits join the three real physical vertices in a triangle, all off \(\alpha\), each side bit counted twice. This is exact irrespective of where a shared mixed E point lies or the actual E order. There are no other visits in the supplied positive-two-interval, no-positive-closed roster. Hence
+\[
+                    D_{\rm nr}=J+\ell_c+T .
+\]
+Compare (3) to obtain (1). This relation is portable and does not force a particular capwise deficit in general.
+
+## 4. Actual five-visit radial-own non-mutual closure
+
+Now \(L=5,n=19\), true doubled index pair one of (0,2),(0,4),(1,3),(2,4). Treat the radial selfpoint cases.
+
+**The end-to-end return (0,4).** Here the two real outer terminal arms form \(\alpha\) directly through A, with no actual E crossing of \(\alpha\). Both E members stay in their own caps, whose opposite cuff ends determine distinct sides. But the sole A E occurrence has both actual E points on the disjoint connected \(P_J\), hence in one common cap. Contradiction. No cap defect is required.
+
+**The middle short return (1,3).** The lobe contains precisely the true radial B crossing at P index2; its only intersection with E is that one crossing. The member meeting it has its singleton endpoint inside the Jordan lobe, and the other E member misses the lobe altogether and stays exterior because its cuff endpoint is exterior. Also the whole \(P_J\) stays exterior: it misses \(\ell\) and it contains the two actual A E points, one on the exterior E member. The actual outer arm \(\alpha\) has all its ordinary points outside the lobe except shared A on its boundary; no other P_R ordinary point is strictly inside. There is no positive closed track. Consequently each actual E ordinary physical point strictly inside the lobe is a genuine same-member E selfpoint, since it cannot meet the other E member or either P member there. The real terminal E parameter segment from B to its singleton must therefore contain an even number of true ordinary E visits strictly inside (each such actual point contributes exactly two distinct real visits). This is also the portable short-return argument @04:08:27.593751Z. Because \(n=19\) odd, the actual B radial E index must be even whether this member is singleton-first or cuff-first. But actual homogeneous parity has four targets of each color, P indices 0,2,4 in the three-P-occurrence color, hence this color has nine E visits and is the odd E index color. B is P index2, so its actual E index is odd, contradiction.
+
+**The two outer short returns (0,2) and (2,4).** Here \(a\) is even, and (1) forces the genuine lobe cap to be the cap *opposite* the whole \(P_J\). The outer proper \(\alpha\) has actual three ordinary vertices: A and the two radial mixed points from the two remaining single P targets. Call the one nearer to A along the non-shortened terminal arm \(C\), and its far terminal ordinary vertex \(D\); both are distinct lower target labels, and distinct from B in the lobe. The short arm from the other P cuff mark to A has no other visit. The lobe has precisely the two actual edges A–B and B–A. The two P_J singleton endpoints lie in the other cap. The two E singleton ends lie on opposite \(\alpha\) sides as proved in §2, so the actual lobe cap has exactly one true interior singleton tip.
+
+This cap contains exactly two adjacent actual cuff edges and its single extra E cuff mark. The genuine displayed cap graph, including the entire actual \(\alpha\) arc and both actual cuff edges, is connected since any strictly interior isolated component would be disconnected in the whole actual connected physical display. Let \(v\) count its actual interior ordinary vertices. It has three ordinary boundary vertices A,C,D and three real cuff vertices. Its boundary-incident interior germs are two at A (the two true lobe rays), one each at C,D (the true mixed crossings) and one at its E cuff (its actual inward arm), total five. Its one singleton interior vertex has degree one. The actual handshake and disk Euler identities give
+\[
+ V=v+1+6,\quad 2E=4v+1+12+5,\quad
+ F=1-V+E=v+3 .
+\]
+The sum of actual bounded face weights is \(4v+1+(3+2+2)=4v+8\): the three ordinary boundary vertices contribute one plus their respective true internal-ray counts. The cuff corners carry zero weight. Hence the actual defect \(\sum(m(f)-4)=-4\). Every bounded face here is a true bounded face of the full actual graph because its cap boundary consists entirely of actual graph edges. The exact earlier actual positive even face theorem gives \(X-2H=-4\) where H counts actual weight-two faces. Such faces must be genuine one-rim faces here (the only two cuff edges are adjacent, so the distinct disjoint-edge two-rim alternative cannot occur). Therefore \(H\le2\), one for each true interior cuff dart; equality \(H=2\) and \(X=0\) are forced.
+
+Both actual cuff edges must consequently have a genuine four-edge weight-two face. One is adjacent to the P mark whose true inward first ordinary vertex is A; the other adjacent to the P mark whose true inward first ordinary vertex is D. Both meet at the actual E cuff mark, which has only one inward E terminal arm. Let its real first ordinary point be \(W\); both genuine weight-two faces use this same true ordinary point as their E cuff corner. The first face must have corners A,W and an actual connecting edge between them. In the lobe cap at A the two lobe rays lie between the two actual outer-arm rays. Therefore the actual adjacent facial turn from the first true P cuff arm goes along a lobe edge to B (not the \(\alpha\) edge to C). Hence \(W\) must be the true radial point B. 
+
+At the actual B crossing, the inward arm just identified from the actual E cuff mark is a ray of the E ordered through-line. Both immediately adjacent rays to this E cuff ray in its two cyclic directions belong to the other actual through-line \(P_R\) on the lobe. Those two real outgoing edges each go to A, since the simple lobe has precisely B as its only other ordinary vertex. The other weight-two face at the E cuff mark uses the other facial side of this same terminal E arm, so its connecting edge from its corner \(W=B\) must go to A as well. But its other fixed corner is D, the true distinct ordinary vertex first reached from the far P cuff mark. It would require an actual B–D edge, incompatible with these local genuine turns. This contradiction rules out both outer short returns, without a premise that the abstract full ribbon is planar.
+
+The four actual one-double P5 equality locations exhaust the possibilities by actual alternating color. All shared radial selfpoint cases have now been excluded; all shared singleton selfpoints by §1. The remaining actual mutual type is excluded by the independent portable theorem @04:21:11.170131Z. Therefore the supplied real five-P-visit row with exactly one doubled target never occurs. No statement for two repeated targets or a triply visited P target, all positive closed rosters, or arbitrary source forcing follows. \(\square\)

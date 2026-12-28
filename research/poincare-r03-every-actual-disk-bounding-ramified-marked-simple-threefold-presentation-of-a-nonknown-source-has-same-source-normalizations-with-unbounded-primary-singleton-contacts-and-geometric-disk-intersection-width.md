@@ -1,0 +1,102 @@
+# Every actual disk-bounding ramified-marked simple-threefold presentation of a nonknown source has same-source normalizations with unbounded primary singleton contacts and geometric disk-intersection width
+
+**R668 — chart-independent surface-complexity pressure in the genuine two-axis partially drilled regular cover.** Supply an actual connected oriented simple threefold knot presentation \(p:Q\to S^3\) of a closed oriented irreducible nonknown integral homology sphere \(Q\), with its literal ramified knot \(R\), singleton knot \(J\), actual embedded spanning disk for \(R\), and genuine lower bridge presentation. The exact new simultaneous high-distance normalization @04:27:21.351528Z supplies one genuine same-source marked family \(p_n\), retaining the actual \((Q,R)\) with its disk under its actual upper comparisons, the exact signed elevation linking \(\ell=\operatorname{lk}_Q(R,J)\), and the earlier full lower Alexander and cyclic linking data. We prove that along this very sequence both the primary known-ball contact minimum and the minimum geometric intersection of any actual spanning disk of the ramified knot with the singleton tend to infinity.
+
+Precisely, after the fixed earlier lower bridge size increase let \(h\ge5\) denote the chosen fixed lower bridge size (not a contact count). Write \(R_n,J_n\) for the actual new literal knots. Let
+\[
+\begin{split}
+ b_n&=\min\{|\partial B\cap J_n|:\
+   B\text{ a genuine known ball containing }R_n
+   \text{ and an actual spanning disk strictly inside,}\\
+ &\hspace{46mm}\partial B\text{ transverse to }J_n\},\\
+ w_n&=\min\{|\Delta\cap J_n|:\
+   \Delta\text{ an actual embedded disk with }\partial\Delta=R_n,
+   \text{ transverse to }J_n\}.
+\end{split}
+\]
+The second minimum counts genuine interior transverse intersections with the literal upper singleton; it is not a projected crossing count, a projected ribbon visit count or a projected triple count. Both sets are nonempty (the supplied disk and its genuine embedded regular disk neighborhood, after a transverse perturbation). Fix the actual regular sixfold \(X_n\) and its true pair of literal fixed axes \(a_{2,n},a_{3,n}\) projecting to \(R_n\) in the actual original degree-two quotient by the chosen transposition. Define
+\[
+        Z_n=X_n-\operatorname{int}N(a_{2,n}\cup a_{3,n})
+\]
+using their true sufficiently thin disjoint tube neighborhoods, and let \(P_n^*\) be the genuine regular bridge surface punctured by those two actually drilled axes. Let \(d_n\) be its actual compressing-disk curve-graph bridge distance between its two full drilled-bank meridian sets (in the notation of the exact new normalization).
+
+Then for all sufficiently large \(n\),
+\[
+            b_n\ \ge\ 2+2\left\lceil\frac{d_n}{8}\right\rceil,
+       \qquad
+            w_n\ \ge\ b_n/2\ \ge\ 1+\left\lceil\frac{d_n}{8}\right\rceil,
+\tag{1}
+\]
+and \(b_n\ge6,\ w_n\equiv\ell\pmod 2,\ w_n\ge|\ell|\). In particular \(d_n\to\infty\) implies \(b_n\to\infty\) and \(w_n\to\infty\), while the actual signed elevation linking \(\ell\) is retained exactly. No actual contact/width minimum for the original fixed projection is changed; this is a family on one carried genuine oriented source with a moving singleton. No claim is made that every hypothetical nonstandard simply connected closed three-manifold automatically has the supplied actual presentation, and no recognition or universal width upper bound is inferred. The result uses an essential surface in the true partially drilled manifold, never a (possibly compressible) filling of that surface in the closed regular \(X_n\).
+
+## 1. The exact marked sequence and genuine closed essential surface
+
+Use the exact new theorem
+\[
+\begin{gathered}
+\texttt{poincare-r03-every-actual-ramified-marked-simple-threefold-presentation-has-one-high-distance-same-source-sequence-in-all-seven-partial-regular-axis-drillings.md}\\
+@04:27:21.351528Z .
+\end{gathered}
+\]
+It uses the precise actual earlier R654 common marked normal subgroup, not a generic closed-curve distance estimate. Its partial-drilling conclusion relies on the exact real punctured meridian pants/wave theorem @04:24:36.227191Z. For this particular two-axis selection it gives \(d_n\to\infty\), with \(P_n^*\) the punctured surface of the true closed regular splitting of genus \(3h-5\), having \(4h\) actual punctures. The real bridge arcs on each actual regular bank are jointly boundary-parallel by the proof of that exact meridian theorem: each selected true connector arc has a genuine bridge disk with actual surface access, with disjoint supports in the different real connectors.
+
+The same normalization states that for all sufficiently large \(n\) the actual marked lower order-two orbifold is hyperbolic, and its genuine regular completion \(X_n\) inherits this actual metric with the three genuine fixed axes closed geodesics. Equivalently the earlier verified marked ordinary-double transfer @04:21:08.598325Z can be applied if starting with the actual hyperbolic ordinary double, but here the actual marked lower orbifold metric is already supplied in the precise same-sequence R654 normalization. Thus both selected literal axes here are non-nullhomotopic embedded closed geodesics of the same actual closed hyperbolic \(X_n\).
+
+The marked geodesic-axis zero/two-contact theorem @04:22:32.455235Z and the chart-independent four-contact geodesic partial-drilling veto @04:12:43.350662Z give \(b_n\ge6\) on this same sequence, exactly as set out in the new synthesis @04:23:59.005523Z. Their hypotheses are met: the genuine oriented source is retained as the nonknown irreducible IHS \(Q\), the ramified spanning disk is carried, and the actual lower order-two geometry holds. A known ball with that actual disk strictly inside exists by the true regular-neighborhood construction; its boundary can be made transverse to the actual singleton by a small generic choice. The nonnegative integer contact set has an attained minimum, and every such count is even because the actual closed \(J_n\) crosses a separating sphere.
+
+Choose an actual ball realizing this true minimum and denote \(S_n\) its genuine boundary. The general primary minimum theorem
+\[
+\begin{gathered}
+\texttt{poincare-r03-every-actual-primary-known-ball-contact-minimum-has-injective-finite-cone-sphere-groups-on-both-ramified-drilled-sides-and-a-marked-essential-torus-at-four-contacts.md}\\
+@04:11:32.757052Z
+\end{gathered}
+\]
+§§1–4 proves actual orbifold-group boundary injections on both its genuine sides after drilling literal \(R_n\) and imposing the actual order-two branching on the proper intervals of \(J_n\). Its actual cyclic degree-two branched lift, with the literal ramified tube still drilled, is precisely this \(Z_n\): the actual original double quotient \(q_{1,n}:X_n\to Q_n\) branches on the actual singleton \(J_n\), and the two selected axes map homeomorphically onto \(R_n\). With actual compatible thin tube choices, the inverse of the ramified-drilled \(Q_n\) is this \(Z_n\). The theorem proves that \(T_n=q_{1,n}^{-1}(S_n)\) is a connected genuine embedded closed orientable \(\pi_1\)-injective surface in \(Z_n\), separating its two actual banks, with genus
+\[
+                   g_n=b_n/2-1\ge2 .
+\tag{2}
+\]
+Indeed both actual cut-side covers and the true amalgam injection were verified there; the genus is the genuine degree-two branching Euler formula at its \(b_n\) actual contacts. Hence it is an incompressible closed surface, and is boundary-incompressible vacuously. It is non-boundary-parallel because every boundary component of this genuine two-axis drilled compact manifold is a torus whereas \(g_n\ge2\). This invokes no incompressibility after refilling either selected axis.
+
+## 2. Actual link bridge position and irreducible boundary-irreducible exterior
+
+We verify the remaining topological hypotheses of the surface-distance theorem below. The two true drilled axes constitute an embedded link in the actual closed orientable \(X_n\). The true regular lifted Heegaard surface splits \(X_n\) into genuine handlebodies, and these literal axes have simultaneous proper bridge arcs there, as recalled in §1. Thus they are in genuine link bridge position with respect to this actual Heegaard surface, of which \(P_n^*\) is the actual punctured exterior version. If bridge position is formulated using a single proper disk in each bank containing all selected proper link arcs, it also holds here. In the actual boundary surface of a bank take the disjoint bridge-disk access arcs, and around each choose a thin disk containing it as a proper chord with its two true marked endpoints on the disk boundary. Connect these disks along disjoint actual arcs with a tree of thin bands, attached on boundary intervals away from every endpoint and keeping all actual chord endpoints on the boundary. This can be done successively: the complement in the connected boundary surface of the current disk and the other disjoint small disks is connected, so an embedded connecting arc can be taken there, avoiding the remaining marks. Each band merges two disks along actual single boundary intervals, yielding again a disk. The resulting genuine boundary disk contains all access arcs with their endpoints still on its perimeter. Push its interior into the handlebody fixing its perimeter, using a tiny actual inward collar. Each of the pushed access arcs is a proper arc isotopic relative endpoints to the actual bridge arc by its specified genuine bridge disk; the isotopies can be chosen with disjoint bridge-disk supports and fix the actual boundary. Applying their ambient extensions to the pushed disk produces one genuine properly embedded disk in the bank containing all the actual selected proper branch arcs. The other unremoved axes are irrelevant to this bridge position statement. Thus this works even under that explicit disk formulation.
+
+The actual \(Z_n\) is irreducible. Any genuine embedded sphere in its interior is also such a sphere in the actual closed hyperbolic \(X_n\), and bounds a known ball there. (For an elementary proof in this setting, lift to \(\mathbb H^3\), use classical Schoenflies of the lifted sphere in \(\mathbb R^3\), and distinct translates of its compact ball have disjoint interiors by volume and nesting; see the exact marked BP theorem @04:21:08.598325Z §1.) A connected removed axis tube, disjoint from the given sphere, lies wholly on one side; if it were in the compact ball then its whole non-nullhomotopic actual closed geodesic core would lie in that ball, impossible. Hence the ball is disjoint from both drilled tubes and lies in \(Z_n\). This is the actual irreducible exterior, without an assertion about arbitrary nongeodesic drilling.
+
+Each of its two actual boundary tori is incompressible. If a genuine compression disk had essential rim \(\gamma\) on one such torus, take its genuine meridian/longitude coordinates. Under filling that tube to recover \(X_n\), the image of \(\gamma\) is a power of the actual geodesic core, whose element of the torsion-free hyperbolic fundamental group has infinite order. As \(\gamma\) bounds its genuine disk already in \(Z_n\), that power is zero, so its longitude coefficient is zero. The essential embedded rim is a primitive torus slope, hence a true meridian up to sign. Attach its actual meridian disk in the genuine tube (using the ordinary collar to adjust its boundary to the given rim). The resulting sphere in \(X_n\), rounded along the seam away from the core, meets that actual closed axis exactly once. But every embedded sphere in the irreducible \(X_n\) bounds a ball and so has even transverse intersection with a closed curve. This contradiction rules out every genuine boundary compression disk. The Loop Theorem gives \(\pi_1\)-injection if desired; what is needed here is that the compact exterior is boundary-irreducible. Thus both irreducibility and boundary-irreducibility required by the cited theorem have been checked on the very same \(Z_n\), not by filling its peripheral tori.
+
+## 3. Exact curve-graph bound for the genuine drilled exterior
+
+Use Campisi–Rathbun, *Hyperbolic manifolds containing high topological index surfaces*, Pacific J. Math. **296** (2018), 305–319, Theorem 1.2, printed pp.306 and 310 (official article [p.306](https://msp.org/pjm/2018/296-2/pjm-v296-n2-p03-s.pdf#page=3), [p.310 and the closed surface case](https://msp.org/pjm/2018/296-2/pjm-v296-n2-p03-s.pdf#page=7)). This directly treats a graph in a closed orientable 3-manifold in bridge position with respect to a Heegaard surface, with irreducible boundary-irreducible compact graph exterior. For an orientable properly embedded incompressible, boundary-incompressible, non-boundary-parallel surface it bounds graph bridge distance by
+\[
+                     d_{\mathcal G}\ \le\
+                      2(2g(T)+|\partial T|-1).
+\tag{3}
+\]
+The theorem explicitly allows the Heegaard surface rather than requiring genus zero, and the paragraph before its proof explicitly includes link and graph complements. A link is a graph consisting of disjoint circle components (no vertex obstruction); the actual selected link and its two true jointly trivial arc banks satisfy the bridge-position condition by §2. Although the article introduces its graph distance in §2 using its later particular sphere examples, the general Theorem 1.2 explicitly applies to the Heegaard setting and its proof begins with the closed-surface case in the irreducible manifold with boundary. All the latter hypotheses have just been verified for \(T_n\subset Z_n\). We use the conservative general graph bound (3), not an unstated sharper link bound.
+
+For clarity this is an arc-and-curve distance rather than the compressing-disk curve-graph distance \(d_n\). In their Definitions 2.10–2.11, printed p.308, the genuine graph disk sets consist of both the ordinary essential simple closed curve disk rims and actual graph-bridge-arc vertices, distances in the arc-and-curve complex of the punctured bridge surface. The graph-bridge disk of their preceding definition p.307 has boundary of two actual arcs, one essential in that punctured bridge surface and the other essential in the actual tube boundary of the bank. In our link case each tube boundary piece in a bank is an annulus. The latter essential proper arc must span its two actual boundary circles, since a proper simple arc based at only one rim of an annulus is boundary-parallel (one of the two regions it cuts off along that rim is a disk). Thus its two endpoints are genuinely distinct punctures of the same actual proper link interval. By extending its actual disk across the genuine tube with a radial strip to the core interval we get a true bridge disk for that actual interval in the original regular bank, with genuine access extending the punctured-surface arc to the two marks: isotope the spanning annular arc rel endpoints to its ordinary product representative, keeping its possible integral angular winding, and use its actual radial strip into the core. The tiny endpoint radial collars complete this actual bridge disk to the marked points. This construction is supported in that genuine tube and the supplied proper disk; no other interval is met.
+
+Thicken this actual bridge disk into a small actual bridge ball with one true disk foot on the bridge surface containing just the indicated two marks and the access. Its other frontier disk misses the actual link. The rim \(c\) of that foot is an essential curve in \(P_n^*\), enclosing those two punctures and no others in a disk; the remainder of the surface has genus \(3h-5\ge10\). In particular \(c\) is an actual meridian disk rim in the same bank. It can be chosen disjoint from the original graph-bridge-arc representative in \(P_n^*\), at arc-and-curve distance at most one. If a graph disk vertex was already an ordinary disk curve, no conversion is required. This converts **each endpoint** of a minimizing graph-distance path to a curve vertex in the corresponding actual ordinary drilled-bank disk set, at cost at most one per endpoint in the arc-and-curve complex. The graph set used by (3) does not introduce cut-annulus vertices; we have used its stated disk-and-bridge-arc definition.
+
+Now use Korkmaz–Papadopoulos, *On the arc and curve complex of a surface*, arXiv:0907.3317v4, Theorem 1.3 proof, [p.9 equation (1)](https://arxiv.org/pdf/0907.3317#page=9). For any two actual curve vertices on a finite-type punctured orientable surface satisfying \(2g+p\ge5\), where \(p\) is its puncture count, their curve-complex distance is at most twice their arc-and-curve distance. The genuine punctured bridge surface has \(g=3h-5\ge10,\ p=4h\ge20\) and satisfies this guard. Collapsing its compact boundary circles to puncture ends identifies the free-endpoint arc graph and the essential-curve graph with those in this primary theorem, since proper arcs with endpoints sliding on the given boundary circles are just arcs to the corresponding marked punctures; essential curve isotopy and disjointness are unchanged. There is no low-complexity exception. Applying that metric inequality to the converted curve endpoints from the preceding paragraph gives
+\[
+                d_n\le 2(d_{\mathcal G}+2).
+\tag{4}
+\]
+This uses the true relative disk sets, not their filled counterparts.
+
+For the actual closed surface \(T_n\) in (2), equation (3) gives \(d_{\mathcal G}\le 4g_n-2\); (4) yields \(d_n\le 8g_n\). Substituting its true genus \(g_n=b_n/2-1\) gives
+\[
+                 b_n/2-1\ \ge\ \left\lceil d_n/8\right\rceil .
+\]
+This is exactly the first inequality of (1). In particular it holds for the genuine varying same-source primary minima, not merely for a convenient upper sphere chosen to meet an actual bridge chart.
+
+## 4. Genuine disk-intersection width and fixed signed linking
+
+Let \(\Delta\) be any actual embedded spanning disk of \(R_n\) with interior transverse to \(J_n\), with \(s=|\Delta\cap J_n|\). Its boundary \(R_n\) is disjoint from \(J_n\), so all these finitely many points lie in its actual interior. Take a genuine sufficiently narrow regular neighborhood of its disk, slightly thickened beyond its true rim to include the entire disk and its boundary strictly in the interior. This is a known ball (the disk's actual two-sided product thickening with rounded corners, including a small extending collar beyond its rim). At each of the \(s\) designated transverse intersection points choose a disjoint small true ordinary product coordinate where the disk is horizontal and \(J_n\) crosses monotonically in the normal direction; choose the thickness small there so the two actual nearby normal faces each have exactly one transverse intersection with the indicated literal arc and the side collar none. Away from these chosen small neighborhoods the compact remainder of the actual disk, including its rim, is disjoint from \(J_n\), so its small variable-thickness true normal neighborhood and its rounded rim can be arranged disjoint from \(J_n\) there. These choices give exactly \(2s\) actual transverse singleton contacts on the boundary of this same known disk ball, with no other contacts. This uses the actual embedding and compactness rather than a formal projection. Thus
+\[
+                             b_n\le 2s .
+\]
+Minimizing over the actual embedded spanning disks proves the second inequality of (1). With the carried orientations each such genuine disk has signed intersection sum with \(J_n\) equal to the actual integer linking \(\ell\). This follows from \(H_2(Q_n;\mathbb Z)=0\) and the ordinary oriented intersection definition of linking, and the earlier exact marked normalization retained that integer. Hence \(s\ge|\ell|\), \(s\equiv\ell\bmod2\) for every such disk, including one attaining \(w_n\). The true \(w_n\) therefore obeys the additional parity and signed bound in the statement. Since \(d_n\to\infty\) in the actual two-axis partial drilling along the single normalized sequence, (1) proves unbounded growth of both geometric minima, while this signed linking remains exactly constant. This is a quantitative obstruction to a uniformly bounded contact or disk-intersection normalization along that high-distance family when the source is nonknown. It neither supplies a global finite upper bound for an arbitrary source nor asserts a strict source-lowering move from any of the finite projected configurations. \(\square\)

@@ -6,7 +6,9 @@ Which metric spaces admit one compatible system of tensor spectral prices? This 
 
 [English manuscripts, PDFs and verification programs](#manuscripts)
 
-**Latest topology research update (R667):** [Primary minimum cone rigidity, marked interlacement, and complete twelve-visit exclusion](research/R667-primary-minimum-cone-rigidity-marked-interlacement-and-complete-twelve-visit-exclusion.md) — 25 independently reviewed analytic notes and 14 reproducibility files. Chart-independent supplied-minimum cone boundary rigidity and a conditional four-contact obstruction, actual interlacement decomposition, a marked equivariant word invariant, and complete scoped twelve-visit and four-preserved-visit exclusions. Arbitrary-source forcing remains open.
+**Latest topology research update (R668):** [Unbounded geometric width, closed higher-layer bounds, and retained-exterior reflection obstructions](research/R668-unbounded-geometric-width-closed-higher-layer-bounds-and-retained-exterior-reflection-obstructions.md) — 42 independently reviewed analytic notes and 73 reproducibility files. Same-source normalized unbounded contact and disk width, closed higher-layer distance bounds and a conditional recognition criterion, retained-exterior reflection obstruction, and complete scoped eight- and ten-visit exclusions. Arbitrary-source forcing remains open.
+
+[Previous R667: primary minimum cone rigidity, marked interlacement, and complete twelve-visit exclusion](research/R667-primary-minimum-cone-rigidity-marked-interlacement-and-complete-twelve-visit-exclusion.md).
 
 [Previous R666: full normal-closure module repair, cone-boundary injectivity, and scoped three-visit exclusions](research/R666-full-normal-closure-module-repair-cone-boundary-injectivity-and-scoped-three-visit-exclusions.md).
 
