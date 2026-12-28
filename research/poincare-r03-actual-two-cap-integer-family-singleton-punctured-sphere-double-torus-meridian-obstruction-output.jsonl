@@ -1,0 +1,5 @@
+{"label":"e","word":[-2,-1,-2,-1,2,1,2,1,2,-3,-2,-1],"slope":[6,-1]}
+{"label":"C","word":[-2,-1,2,1,2,-3,-2,-1],"slope":[4,-1]}
+{"label":"meridian","word":[1,2],"slope":[-1,0]}
+{"sign":1,"quadratic":-1056,"linear":-240,"constant":0}
+{"sign":-1,"quadratic":-1248,"linear":336,"constant":0}

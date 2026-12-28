@@ -1,0 +1,10 @@
+ROW 0 2 2 4 4 0 mode 0 shape 12096 role 387072 cap 38304 branches 67836 match 10292 pure 1566
+ROW 2 4 0 2 0 4 mode 0 shape 12096 role 387072 cap 38304 branches 63716 match 7412 pure 1056
+ROW 0 2 2 6 6 0 mode 0 shape 211680 role 27095040 cap 840084 branches 2009624 match 116288 pure 23456
+ROW 2 6 0 2 0 6 mode 0 shape 12096 role 387072 cap 38304 branches 39304 match 6416 pure 688
+ROW 0 4 4 6 6 0 mode 0 shape 12096 role 387072 cap 38304 branches 39304 match 6416 pure 688
+ROW 4 6 0 4 0 6 mode 0 shape 211680 role 27095040 cap 840084 branches 2009624 match 116288 pure 23456
+ROW 2 4 4 6 6 2 mode 0 shape 12096 role 387072 cap 38304 branches 66898 match 7412 pure 1056
+ROW 4 6 2 4 2 6 mode 0 shape 12096 role 387072 cap 38304 branches 77758 match 10292 pure 1566
+ROW 1 5 1 3 3 5 mode 1 shape 1680 role 53760 cap 3584 branches 8796 match 160 pure 0
+ROW 1 5 3 5 3 1 mode 1 shape 1680 role 53760 cap 3584 branches 5320 match 160 pure 0

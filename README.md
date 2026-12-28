@@ -6,7 +6,9 @@ Which metric spaces admit one compatible system of tensor spectral prices? This 
 
 [English manuscripts, PDFs and verification programs](#manuscripts)
 
-**Latest topology research update (R673):** [Actual low-crossing genus reduction, literal ramified-preserving cap motion, and marked compact physical triple geometry](research/R673-actual-low-crossing-genus-reduction-literal-ramified-preserving-cap-motion-and-marked-compact-physical-triple-geometry.md) — 31 independently reviewed analytic notes and 32 reproducibility files. Genuine low-crossing IHS genus-two reduction, actual homology-neutral two-cap motion preserving literal ramification, short-closed row obstructions and compact marked physical triple geometry under explicit hypotheses. Arbitrary-source forcing remains open.
+**Latest topology research update (R674):** [Complete supplied eighteen-crossing genus reduction, genuine extension equivalence, and compact marked minimal limits](research/R674-complete-supplied-eighteen-crossing-genus-reduction-genuine-extension-equivalence-and-compact-marked-minimal-limits.md) — 28 independently reviewed analytic notes and 56 reproducibility files. All supplied five-bridge IHS charts through eighteen crossings admit genus-two source reduction; actual old-chart extension equivalences and marked compact minimal geometry are proved under their explicit hypotheses. Arbitrary-source forcing remains open.
+
+[Previous R673: actual low-crossing genus reduction, literal ramified-preserving cap motion, and marked compact physical triple geometry](research/R673-actual-low-crossing-genus-reduction-literal-ramified-preserving-cap-motion-and-marked-compact-physical-triple-geometry.md).
 
 [Previous R672: actual nonabelian quotient obstruction, complete six-preserved exclusion, low-crossing source recognition and stable physical parity](research/R672-actual-nonabelian-quotient-obstruction-complete-six-preserved-exclusion-low-crossing-source-recognition-and-stable-physical-parity.md).
 
