@@ -1,0 +1,5 @@
+{"name":"13n_62","det":9,"normalized_color_dim":1,"orbits":[{"color":[0,1,2,0,2,2,0,1,2,0,1,2,1],"Q":[0,[]],"N":[1,[3]]}]}
+{"name":"13n_572","det":9,"normalized_color_dim":1,"orbits":[{"color":[0,0,1,0,0,2,1,0,2,1,1,2,0],"Q":[0,[5]],"N":[1,[5]]}]}
+{"name":"13n_612","det":9,"normalized_color_dim":1,"orbits":[{"color":[0,0,0,0,0,1,0,0,2,2,1,2,0],"Q":[0,[8]],"N":[2,[8]]}]}
+{"name":"13n_973","det":9,"normalized_color_dim":1,"orbits":[{"color":[0,0,0,0,1,0,0,2,2,1,2,2,0],"Q":[0,[4]],"N":[2,[4]]}]}
+{"name":"13n_2915","det":39,"normalized_color_dim":1,"orbits":[{"color":[0,0,0,1,2,0,0,0,1,0,2,1,2],"Q":[0,[5]],"N":[1,[5]]}]}

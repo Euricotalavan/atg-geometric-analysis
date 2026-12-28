@@ -1,0 +1,5 @@
+{"name":"13n_62","det":9,"orbits":[{"color":[0,1,2,0,2,2,0,1,2,0,1,2,1],"Q":{"free":0,"order":"1"},"N":{"free":1,"order":"3"}}]}
+{"name":"13n_572","det":9,"orbits":[{"color":[0,0,1,0,0,2,1,0,2,1,1,2,0],"Q":{"free":0,"order":"5"},"N":{"free":1,"order":"5"}}]}
+{"name":"13n_612","det":9,"orbits":[{"color":[0,0,0,0,0,1,0,0,2,2,1,2,0],"Q":{"free":0,"order":"8"},"N":{"free":2,"order":"infinite"}}]}
+{"name":"13n_973","det":9,"orbits":[{"color":[0,0,0,0,1,0,0,2,2,1,2,2,0],"Q":{"free":0,"order":"4"},"N":{"free":2,"order":"infinite"}}]}
+{"name":"13n_2915","det":39,"orbits":[{"color":[0,0,0,1,2,0,0,0,1,0,2,1,2],"Q":{"free":0,"order":"5"},"N":{"free":1,"order":"5"}}]}
