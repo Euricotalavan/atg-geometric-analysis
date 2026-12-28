@@ -6,7 +6,9 @@ Which metric spaces admit one compatible system of tensor spectral prices? This 
 
 [English manuscripts, PDFs and verification programs](#manuscripts)
 
-**Latest topology research update (R657):** [Physical companion cuff flows and positive two-interval obstructions](research/R657-physical-companion-cuff-flow-and-positive-two-interval-obstructions.md) — 24 dual-reviewed analytic notes and 8 reproducibility files. Actual reciprocal cuff flows and intrinsic pair-cover end partitions sharpen the supplied nonelliptic branch. Complete native replays exclude the positive/positive six-triple no-positive-closed slice and the three two-visit closed-pair roster. Other closed-positive rows and arbitrary-source forcing remain open.
+**Latest topology research update (R658):** [Full-rank six-triple closure and pure fresh-tail regluing obstruction](research/R658-full-rank-six-triple-closure-and-pure-fresh-tail-regluing-obstruction.md) — 30 dual-reviewed analytic notes and 17 reproducibility files. Both complete native replays exclude the entire specified full-active-rank positive-closed six-triple slice; further short closed rosters are excluded. An exact mod-two marked boundary obstruction rules out every pure genuinely liftable regluing preserving the supplied whole fresh-tail exterior, even if the source changes. Conditional physical triple propagation and nonabelian Alexander cap obstructions are established. Arbitrary-source forcing is still open.
+
+[Previous R657: physical companion cuff flows and positive two-interval obstructions](research/R657-physical-companion-cuff-flow-and-positive-two-interval-obstructions.md).
 
 [Previous R656: old-sphere ellipticity obstruction and zero-exchanged six-triple exclusion](research/R656-elliptic-cone-bank-obstruction-and-zero-exchanged-six-triple-exclusion.md).
 
