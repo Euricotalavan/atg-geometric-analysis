@@ -6,7 +6,9 @@ Which metric spaces admit one compatible system of tensor spectral prices? This 
 
 [English manuscripts, PDFs and verification programs](#manuscripts)
 
-**Latest topology research update (R665):** [Actual exterior incompressibility, bridge stabilization bounds, and scoped eight-triple exclusions](research/R665-actual-exterior-incompressibility-bridge-stabilization-bounds-and-scoped-eight-triple-exclusions.md) — 28 independently reviewed analytic notes and 32 reproducibility files. Actual marked outside singleton/ordinary tangle incompressibility, new bridge-chart stabilization bounds, wider donor linking obstructions and exact scoped eight-triple exclusions. Arbitrary-source forcing remains open.
+**Latest topology research update (R666):** [Full normal-closure module repair, cone-boundary injectivity, and scoped three-visit exclusions](research/R666-full-normal-closure-module-repair-cone-boundary-injectivity-and-scoped-three-visit-exclusions.md) — 36 independently reviewed analytic notes and 40 reproducibility files. Genuine even-roster mod-two module repair, a precise mod-three obstruction, finite cone-boundary injectivity in supplied charts, and exact scoped finite exclusions. Arbitrary-source forcing remains open.
+
+[Previous R665: actual exterior incompressibility, bridge stabilization bounds, and scoped eight-triple exclusions](research/R665-actual-exterior-incompressibility-bridge-stabilization-bounds-and-scoped-eight-triple-exclusions.md).
 
 [Previous R664: complete fourteen-visit exclusion, source controls, and marked donor and word obstructions](research/R664-complete-fourteen-visit-exclusion-source-controls-and-marked-donor-word-obstructions.md).
 

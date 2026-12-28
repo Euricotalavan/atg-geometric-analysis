@@ -1,0 +1,6 @@
+{"r":1,"states":128,"pairs":16384,"inverse":"exact","matrix":"exact","class2":"exact"}
+{"r":1,"detours":8,"matrix":"exact","independentComponents":"exact"}
+{"r":2,"detours":16,"matrix":"exact","independentComponents":"exact"}
+{"r":3,"detours":24,"matrix":"exact","independentComponents":"exact"}
+{"r":4,"detours":32,"matrix":"exact","independentComponents":"exact"}
+{"r":5,"detours":40,"matrix":"exact","independentComponents":"exact"}
