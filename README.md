@@ -6,7 +6,9 @@ Which metric spaces admit one compatible system of tensor spectral prices? This 
 
 [English manuscripts, PDFs and verification programs](#manuscripts)
 
-**Latest topology research update (R659):** [Six-triple closure, fibered genus obstructions, and marked monogon caps](research/R659-six-triple-closure-fibered-genus-obstructions-and-marked-monogon-caps.md) — 28 dual-reviewed analytic notes and 67 reproducibility files. The complete actual width-four/six-triple fixed-marked-minimum stratum is excluded; the eight-triple target incidence is connected. A genuine hyperelliptic fibered genus-two return forces absolute linking at least six, excluding width two/four in that actual row. Marked one-hit cap and known-core constructions, and a complete fixed-exterior positive-visit regluing obstruction are established. Arbitrary-source forcing remains open.
+**Latest topology research update (R660):** [Marked genus-two source recognition and eight-triple incidence connectivity](research/R660-marked-genus-two-source-recognition-and-eight-triple-incidence-connectivity.md) — 25 independently reviewed analytic notes and 27 reproducibility files. Actual boundary-commuting hyperelliptic genus-two fibered presentations with a disk-bounding ramified elevation recognize their SU(2)-abelian integral homology sphere source as the known S³, using an independently established quotient and the primary instanton knot theorem. Both actual physical and normalized target graphs are connected in the eight-triple width-four minimum; rank-one zero-exchanged single-long rows are excluded. No arbitrary-source forcing, eight-triple exclusion, or new general Poincaré proof is claimed.
+
+[Previous R659: six-triple closure, fibered genus obstructions, and marked monogon caps](research/R659-six-triple-closure-fibered-genus-obstructions-and-marked-monogon-caps.md).
 
 [Previous R658: full-rank six-triple closure and pure fresh-tail regluing obstruction](research/R658-full-rank-six-triple-closure-and-pure-fresh-tail-regluing-obstruction.md).
 

@@ -1,0 +1,78 @@
+TOTAL 0 p 1 L 2,2,2,2, words 0 lab 0 conn 0 sphere 0 even 0 budget 0 guard 0 art 0
+TOTAL 0 p 3 L 2,2,2,2, words 0 lab 0 conn 0 sphere 0 even 0 budget 0 guard 0 art 0
+SURVIVE p 1 L 2,2,4, w 23010123 m 19 des 2,2,2,2,2,6,6,4, dig 1
+SURVIVE p 1 L 2,2,4, w 23010321 m 41 des 2,2,2,2,2,6,6,4, dig 1
+SURVIVE p 1 L 2,2,4, w 23011032 m 41 des 2,2,2,2,2,6,6,4, dig 1
+SURVIVE p 1 L 2,2,4, w 23011230 m 19 des 2,2,2,2,2,6,6,4, dig 1
+SURVIVE p 1 L 2,2,4, w 23012103 m 41 des 2,2,2,2,2,6,6,4, dig 1
+SURVIVE p 1 L 2,2,4, w 23012301 m 19 des 2,2,2,2,2,6,6,4, dig 1
+SURVIVE p 1 L 2,2,4, w 23013012 m 19 des 2,2,2,2,2,6,6,4, dig 1
+SURVIVE p 1 L 2,2,4, w 23013210 m 41 des 2,2,2,2,2,6,6,4, dig 1
+SURVIVE p 1 L 2,2,4, w 23100123 m 19 des 2,2,2,2,2,6,6,4, dig 1
+SURVIVE p 1 L 2,2,4, w 23100321 m 41 des 2,2,2,2,2,6,4,6, dig 1
+SURVIVE p 1 L 2,2,4, w 23101032 m 41 des 2,2,2,2,2,6,4,6, dig 1
+SURVIVE p 1 L 2,2,4, w 23101230 m 19 des 2,2,2,2,2,6,6,4, dig 1
+SURVIVE p 1 L 2,2,4, w 23102103 m 41 des 2,2,2,2,2,6,4,6, dig 1
+SURVIVE p 1 L 2,2,4, w 23102301 m 19 des 2,2,2,2,2,6,6,4, dig 1
+SURVIVE p 1 L 2,2,4, w 23103012 m 19 des 2,2,2,2,2,6,6,4, dig 1
+SURVIVE p 1 L 2,2,4, w 23103210 m 41 des 2,2,2,2,2,6,4,6, dig 1
+SURVIVE p 1 L 2,2,4, w 32010132 m 35 des 2,2,2,2,2,6,6,4, dig 1
+SURVIVE p 1 L 2,2,4, w 32010231 m 25 des 2,2,2,2,2,6,6,4, dig 1
+SURVIVE p 1 L 2,2,4, w 32011023 m 25 des 2,2,2,2,2,6,6,4, dig 1
+SURVIVE p 1 L 2,2,4, w 32011320 m 35 des 2,2,2,2,2,6,6,4, dig 1
+SURVIVE p 1 L 2,2,4, w 32012013 m 35 des 2,2,2,2,2,6,6,4, dig 1
+SURVIVE p 1 L 2,2,4, w 32012310 m 25 des 2,2,2,2,2,6,6,4, dig 1
+SURVIVE p 1 L 2,2,4, w 32013102 m 25 des 2,2,2,2,2,6,6,4, dig 1
+SURVIVE p 1 L 2,2,4, w 32013201 m 35 des 2,2,2,2,2,6,6,4, dig 1
+SURVIVE p 1 L 2,2,4, w 32100132 m 35 des 2,2,2,2,2,6,6,4, dig 1
+SURVIVE p 1 L 2,2,4, w 32100231 m 25 des 2,2,2,2,2,6,4,6, dig 1
+SURVIVE p 1 L 2,2,4, w 32101023 m 25 des 2,2,2,2,2,6,4,6, dig 1
+SURVIVE p 1 L 2,2,4, w 32101320 m 35 des 2,2,2,2,2,6,6,4, dig 1
+SURVIVE p 1 L 2,2,4, w 32102013 m 35 des 2,2,2,2,2,6,6,4, dig 1
+SURVIVE p 1 L 2,2,4, w 32102310 m 25 des 2,2,2,2,2,6,4,6, dig 1
+SURVIVE p 1 L 2,2,4, w 32103102 m 25 des 2,2,2,2,2,6,4,6, dig 1
+SURVIVE p 1 L 2,2,4, w 32103201 m 35 des 2,2,2,2,2,6,6,4, dig 1
+TOTAL 1 p 1 L 2,2,4, words 624 lab 39936 conn 39424 sphere 608 even 352 budget 224 guard 32 art 32
+SURVIVE p 3 L 2,2,4, w 23010132 m 19 des 2,2,2,2,6,2,6,4, dig 1
+SURVIVE p 3 L 2,2,4, w 23010231 m 41 des 2,2,2,2,6,2,6,4, dig 1
+SURVIVE p 3 L 2,2,4, w 23011023 m 41 des 2,2,2,2,6,2,6,4, dig 1
+SURVIVE p 3 L 2,2,4, w 23011320 m 19 des 2,2,2,2,6,2,6,4, dig 1
+SURVIVE p 3 L 2,2,4, w 23012013 m 19 des 2,2,2,2,6,2,6,4, dig 1
+SURVIVE p 3 L 2,2,4, w 23012310 m 41 des 2,2,2,2,6,2,6,4, dig 1
+SURVIVE p 3 L 2,2,4, w 23013102 m 41 des 2,2,2,2,6,2,6,4, dig 1
+SURVIVE p 3 L 2,2,4, w 23013201 m 19 des 2,2,2,2,6,2,6,4, dig 1
+SURVIVE p 3 L 2,2,4, w 23100132 m 19 des 2,2,2,2,6,2,6,4, dig 1
+SURVIVE p 3 L 2,2,4, w 23100231 m 41 des 2,2,2,2,6,2,4,6, dig 1
+SURVIVE p 3 L 2,2,4, w 23101023 m 41 des 2,2,2,2,6,2,4,6, dig 1
+SURVIVE p 3 L 2,2,4, w 23101320 m 19 des 2,2,2,2,6,2,6,4, dig 1
+SURVIVE p 3 L 2,2,4, w 23102013 m 19 des 2,2,2,2,6,2,6,4, dig 1
+SURVIVE p 3 L 2,2,4, w 23102310 m 41 des 2,2,2,2,6,2,4,6, dig 1
+SURVIVE p 3 L 2,2,4, w 23103102 m 41 des 2,2,2,2,6,2,4,6, dig 1
+SURVIVE p 3 L 2,2,4, w 23103201 m 19 des 2,2,2,2,6,2,6,4, dig 1
+SURVIVE p 3 L 2,2,4, w 32010123 m 35 des 2,2,2,2,6,2,6,4, dig 1
+SURVIVE p 3 L 2,2,4, w 32010321 m 25 des 2,2,2,2,6,2,6,4, dig 1
+SURVIVE p 3 L 2,2,4, w 32011032 m 25 des 2,2,2,2,6,2,6,4, dig 1
+SURVIVE p 3 L 2,2,4, w 32011230 m 35 des 2,2,2,2,6,2,6,4, dig 1
+SURVIVE p 3 L 2,2,4, w 32012103 m 25 des 2,2,2,2,6,2,6,4, dig 1
+SURVIVE p 3 L 2,2,4, w 32012301 m 35 des 2,2,2,2,6,2,6,4, dig 1
+SURVIVE p 3 L 2,2,4, w 32013012 m 35 des 2,2,2,2,6,2,6,4, dig 1
+SURVIVE p 3 L 2,2,4, w 32013210 m 25 des 2,2,2,2,6,2,6,4, dig 1
+SURVIVE p 3 L 2,2,4, w 32100123 m 35 des 2,2,2,2,6,2,6,4, dig 1
+SURVIVE p 3 L 2,2,4, w 32100321 m 25 des 2,2,2,2,6,2,4,6, dig 1
+SURVIVE p 3 L 2,2,4, w 32101032 m 25 des 2,2,2,2,6,2,4,6, dig 1
+SURVIVE p 3 L 2,2,4, w 32101230 m 35 des 2,2,2,2,6,2,6,4, dig 1
+SURVIVE p 3 L 2,2,4, w 32102103 m 25 des 2,2,2,2,6,2,4,6, dig 1
+SURVIVE p 3 L 2,2,4, w 32102301 m 35 des 2,2,2,2,6,2,6,4, dig 1
+SURVIVE p 3 L 2,2,4, w 32103012 m 35 des 2,2,2,2,6,2,6,4, dig 1
+SURVIVE p 3 L 2,2,4, w 32103210 m 25 des 2,2,2,2,6,2,4,6, dig 1
+TOTAL 1 p 3 L 2,2,4, words 624 lab 39936 conn 39424 sphere 608 even 352 budget 224 guard 32 art 32
+TOTAL 2 p 1 L 2,6, words 432 lab 27648 conn 27648 sphere 156 even 96 budget 72 guard 0 art 0
+TOTAL 2 p 3 L 2,6, words 432 lab 27648 conn 27648 sphere 156 even 96 budget 72 guard 0 art 0
+TOTAL 3 p 1 L 4,2,2, words 576 lab 36864 conn 36864 sphere 480 even 192 budget 192 guard 0 art 0
+TOTAL 3 p 3 L 4,2,2, words 576 lab 36864 conn 36864 sphere 480 even 192 budget 192 guard 0 art 0
+TOTAL 4 p 1 L 4,4, words 792 lab 50688 conn 50432 sphere 160 even 16 budget 16 guard 0 art 0
+TOTAL 4 p 3 L 4,4, words 792 lab 50688 conn 50432 sphere 160 even 16 budget 16 guard 0 art 0
+TOTAL 5 p 1 L 6,2, words 432 lab 27648 conn 27648 sphere 176 even 48 budget 48 guard 0 art 0
+TOTAL 5 p 3 L 6,2, words 432 lab 27648 conn 27648 sphere 176 even 48 budget 48 guard 0 art 0
+TOTAL 6 p 1 L 8, words 216 lab 13824 conn 13824 sphere 16 even 4 budget 4 guard 0 art 0
+TOTAL 6 p 3 L 8, words 216 lab 13824 conn 13824 sphere 16 even 4 budget 4 guard 0 art 0
