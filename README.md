@@ -6,7 +6,9 @@ Which metric spaces admit one compatible system of tensor spectral prices? This 
 
 [English manuscripts, PDFs and verification programs](#manuscripts)
 
-**Latest topology research update (R668):** [Unbounded geometric width, closed higher-layer bounds, and retained-exterior reflection obstructions](research/R668-unbounded-geometric-width-closed-higher-layer-bounds-and-retained-exterior-reflection-obstructions.md) — 42 independently reviewed analytic notes and 73 reproducibility files. Same-source normalized unbounded contact and disk width, closed higher-layer distance bounds and a conditional recognition criterion, retained-exterior reflection obstruction, and complete scoped eight- and ten-visit exclusions. Arbitrary-source forcing remains open.
+**Latest topology research update (R669):** [Complete zero-exchanged and five-preserved exclusions, unit module correction and marked least-area contact geometry](research/R669-complete-zero-exchanged-and-five-preserved-exclusions-unit-module-correction-and-marked-least-area-contact-geometry.md) — 31 independently reviewed analytic notes and 124 reproducibility files. The supplied width-four/eight-triple zero-exchanged stratum and two-interval/no-positive-closed five-preserved row are excluded; actual unit map/module correction and marked invariant least-area geometry are established under their explicit hypotheses. Arbitrary-source forcing remains open.
+
+[Previous R668: unbounded geometric width, closed higher-layer bounds, and retained-exterior reflection obstructions](research/R668-unbounded-geometric-width-closed-higher-layer-bounds-and-retained-exterior-reflection-obstructions.md).
 
 [Previous R667: primary minimum cone rigidity, marked interlacement, and complete twelve-visit exclusion](research/R667-primary-minimum-cone-rigidity-marked-interlacement-and-complete-twelve-visit-exclusion.md).
 

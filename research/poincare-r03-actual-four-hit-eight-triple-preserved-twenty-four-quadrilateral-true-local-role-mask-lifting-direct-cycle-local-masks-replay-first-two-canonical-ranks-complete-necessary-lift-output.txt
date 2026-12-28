@@ -1,0 +1,8 @@
+ROW 0 9078 2 templates 4032 dirs 284 nodes 2 leaves 0 unique 0 p1 0 p3 0 fail 2
+ROW 0 9124 2 templates 3904 dirs 276 nodes 2 leaves 0 unique 0 p1 0 p3 0 fail 2
+ROW 0 10720 2 templates 4032 dirs 284 nodes 2 leaves 0 unique 0 p1 0 p3 0 fail 2
+ROW 0 10722 2 templates 4416 dirs 308 nodes 2 leaves 0 unique 0 p1 0 p3 0 fail 2
+ROW 0 10736 2 templates 3520 dirs 268 nodes 2 leaves 0 unique 0 p1 0 p3 0 fail 2
+ROW 0 13066 2 templates 3648 dirs 260 nodes 2 leaves 0 unique 0 p1 0 p3 0 fail 2
+ROW 0 13660 2 templates 3840 dirs 272 nodes 2 leaves 0 unique 0 p1 0 p3 0 fail 2
+TOTAL reps 7 mass 14 templates 27392 dirs 1952 nodes 14 leaves 0 unique 0 p1 0 p3 0 fail 14
