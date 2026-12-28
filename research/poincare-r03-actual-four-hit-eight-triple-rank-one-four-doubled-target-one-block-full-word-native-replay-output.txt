@@ -1,0 +1,4 @@
+TOTAL 0 1 0 29400 gen 29400 words 29400 modes 0 local 0 domfail 0 capfail 0 chainfail 0 gaussfail 0 full 0 primitive 0 sphere 0 connected 0 initCap 0,0,0,0,0, partial 0/0,0/0,0/0,0/0,0/0,0/0,0/0,0/0,
+TOTAL 0 3 0 29400 gen 29400 words 29400 modes 0 local 0 domfail 0 capfail 0 chainfail 0 gaussfail 0 full 0 primitive 0 sphere 0 connected 0 initCap 0,0,0,0,0, partial 0/0,0/0,0/0,0/0,0/0,0/0,0/0,0/0,
+TOTAL 1 1 0 29400 gen 29400 words 29400 modes 117600 local 1371000 domfail 0 capfail 630800 chainfail 470900 gaussfail 0 full 0 primitive 0 sphere 0 connected 0 initCap 21600,83600,12400,0,0, partial 117600/117600,83600/117600,68100/647200,0/488600,0/0,0/0,0/0,0/0,
+TOTAL 1 3 0 29400 gen 29400 words 29400 modes 117600 local 1371000 domfail 0 capfail 630800 chainfail 470900 gaussfail 0 full 0 primitive 0 sphere 0 connected 0 initCap 21600,83600,12400,0,0, partial 117600/117600,83600/117600,68100/647200,0/488600,0/0,0/0,0/0,0/0,

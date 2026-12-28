@@ -1,0 +1,12 @@
+{"A":0,"p":1,"word":"02031312","cases":18,"tested":1152,"opposite":576,"lobes":0,"signed":0,"faces":0,"budget":0,"kept":0,"cap":{}}
+{"A":0,"p":1,"word":"02121303","cases":18,"tested":1152,"opposite":576,"lobes":0,"signed":0,"faces":0,"budget":0,"kept":0,"cap":{}}
+{"A":0,"p":1,"word":"02131302","cases":18,"tested":1152,"opposite":576,"lobes":0,"signed":0,"faces":0,"budget":0,"kept":0,"cap":{}}
+{"A":0,"p":3,"word":"02031312","cases":18,"tested":1152,"opposite":576,"lobes":0,"signed":0,"faces":0,"budget":0,"kept":0,"cap":{}}
+{"A":0,"p":3,"word":"02121303","cases":18,"tested":1152,"opposite":576,"lobes":0,"signed":0,"faces":0,"budget":0,"kept":0,"cap":{}}
+{"A":0,"p":3,"word":"02131302","cases":18,"tested":1152,"opposite":576,"lobes":0,"signed":0,"faces":0,"budget":0,"kept":0,"cap":{}}
+{"A":1,"p":1,"word":"02031312","cases":18,"tested":1152,"opposite":576,"lobes":72,"signed":4608,"faces":3506,"budget":0,"kept":0,"cap":{"0":4148,"1":424,"2":36}}
+{"A":1,"p":1,"word":"02121303","cases":18,"tested":1152,"opposite":576,"lobes":72,"signed":4608,"faces":3512,"budget":0,"kept":0,"cap":{"0":4148,"1":424,"2":36}}
+{"A":1,"p":1,"word":"02131302","cases":18,"tested":1152,"opposite":576,"lobes":72,"signed":4608,"faces":3071,"budget":0,"kept":0,"cap":{"0":4256,"1":352}}
+{"A":1,"p":3,"word":"02031312","cases":18,"tested":1152,"opposite":576,"lobes":72,"signed":4608,"faces":3506,"budget":0,"kept":0,"cap":{"0":4148,"1":424,"2":36}}
+{"A":1,"p":3,"word":"02121303","cases":18,"tested":1152,"opposite":576,"lobes":72,"signed":4608,"faces":3512,"budget":0,"kept":0,"cap":{"0":4148,"1":424,"2":36}}
+{"A":1,"p":3,"word":"02131302","cases":18,"tested":1152,"opposite":576,"lobes":72,"signed":4608,"faces":3071,"budget":0,"kept":0,"cap":{"0":4256,"1":352}}
