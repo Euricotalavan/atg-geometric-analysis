@@ -6,7 +6,9 @@ Which metric spaces admit one compatible system of tensor spectral prices? This 
 
 [English manuscripts, PDFs and verification programs](#manuscripts)
 
-**Latest topology research update (R669):** [Complete zero-exchanged and five-preserved exclusions, unit module correction and marked least-area contact geometry](research/R669-complete-zero-exchanged-and-five-preserved-exclusions-unit-module-correction-and-marked-least-area-contact-geometry.md) — 31 independently reviewed analytic notes and 124 reproducibility files. The supplied width-four/eight-triple zero-exchanged stratum and two-interval/no-positive-closed five-preserved row are excluded; actual unit map/module correction and marked invariant least-area geometry are established under their explicit hypotheses. Arbitrary-source forcing remains open.
+**Latest topology research update (R670):** [Original-cover parity transfer, marked least-area bank recognition, drilled height dichotomy and actual four-hit reductions](research/R670-original-cover-parity-transfer-marked-least-area-bank-recognition-drilled-height-dichotomy-and-actual-four-hit-reductions.md) — 34 independently reviewed analytic notes and 16 reproducibility files. Original global transfer removes the clean-split lower integral parity obstacle; the invariant least-area sphere bounds the genuine marked known ball; the drilled height dichotomy, actual four-hit budget and rank-one exclusions, and stronger supplied low-shadow reductions are verified. Arbitrary-source forcing remains open.
+
+[Previous R669: complete zero-exchanged and five-preserved exclusions, unit module correction and marked least-area contact geometry](research/R669-complete-zero-exchanged-and-five-preserved-exclusions-unit-module-correction-and-marked-least-area-contact-geometry.md).
 
 [Previous R668: unbounded geometric width, closed higher-layer bounds, and retained-exterior reflection obstructions](research/R668-unbounded-geometric-width-closed-higher-layer-bounds-and-retained-exterior-reflection-obstructions.md).
 
