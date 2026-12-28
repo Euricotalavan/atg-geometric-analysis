@@ -6,7 +6,9 @@ Which metric spaces admit one compatible system of tensor spectral prices? This 
 
 [English manuscripts, PDFs and verification programs](#manuscripts)
 
-**Latest topology research update (R677):** [General ramification parity, exact mixed lifting and marked fixed-contact two-triple decrease](research/R677-general-ramification-parity-exact-mixed-lifting-and-marked-fixed-contact-two-triple-decrease.md) — 14 independently reviewed analytic notes and 14 reproducibility files. General oriented-source mod-two ramification parity and same-source disk normalization, exact mixed lifting test, actual marked fixed-contact two-triple decrease. Arbitrary-source forcing and width control remain open.
+**Latest topology research update (R678):** [Exact local width calculus, compatible shadow recognition, and complete eight-preserved exclusion](research/R678-exact-local-width-calculus-compatible-shadow-recognition-and-complete-eight-preserved-exclusion.md) — 33 independently reviewed notes and 40 reproducibility files. Sharp local mod-four width obstruction, exact compatible shadow decision, genuine nonminimum controls, marked triple decrease and complete supplied eight-preserved exclusion. Arbitrary-source forcing and width control remain open.
+
+[Previous R677: general ramification parity, exact mixed lifting and marked fixed-contact two-triple decrease](research/R677-general-ramification-parity-exact-mixed-lifting-and-marked-fixed-contact-two-triple-decrease.md).
 
 [Previous R676: same-source fixed-genus disk-bounding ramification, exact ramified braid image, and portable marked geometric restrictions](research/R676-same-source-fixed-genus-disk-bounding-ramification-exact-ramified-braid-image-and-portable-marked-geometric-restrictions.md).
 
