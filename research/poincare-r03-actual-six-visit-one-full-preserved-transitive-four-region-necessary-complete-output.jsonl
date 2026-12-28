@@ -1,0 +1,4 @@
+{"mode":0,"parity":0,"all":483840,"cap":141120,"shared":2856,"pure":0,"capByT":[80640,60480],"shareByT":[1848,1008],"pureByT":[0,0]}
+{"mode":0,"parity":1,"all":483840,"cap":141120,"shared":2856,"pure":0,"capByT":[80640,60480],"shareByT":[1848,1008],"pureByT":[0,0]}
+{"mode":1,"parity":0,"all":483840,"cap":90720,"shared":2016,"pure":0,"capByT":[80640,10080],"shareByT":[1344,672],"pureByT":[0,0]}
+{"mode":1,"parity":1,"all":483840,"cap":90720,"shared":2016,"pure":0,"capByT":[80640,10080],"shareByT":[1344,672],"pureByT":[0,0]}

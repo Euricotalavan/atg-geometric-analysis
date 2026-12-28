@@ -1,0 +1,4 @@
+TOTAL 0 1 all 508032 shared 17472 pure 5368 capModes 5368 domain 5368 side 5368 role 5368 local 201600 initial 14436 groups 38320 groupStates 613120 full 0 sphere 0 groupAttempt 2309760,1524736,0,0, groupKeep 74848,0,0,0,
+TOTAL 1 1 all 508032 shared 17472 pure 5368 capModes 5368 domain 5368 side 5368 role 5368 local 195008 initial 16884 groups 36880 groupStates 590080 full 0 sphere 0 groupAttempt 2701440,1474816,0,0, groupKeep 72592,0,0,0,
+TOTAL 0 3 all 508032 shared 17472 pure 5368 capModes 5368 domain 5368 side 5368 role 5368 local 195008 initial 16884 groups 36880 groupStates 590080 full 0 sphere 0 groupAttempt 2701440,1474816,0,0, groupKeep 72592,0,0,0,
+TOTAL 1 3 all 508032 shared 17472 pure 5368 capModes 5368 domain 5368 side 5368 role 5368 local 201600 initial 14436 groups 38320 groupStates 613120 full 0 sphere 0 groupAttempt 2309760,1524736,0,0, groupKeep 74848,0,0,0,

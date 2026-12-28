@@ -1,0 +1,40 @@
+# An actual even preserved interval with one radial-own and one mutual doubled target has an exact three-region side orientation register
+
+**R671 — actual necessary signed side geometry, not by itself an exclusion.** Retain the genuine four-hit width/triple minimum with both positive normalized intervals P,E and no visiting closed pair, actual homogeneous target color and alternating ordered visits, even lengths L=l_P,N=l_E, and marked adjacent P cuff endpoints. Supply precisely two repeated P labels, A radial-own doubled and B mutual doubled; all other P labels single. Then the following exact real side constraints apply. They include the actual P6 R/M and M/R branches. No other kind of repeated target or arbitrary realization is assumed.
+
+## 1. Genuine proper crosscut and simple radial lobe
+At A the actual two P_R incidences form its one radial selfpoint, at real even-gap indices a<b (d=b-a positive even). Split P_R into its genuine terminal-arm proper crosscut alpha and the genuine simple closed return Lobe, exactly as @05:57:04.510921Z §1. Each retains its real orientations and all ordinary crossings except the common own endpoint corner, which can be retained or rounded in its two complementary genuine wedges. The compact Lobe disk lies in one real alpha cap ell, the other cap reaching the true outer cuff. Label alpha long=0 short=1, both E cuffs long0 and Lobe exterior=0 interior=1. At B write MJ for the actual P_J index of its mutual point and MR for the distinct P_R index of that point. These two true indices have the same parity. Its remaining actual P_R point is at index MJ and meets one E role; its remaining actual P_J point is at MR and meets the other E role of its same unique E occurrence. A's single E occurrence joins its two actual P_J points at indices a,b. Each true single-P target has one physical P_R/E crossing and one P_J/E crossing, at its own P index; its two E occurrences share their remaining ordinary E/E point. The pure E targets do not meet P.
+
+For either actual curve C equal to alpha or Lobe, let I=1 if its actual portion contains the physical mutual point (on radial index MR) and 0 otherwise. Exactly one of the two curves has I=1. The number of genuine physical E crossings on C is m=n-I, where n is the number of true P indices on the radial portion other than A: n=L−d−1 for alpha and n=d−1 for Lobe. Both n are odd. All PR points off C (except the A attachment) lie on one actual side eta: eta=ell for alpha, eta=0 for Lobe. No α/Lobe common attachment point carries an E line. At every actual E crossing its role toggles side, with noncrossing role unchanged. There are no simultaneous double flips here (each mixed radial E occurrence has exactly one E/P_R point), and the true E crossing index parity is its corresponding P_R index plus the actual relative color offset xi mod2. At P_J the side changes just at MJ when I=1 and not otherwise.
+
+## 2. Actual discrepancy identity and both curve orientations
+Use the actual bit notation of @05:57:04.510921Z §2; here each actual E crossing on C at E index q contributes N−1−q to the total incoming E pair discrepancy D_all modulo two, and since N even,
+\[
+ D_{\rm all}=m(1+\xi)+\sum_{\text{actual radial E crossing indices on }C}i.
+\tag{1}
+\]
+Let f_r count the actual E-role r crossings on C, and J=f0 mod2. As both E cuffs side0, its role1 incoming tip side is f1 mod2. The true sum of incoming crossing-role bits is
+\[
+ S_{\rm cross}=\binom{f_0}2+\binom{f_1}2+f_1.
+\tag{2}
+\]
+If m odd, this is choose(m,2)+f1 because f0*f1 even; if m even it is choose(m,2), because f0*f1+f1=0 mod2. Let p0 denote the initial P_J side relative to C, and v_i its incoming side at index i; v_i=p0+I[i>MJ].
+
+Remove from D_all the discrepancy D(q) at each actual radial E occurrence q on C. Every pure E target's residual discrepancy sum is zero. At A the one E occurrence is always off C and contributes v_a+v_b. At B if its actual radial E crossing is on C, the other-role side share of that occurrence is the true P_J point v_MR; if it is off C its one E occurrence contributes eta+v_MR. At each true single-P target whose radial E crossing is off C, the two E discrepancies add to eta+v_i by cancellation of its actual E/E shared point; if on C, the remaining nonradial discrepancy contributes v_i+the actual radial share. Adding back the shares for all radial occurrences on C (including B when appropriate) turns their removed D(q) into their true incoming crossing-role bit. Thus the exact identity is
+\[
+        D_{\rm all}+S_{\rm cross}=\sum_{i\ne MJ}v_i
+                                      +(L-3-m)\eta.
+\tag{3}
+\]
+Indeed the displayed sum includes all real P_J indices except its one mutual point, which is not an E point; each actual off-curve radial E crossing contributes one eta, and there are L−3 total radial E crossings because the two A incidences and one B mutual are the only radial non-E positions. Modulo two, L−3−m=I, and the sum of the L−1 displayed P_J sides is p0+I(1+MJ). Hence:
+* If I=0, the actual crossing P index sum on either curve is the complete radial index sum for its true portion: L/2+a+d/2 for alpha, a+d/2 for Lobe. Combining (1),(2) cancels the L/2 (if present) and d/2 terms exactly as @05:57:04.510921Z, yielding D_all+S_cross=1+a+xi+J, so p0=1+a+xi+J.
+* If I=1, remove MR from that actual full index sum, and m=n−1 is even. Formula (1) is just that remaining crossing index sum; (2) is choose(m,2)=m/2 mod2. Their sum is a+MR+1 for either curve. Since MR and MJ have the same actual parity, equation (3) becomes p0+eta=a.
+
+These calculations preserve the real side of the actual incoming E and P_J edge at every nonboundary point. No arbitrary identification of a boundary point with a cap interior is used.
+
+## 3. Two exact region profiles
+If the actual mutual point lies on alpha (I_alpha=1 and I_Lobe=0), then the E tips are in the same actual alpha cap J_alpha because m_alpha even. The actual Lobe has odd E crossings, so precisely one E tip lies inside its compact disk, forcing ell=J_alpha. The entire P_J misses Lobe, and its genuine mutual point on alpha is exterior to the compact Lobe disk. Thus P_J entirely exterior to Lobe, initial side0 there. The preceding I=0 equation gives J_Lobe=1+a+xi. The I=1 alpha equation gives actual initial P_J cap p_alpha=ell+a. It toggles at MJ and never enters Lobe.
+
+If the actual mutual point lies on Lobe, then alpha has odd E crossings and E tips opposite alpha caps. P_J misses alpha and contains the mutual point on Lobe, hence entirely in alpha cap ell. The I_alpha=0 relation gives ell=1+a+xi+J_alpha. Lobe has even E crossing count, so either both E tips or neither are in its compact disk. Both is impossible because they lie on opposite alpha caps while Lobe disk in cap ell; hence both outside, J_Lobe=0 and both E-role Lobe crossing counts even. P_J crosses Lobe precisely once, at its own index MJ; the I_Lobe=1 relation with eta0 gives its initial Lobe side p_lobe=a mod2. It thus toggles Lobe side at MJ and one true P_J tip lies inside.
+
+Use region labels 0 for the actual alpha cap other than ell, 1 for the part of cap ell exterior to Lobe, and 2 for the Lobe's interior. The preceding actual formulas give all true P_J ordinary E-point region labels and the actual propagated E side bits relative to each of the two curves, once the actual three mixed radial E indices (B plus appropriate singles in the P6 case) and their true E crossing roles are specified. At each actual edge inside Lobe its alpha cap must be ell, so incompatible choices may be discarded. Each actual mixed pure pair-shared ordinary point off P must have its same real region at its two actual E occurrences. Pure E triangles have true unordered region types of the form {xy,xz,yz}, x,y,z in {0,1,2}. These are exact necessary region constraints. They do not assert that a surviving region word admits the genuine local ray rotations, planar faces, or a realizable disk. The supplied branches and no others are covered. QED.

@@ -6,7 +6,9 @@ Which metric spaces admit one compatible system of tensor spectral prices? This 
 
 [English manuscripts, PDFs and verification programs](#manuscripts)
 
-**Latest topology research update (R671):** [Connected Gauss crossing bounds, actual module-preserving decision, long-filling tuple persistence and geometric triple certificates](research/R671-connected-gauss-crossing-bounds-actual-module-preserving-decision-long-filling-tuple-persistence-and-geometric-triple-certificates.md) — 30 independently reviewed analytic notes and 22 reproducibility files. General connected Gauss-chart crossing lower bounds, an exact supplied-chart simultaneous module decision, whole nontrivial mixed tuple persistence in long canonical cone fillings, and sufficient physical triple certificates. Arbitrary-source forcing remains open.
+**Latest topology research update (R672):** [Actual nonabelian quotient obstruction, complete six-preserved exclusion, low-crossing source recognition and stable physical parity](research/R672-actual-nonabelian-quotient-obstruction-complete-six-preserved-exclusion-low-crossing-source-recognition-and-stable-physical-parity.md) — 32 independently reviewed analytic notes and 22 reproducibility files. Genuine trefoil-quotient and homology-cleared word obstruction, complete supplied six-preserved row exclusion, connected c17 and simply connected low-crossing source recognition, and marked physical activity/triple parity are verified under their explicit hypotheses. Arbitrary-source forcing remains open.
+
+[Previous R671: connected Gauss crossing bounds, actual module-preserving decision, long-filling tuple persistence and geometric triple certificates](research/R671-connected-gauss-crossing-bounds-actual-module-preserving-decision-long-filling-tuple-persistence-and-geometric-triple-certificates.md).
 
 [Previous R670: original-cover parity transfer, marked least-area bank recognition, drilled height dichotomy and actual four-hit reductions](research/R670-original-cover-parity-transfer-marked-least-area-bank-recognition-drilled-height-dichotomy-and-actual-four-hit-reductions.md).
 
