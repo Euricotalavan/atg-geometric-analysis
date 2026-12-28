@@ -6,7 +6,9 @@ Which metric spaces admit one compatible system of tensor spectral prices? This 
 
 [English manuscripts, PDFs and verification programs](#manuscripts)
 
-**Latest topology research update (R670):** [Original-cover parity transfer, marked least-area bank recognition, drilled height dichotomy and actual four-hit reductions](research/R670-original-cover-parity-transfer-marked-least-area-bank-recognition-drilled-height-dichotomy-and-actual-four-hit-reductions.md) — 34 independently reviewed analytic notes and 16 reproducibility files. Original global transfer removes the clean-split lower integral parity obstacle; the invariant least-area sphere bounds the genuine marked known ball; the drilled height dichotomy, actual four-hit budget and rank-one exclusions, and stronger supplied low-shadow reductions are verified. Arbitrary-source forcing remains open.
+**Latest topology research update (R671):** [Connected Gauss crossing bounds, actual module-preserving decision, long-filling tuple persistence and geometric triple certificates](research/R671-connected-gauss-crossing-bounds-actual-module-preserving-decision-long-filling-tuple-persistence-and-geometric-triple-certificates.md) — 30 independently reviewed analytic notes and 22 reproducibility files. General connected Gauss-chart crossing lower bounds, an exact supplied-chart simultaneous module decision, whole nontrivial mixed tuple persistence in long canonical cone fillings, and sufficient physical triple certificates. Arbitrary-source forcing remains open.
+
+[Previous R670: original-cover parity transfer, marked least-area bank recognition, drilled height dichotomy and actual four-hit reductions](research/R670-original-cover-parity-transfer-marked-least-area-bank-recognition-drilled-height-dichotomy-and-actual-four-hit-reductions.md).
 
 [Previous R669: complete zero-exchanged and five-preserved exclusions, unit module correction and marked least-area contact geometry](research/R669-complete-zero-exchanged-and-five-preserved-exclusions-unit-module-correction-and-marked-least-area-contact-geometry.md).
 
