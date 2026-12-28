@@ -6,7 +6,9 @@ Which metric spaces admit one compatible system of tensor spectral prices? This 
 
 [English manuscripts, PDFs and verification programs](#manuscripts)
 
-**Latest topology research update (R678):** [Exact local width calculus, compatible shadow recognition, and complete eight-preserved exclusion](research/R678-exact-local-width-calculus-compatible-shadow-recognition-and-complete-eight-preserved-exclusion.md) — 33 independently reviewed notes and 40 reproducibility files. Sharp local mod-four width obstruction, exact compatible shadow decision, genuine nonminimum controls, marked triple decrease and complete supplied eight-preserved exclusion. Arbitrary-source forcing and width control remain open.
+**Latest topology research update (R679):** [Attained marked triple minimum, exact compatible shadow optimization, and portable closed-pair obstructions](research/R679-attained-marked-triple-minimum-exact-compatible-shadow-optimization-and-portable-closed-pair-obstructions.md) — 27 independently reviewed notes and 30 reproducibility files. Actual attained marked triple minimum in the supplied higher cyclic chart, effective compatible partial-inverse shadow optimization, portable closed-pair obstructions. Arbitrary-source forcing and primary contact control remain open.
+
+[Previous R678: exact local width calculus, compatible shadow recognition and complete eight-preserved exclusion](research/R678-exact-local-width-calculus-compatible-shadow-recognition-and-complete-eight-preserved-exclusion.md).
 
 [Previous R677: general ramification parity, exact mixed lifting and marked fixed-contact two-triple decrease](research/R677-general-ramification-parity-exact-mixed-lifting-and-marked-fixed-contact-two-triple-decrease.md).
 
