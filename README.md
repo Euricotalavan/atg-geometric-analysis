@@ -6,7 +6,9 @@ Which metric spaces admit one compatible system of tensor spectral prices? This 
 
 [English manuscripts, PDFs and verification programs](#manuscripts)
 
-**Latest topology research update (R666):** [Full normal-closure module repair, cone-boundary injectivity, and scoped three-visit exclusions](research/R666-full-normal-closure-module-repair-cone-boundary-injectivity-and-scoped-three-visit-exclusions.md) — 36 independently reviewed analytic notes and 40 reproducibility files. Genuine even-roster mod-two module repair, a precise mod-three obstruction, finite cone-boundary injectivity in supplied charts, and exact scoped finite exclusions. Arbitrary-source forcing remains open.
+**Latest topology research update (R667):** [Primary minimum cone rigidity, marked interlacement, and complete twelve-visit exclusion](research/R667-primary-minimum-cone-rigidity-marked-interlacement-and-complete-twelve-visit-exclusion.md) — 25 independently reviewed analytic notes and 14 reproducibility files. Chart-independent supplied-minimum cone boundary rigidity and a conditional four-contact obstruction, actual interlacement decomposition, a marked equivariant word invariant, and complete scoped twelve-visit and four-preserved-visit exclusions. Arbitrary-source forcing remains open.
+
+[Previous R666: full normal-closure module repair, cone-boundary injectivity, and scoped three-visit exclusions](research/R666-full-normal-closure-module-repair-cone-boundary-injectivity-and-scoped-three-visit-exclusions.md).
 
 [Previous R665: actual exterior incompressibility, bridge stabilization bounds, and scoped eight-triple exclusions](research/R665-actual-exterior-incompressibility-bridge-stabilization-bounds-and-scoped-eight-triple-exclusions.md).
 
