@@ -6,7 +6,9 @@ Which metric spaces admit one compatible system of tensor spectral prices? This 
 
 [English manuscripts, PDFs and verification programs](#manuscripts)
 
-**Latest topology research update (R656):** [Old-sphere ellipticity obstruction and zero-exchanged six-triple exclusion](research/R656-elliptic-cone-bank-obstruction-and-zero-exchanged-six-triple-exclusion.md) — 24 dual-reviewed analytic notes and 4 reproducibility files. The supplied marked cone hypotheses exclude old-sphere ellipticity in both other color trees; independent native replays and analytic proofs exclude the entire supplied width-four six-triple E-zero slice. A full branched inverse word model gives a five-generator bound for a cleaned width-four integral-homology-sphere bank with the stated preserved/exchanged count. These are scoped reductions, not a general source-recognition theorem.
+**Latest topology research update (R657):** [Physical companion cuff flows and positive two-interval obstructions](research/R657-physical-companion-cuff-flow-and-positive-two-interval-obstructions.md) — 24 dual-reviewed analytic notes and 8 reproducibility files. Actual reciprocal cuff flows and intrinsic pair-cover end partitions sharpen the supplied nonelliptic branch. Complete native replays exclude the positive/positive six-triple no-positive-closed slice and the three two-visit closed-pair roster. Other closed-positive rows and arbitrary-source forcing remain open.
+
+[Previous R656: old-sphere ellipticity obstruction and zero-exchanged six-triple exclusion](research/R656-elliptic-cone-bank-obstruction-and-zero-exchanged-six-triple-exclusion.md).
 
 [Previous R655: portable physical-component obstructions and same-source invariants](research/R655-portable-physical-component-obstructions-projected-disk-homology-and-same-source-invariants.md).
 

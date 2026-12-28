@@ -1,0 +1,1 @@
+DIRECT CHECK charts 744 cap domains 1488 partial fragments 8928 pass 3721 fail 5207 equal all
