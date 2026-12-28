@@ -6,7 +6,9 @@ Which metric spaces admit one compatible system of tensor spectral prices? This 
 
 [English manuscripts, PDFs and verification programs](#manuscripts)
 
-**Latest topology research update (R674):** [Complete supplied eighteen-crossing genus reduction, genuine extension equivalence, and compact marked minimal limits](research/R674-complete-supplied-eighteen-crossing-genus-reduction-genuine-extension-equivalence-and-compact-marked-minimal-limits.md) — 28 independently reviewed analytic notes and 56 reproducibility files. All supplied five-bridge IHS charts through eighteen crossings admit genus-two source reduction; actual old-chart extension equivalences and marked compact minimal geometry are proved under their explicit hypotheses. Arbitrary-source forcing remains open.
+**Latest topology research update (R675):** [Same-source signed chart normalization, exact braid and bank extension lattices, and compact cyclic minimal geometry](research/R675-same-source-signed-chart-normalization-exact-braid-and-bank-extension-lattices-and-compact-cyclic-minimal-geometry.md) — 26 independently reviewed analytic notes and 12 reproducibility files. General supplied splitting normalization, exact marked braid and bank extension criteria, complete supplied P7 exclusion and compact cyclic minimal geometry under explicit hypotheses. Arbitrary-source forcing remains open.
+
+[Previous R674: complete supplied eighteen-crossing genus reduction, genuine extension equivalence, and compact marked minimal limits](research/R674-complete-supplied-eighteen-crossing-genus-reduction-genuine-extension-equivalence-and-compact-marked-minimal-limits.md).
 
 [Previous R673: actual low-crossing genus reduction, literal ramified-preserving cap motion, and marked compact physical triple geometry](research/R673-actual-low-crossing-genus-reduction-literal-ramified-preserving-cap-motion-and-marked-compact-physical-triple-geometry.md).
 
