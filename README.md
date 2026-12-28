@@ -6,7 +6,9 @@ Which metric spaces admit one compatible system of tensor spectral prices? This 
 
 [English manuscripts, PDFs and verification programs](#manuscripts)
 
-**Latest topology research update (R680):** [Simultaneous primary shadow normal form, exact compatible trace optimization, and complete nine-preserved exclusion](research/R680-simultaneous-primary-shadow-normal-form-exact-compatible-trace-optimization-and-complete-nine-preserved-exclusion.md) — 35 independently reviewed notes and 39 reproducibility files. Genuine simultaneous primary shadow-contact normalization, exact local arbitrary trace optimizer, four-cap redistribution, complete supplied nine-preserved and sole four-visit closed exclusions. Arbitrary-source forcing and universal contact decrease remain open.
+**Latest topology research update (R681):** [Marked disk-busting at primary minima, integral arc transfer, and exact support evacuation](research/R681-marked-disk-busting-at-primary-minima-integral-arc-transfer-and-exact-support-evacuation.md) — 12 independently reviewed analytic notes. Actual marked primary disk-busting and exterior cocore constraints, exact weighted integral ramified/singleton relative transfer, and genuine supported evacuation. Universal descent or arbitrary-source forcing remains open.
+
+[Previous R680: simultaneous primary shadow normal form, exact compatible trace optimization, and complete nine-preserved exclusion](research/R680-simultaneous-primary-shadow-normal-form-exact-compatible-trace-optimization-and-complete-nine-preserved-exclusion.md).
 
 [Previous R679: attained marked triple minimum, exact compatible shadow optimization and portable closed-pair obstructions](research/R679-attained-marked-triple-minimum-exact-compatible-shadow-optimization-and-portable-closed-pair-obstructions.md).
 
