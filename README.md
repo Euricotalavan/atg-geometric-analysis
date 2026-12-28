@@ -6,7 +6,9 @@ Which metric spaces admit one compatible system of tensor spectral prices? This 
 
 [English manuscripts, PDFs and verification programs](#manuscripts)
 
-**Latest topology research update (R664):** [Complete fourteen-visit exclusion, actual source controls, and marked donor and word obstructions](research/R664-complete-fourteen-visit-exclusion-source-controls-and-marked-donor-word-obstructions.md) — 22 independently reviewed analytic notes and 32 reproducibility files. The full six-profile fourteen-visit stratum is excluded under its stated actual guards. A fourth finite low-bridge known-sphere control, exact two-corner donor parity/kernel obstruction, and marked retained-exterior word and homology criteria are proved. General arbitrary-source forcing remains open.
+**Latest topology research update (R665):** [Actual exterior incompressibility, bridge stabilization bounds, and scoped eight-triple exclusions](research/R665-actual-exterior-incompressibility-bridge-stabilization-bounds-and-scoped-eight-triple-exclusions.md) — 28 independently reviewed analytic notes and 32 reproducibility files. Actual marked outside singleton/ordinary tangle incompressibility, new bridge-chart stabilization bounds, wider donor linking obstructions and exact scoped eight-triple exclusions. Arbitrary-source forcing remains open.
+
+[Previous R664: complete fourteen-visit exclusion, source controls, and marked donor and word obstructions](research/R664-complete-fourteen-visit-exclusion-source-controls-and-marked-donor-word-obstructions.md).
 
 [Previous R663: exact low-bridge source controls, companion parity, and marked word decisions](research/R663-exact-low-bridge-source-controls-companion-parity-and-marked-word-decisions.md).
 

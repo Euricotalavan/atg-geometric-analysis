@@ -1,0 +1,79 @@
+# No actual eight-triple six-doubled-target rank-one two-interval minimum has balanced odd-interval parity
+
+**R663 — complete exact finite exclusion of the balanced \(k=6<t=8\) rank-one branch.** Retain the genuine connected four-hit width-then-triple minimum, exactly eight true ordinary projected triples, both actual normalized intervals positive, no positive-visit normalized closed component, and active signed triangle incidence rank one. Use \(A\) for the actual odd interval and \(M\) for its actual even interval. Supply precisely six targets with two occurrences on \(M\), hence two other targets with all three occurrences on \(A\). If the actual \(A\) parity distribution of the six doubled labels is balanced (three on each true index parity), this supplied row is impossible. Both genuine ordered interval identities and both actual adjacent cuff endpoint markings are included. The unbalanced parity cases, \(k=8\), other lengths/ranks, and different contact widths are not conclusions of this note.
+
+The exact actual parity and role theorem @01:13:33.602321Z and the complete portable local/stand-alone necessary sieve @01:34:39.544446Z apply. Because \(t>k\) the true \(M\) signed row vanishes, so every doubled target has precisely one genuine same-role shared physical \(M\) point with the two other points on its other role. The sieve retained 744 necessary **balanced** cases: 256 homogeneous and 66 balanced heterogeneous for \(M=P\), and 282 homogeneous and 140 balanced heterogeneous for \(M=E\). We give a complete literal native search of these states and every possible compatible genuine \(A\) list. It uses an overinclusive set of local marked physical orientations, so exclusion does not require any converse realization theorem.
+
+## 1. Complete actual canonical names and the balanced \(A\) lists
+
+Let \(m(z)\) be the true parity of doubled label \(z\) in \(M\), with \(z=0,1,2\) on even parity and \(z=3,4,5\) on odd. Let \(r(z)\) be the actual shared role of this doubled target. The two literal balanced sieve modes are the homogeneous choice \(a(z)=m(z)+c\) and the heterogeneous choice \(a(z)=m(z)+r(z)+c\) modulo two, where \(c\in\{0,1\}\) is arbitrary, and \(a(z)\) is its physical \(A\) visit-index parity. This is the actual pair-color formula, not a formal assumption that physical colors can be freely assigned. Both offsets must be used; each gives exactly three doubled labels on each actual \(A\) parity.
+
+Each doubled label occurs once in the actual length-12 \(A\) list. Its remaining two actual labels occur three times each. The actual same-target parity theorem requires the full-\(A\) labels each to lie on just one actual \(A\) parity subsequence; as each subsequence has length six and already has three singly occurring doubled labels, there is exactly one full-\(A\) label on each parity. Name the even one 6 and the odd one 7. This naming does not restrict any actual \(M\) word because these two labels never occur in \(M\). The six-entry parity subsequence is now exactly three distinct doubled labels once each and its own full label three times, with
+\[
+              \frac{6!}{3!}=120
+\]
+orders. The two subsequences are interleaved in the literal \(A\) parameter order, with no assumed reversal or endpoint identification.
+
+The genuine sieve lists zero, one, or two **distinct required \(A\) terminal labels** for each retained word/role/mode. Each must be the beginning or end of the actual \(A\) list, which start on even parity and finish on odd parity. Under a chosen offset, a required even label must therefore be first in the even subsequence, and a required odd label last in the odd subsequence. The two-terminal sieve passes imply their actual parity differs, so both offsets remain included. Each fixed terminal subsequence has \(5!/3!=20\) possibilities. Thus with \(q=0,1,2\) distinct terminals there are exactly
+\[
+                2\cdot120^{2-q}20^q
+\]
+generated full \(A\) lists under the two offsets for one literal sieve job, i.e. 28,800, 4,800 or 800. All first-use renamings of \(M\) were already accounted for in its exact 225-word sieve. Choosing actual \(A/P\) and \(M/E\) identities and preserving every actual \(p=1,3\) adjacent cuff marking covers all supplied actual possibilities. Redundancy from describing an actual word in multiple modes is harmless.
+
+The native literal job table is precisely the 744 old retained H/B entries, ordered by decreasing number of distinct terminals, then by \(M\) identity, mode B before H, and lexicographically by \(M\) word and shared-role string. Thus the first 258 jobs have two terminals, the next 368 have one, and the last 118 no prescribed terminal. The independent exact V8 archive verifier below compares the literal old six JSONL rows with the entire native embedded table; it also checks the actual \(M\) same-target parity, balanced offsets, terminal feasibility, and every output row's complete word count.
+
+## 2. Actual local marked ribbon, genuine short-lobe domains
+
+The underlying native physical graph construction, local triangle state table, exact weighted-face continuation and cap-excess solver are identical to the unbalanced replay @01:38:37.017964Z, except for the complete balanced word generation and the independent enumeration of the directions of up to two forced opposite-role short lobes, described here. In both cases all 24 normalized pair occurrences have two physical points, corresponding to the two true ordered roles. There are 8 target triples, each with three distinct genuine projected-equal physical points, 4 marked actual cuff endpoints and 4 actual singleton endpoints. Thus the physical graph with cuff has \(V=32\) vertices, the four real ordered tracks contribute \(2(24+2)=52\) edges, and the actual cuff contributes four more, so \(E=56\), 112 darts, and its true connected planar face count is \(F=26\), including the exterior. There are no other genuine positive normalized tracks under the supplied guards. The exact prior connected-display cleanup makes omitted clean circles irrelevant. We do not assume the graph of a raw word is realizable.
+
+For each true target, label its three physical preimages arbitrarily 0,1,2 so the three unordered pairs in actual global occurrence order are \(\{0,1\},\{0,2\},\{1,2\}\). Every actual target admits this independent naming, without changing its actual occurrence order. For each target the three directed assignment bits at its actual pair occurrences, followed by the one true determinant sign at a transverse ordinary triple, give the 16 actual local possibilities. The actual signed ray factor at a \(P\) pair and at an \(E\) pair is respectively \(-\operatorname{sg}(u,v)\) and \(+\operatorname{sg}(u,v)\) in the majority-positive orientation convention, with the oriented 3-cycle sign \(\operatorname{sg}\) on the three physical labels. At each physical vertex the two through lines have alternating rays, their real interleaving sign given by the determinant, the two unused physical labels' order, and these two actual pair factors. This is the genuine sign/rotation table of the prior native and physical proofs, not an independent choice of three unrelated rotations. The generated states and the actual successor relation use this table. At each target require zero signed \(M\) coefficient, and at each doubled target require the specified actual common same-role point; no additional H/B determinant assumptions are needed, since the necessary coloring and role formula have already selected the word. Any residual overcount of local states is conservative.
+
+The genuine portable short-lobe theorem @01:07:19.169127Z proves that if an actual consecutive subword \(xyx\) of \(M\) has opposite shared roles at \(x,y\), its central \(y\) must be an actual terminal \(A\) label. The short member return has one actual transverse crossing with the other normalized interval's singleton-attached arm, so the bounded marked region has an actual four-dart face: its two consecutive \(M\) edges and that singleton arm twice. The literal physical corner-successor constraints are the same as in @01:38:37.017964Z: use the common \(M\) role at \(x\), select the actual terminal \(A\) arm at \(y\) (the genuine singleton member if \(A=P\), the correct singleton-attached mixed role if \(A=E\)), and require the actual three relevant successor equalities around the two corners and the fixed pendant endpoint. Both possible actual loop orientations must be kept. In the balanced cases there may be two such short subwords. The genuine preceding local theorem excludes two distinct short returns with the same middle target; hence their \(y\) labels are distinct and both occur among the required terminals. At most two are possible. In the literal native run function, enumerate **independently one orientation bit per actual lobe**, or just one empty orientation choice if none. The mode bit is read before each actual lobe is appended; it permutes and reverses precisely the two true consecutive edge darts of that lobe. The actual singleton arm and its terminal reversal are unchanged. If two genuine lobes share other physical constraints, their successor equalities must both hold on the same selected target state; imposing both does not assume independence of the geometric realizations. The four orientation masks overcount or cover every possible actual configuration (out-of-range masks are returned immediately if fewer than two lobes).
+
+## 3. Exact partial cap and face tests
+
+After forming the local domains, the solver assigns one target at a time. A compatibility rejection between two target states detects a true ordinary terminal digon made by two distinct actual consecutive edges with adjacent rays at both true ordinary corners, no branch tip or cuff: the certified local minimum veto applies. The solver retains the exact global connected physical weighted-face identity, as proved in the prior root-face defect theorem and the actual weight-two cap classification @20:57:58.469370Z. The true outside cuff orbit has four cuff darts of weight zero. Every other true face has even corner weight \(m\ge2\), with each ordinary corner and singleton pendant reversal weighted one and each cuff vertex zero; each weight-two face has two distinct ordinary target corners, no singleton mark, and must be one of the actual four one-rim caps or two opposite-rim wedge caps. Their possible marked cap supports are computed exactly by local successor relations in the state table. In a genuine completion their actual used cuff edges are disjoint. For any partial local domains, the maximum cardinality \(U\) over presently supported pairwise cuff-disjoint caps bounds the number \(n_2\) of actual eventual weight-two faces, whether or not every retained local support can occur simultaneously. The capMax function dynamically computes this conservative bound from the exact six possibilities.
+
+For a partial successor relation, actual open paths and completed face orbits partition the darts. Joining paths can never decrease the sum of their nonnegative excesses \(\max(0,m-4)\), by additivity of weights and superadditivity of this excess function. For an actual completed connected diagram total Euler defect is exactly \(\sum \max(0,m-4)=2n_2\). Thus a partial exceeding \(2U\) is impossible in a genuine completion. Each closed nonexterior face is immediately tested for actual even weight, weight-two mark/corner conditions, and the exact one/two-rim dart lengths and opposite cuff masks; no closed invalid face is rescued by later states because its actual successor orbit has already closed. More than \(U\) closed two-faces or 26 closed faces are impossible. The actual proper radial Gauss return parity is additionally applied when the parity is already forced by all still-allowed domains. No unknown contribution is set to zero. At a full assignment, check required signed rank, complete face/excess identities, and connectedness on the actual vertices. In fact none gets that far. This is a necessary-condition search with actual combinatorial coverage, not an assertion that the words describe realized covers.
+
+## 4. Literal complete native replay and independent archive verification
+
+Read these exact sources under /agent_notes/:
+
+* poincare-r03-actual-four-hit-eight-triple-six-doubled-target-balanced-two-interval-full-native-replay.cpp @01:53:47.711394Z, 39,477 bytes, SHA256 c0edd1adcc887f5e11dc24d9ccdefb8b970cd6c155c422f82201b38e0c27e95d.
+* Same stem -independent-archive-check.js @01:56:10.307211Z and -independent-archive-check-output.txt @01:56:12.391474Z, 13 lines, 571 bytes. Execute new Function('SOURCE','MODES','OUT','console',checker)(source,oldSieveRows,output,{log:s=>lines.push(s)}); join lines by LF and append a terminal LF. The MODES argument is the exact concatenation of the two previous archived six-mode JSONL parts at @01:33:21.479795Z and @01:33:23.644971Z, as specified in the necessary sieve report @01:34:39.544446Z.
+
+Compile the untouched C++ with g++ -std=c++20 -O3 -march=native replay.cpp -o replay, and run ./replay 0 744 (default both true cuff choices). Equivalently concatenate any increasing independent consecutive job ranges, e.g. 0–258,258–626,626–744. File arguments are half-open. The optional third argument \(p\) selects just one marking 1 or 3. Outputs are consecutive TOTAL lines by increasing job index then \(p=1,3\). The full exact archive is the same native stem with -output-part-XX.txt in the following explicit order; concatenate literally, retaining each file's terminal newline:
+
+|suffix|exact UTC stamp|bytes|lines|
+|---|---|---:|---:|
+|01|01:53:50.296669Z|49,538|200|
+|02|01:53:52.770969Z|48,880|200|
+|03|01:53:55.223770Z|49,412|200|
+|04a|01:54:16.756627Z|27,056|100|
+|04b|01:54:18.845756Z|26,774|100|
+|05a|01:54:20.847763Z|26,441|100|
+|05b|01:54:23.031759Z|26,567|100|
+|06a|01:54:25.365468Z|26,819|100|
+|06b|01:54:27.436200Z|26,519|100|
+|07a|01:54:29.635863Z|27,842|100|
+|07b|01:54:31.721910Z|29,112|100|
+|08|01:54:05.439631Z|25,779|88|
+
+All 1,488 literal rows, 390,739 bytes, SHA256 a2316b38d7fa8f299560c9f997b6be3aa96c37e3d4c2e743be47f8a1abaf8795, exact concatenation. Independent archive checker gives the literal aggregates below (both actual cuff choices included). The columns are \(M\) identity (0=P,1=E), mode (0=H,1=B), forced terminal count, total output rows, generated full \(A\)-words, nonempty initial orientation-domain modes, local attempted target assignments, and the two last rejection counters (face-chain and determined Gauss failures).
+
+    0 0 0 14 403200 403200 54693470 35846074 0
+    0 0 1 256 1228800 2457600 50905756 32989162 0
+    0 0 2 242 193600 595200 4119658 2143202 0
+    0 1 0 6 172800 172800 20395088 13901904 0
+    0 1 1 56 268800 537600 13234074 8451096 0
+    0 1 2 70 56000 224000 1517078 655770 0
+    1 0 0 120 3456000 3456000 365539495 247316839 0
+    1 0 1 312 1497600 2995200 53540709 35531462 0
+    1 0 2 132 105600 294400 1529072 752320 0
+    1 1 0 96 2764800 2764800 279621833 194317114 0
+    1 1 1 112 537600 1075200 17540372 11764120 0
+    1 1 2 72 57600 230400 1253856 603772 0
+    total 1488 10742400 15206400 863890461 584272835 0
+
+More detailed per-job rejection, initial cap, and per-depth pass/attempt counts are retained in the literal rows. In each of the 1,488 rows the complete assignment counter and hence primitive/planar/connected complete counters all vanish. No survivor in 10,742,400 complete generated genuine-list candidates and 863,890,461 local attempts through the necessary slice. Each actual configuration in the supplied branch would be represented by some generated job, actual word, orientation mode, and true target-state assignments. The exact necessary tests cannot reject such an assignment, so the zero complete count excludes the branch. \(\square\)
