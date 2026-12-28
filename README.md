@@ -6,7 +6,9 @@ Which metric spaces admit one compatible system of tensor spectral prices? This 
 
 [English manuscripts, PDFs and verification programs](#manuscripts)
 
-**Latest topology research update (R681):** [Marked disk-busting at primary minima, integral arc transfer, and exact support evacuation](research/R681-marked-disk-busting-at-primary-minima-integral-arc-transfer-and-exact-support-evacuation.md) — 12 independently reviewed analytic notes. Actual marked primary disk-busting and exterior cocore constraints, exact weighted integral ramified/singleton relative transfer, and genuine supported evacuation. Universal descent or arbitrary-source forcing remains open.
+**Latest topology research update (R682):** [Actual enclosing-ball reduction, marked exterior obstructions, and further exact four-contact exclusions](research/R682-actual-enclosing-ball-marked-exterior-obstructions-and-closed-roster-exclusions.md) — 22 independently reviewed notes and 20 reproducibility files. Actual protected singleton localization and two-mark encompassing sphere, marked exterior compression constraints, complete supplied sole six-visit and specific ten-preserved 331111 exclusions. General strict decrease and arbitrary-source forcing remain open.
+
+[Previous R681: marked disk-busting at primary minima, integral arc transfer, and exact support evacuation](research/R681-marked-disk-busting-at-primary-minima-integral-arc-transfer-and-exact-support-evacuation.md).
 
 [Previous R680: simultaneous primary shadow normal form, exact compatible trace optimization, and complete nine-preserved exclusion](research/R680-simultaneous-primary-shadow-normal-form-exact-compatible-trace-optimization-and-complete-nine-preserved-exclusion.md).
 
