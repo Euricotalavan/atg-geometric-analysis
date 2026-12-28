@@ -6,7 +6,9 @@ Which metric spaces admit one compatible system of tensor spectral prices? This 
 
 [English manuscripts, PDFs and verification programs](#manuscripts)
 
-**Latest topology research update (R658):** [Full-rank six-triple closure and pure fresh-tail regluing obstruction](research/R658-full-rank-six-triple-closure-and-pure-fresh-tail-regluing-obstruction.md) — 30 dual-reviewed analytic notes and 17 reproducibility files. Both complete native replays exclude the entire specified full-active-rank positive-closed six-triple slice; further short closed rosters are excluded. An exact mod-two marked boundary obstruction rules out every pure genuinely liftable regluing preserving the supplied whole fresh-tail exterior, even if the source changes. Conditional physical triple propagation and nonabelian Alexander cap obstructions are established. Arbitrary-source forcing is still open.
+**Latest topology research update (R659):** [Six-triple closure, fibered genus obstructions, and marked monogon caps](research/R659-six-triple-closure-fibered-genus-obstructions-and-marked-monogon-caps.md) — 28 dual-reviewed analytic notes and 67 reproducibility files. The complete actual width-four/six-triple fixed-marked-minimum stratum is excluded; the eight-triple target incidence is connected. A genuine hyperelliptic fibered genus-two return forces absolute linking at least six, excluding width two/four in that actual row. Marked one-hit cap and known-core constructions, and a complete fixed-exterior positive-visit regluing obstruction are established. Arbitrary-source forcing remains open.
+
+[Previous R658: full-rank six-triple closure and pure fresh-tail regluing obstruction](research/R658-full-rank-six-triple-closure-and-pure-fresh-tail-regluing-obstruction.md).
 
 [Previous R657: physical companion cuff flows and positive two-interval obstructions](research/R657-physical-companion-cuff-flow-and-positive-two-interval-obstructions.md).
 

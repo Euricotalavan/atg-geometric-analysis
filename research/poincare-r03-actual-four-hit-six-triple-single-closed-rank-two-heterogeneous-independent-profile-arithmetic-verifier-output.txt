@@ -1,0 +1,5 @@
+A 508945 1715 fc40b8c0ec4f9cfa9ec8e07cd9aaf818e3d413c109d3cf68f1763f68127d0e9b
+B 348192 1715 981f4f84ad400d50760f3fc6c56a177983cda68c42904e205c7082617f6714d9
+TYPE 1 profiles=1123 words=6833992 canon=4014514 potential=4014514 modes=8029028 local_A=187811460 local_B=275460354
+TYPE 2 profiles=592 words=26919280 canon=14187920 potential=5968400 modes=23873600 local_A=649278249 local_B=859007416
+PASS independent weak-composition roster, multinomial words, all prefixes, no complete states
