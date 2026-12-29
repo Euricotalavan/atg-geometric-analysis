@@ -1,0 +1,38 @@
+# All remaining four-high zero-extreme-defect cube charts with all positive middle-two banks toroidal fail actual local and cap-forest tests
+
+R742 scoped author exact result. Supply the same genuine complete-active-disk connected eight-contact known-ball simple-threefold actual chart/marked bank and real cap/side/physical corner conditions of the all-toroidal O4 theorem @17:13:32.877285Z18482B. All actual lowest boundaries ordinary cubes, M1 spheres, F=(0,16,0), exactly four positive native disks. Here their true lengths are one of (10,10,6,6), (12,8,6,6), (14,6,6,6) (four O8 treated separately), all others S4. EVERY actual positive M2 bank toroidal, genuine actual known ST or literal marked same-source substitution retaining true actual cap feet/meridian crossings, actual original cap-foot splitting with L vertex banks balls. No mixed M2 spherical/toroidal allocation recognized here.
+
+## 1. Actual local roster and direct matching
+
+Use the exact independently dual-reviewed complete oriented quadrangulation roster @17:02:37.986206Z14993B. Native degree is half physical rim length, so the three literal positive degree lists are (5,5,3,3), (6,4,3,3), (7,3,3,3). The complete actual M1 spherical allocation is obtained by partitioning these four high labels into multisets of true local map degree lists, preserving distinct actual component names; unmarked normal D0 separated. Literal possible local layouts:
+- first list, six: r3 i0 + r5 i4 (two true high pairs HH and DD); or single r6 i0/i9/i10/i12/i13;
+- second list, two: single r6 i1 or i14;
+- third list, one: single r6 i3.
+Indices those in exact retained oriented local map arrays. The raw layout.json contains the true native-slot degree and coherent ordinary P1 color names calculated by actual oriented native adjacency (two roles per true M1 sphere, disjoint across spheres), not inferred physical placement.
+
+Each actual torus with high set H has defect D_H=sum(2k−4), multiple4, r=D_H/4. Its native number r−3m/2 where m number true mono caps is at least |H|. The global total r on all positive torus banks is4 and the total number of high natives is4. Consequently EACH torus has r=|H| and m=0, no intermediate S. All sixteen actual high side occurrences pair directly by true h0 bands, just as O4 all-tor. The possible actual partitions require within each bank sum(degrees)=4|H|. First list either one full bank or two pairs (5,3); second one full bank or isolated O4 with trio (6,3,3); third only full bank. No extra hidden mark or normal component asserted.
+
+Enumerate literal mate involutions on each actual variable-degree cyclic outgoing native slot list; use coherent successor and face permutation, connected true graph and exact actual square cap walks of length4. Full local counts for representative degree lists:
+ (5,5,3,3) total2,027,025→1,350;
+ (6,4,3,3) same total→432;
+ (7,3,3,3) same total→0;
+ (5,3) and (3,5) each105→0;
+ (6,3,3), (3,6,3), (3,3,6) each10,395→72;
+ (4)3→1.
+Other orders of same literal multiset are transported by a deterministic actual node name permutation preserving each native cyclic start; the complete local mate/cap circuit set is transported, no phase restriction. This determines every relevant actual M2 partition and coherent direct phase, no arbitrary realization.
+
+## 2. Actual lower side compatibility and cap-forest recognition
+
+Use the actual lower relative connected-group placement of R741 O4 §2, with actual variable degree high slots (each native's true cyclic list, assigned consecutive names). Real h0 band endpoints on distinct actual adjacent lower cap faces, unordered actual cap pair cannot repeat; propagate actual opposite physical cube edges from first-cap face0/offset0, relative face occupancy injective; check every known true opposite high side adjacency. Distinct groups may later lie in same cube. True actual cap circuits of the M2 matcher and actual high P-role labels retained.
+
+Use identical geometric cap-forest sufficient comparison R741 O4 §3: choose at least2 actual cap-parallel rows from positive banks leaving ≥1 cap unselected per true bank, plus one per normal M2 sphere. Original H′ genus n+4. Each selected-selected real band contributes at most its two literal K0→P1 high-column incidences (offset by omissions only lowers); identify ALL K0 ball names conservatively and retain actual distinct P roles/multiplicity. If all indicated P endpoints distinct, literal quotient multigraph forest, all indicated independent rows cancel, same source genus≤2. Actual no-loop/bridge ambiguities removed by the supplied true quarter-prism collar count. This is sufficient, not arbitrary geometry from a graph.
+
+For first list only the common all-four torus has any fitting phases. M1 layout r3+r5 has60 fitting and none meet this coarse forest; last single r6 i13 has4 fitting, all genuine forest; all other layouts zero. For second list both separated bank phases zero; only r6 i14 common all-four torus has8 fitting, all genuine forest. Third list no possible local torus even before lower phase. Thus total actual necessary fits72, twelve recognized by real forest, sixty to genuine physical check.
+
+## 3. Actual relative placement and physical veto
+
+All sixty unresolved literal phases have first degree list and the distinct actual M1 r3+r5 sphere pair. Apply the actual physical relative placement checker of R741 O4 §4 (variable native cyclic blocks now contain 3 or5 sides, preserving actual literal cap face IDs and true h1 end→successor-start rays). All actual relative groups placed on existing named/fresh cubes by full orientation-preserving flag choice, actual high adjacency and distinct face constraints retained. Then test the same actual upper partial cube/dumbbell graph, true upper cap-corner capacity and actual physical sphere ribbon genus-zero predicate. These are supplied and previously dual reviewed real local conditions, not a new arbitrary graph assumption. No unspecified normal cap mates outside these actual selected positive M1 components assigned, so no ultimate cube count inferred. The exact all60 phase search has ZERO physical terminal states. No unhandled fitting phase, no cap-rank extrapolation. Therefore every actual all-positive-toroidal chart of each three listed four-high length tuples impossible/nonstandard source recognized via true forest.
+
+## 4. Exact author replay
+
+Manifest research/poincare-r03-r742-H4-mixed-all-toroidal-manifest.json @17:38:29.614609Z1068B, 7 paths68653B (local37420B, lower15440B, physical4604B plus exact three sources and local layout file). Use exact quad roster and decoder of prior O4. Function(localSource)() returns list {ds,total,out}; archive local JSON.stringify of each {ds,total,m: out.map(z=>String.fromCharCode(...z.m.map(i=>65+i)))}. The fixed-length mate word uniquely reconstructs true cap walk cycles from coherent successor. Function('R','LL','local',lowerSource)(decodedQuad,JSON.parse(layouts),localResult) entire exact lower JSON.stringify. For every lower row x with nonempty miss, form actual L=layouts[x.type].L[x.id].map(q=>decodedQuad.find(v=>v.r===q.r&&v.i===q.i)); evaluate Function('L','rows',physicalSource)(L,x.miss), archive array {type:x.type,id:x.id,part:x.part,z:result}. All raw current complete, no cutoff/sample. Author exact, independent hostile and fresh replay requested. No assertion any fitting abstract frame is realized. Mixed spherical/toroidal cases remain separate; actual ALL-SPHERICAL cases for these three tuples are recognized separately by true dual high-incidence forest whenever proved below, not by this all-tor theorem.

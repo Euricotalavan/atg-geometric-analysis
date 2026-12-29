@@ -1,0 +1,107 @@
+{
+  "source": [
+    {
+      "path": "research/poincare-r03-r743-D10-fiveH-beta4-A.js",
+      "updated_at": "2026-12-29T17:58:41.393800Z",
+      "n_lines": 57,
+      "size_in_bytes": 2097
+    },
+    {
+      "path": "research/poincare-r03-r743-D10-fiveH-beta4-B.js",
+      "updated_at": "2026-12-29T17:58:43.528937Z",
+      "n_lines": 64,
+      "size_in_bytes": 2515
+    },
+    {
+      "path": "research/poincare-r03-r743-OO4H-beta4-codec.js",
+      "updated_at": "2026-12-29T17:55:08.848581Z",
+      "size_in_bytes": 1316
+    }
+  ],
+  "packed": [
+    {
+      "path": "research/poincare-r03-r743-D10-fiveH-beta4-packed-00.txt",
+      "updated_at": "2026-12-29T17:58:45.434528Z",
+      "n_lines": 1,
+      "size_in_bytes": 48000
+    },
+    {
+      "path": "research/poincare-r03-r743-D10-fiveH-beta4-packed-01.txt",
+      "updated_at": "2026-12-29T17:58:45.475343Z",
+      "n_lines": 1,
+      "size_in_bytes": 48000
+    },
+    {
+      "path": "research/poincare-r03-r743-D10-fiveH-beta4-packed-02.txt",
+      "updated_at": "2026-12-29T17:58:45.462068Z",
+      "n_lines": 1,
+      "size_in_bytes": 48000
+    },
+    {
+      "path": "research/poincare-r03-r743-D10-fiveH-beta4-packed-03.txt",
+      "updated_at": "2026-12-29T17:58:45.414936Z",
+      "n_lines": 1,
+      "size_in_bytes": 48000
+    },
+    {
+      "path": "research/poincare-r03-r743-D10-fiveH-beta4-packed-04.txt",
+      "updated_at": "2026-12-29T17:58:47.959157Z",
+      "n_lines": 1,
+      "size_in_bytes": 48000
+    },
+    {
+      "path": "research/poincare-r03-r743-D10-fiveH-beta4-packed-05.txt",
+      "updated_at": "2026-12-29T17:58:47.899389Z",
+      "n_lines": 1,
+      "size_in_bytes": 48000
+    },
+    {
+      "path": "research/poincare-r03-r743-D10-fiveH-beta4-packed-06.txt",
+      "updated_at": "2026-12-29T17:58:47.948468Z",
+      "n_lines": 1,
+      "size_in_bytes": 48000
+    },
+    {
+      "path": "research/poincare-r03-r743-D10-fiveH-beta4-packed-07.txt",
+      "updated_at": "2026-12-29T17:58:47.903173Z",
+      "n_lines": 1,
+      "size_in_bytes": 48000
+    },
+    {
+      "path": "research/poincare-r03-r743-D10-fiveH-beta4-packed-08.txt",
+      "updated_at": "2026-12-29T17:58:50.463787Z",
+      "n_lines": 1,
+      "size_in_bytes": 48000
+    },
+    {
+      "path": "research/poincare-r03-r743-D10-fiveH-beta4-packed-09.txt",
+      "updated_at": "2026-12-29T17:58:50.303638Z",
+      "n_lines": 1,
+      "size_in_bytes": 48000
+    },
+    {
+      "path": "research/poincare-r03-r743-D10-fiveH-beta4-packed-10.txt",
+      "updated_at": "2026-12-29T17:58:50.375979Z",
+      "n_lines": 1,
+      "size_in_bytes": 48000
+    },
+    {
+      "path": "research/poincare-r03-r743-D10-fiveH-beta4-packed-11.txt",
+      "updated_at": "2026-12-29T17:58:50.229281Z",
+      "n_lines": 1,
+      "size_in_bytes": 5938
+    }
+  ],
+  "raw_JSON_bytes": 2142839,
+  "packed_bytes": 533938,
+  "format": "Same R743 OO4H lossless canonical raw register with fifth per-first-group entry = weak witness count. A weak witness second character index is 24+6*r+c (actual remaining original row r/column c zero with another odd crossing in same residual column); a second character index <24 means a preserved original once-pair. First character index 6*r+c always actual pivot. '__' full-rank failure.",
+  "summary": {
+    "left": 176,
+    "right": 20648,
+    "full": 569856,
+    "triangular": 569472,
+    "weak": 384,
+    "fail": 0
+  },
+  "verified": true
+}

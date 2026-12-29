@@ -1,0 +1,8 @@
+// Independent local exhaustive native dart matching; suppress actual degree-two vertices only after genuine cap cycle and connectivity tests.
+function match(ds,cap,high){let n=ds.reduce((a,b)=>a+b,0),rho=[],who=[],o=0;for(let [i,k]of ds.entries()){for(let j=0;j<k;j++){rho[o+j]=o+(j+1)%k;who[o+j]=i}o+=k}let m=Array(n),rows=new Map,all=0,fit=0;
+function go(U){if(U.length){let x=U.at(-1);for(let j=0;j<U.length-1;j++){let y=U[j];m[x]=y;m[y]=x;go(U.slice(0,j).concat(U.slice(j+1,-1)))}return}
+all++;let unused=new Set(Array.from({length:n},(_,i)=>i)),F=[];while(unused.size){let a=unused.values().next().value,x=a,k=0;do{if(!unused.delete(x))throw "perm";k++;x=rho[m[x]]}while(x!==a);F.push(k)}if(F.sort((a,b)=>a-b).join()!==cap.join())return;
+let col=Array.from({length:ds.length},(_,i)=>i);for(let i=0;i<n;i++){let a=col[who[i]],b=col[who[m[i]]];col=col.map(x=>x===b?a:x)}if(new Set(col).size!==1)return;fit++;
+let M=[],L=[],nh=ds.slice(0,high).reduce((a,b)=>a+b,0);for(let i=0;i<nh;i++){let j=m[i],k=1;while(j>=nh){j=m[rho[j]];k++}M[i]=j;L[i]=k}rows.set(M.join()+"|"+L.join(),{m:M,l:L})}
+go(Array.from({length:n},(_,i)=>i));return{ds,cap,high,all,fit,rows:[...rows.values()].sort((a,b)=>(a.m.join()+"|"+a.l.join()).localeCompare(b.m.join()+"|"+b.l.join()))}}
+let D=[[[4],[4],1],[[4,4],[4,4],2],[[4,4,4],[4,4,4],3],[[4,3,3],[1,1,4,4],3],[[3,3],[1,1,4],2],[[3,3,2,2,2],[4,4,4],2]];return D.map(x=>match(...x));

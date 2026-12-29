@@ -6,7 +6,9 @@ Which metric spaces admit one compatible system of tensor spectral prices? This 
 
 [English manuscripts, PDFs and verification programs](#manuscripts)
 
-**Latest topology research update (R742):** [Normalized hyperbolic branch and geometric dual destabilization](research/R742-normalized-hyperbolic-branch-and-geometric-dual-destabilization.md) — 33 independently reviewed mathematical notes and 102 support files. Actual normalized HMT disk-bounding ramification and absolute linking two can be retained simultaneously with a classical hyperbolic branch of the same hypothetical Q. Actual marked dual Heegaard geometry gives genuine cancellation and genus bounds. Arbitrary geometric contact control remains open.
+**Latest topology research update (R743):** [Contact-first hyperbolic normalization and integral geometric genus reduction](research/R743-contact-first-hyperbolic-normalization-and-integral-geometric-genus-reduction.md) — 30 independently reviewed mathematical notes and 259 support files. The normalized contact-first minimum can be chosen hyperbolic, its two-contact case recognizes a known sphere, and its genuine fibered genus-two case is excluded without a contact bound. Integral geometric dual-cycle and relative compact-bank genus tools are sharpened. The supplied four-/five-high and both all-ball six-high registers are closed. General source forcing remains open.
+
+[Previous R742: Normalized hyperbolic branch and geometric dual destabilization](research/R742-normalized-hyperbolic-branch-and-geometric-dual-destabilization.md).
 
 [Previous R741: Normalized zero-surgery, marked source recognition, and dual graph presentations](research/R741-normalized-zero-surgery-marked-source-recognition-and-dual-graph-presentations.md).
 

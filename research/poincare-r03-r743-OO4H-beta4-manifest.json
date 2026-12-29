@@ -1,0 +1,171 @@
+{
+  "source": [
+    {
+      "path": "research/poincare-r03-r743-OO4H-beta4-A.js",
+      "updated_at": "2026-12-29T17:54:25.710301Z",
+      "size_in_bytes": 1749
+    },
+    {
+      "path": "research/poincare-r03-r743-OO4H-beta4-B.js",
+      "updated_at": "2026-12-29T17:54:27.618562Z",
+      "size_in_bytes": 2066
+    },
+    {
+      "path": "research/poincare-r03-r743-OO4H-beta4-codec.js",
+      "updated_at": "2026-12-29T17:55:08.848581Z",
+      "size_in_bytes": 1316
+    }
+  ],
+  "packed": [
+    {
+      "path": "research/poincare-r03-r743-OO4H-beta4-packed-00.txt",
+      "updated_at": "2026-12-29T17:55:10.723702Z",
+      "n_lines": 1,
+      "size_in_bytes": 48000
+    },
+    {
+      "path": "research/poincare-r03-r743-OO4H-beta4-packed-01.txt",
+      "updated_at": "2026-12-29T17:55:10.675434Z",
+      "n_lines": 1,
+      "size_in_bytes": 48000
+    },
+    {
+      "path": "research/poincare-r03-r743-OO4H-beta4-packed-02.txt",
+      "updated_at": "2026-12-29T17:55:10.784927Z",
+      "n_lines": 1,
+      "size_in_bytes": 48000
+    },
+    {
+      "path": "research/poincare-r03-r743-OO4H-beta4-packed-03.txt",
+      "updated_at": "2026-12-29T17:55:10.987239Z",
+      "n_lines": 1,
+      "size_in_bytes": 48000
+    },
+    {
+      "path": "research/poincare-r03-r743-OO4H-beta4-packed-04.txt",
+      "updated_at": "2026-12-29T17:55:13.350745Z",
+      "n_lines": 1,
+      "size_in_bytes": 48000
+    },
+    {
+      "path": "research/poincare-r03-r743-OO4H-beta4-packed-05.txt",
+      "updated_at": "2026-12-29T17:55:13.294392Z",
+      "n_lines": 1,
+      "size_in_bytes": 48000
+    },
+    {
+      "path": "research/poincare-r03-r743-OO4H-beta4-packed-06.txt",
+      "updated_at": "2026-12-29T17:55:13.418213Z",
+      "n_lines": 1,
+      "size_in_bytes": 48000
+    },
+    {
+      "path": "research/poincare-r03-r743-OO4H-beta4-packed-07.txt",
+      "updated_at": "2026-12-29T17:55:13.376171Z",
+      "n_lines": 1,
+      "size_in_bytes": 48000
+    },
+    {
+      "path": "research/poincare-r03-r743-OO4H-beta4-packed-08.txt",
+      "updated_at": "2026-12-29T17:55:15.583806Z",
+      "n_lines": 1,
+      "size_in_bytes": 48000
+    },
+    {
+      "path": "research/poincare-r03-r743-OO4H-beta4-packed-09.txt",
+      "updated_at": "2026-12-29T17:55:15.574481Z",
+      "n_lines": 1,
+      "size_in_bytes": 48000
+    },
+    {
+      "path": "research/poincare-r03-r743-OO4H-beta4-packed-10.txt",
+      "updated_at": "2026-12-29T17:55:15.847329Z",
+      "n_lines": 1,
+      "size_in_bytes": 48000
+    },
+    {
+      "path": "research/poincare-r03-r743-OO4H-beta4-packed-11.txt",
+      "updated_at": "2026-12-29T17:55:15.823595Z",
+      "n_lines": 1,
+      "size_in_bytes": 48000
+    },
+    {
+      "path": "research/poincare-r03-r743-OO4H-beta4-packed-12.txt",
+      "updated_at": "2026-12-29T17:55:18.086376Z",
+      "n_lines": 1,
+      "size_in_bytes": 48000
+    },
+    {
+      "path": "research/poincare-r03-r743-OO4H-beta4-packed-13.txt",
+      "updated_at": "2026-12-29T17:55:18.077846Z",
+      "n_lines": 1,
+      "size_in_bytes": 48000
+    },
+    {
+      "path": "research/poincare-r03-r743-OO4H-beta4-packed-14.txt",
+      "updated_at": "2026-12-29T17:55:18.226860Z",
+      "n_lines": 1,
+      "size_in_bytes": 12244
+    }
+  ],
+  "raw_JSON_bytes": 3665097,
+  "packed_bytes": 684244,
+  "format": "Concatenate packed text files in listed order with no separator. Execute Function(codecText)().unpack(blob). Result is exact canonical JSON.stringify(Function(A_or_B_text)()) bytes, no trailing newline. Both sources produce full identical object. rank masks use six right indices per base64 character, low bit first; each full-rank entry's witness consists two encoded row*6+column values. Witness __ signals failure.",
+  "summary": [
+    {
+      "menu": [
+        [
+          4,
+          4
+        ],
+        [
+          3,
+          3,
+          3,
+          3
+        ]
+      ],
+      "left": 197,
+      "right": 20648,
+      "full": 467328,
+      "fail": 0
+    },
+    {
+      "menu": [
+        [
+          4,
+          3,
+          3
+        ],
+        [
+          4,
+          3,
+          3
+        ]
+      ],
+      "left": 1912,
+      "right": 1912,
+      "full": 481152,
+      "fail": 0
+    },
+    {
+      "menu": [
+        [
+          4,
+          4,
+          3
+        ],
+        [
+          3,
+          3,
+          3
+        ]
+      ],
+      "left": 0,
+      "right": 0,
+      "full": 0,
+      "fail": 0
+    }
+  ],
+  "verified": true
+}

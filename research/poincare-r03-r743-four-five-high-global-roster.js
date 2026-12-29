@@ -1,0 +1,1 @@
+let sets=new Map;function go(i,D,H){if(D===16){let h=H.length;if(h!==4&&h!==5)return;let k=H.slice().sort((a,b)=>b-a).join(",");sets.set(k,(sets.get(k)||0)+1);return}for(let j=i;j<R.length;j++){let r=R[j],d=4*(r.r-2);if(d<=0||D+d>16)continue;go(j,D+d,H.concat(r.d.filter(k=>k>2)))}}go(0,0,[]);return [...sets];
