@@ -6,7 +6,9 @@ Which metric spaces admit one compatible system of tensor spectral prices? This 
 
 [English manuscripts, PDFs and verification programs](#manuscripts)
 
-**Latest topology research update (R746):** [Cyclic three-primary, peripheral pro-p structure, and real separating genus reduction](research/R746-cyclic-three-primary-peripheral-pro-p-and-real-separating-genus-reduction.md) — 31 independently cross-reviewed mathematical notes and 51 support files. The lower three-primary and full pro-three quotient are cyclic for every actual simple-threefold IHS source. New genuine separating-cuff genus reductions, exact crossing floors, and specified square-middle pair recognition sharpen the route. Independently audited API candidates provide integral/pro-p structure and limited same-source infection mechanisms; arbitrary source forcing remains open.
+**Latest topology research update (R747):** [Weighted native recognition, no-bigon normalization, and marked determinant tuning](research/R747-weighted-native-recognition-no-bigon-normalization-and-marked-determinant-tuning.md) — 20 independently cross-reviewed mathematical notes. Actual known-bank weighted excess at most six gives recognition by genuine marked transfers; new relative no-bigon and cyclic/trivial color registers sharpen specified chart branches. A true same-source twist family prescribes arbitrary positive three-adic determinant valuation, and the marked coloring extends over an oriented surface in the four-ball exactly when that valuation is at least two. The latter is a modern-input four-dimensional result, not boundary recognition. Arbitrary source forcing remains open.
+
+[Previous R746: Cyclic three-primary, peripheral pro-p structure, and real separating genus reduction](research/R746-cyclic-three-primary-peripheral-pro-p-and-real-separating-genus-reduction.md).
 
 [Previous R745: Full marked sixteen-defect recognition and integral twist rigidity](research/R745-full-marked-sixteen-defect-recognition-and-integral-twist-rigidity.md).
 
