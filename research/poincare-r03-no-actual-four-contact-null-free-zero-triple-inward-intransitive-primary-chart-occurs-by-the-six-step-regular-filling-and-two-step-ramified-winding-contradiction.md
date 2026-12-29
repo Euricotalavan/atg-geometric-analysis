@@ -1,0 +1,76 @@
+# No actual four-contact null-free zero-triple inward-intransitive primary chart occurs by the six-step regular filling and two-step ramified winding contradiction
+
+**R688 — genuine elimination of this supplied chart, independent of hyperbolicity, determinant normalization, or simple-connectivity.** Supply an actual connected oriented simple-threefold knot-branched presentation of a hypothetical irreducible nonknown integral homology sphere Q, with its literal R,J, and an actual primary four-contact known ball containing R and an embedded spanning disk. Supply generic zero ordinary projected triples, puncture-null-free genuine double antecedent circles, and the inward-intransitive mode of the actual marked uppermost four-contact threshold sphere of @10:59:18.380115Z. These are the supplied hypotheses of the actual wider same-projection two-foot/single-foot rational normalization @13:35:35.386550Z. There is no supplied arbitrary occurrence of such a chart. We prove these actual hypotheses are mutually inconsistent.
+
+The proof uses the exact genuine same-source rational cap family, the genuine regular one-cusp filling description @13:57:50.580792Z, and the true ramified-relative integral winding variation @13:30:09.779370Z. The exact obstruction is that the **regular** filling relation has a six-step free-coordinate variation, whereas an actual regular inertia-axis curve is integrally nullhomologous and winds just two steps per parameter around a genuine primitive fiber of that very filling. This is not a comparison of two independently chosen abstract slope families.
+
+## 1. One actual common family and its two exact integer registers
+
+The actual wider normalization @13:35:35.386550Z first uses only genuine same-projection pruning of the original ball to produce an actual two-foot singleton bank U and its one R-containing J-free torus-boundary bank V, with original literal R disk, four contacts, t0 and null-free display, and the same actual intransitive inward marking. The precise Cappell--Shaneson classical congruence for this actual connected simple-threefold IHS knot cover is \(\lambda=\operatorname{lk}_Q(R,J)\equiv2\pmod4\), with the original primary source and literal R,J identification independently verified at @13:30:57.028585Z. The genuine annular meridional winding identity \(\lambda=wf\) of @11:24:31.310680Z therefore has coherent inside singleton flux \(f=\pm2\), and w odd. The actual matched annular complement theorem @12:31:16.465916Z then rules out both moving tracks; the genuine two-foot marked path has no interior singleton selected vertices and the moving labels alternate, so there is just one moving foot. Thus the genuine original W in V has precisely one selected annular footprint, and the actual same-source rational family @13:01:00.319933Z applies.
+
+The CURRENT two-marked-unknot-closure proof @13:24:20.763224Z ensures there is an actual disk-bounding rational member, with the true marked boundary coordinates of @13:11:57.055203Z; its actual relative product is established at @13:42:26.411482Z. Use this actual rational single-foot chart as reference for the true regular exterior annular-neighborhood construction of @13:57:50.580792Z. The latter construction uses only the actual unchanged lower exterior P and indicated marking, so its actual family can be indexed in the same fixed slope coordinates of @13:11:57.055203Z and @13:30:09.779370Z. In those coordinates the genuine allowed cap meridians are
+\[
+                         \delta_j=\delta_0+2j\alpha,
+                          \qquad j\in\mathbb Z ,
+\]
+where δ_0 is the chosen primitive distance-one slope of the original inside cross-group pairing and α the actual retained complementary meridian/core of the selected moving annulus. The reference disk-bounding member is some actual j in this family; the origin need not itself have its R disk. All j are genuine lower rational caps with the same original cross-group pairing, actual simple-threefold connected knot presentation, and ordinary upper source \(Q_j\cong Q\), by the real auxiliary known sphere cap gluing of @13:01:00.319933Z. Thus each Q_j is an IHS. Neither a ramified disk nor global primary status for all new j is assumed.
+
+The actual winding calculation @13:30:09.779370Z in the J-free V_j relative to its actual meridian class η (the same even interface and old U disk) gives one fixed sign \(\epsilon\in\{\pm1\}\) such that
+\[
+                           w_j=w_0+2\epsilon j .          \tag{1}
+\]
+Indeed the old kernel slope of W has even parameter, and the signed correction of each actual inside ramified arc under a cap change is its oriented group traversal times half the cap-parameter change. The two actual orientations are coherent by \(f=\pm2\), which is unchanged because the original endpoint matching and outside oriented branch intervals are retained. Thus the sum gives exactly one signed full cap-parameter step in the actual meridional winding, or two per j. Equation (1) is the already proved genuine integral response, not an assumption that the original and new links are geometrically the same. In particular for all j the actual V_j is J_j-free, contains R_j with \([R_j]=w_j[\eta]\), and the signed ordinary J_j linking of η remains \(f=\pm2\) (the two actual same-pairing strings traverse the same true singleton separating disk coherently). Therefore the actual double branched regular quotient \(X_j\to Q_j\) over J_j is trivial as an ordinary cover on the entire V_j. There are two genuine disjoint degree-one copies of V_j with the two corresponding actual regular branch axes.
+
+## 2. The genuine primitive fiber represents this actual lifted meridian
+
+Recall the exact regular one-cusp construction @13:57:50.580792Z. The fixed regular exterior Z over the actual lower P has its three genuine boundary tori \(T_0,T_1,T_2\) over the whole base marked sphere S. Here \(T_0\) bounds the genuine double cap over the irregular singleton U, and \(T_1,T_2\) bound the two actual moving W_j copies. The actual common complementary run X_1 in V_j is unchanged, and the real proper annulus pushed from its boundary between the core of P_1 and η on A has two disjoint ordinary lifts in the actual regular Z, because its entire X_1 is J-free with even J linking on its integral core generator. These are the genuine two peripheral annuli joining T_0 to T_1 and T_2. Their boundary circles on T_0 are precisely the two actual ordinary degree-one lifts of the chosen η circle on the irregular annular interface A. This last physical identification is important: the relevant curve is not a meridian obtained by subsequently changing a peripheral marking.
+
+The true small collar-plus-annuli product neighborhood N in that fixed Z is the actual circle product over a sphere with four holes, with three inner boundary tori T_i and one additional exterior torus \(T_*\). Its primitive oriented fiber class on all these boundaries is exactly the primitive core direction of those actual attaching annuli, up to orientation. In particular on each of the two actual η lifts on T_0 it is the **once-traversed** fiber, not a multiple. Let M be the true fixed complementary one-torus-boundary bank, with its actual boundary T_*. The genuine product structure and actual cap fillings at distance one from the fiber give a solid torus upon filling N at the three actual δ_j slopes. All three real cap coefficients shift in the same direction relative to their oriented boundary sections and fibers because the genuine regular deck maps between the three marked tori preserve orientations: a sign change of the fiber generator also negates the section-normalized oriented meridian. Thus the outer meridian of the filled product N shifts by three times each actual δ step, and the exact true filling register is
+\[
+                         X_j=M(s+6jF),                    \tag{2}
+\]
+where s,F are a genuine primitive basis of its T_* and F is the actual common fiber on that exterior boundary. We use capital F for this slope to distinguish it from the integer flux f in §1. The global orientation of F can be chosen to give the + sign in (2) using the same j as in (1); an overall reversal of the sign is equivalent and does not change the argument. The actual marked one-cusp theorem makes no unsupported equivariance assumption for the chosen product N; its sign comparison uses genuine deck maps in the fixed regular exterior.
+
+Consider the actual lifted η loop on T_0 which belongs to one of the real copies V_j^+. Pushing it slightly into V_j^+ is the same ordinary class in the filled X_j as that actual T_0 boundary curve. Inside the filled N it represents its actual primitive circle fiber. Its image in the ordinary filling description (2) therefore equals, up to its fixed orientation, the image of the **actual primitive F** on the common outer torus T_* in the closed X_j. This follows from the actual product (fiber loops over points of its connected planar base are homotopic up to orientation), retaining those genuine circles through the disk-bundle fillings. Equivalently the actual filling solid torus N has its longitudinal class given by that primitive fiber, and the genuine boundary identification to M sends it to F exactly. No assertion about an arbitrary rational longitude or unrelated homology basis is required.
+
+The actual full regular inertia-axis R_j^+ inside V_j^+ is integrally nullhomologous in X_j. To justify this separately in every parameter: the genuine double branch X_j→Q_j over its connected singleton J_j, with Q_j IHS, has finite odd H₁ by the actual mod-two branched-cover homology sequence. Every genuine transposition reflection acts by minus one on the actual closed H₁ (the pushforward and transfer of ordinary complement cycles after genuine normal fillings, with downstairs IHS, give the sum with the reflection equal to zero). Each literal regular inertia-axis curve is fixed pointwise by the corresponding reflection, whose quotient is a genuine conjugate of the same irregular IHS. Thus twice the actual oriented axis class is zero, and the odd closed group kills that class itself. These are the exact original regular sign/axis-transfer arguments at @12:53:44.925273Z and @14:06:05.977916Z, applied to the real IHS Q_j, not to an arbitrary even cap whose source is unknown.
+
+In the actual degree-one copy V_j^+ the oriented R_j^+ represents the integer class \(w_j[\eta^+]\) by the integral relation in the actual V_j. Passing to the closed regular X_j and using the just-proved physical fiber identification and nullhomology, we conclude
+\[
+                          w_j[F]=0\quad
+                         \text{in }H_1(X_j;\mathbb Z)     \tag{3}
+\]
+for each integer j. The optional stronger exact torsion-linking theorem @14:06:05.977916Z gives order |w_j| for this class, but only the annihilation (3) is needed here.
+
+## 3. The actual fixed bank has nonzero fiber coefficient
+
+The regular one-cusp theorem @13:57:50.580792Z establishes \(b_1(M)=1\) and \(b_1(M(F))=0\) from the true topology of the real **separate** fiber cap α. For clarity recall why that latter assertion is applicable to this actual family. Filling the three inner tori of the actual planar product neighborhood N at its common fiber gives a solid torus of meridian F together with two actual nonseparating sphere summands. The genuine branch cap of lower slope α pairs within the two groups. Its actual exterior cross-group pairing is unchanged and crosses those groups (the coherent nonzero linking flux of the original two-foot chart forces the two original inside orientations to go coherently one group to the other, and hence both exterior strings cross the groups as well). These pairings differ, so the fiber-cap lower branch is one genuine knot. Its ordinary irregular source is not assumed to be IHS. That actual regular cover has the genuine free order-three rotation quotient Y_α, the actual double branched cover of the known sphere over this single knot. Hence Y_α is a mod-two and rational homology sphere. On \(H_1(X_\alpha;\mathbb Q)\) the invariant subspace of the actual free order-three action is zero by ordinary rational transfer. It has even rank as a rational C₃ representation with no trivial summands. The actual fiber-cap sphere decomposition of the previous note says that rank is \(2+b_1(M(F))\). And the ordinary rank of M is one, since it has one torus boundary and some actual fillings X_j with finite H₁. Thus \(b_1(M(F))\in\{0,1\}\); evenness forces zero. This uses the exact actual nonseparating-sphere induction in @13:57:50.580792Z, not any recognition of a homotopy sphere. In particular the actual F is nonzero in the free part of the rank-one integral first homology of the fixed M.
+
+Write \(H_1(M;\mathbb Z)=\mathbb Z g\oplus T\) for its finite torsion subgroup T and a chosen integral generator g of its free quotient. Write a,b for the signed integer coefficients of the actual boundary maps of s,F into that quotient, respectively. The preceding real fiber-fill rank calculation gives
+\[
+                                b\ne0.
+\]
+For every j the actual ordinary filling (2) has integral first homology the quotient of the actual H₁(M) by the one genuine meridian relation \(i_*(s+6jF)\), via ordinary Mayer--Vietoris with its actual attached known solid torus; its longitude identifies the solid-torus generator, so no second boundary relation is imposed. Thus the quotient of the free coordinate modulo the projected relation defines a true surjection
+\[
+          H_1(X_j;\mathbb Z)\longrightarrow
+                         \mathbb Z/(a+6jb) ,
+\]
+sending the actual class [F] to b modulo a+6jb. Here all these regular completions are rational homology spheres as the above branched double of each original IHS Q_j, so \(a+6jb\ne0\) for every j. Torsion coordinates of the actual meridian relation do not affect this free-coordinate surjection.
+
+## 4. The incompatible actual rates
+
+Apply the genuine free-coordinate quotient just constructed to the real annihilation (3). It gives the entirely integral divisibility
+\[
+                           a+6jb\;\mid\; w_j b
+                         \qquad\text{for every }j\in\mathbb Z.   \tag{4}
+\]
+But by (1), \(w_j=w_0+2\epsilon j\) with |ε|=1. Since the fixed b≠0, for all sufficiently large positive integers j both \(a+6jb\) and \((w_0+2\epsilon j)b\) are nonzero and
+\[
+       0< |(w_0+2\epsilon j)b|
+          \le |b|(|w_0|+2j)
+          <6j|b|-|a|
+          \le |a+6jb| .
+\]
+For example choose j so \(4j|b|>|a|+|b||w_0|\) and j>|w_0|/2. A larger nonzero integer cannot divide a strictly smaller nonzero absolute integer. This contradicts (4), independently of the signs and torsion coefficients.
+
+Thus the entire genuine supplied single-moving-foot assembly is impossible. By §1 the specified actual primary four-contact t0 null-free inward-intransitive chart would supply exactly such an assembly in the original same projection, and is consequently excluded. We have not used ordinary or marked hyperbolicity of X, a determinant-three hypothesis, or a simply connected source in this contradiction. No conclusion is inferred about transitive threshold sheets, higher contact or triple configurations, or forcing such a chart from an arbitrary hypothetical source. QED.

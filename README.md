@@ -6,7 +6,9 @@ Which metric spaces admit one compatible system of tensor spectral prices? This 
 
 [English manuscripts, PDFs and verification programs](#manuscripts)
 
-**Latest topology research update (R687):** [Primary preservation, marked hyperbolic four-contact obstructions, and fixed-cusp structure](research/R687-primary-preservation-marked-hyperbolic-four-contact-obstructions-and-fixed-cusp-structure.md) — 18 independently reviewed notes and 3 reproducibility files. Results retain their stated hypotheses; no general Poincaré proof is claimed.
+**Latest topology research update (R688):** [Four-contact zero-triple source recognition, and the corrected two-bridge linking register](research/R688-four-contact-zero-triple-source-recognition-and-corrected-two-bridge-linking-register.md) — 11 independently reviewed notes. Results retain their stated hypotheses; no general Poincaré proof is claimed.
+
+[Previous R687: Primary preservation, marked hyperbolic four-contact obstructions, and fixed-cusp structure](research/R687-primary-preservation-marked-hyperbolic-four-contact-obstructions-and-fixed-cusp-structure.md).
 
 [Previous R686: Classical linking congruence, marked rational replacements, and local compression barriers](research/R686-classical-linking-congruence-marked-rational-replacements-and-local-compression-barriers.md).
 
