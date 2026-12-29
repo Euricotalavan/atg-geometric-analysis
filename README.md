@@ -6,7 +6,9 @@ Which metric spaces admit one compatible system of tensor spectral prices? This 
 
 [English manuscripts, PDFs and verification programs](#manuscripts)
 
-**Latest topology research update (R684):** [Conditional marked-torus source recognition, exact contact-spectrum transfer, and further closed-pair exclusions](research/R684-conditional-marked-torus-source-recognition-exact-contact-spectrum-and-closed-pair-exclusions.md) — 14 independently reviewed notes and 30 exact reproducibility files. All results retain their specified hypotheses; universal source recognition remains open.
+**Latest topology research update (R685):** [Genuine meridian-cut recognition, marked threshold compression, and exact dihedral filling arithmetic](research/R685-genuine-meridian-cut-recognition-marked-threshold-compression-and-dihedral-filling-arithmetic.md) — 15 independently reviewed notes and 3 reproducibility files. Results retain their stated hypotheses; no general Poincaré proof is claimed.
+
+[Previous R684: Conditional marked-torus source recognition, exact contact-spectrum transfer, and further closed-pair exclusions](research/R684-conditional-marked-torus-source-recognition-exact-contact-spectrum-and-closed-pair-exclusions.md).
 
 [Previous R683: Sharp enclosing-sphere trace bound, canonical equality chart, and all-simple closed-roster exclusion](research/R683-sharp-enclosing-sphere-trace-bound-canonical-equality-chart-and-all-simple-closed-roster-exclusion.md).
 
