@@ -1,0 +1,10 @@
+// True full 12-slot M1 names, independent subgroup direct orbit image construction.
+const F=[[0,7,4,10],[1,9,3,6],[2,11,5,8]],local=[[0,1,2,3,4,5,6,7,8,9,10,11],[1,2,0,5,3,4,8,9,10,11,6,7],[2,0,1,4,5,3,10,11,6,7,8,9],[3,4,5,0,1,2,7,6,11,10,9,8],[4,5,3,2,0,1,11,10,9,8,7,6],[5,3,4,1,2,0,9,8,7,6,11,10]];
+function cyc(r){return r.map((_,i)=>r.slice(i).concat(r.slice(0,i)).join(",")).sort()[0]}const caps=F.map(cyc).sort().join("|"),rho=x=>x<6?3*(x/3|0)+(x%3+1)%3:x^1;for(let p of local){if(F.map(q=>cyc(q.map(x=>p[x]))).sort().join("|")!==caps||p.some((v,x)=>p[rho(x)]!==rho(v)))throw "not genuine local names"}
+function perm(a){return a.length?a.flatMap((x,i)=>perm(a.slice(0,i).concat(a.slice(i+1))).map(p=>[x,...p])):[[]]}
+let G=[];for(let p of perm([0,1,2,3]))for(let i=0;i<6;i++)for(let j=0;j<6;j++)for(let k=0;k<6;k++)for(let l=0;l<6;l++){let Q=[i,j,k,l];G.push(Array.from({length:24},(_,x)=>6*p[x/6|0]+local[Q[x/6|0]][x%6]))}
+if(new Set(G.map(g=>g.join(","))).size!==31104)throw "duplicate";
+const key=(m,sub)=>String.fromCharCode(...m.map(x=>65+x))+"|"+sub.map(a=>a.slice().sort((x,y)=>x-y).join("")).sort().join(",");
+const normPairs=a=>a.map(q=>q.slice().sort((x,y)=>x-y).join("")).sort().join(",");
+let out=[];for(let {U,R,data}of B){const gg=G.filter(g=>U.map(x=>g[3*x]/3|0).sort((a,b)=>a-b).join()===U.join()&&normPairs([[g[3*R[0]]/3|0,g[3*R[1]]/3|0],[g[3*R[2]]/3|0,g[3*R[3]]/3|0]])===normPairs([R.slice(0,2),R.slice(2)]));let all=new Map(data.filter(([k,v])=>v.pass)),seen=new Set,orbits=[];for(let k of all.keys())if(!seen.has(k)){let [w,t]=k.split("|"),m=[...w].map(x=>x.charCodeAt(0)-65),sub=t.split(",").map(x=>[+x[0],+x[1]]);let orbit=new Set;for(let g of gg){let z=Array(24);for(let i=0;i<24;i++)z[g[i]]=g[m[i]];let s=sub.map(a=>a.map(i=>g[3*i]/3|0)),q=key(z,s);if(!all.has(q))throw "not invariant";orbit.add(q)}let a=[...orbit].sort();if(a[0]!==k||a.some(x=>seen.has(x)))throw "not orbit partition";for(let x of a)seen.add(x);orbits.push(a)}if(seen.size!==all.size)throw "missing";out.push({U,R,g:gg.length,orbits})}
+return out;

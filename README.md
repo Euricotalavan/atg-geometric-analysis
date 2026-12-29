@@ -6,7 +6,9 @@ Which metric spaces admit one compatible system of tensor spectral prices? This 
 
 [English manuscripts, PDFs and verification programs](#manuscripts)
 
-**Latest topology research update (R740):** [Equal-surgery covers, signed polygon closure, and essential surfaces](research/R740-equal-surgery-cover-signed-polygon-closure-and-essential-surfaces.md) — 33 independently reviewed notes and 144 supporting exact files. A genuine HMT normalization gives an ordinary threefold cover between equal surgeries on knots in original Q and known S³; the classical linking congruence leaves the zero-surgery case. Actual minimal punctured spanning surfaces are essential, and specified marked chart and polygon obstructions are refined. General arbitrary-source geometric descent remains open.
+**Latest topology research update (R741):** [Normalized zero-surgery, marked source recognition, and dual graph presentations](research/R741-normalized-zero-surgery-marked-source-recognition-and-dual-graph-presentations.md) — 37 independently reviewed mathematical notes and 157 support files. Classical linking congruence forces normalized HMT |L|=2 and a genuine same-Q ordinary zero-surgery cover, with exact genus and Alexander constraints. The supplied all-H6 and one-component all-lowest-spherical (8,8,0) marked chart rosters are closed; specified trivial-lower E4+T2 is excluded. Arbitrary-source forcing remains open.
+
+[Previous R740: Equal-surgery covers, signed polygon closure, and essential surfaces](research/R740-equal-surgery-cover-signed-polygon-closure-and-essential-surfaces.md).
 
 [Previous R739: Algebraic HMT normalization and exact contact-descent registers](research/R739-algebraic-HMT-normalization-and-exact-contact-descent-registers.md).
 
