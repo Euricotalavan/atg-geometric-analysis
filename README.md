@@ -6,7 +6,9 @@ Which metric spaces admit one compatible system of tensor spectral prices? This 
 
 [English manuscripts, PDFs and verification programs](#manuscripts)
 
-**Latest topology research update (R720):** [One-visible separators, four-cap reassembly, and mixed negative-center recognition](research/R720-one-visible-separators-fourcap-reassembly-and-mixed-negative-center.md) — 20 independently reviewed scoped proof notes, including a genuine one-visible separator dichotomy, specified T4 positive-contact exclusion, true relative local spine resolutions and spherical-rest four-cap modes, and precise supplied all-pants/mixed center exclusions. Arbitrary-source forcing is not proved.
+**Latest topology research update (R721):** [Per-cap genus recognition and marked cap reassembly](research/R721-per-cap-genus-recognition-and-marked-cap-reassembly.md) — 22 independently reviewed scoped proof notes and four replay artifacts, including per-cap genus at most two without a total genus budget, original-direction four-cap reassembly, conditional Seifert companion recognition and bounded actual spine complexity. Arbitrary-source forcing is not proved.
+
+[Previous R720: One-visible separators, four-cap reassembly, and mixed negative-center recognition](research/R720-one-visible-separators-fourcap-reassembly-and-mixed-negative-center.md).
 
 [Previous R719: Balanced genus-two closure and the relative spine rotation-lane criterion](research/R719-balanced-genus-two-closure-and-relative-spine-rotation-lane-criterion.md).
 
