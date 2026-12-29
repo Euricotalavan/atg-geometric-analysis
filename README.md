@@ -6,7 +6,9 @@ Which metric spaces admit one compatible system of tensor spectral prices? This 
 
 [English manuscripts, PDFs and verification programs](#manuscripts)
 
-**Latest topology research update (R725):** [Actual two-cap registers, planar marked cuts, and norm-minimal companion presentations](research/R725-two-cap-registers-planar-marked-cuts-and-norm-minimal-companions.md) — 37 scoped notes (including a priority crosswalk) and 78 replay artifacts. The specified two-cap/D4 register, scoped planar-torus necessary constraints, separated simultaneous torus mode, marked planar cuts and global regular-companion norm minimum have been independently audited. Arbitrary-source forcing is not proved.
+**Latest topology research update (R726):** [Middle-boundary exclusions, actual marked knot transfer, and finite slot-capacity verification](research/R726-middle-boundary-exclusions-marked-knot-transfer-and-slot-capacity.md) — 54 scoped research notes and 4 auxiliary verification files. Specified no-onecap and all-spherical M3 charts, earlier single-cap branches, actual marked transfer criteria, and a compiled Lean finite slot-overload sublemma. Arbitrary-source forcing is not proved.
+
+[Previous R725: Actual two-cap registers, planar marked cuts, and norm-minimal companion presentations](research/R725-two-cap-registers-planar-marked-cuts-and-norm-minimal-companions.md).
 
 [Previous R724: Opposite cap incidence and marked torus-tree reduction](research/R724-opposite-cap-incidence-and-marked-torus-tree-reduction.md).
 

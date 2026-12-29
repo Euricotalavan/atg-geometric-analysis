@@ -1,0 +1,37 @@
+# No actual F=(8,8,0) two-octagon M2 torus opposite a separated one-cap M1 torus and sphere survives the actual genus-two annex and sole four-page route
+
+**R726 scoped integrated exclusion.** Supply the actual known-ball positive-eight-contact fixed-projection lexicographic minimum complete-active-disk c1 F0=F1=8,F2=0 with every actual lowest threshold spherical. Suppose the actual M2 d8 torus Q2 carries two distinct native octagons O1,O2, with its two actual square caps, and they lie on different actual M1 d4 boundaries: O1 on a one-cap torus T and O2 on a three-cap sphere S. Supply the original ordinary one-boundary core visibility and exact normalized collar data as in the actual theorem chain below. Then this precise separated simultaneous-middle-torus row cannot occur in a nonstandard irreducible simply connected source, irrespective the actual ordinary exterior action on T. No full c1, arbitrary other simultaneous-torus row, or arbitrary source forcing.
+
+## 1. Exact actual separated precursor
+
+Use
+`poincare-r03-every-actual-defect-eight-eight-zero-complete-disk-chart-with-middle-tori-on-both-levels-has-only-the-specified-octagonal-shared-native-or-separated-defect-modes.md` @08:36:41.248737Z12083B
+and
+`poincare-r03-an-actual-defect-eight-eight-zero-two-octagon-middle-two-torus-opposite-a-one-cap-middle-one-torus-forces-the-sixteen-vertex-two-octagonal-lowest-sphere-and-the-other-three-cap-sphere.md` @08:42:20.715242Z5605B.
+Both exact whole independent Seats2/6. T sole lower cap F implies no Q2 selfband on O1 by the genuine h0 occupancy sectors (would require two distinct actual lower cap sides on T). Thus Q2 four actual parallel h0 bands joining O1,O2, ordinary trivial moving action. The true four h0 bands from F have opposite actual lower cap sides among S's three caps, so repeated pair forces the exact (3,1,0) two-octagon lower sixteen-vertex pair F,G sharing just two edges; remaining two opposite caps on S genuine distinct squares. Actual T native O1+two square disks, one cap, interlaced native loop paths1,3 or2,2. Actual S O2+six squares, two true planar loop paths4,4. All other middle boundaries spherical by actual total d=8. Hence by actual ordinary parity, T exterior ordinary action either trivial (2,2) or connected C2 (1,3); these are exhaustive.
+
+## 2. Trivial case
+
+Use exact genuine original-source known-ST annex
+`poincare-r03-an-actual-separated-two-octagon-middle-two-torus-and-trivial-one-cap-middle-one-torus-produce-a-genuine-known-solid-torus-annex-in-the-original-source.md` @08:56:49.113703Z17105B.
+Its exact physical cap+square double annuli are separated by a true disk slab in B. The actual punctured-torus gluing of two true classical sides has simply connected cap, recognized S³ by the classical torus amalgam and meridional surgery obstruction; hence original annex known ST without substitution. No contact descent asserted (slab may meet J). Then use actual closure
+`poincare-r03-no-actual-separated-eight-eight-middle-two-torus-with-trivial-one-cap-middle-one-torus-survives-the-genuine-genus-two-annex-and-single-four-page-interval-resolution.md` @09:03:40.411866Z21021B.
+True trivial T aligns all three actual S cap labels; one coherent S known ball annexes along a literal disk. Other actual classical T exterior copy one selected O1 disk, marked ST substitution gives HB2. The retained exterior has precisely sole outside-A G higher route with full true planar figure-eight endpoint links, and all other actual sheet links nonbranching. Apply precise local comparator below; MV and genuine RN recognition give complement HB2, classic genus2 S³. Exact both notes whole Seats2/6.
+
+## 3. Connected double case
+
+Use exact genuine structural annex
+`poincare-r03-an-actual-separated-eight-eight-middle-two-torus-with-connected-double-one-cap-middle-one-torus-admits-a-genuine-same-source-genus-two-annex-by-an-annular-two-solid-torus-cap.md` @09:09:33.892401Z17260B.
+Full connected C2 exterior bank embeds by T's simple sole F8 actual cap; cyclic2 classical-exterior obstruction makes it known ST. Two physical footprints (one annulus, one disk) separated by true B disk slab. After exact marked Q2-bank replacement, classical side and this actual double ST form true essential annular union Z with one torus boundary; core in double ST has odd winding, homology coprimality. Primitive case Z known ST; both large winding case actual two-exception Seifert and true SC exterior-compression filling, classical closed Seifert recognition makes Z a genuine classical side. Marked inner-core substitution and restore the literal slab yields HB2 in same-type closed source with actual old complement retained.
+
+Then exact final
+`poincare-r03-no-actual-separated-eight-eight-middle-two-torus-with-connected-double-one-cap-middle-one-torus-survives-the-single-retained-four-page-route-after-genus-two-annex.md` @09:11:48.868958Z14992B.
+Actual S cap labels themselves need not all agree, but its exterior copy selecting O2 restricts to actual lower A on all three S cap disks, each through its own true Q2 h0 side collar. Genuine retained sphere flag model: the other G-lift loses TWO distinct actual F/G high pages because those genuine h0 arcs meet removed toroidal banks; both F lifts and O1/O2 omitted lifts removed. Sole G outside A route again full actual figure-eight endpoints, both M0 A and S exterior A genuine links untouched by removed T inside A and Q2 outside not-A sectors. No untruncated S embedding assumed for repeated normalized values, actual old sphere flag incidences retained. Apply the same exact comparator and homology RN HB2, hence genus2 recognition. Both notes exact whole Seats2/6.
+
+## 4. Shared local comparator and terminal recognition
+
+The genuine portable single four-page interval comparator used in BOTH §2 and §3 is
+`poincare-r03-an-actual-sole-four-page-interval-between-two-figure-eight-cone-links-admits-a-genuine-relative-nonbranching-disk-or-two-disks-and-arc-replacement.md` @09:01:00.107157Z12158B (whole independent Seats2/6).
+Its actual observation neighborhood is a known ball; unequal endpoint pairing yields one outer circle/two ball sectors, equal pairing two circles/two balls and outside ST with literal annular longitude winding one. Replace by true spanning disk or two spanning disks with one pure unknotted connecting arc, preserving true marked complementary sectors and genuine RN collar. In each supplied original chart all other retained links already nonbranching, and H2=0,H1=free rank2 by actual MV with the genuine HB2 annex. True normalized surface/graph regular-neighborhood recognition makes the retained exterior HB2. A genuine genus2 splitting of simply connected closed source is standard via pre-Perelman Birman–Hilden and Culler–Shalen classical knot-double recognition, as checked in the exact component proofs. Marked same-source classical torus-side substitutions preserve the unmarked original Q type; no new minimum or axes assumption follows. Thus both case analyses exclude the supplied original separated O/O middle-torus mode.
+
+This compact synthesis depends on the exact cited real-geometry proofs, not on their informal scout registers. It covers ONLY the actual M2 d8 two-octagon torus with those disks SEPARATED on one actual M1 torus and one sphere. Other c1 modes, lower defect allocations, arbitrary b8 and global forcing remain outside it. QED; independent whole review of this aggregate requested.
