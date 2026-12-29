@@ -6,7 +6,9 @@ Which metric spaces admit one compatible system of tensor spectral prices? This 
 
 [English manuscripts, PDFs and verification programs](#manuscripts)
 
-**Latest topology research update (R730):** [Complete spherical chart exclusion, marked prime reassembly, and equivariant triples](research/R730-complete-spherical-chart-exclusion-marked-prime-reassembly-and-equivariant-triples.md) — 44 scoped mathematical notes and 90 auxiliary files. Excludes the supplied all-exterior-spherical complete-active eight-contact chart; actual global mark descent in a specified two-foot middle-one torus; forced triples in the specified equivariant 4+4 core. Arbitrary-source forcing is still unproved.
+**Latest topology research update (R731):** [Marked torus elimination, occupied-domain homology, and classical cap reductions](research/R731-marked-torus-elimination-occupied-domain-homology-and-classical-cap-reductions.md) — 38 scoped mathematical notes and 32 auxiliary files. Excludes a supplied marked M2 torus and a four-one-cap residual; proves spherical outer occupied boundaries in the supplied equivariant 4+4 chart, with explicit same-source cap comparisons. Arbitrary-source forcing is still unproved.
+
+[Previous R730: Complete spherical chart exclusion, marked prime reassembly, and equivariant triples](research/R730-complete-spherical-chart-exclusion-marked-prime-reassembly-and-equivariant-triples.md).
 
 [Previous R729: Middle-boundary closure, equivariant pressure and mark-neutral access](research/R729-middle-boundary-closure-equivariant-pressure-and-mark-neutral-access.md).
 

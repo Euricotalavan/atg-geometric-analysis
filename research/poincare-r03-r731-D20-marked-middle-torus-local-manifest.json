@@ -1,0 +1,231 @@
+{
+  "stem": "research/poincare-r03-r731-D20-marked-middle-torus-local-",
+  "sources": [
+    {
+      "path": "research/poincare-r03-r731-D20-marked-middle-torus-local-A-source.js",
+      "updated_at": "2026-12-29T11:53:53.100388Z",
+      "n_lines": 42,
+      "size_in_bytes": 3610
+    },
+    {
+      "path": "research/poincare-r03-r731-D20-marked-middle-torus-local-B-source.js",
+      "updated_at": "2026-12-29T11:53:54.956924Z",
+      "n_lines": 68,
+      "size_in_bytes": 5611
+    }
+  ],
+  "diag": {
+    "path": "research/poincare-r03-r731-D20-marked-middle-torus-local-dual-diag.json",
+    "updated_at": "2026-12-29T11:53:56.863315Z",
+    "n_lines": 1,
+    "size_in_bytes": 6361
+  },
+  "parts": [
+    {
+      "path": "research/poincare-r03-r731-D20-marked-middle-torus-local-raw-01.json",
+      "updated_at": "2026-12-29T11:53:59.001407Z",
+      "n_lines": 1,
+      "size_in_bytes": 19604
+    },
+    {
+      "path": "research/poincare-r03-r731-D20-marked-middle-torus-local-raw-02.json",
+      "updated_at": "2026-12-29T11:54:01.199466Z",
+      "n_lines": 1,
+      "size_in_bytes": 19609
+    },
+    {
+      "path": "research/poincare-r03-r731-D20-marked-middle-torus-local-raw-03.json",
+      "updated_at": "2026-12-29T11:54:03.319109Z",
+      "n_lines": 1,
+      "size_in_bytes": 19602
+    },
+    {
+      "path": "research/poincare-r03-r731-D20-marked-middle-torus-local-raw-04.json",
+      "updated_at": "2026-12-29T11:54:05.398212Z",
+      "n_lines": 1,
+      "size_in_bytes": 19231
+    },
+    {
+      "path": "research/poincare-r03-r731-D20-marked-middle-torus-local-raw-05.json",
+      "updated_at": "2026-12-29T11:54:07.508444Z",
+      "n_lines": 1,
+      "size_in_bytes": 19241
+    },
+    {
+      "path": "research/poincare-r03-r731-D20-marked-middle-torus-local-raw-06.json",
+      "updated_at": "2026-12-29T11:54:09.507651Z",
+      "n_lines": 1,
+      "size_in_bytes": 18856
+    },
+    {
+      "path": "research/poincare-r03-r731-D20-marked-middle-torus-local-raw-07.json",
+      "updated_at": "2026-12-29T11:54:11.515567Z",
+      "n_lines": 1,
+      "size_in_bytes": 18856
+    },
+    {
+      "path": "research/poincare-r03-r731-D20-marked-middle-torus-local-raw-08.json",
+      "updated_at": "2026-12-29T11:54:13.633601Z",
+      "n_lines": 1,
+      "size_in_bytes": 19238
+    },
+    {
+      "path": "research/poincare-r03-r731-D20-marked-middle-torus-local-raw-09.json",
+      "updated_at": "2026-12-29T11:54:15.738871Z",
+      "n_lines": 1,
+      "size_in_bytes": 18868
+    },
+    {
+      "path": "research/poincare-r03-r731-D20-marked-middle-torus-local-raw-10.json",
+      "updated_at": "2026-12-29T11:54:17.721564Z",
+      "n_lines": 1,
+      "size_in_bytes": 18849
+    },
+    {
+      "path": "research/poincare-r03-r731-D20-marked-middle-torus-local-raw-11.json",
+      "updated_at": "2026-12-29T11:54:19.768992Z",
+      "n_lines": 1,
+      "size_in_bytes": 18849
+    },
+    {
+      "path": "research/poincare-r03-r731-D20-marked-middle-torus-local-raw-12.json",
+      "updated_at": "2026-12-29T11:54:21.715481Z",
+      "n_lines": 1,
+      "size_in_bytes": 18472
+    }
+  ],
+  "total": [
+    4320,
+    648,
+    48,
+    24,
+    24
+  ],
+  "L": [
+    6,
+    -1,
+    16,
+    -1,
+    26,
+    -1,
+    0,
+    -1,
+    34,
+    -1,
+    20,
+    -1,
+    18,
+    -1,
+    40,
+    -1,
+    2,
+    -1,
+    12,
+    -1,
+    10,
+    -1,
+    44,
+    -1,
+    30,
+    -1,
+    4,
+    -1,
+    38,
+    -1,
+    24,
+    -1,
+    46,
+    -1,
+    8,
+    -1,
+    42,
+    -1,
+    28,
+    -1,
+    14,
+    -1,
+    36,
+    -1,
+    22,
+    -1,
+    32,
+    -1
+  ],
+  "F": [
+    [
+      0,
+      10,
+      18,
+      16
+    ],
+    [
+      2,
+      14,
+      38,
+      26
+    ],
+    [
+      4,
+      24,
+      34,
+      6
+    ],
+    [
+      8,
+      32,
+      44,
+      20
+    ],
+    [
+      12,
+      22,
+      42,
+      40
+    ],
+    [
+      28,
+      36,
+      46,
+      30
+    ]
+  ],
+  "X": [
+    [
+      5,
+      9,
+      23,
+      15
+    ],
+    [
+      1,
+      13,
+      37,
+      25
+    ],
+    [
+      3,
+      29,
+      33,
+      11
+    ],
+    [
+      7,
+      31,
+      43,
+      19
+    ],
+    [
+      17,
+      21,
+      47,
+      39
+    ],
+    [
+      27,
+      41,
+      45,
+      35
+    ]
+  ],
+  "method": "Function(source)(); all 12 out entries sorted lex key; JSON.stringify(out[i]) equals literal raw chunk. A/B full registry JSON equality, dual diag from surviving cap side tables."
+}

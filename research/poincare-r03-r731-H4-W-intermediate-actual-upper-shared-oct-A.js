@@ -1,0 +1,15 @@
+let E=[];for(let v=0;v<8;v++)for(let a=0;a<3;a++)if(!(v>>a&1)){let faces=[];for(let b=0;b<3;b++)if(b!==a)faces.push(2*b+(v>>b&1));E.push([v,v|1<<a,a,faces])}
+let caps=[[0,3,12],[1,5,13],[2,4],[6,9],[7,11],[8,10],[14],[15]],rho=[1,2,0,4,5,3,7,8,6,10,11,9,13,12,15,14];
+let masks=new Map();for(let m=1;m<4096;m++){let fs=Array.from({length:6},()=>[]),vs=Array(8).fill(0);for(let i=0;i<12;i++)if(m>>i&1){let [v,w,a,f]=E[i];vs[v]++;vs[w]++;for(let j of f)fs[j].push(i)}if(vs.some(x=>x>2)||fs.some(f=>f.length===4||f.length===2&&E[f[0]][2]!==E[f[1]][2]))continue;let c=[1,2,3].map(x=>fs.filter(f=>f.length===x).length);if(c[0]>2||c[1]>4||c[2]>2)continue;let fset=fs.map((f,i)=>f.length?i:-1).filter(i=>i>=0);
+let chosen=[];function map(i,used){if(i===fset.length){let assignments=[],pairs=[];function slots(j){if(j===fset.length){let a=Array(16).fill(-1);for(let e of E.map((_,i)=>i).filter(i=>m>>i&1)){let ff=E[e][3],x=assignments[ff[0]][e],y=assignments[ff[1]][e];a[x]=y;a[y]=x}let k=JSON.stringify(a);if(!masks.has(used))masks.set(used,new Map());masks.get(used).set(k,a);return}
+let f=fset[j],q=fs[f],z=caps[chosen[j]];let p=[];
+if(q.length===1)p=[z];
+if(q.length===2)p=[z,z.slice().reverse()];
+if(q.length===3){let axis=q.map(e=>E[e][2]),l=axis.findIndex((x,i)=>axis.filter(y=>x===y).length===1);let u=q.map((_,i)=>i).filter(i=>i!==l);let a=[0,0,0];a[l]=z[2];a[u[0]]=z[0];a[u[1]]=z[1];let b=a.slice();[b[u[0]],b[u[1]]]=[b[u[1]],b[u[0]]];p=[a,b]}
+for(let a of p){assignments[f]=Object.fromEntries(q.map((e,i)=>[e,a[i]]));slots(j+1)}}
+slots(0);return}
+for(let c=0;c<caps.length;c++)if(!(used>>c&1)&&caps[c].length===fs[fset[i]].length){chosen.push(c);map(i+1,used|1<<c);chosen.pop()}}
+map(0,0)}
+for(let c=0;c<caps.length;c++)if(caps[c].length===2){let a=Array(16).fill(-1),[x,y]=caps[c];a[x]=y;a[y]=x;let m=1<<c;if(!masks.has(m))masks.set(m,new Map());masks.get(m).set(JSON.stringify(a),a)}
+let final=new Map(),r=Array(16).fill(-1);function go(used,loops){if(used===255){final.set(JSON.stringify(r),r.slice());return}let b=0;while(used>>b&1)b++;for(let [m,A]of masks)if((m&1<<b)&&!(used&m)){for(let a of A.values()){for(let i=0;i<16;i++)if(a[i]>=0)r[i]=a[i];go(used|m,loops);for(let i=0;i<16;i++)if(a[i]>=0)r[i]=-1}}}go(0,0)
+let out=[],counts={total:final.size,conn:0,cap:0};let nd=[0,0,0,1,1,1,2,2,2,3,3,3,4,4,5,5];for(let r of final.values()){let v=1;for(let k=0;k<6;k++)for(let i=0;i<16;i++)if(v>>nd[i]&1)v|=1<<nd[r[i]];if(v!==63)continue;counts.conn++;let seen=new Set(),cs=[];for(let i=0;i<16;i++)if(!seen.has(i)){let c=[],j=i;while(!seen.has(j)){c.push(j);seen.add(j);j=rho[r[j]]}cs.push(c)}if(cs.length===2&&cs.every(c=>c.length===8)){counts.cap++;out.push({r,cs})}}let rows=out.map(({r,cs})=>{let g=[[r[0],r[13]],[r[5],r[12]]],ok=g.every(([a,b])=>cs.findIndex(c=>c.includes(a))!==cs.findIndex(c=>c.includes(b)))&&cs.every(c=>{let z=g.flat().map(x=>c.indexOf(x)).filter(x=>x>=0);return z.length===2&&Math.abs(z[0]-z[1])===4});return{r,cs,g,ok}});rows.sort((a,b)=>JSON.stringify(a.r).localeCompare(JSON.stringify(b.r)));return {counts:{upper:counts.total,conn:counts.conn,cap:counts.cap,shared:rows.filter(x=>x.ok).length},out:rows}
