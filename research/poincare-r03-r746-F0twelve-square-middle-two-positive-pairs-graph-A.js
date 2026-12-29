@@ -1,0 +1,5 @@
+function perm(a){return !a.length?[[]]:a.flatMap((v,i)=>perm(a.filter((_,j)=>i!==j)).map(p=>[v,...p]))}
+const sort=E=>E.sort((a,b)=>a[0]-b[0]||a[1]-b[1]||a[2]-b[2]);const key=E=>JSON.stringify(sort(E));
+function gen(n,weights,requireParity){let L=[];for(let i=0;i<n;i++)for(let j=i;j<n;j++)L.push([i,j]);let p=perm(Array.from({length:n},(_,i)=>i)),S=new Set;
+function go(E,k){if(k===weights.length){let seen=new Set([0]),D=Array(n).fill(0);for(let [a,b,w] of E)if(w%2){D[a]^=1;D[b]^=1}if(requireParity&&D.some(x=>x))return;for(let x of seen)for(let[a,b]of E){if(a===x)seen.add(b);if(b===x)seen.add(a)}if(seen.size!==n)return;let s=p.map(P=>key(E.map(([a,b,w])=>[Math.min(P[a],P[b]),Math.max(P[a],P[b]),w]))).sort()[0];S.add(s);return}for(let [a,b]of L)go(E.concat([[a,b,weights[k]]]),k+1)};go([],0);return [...S].sort();}
+let R=[];for(let n=1;n<=4;n++)for(let q of [[3,3,4],[3,4,4]])R.push(...gen(n,q,false).map(k=>[JSON.stringify([n,4,4-n,JSON.parse(k)]),[0]]));for(let n=1;n<=5;n++)R.push(...gen(n,[3,3,4,4],true).map(k=>[JSON.stringify([n,5,5-n,JSON.parse(k)]),[0]]));R.sort((a,b)=>a[0]<b[0]?-1:a[0]>b[0]?1:0);return R;

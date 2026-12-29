@@ -6,7 +6,9 @@ Which metric spaces admit one compatible system of tensor spectral prices? This 
 
 [English manuscripts, PDFs and verification programs](#manuscripts)
 
-**Latest topology research update (R745):** [Full marked sixteen-defect recognition and integral twist rigidity](research/R745-full-marked-sixteen-defect-recognition-and-integral-twist-rigidity.md) — 35 independently cross-reviewed mathematical notes and 43 support files. The supplied complete sixteen-defect known-bank charts are recognized, and the actual integral deck norm kernel and normalized transfer defect are preserved by the specified opposite-strand twists. Embedded singleton-access and genuine odd-twist linking operations refine the marked geometry. General source forcing remains open.
+**Latest topology research update (R746):** [Cyclic three-primary, peripheral pro-p structure, and real separating genus reduction](research/R746-cyclic-three-primary-peripheral-pro-p-and-real-separating-genus-reduction.md) — 31 independently cross-reviewed mathematical notes and 51 support files. The lower three-primary and full pro-three quotient are cyclic for every actual simple-threefold IHS source. New genuine separating-cuff genus reductions, exact crossing floors, and specified square-middle pair recognition sharpen the route. Independently audited API candidates provide integral/pro-p structure and limited same-source infection mechanisms; arbitrary source forcing remains open.
+
+[Previous R745: Full marked sixteen-defect recognition and integral twist rigidity](research/R745-full-marked-sixteen-defect-recognition-and-integral-twist-rigidity.md).
 
 [Previous R744: Fibered unit-linking normalization and actual relative graph transfers](research/R744-fibered-unit-linking-normalization-and-actual-relative-graph-transfers.md).
 
