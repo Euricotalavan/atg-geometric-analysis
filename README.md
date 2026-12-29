@@ -6,7 +6,9 @@ Which metric spaces admit one compatible system of tensor spectral prices? This 
 
 [English manuscripts, PDFs and verification programs](#manuscripts)
 
-**Latest topology research update (R691):** [Actual marked-pair isolation, meridional torus obstructions, and complete three-double preserved coverage](research/R691-actual-marked-pair-isolation-meridional-torus-obstructions-and-complete-three-double-preserved-coverage.md) — 18 independently reviewed notes and 23 reproducibility files. Results retain their stated hypotheses; no general Poincaré proof is claimed.
+**Latest topology research update (R692):** [Lowest-seam monodromy, global marked-sphere pressure, and actual two-bank recognition](research/R692-lowest-seam-monodromy-global-marked-sphere-pressure-and-actual-two-bank-recognition.md) — 18 independently reviewed notes and 4 reproducibility files. Results retain their stated hypotheses; no general Poincaré proof is claimed.
+
+[Previous R691: Actual marked-pair isolation, meridional torus obstructions, and complete three-double preserved coverage](research/R691-actual-marked-pair-isolation-meridional-torus-obstructions-and-complete-three-double-preserved-coverage.md).
 
 [Previous R690: Complete axis separation without homology assumptions, actual threshold pruning, and cap-matching defects](research/R690-complete-separation-without-homology-and-actual-threshold-pruning.md).
 
