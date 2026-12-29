@@ -1,0 +1,25 @@
+# The actual same-disk determinant twist has an exact Arf tuning criterion and a low-genus even Kirby remainder register
+
+R748 precise follow-up to the actual Arf obstruction @20:43:36.031163Z6389B. Supply the genuine marked HMT same-source, disk-retaining opposite-oriented twist family whose actual lower symmetrized Seifert matrix is S(n)=S−6n vvᵀ in one actual disjoint Seifert basis, 3∤B₀=vᵀadj(S)v, as independently reviewed in R747 @20:13:47.166159Z10522B and R748. Here S=V+Vᵀ has odd determinant and V−Vᵀ is the genuine integral unimodular surface intersection matrix.
+
+The exact result is: this actual one-parameter family permits a prescribed lower Arf value simultaneously with every specified positive three-adic determinant valuation if and only if that Arf value is already present or the mod-two quadratic evaluation computed below is 1. In the latter case both values are available, retaining the original Q, the actual disk-bearing R and L. Nothing here forces that quadratic value to be 1 for arbitrary actual disk-preserving access.
+
+## 1. Exact finite arithmetic and true Seifert marking
+
+Over F₂ the reduction S̄ is a nonsingular alternating matrix, since modulo 2 it equals the surface intersection form. Its inverse is also alternating: if x=S̄ y, then xᵀS̄⁻¹x=yᵀS̄y=0. Thus B₀ is even. Define u=S̄⁻¹v̄ in the actual mod-two Seifert surface homology basis, and use its genuine quadratic form q_V(u)=uᵀV̄u on that vector. Then
+                       B₀ ≡ 2q_V(u) (mod4).
+Indeed choose an integral lift w of u. Write v=Sw+2z with z integral. Over the localization Z_(2), S is invertible, and
+       vᵀS⁻¹v = wᵀSw +4wᵀz+4zᵀS⁻¹z ≡ wᵀSw (mod4).
+Multiply by the odd D=det S. Since wᵀSw=2wᵀVw is even, multiplication by odd D leaves its residue modulo four unchanged. This is the asserted exact q formula; it is independent of the choice of w.
+
+The actual signed determinant is D_n=D−6nB₀. In particular D_n≡D+4n q_V(u) (mod8). The ordinary Alexander Arf criterion for a knot in S³ is Arf=0 for determinant residue ±1 mod8 and Arf=1 for ±3 mod8 (sign convention on D is immaterial). Adding four to an odd residue interchanges these two classes. Consequently
+                       Arf(K_n)=Arf(K)+n q_V(u)  in F₂.
+For every prescribed e≥1 the earlier same-source actual 3-adic prescription reduces to one nonempty residue class modulo 3^e for n (choose the divided-by-3 affine value congruent to 3^{e−1} modulo 3^e). This modulus is odd. Prescribing either parity of n is compatible. Thus if q_V(u)=1 choose the Arf-zero and exact e≥2 member in this SAME genuine disk-preserving family, with its marked signed L and source Q intact. If q_V(u)=0 this one family retains its Arf forever. There is no implication from the 3-unit condition on B₀ to this independent mod-four evaluation; the 3-unit condition is merely about v against the actual 3-kernel. Nor has an actual alternative HMT access with q=1 been forced. In both cases the actual extension and ribbonization, when e≥2, preserve the chosen boundary K_n and actual upper disk-bearing ramification marking.
+
+## 2. Genuine low-genus lattice conclusion, not geometric recognition
+
+In the L=±2 marked extending lane, the actual primitive characteristic isolation by real Kirby slides leaves an even unimodular linking matrix B of rank 2g and signature σ(W)−L/2, whether or not its actual characteristic component is an unknot. If g≤3 then the absolute signature is at most 2g≤6, and an even unimodular integral form has signature divisible by eight. Hence the signature is zero, and the marked genuine spin-Arf congruence implies μ(Q)=Arf(K). The indefinite even unimodular form in this rank and signature is the orthogonal sum of g hyperbolic planes (for g=0 the remaining matrix is empty), by the standard integral classification; in ranks 2,4,6 this also follows by its usual hyperbolic primitive splitting. This is an algebraic statement about the actual linking form. Using elementary integral basis changes as actual oriented Kirby slides of the remaining real components, it can be displayed as zero-framed pairs of components with linking +1 within each designated pair and pairwise linking zero otherwise, retaining the marked isolated characteristic row. These are actual slides, but the designated pairs need not be geometric Hopf links. There is no further genuine cancellation from the linking matrix alone.
+
+If the actual characteristic component is independently proved to be a geometric unknot, the true blowdown gives a spin 2-handlebody of rank 2g with the same Q. In the low-genus case just considered its actual remainder linking matrix is hyperbolic. Its actual attaching curves and their complement remain unclassified. Even with Arf zero, hyperbolic matrix does not furnish actual handles that cancel, and no arbitrary spin filling or arbitrary simply connected boundary is recognized by this arithmetic.
+
+Independent hostile whole requested.

@@ -1,0 +1,28 @@
+# A genuine wider own-mate annular stack must have a real outside blocking mate and an odd inner register on the knot side
+
+Supply the actual simple threefold knot cover, embedded ramification disk D, and normalized physical isolated double circles as in the adjacent own-mate veto @20:37:52.442582Z9839B. Let E be the genuine annular region between nested isolated physical double circles λ₁, λ₂ which are mates of each other over the same literal lower circle a. E has no singleton marks, triples, or nonisolated graph. Allow finitely many intermediate isolated circles in int E, each essential in E (this is the actual annular-stack setting). Require that each intermediate circle has its actual mate strictly outside E. Equivalently the only physical double pair entirely in E is its two endpoint circles. No same-plane multiple or artificial paired incidence is permitted.
+
+Then p(E), identifying only its two endpoint circles, is a genuinely embedded lower creased torus T disjoint K. Its seam a has identity monodromy, and its image in the integer homology of the K-CONTAINING complementary side W is nonzero. There is at least one real intermediate mate outside E. More precisely let F be the inner disk bounded by λ₁, and G the outer annular region between λ₂ and R. The retained collars immediately outside E lie on the same true lower side as each other.
+
+* If that side is W, an ODD number of the intermediate physical circles in E have mates in int F.
+* If that side is V, at least one intermediate physical circle in E has its actual mate in int G.
+
+These are genuine obstruction registers, not a uniform stack length bound. They do not assert that a suitable wider band exists or that every wider own-mate interval is unmarked/injective except its endpoint pair.
+
+## 1. Real torus and homology slope
+
+The exact ordinary double graph guards make p injective on int E, because any two antecedents in int E would be an intermediate paired mate in E forbidden by hypothesis. There is no other boundary-to-interior pair. At the seam the same true two transverse ordinary half-sheet rays produce the embedded corner; compactness and the exclusion of an embedded closed Klein bottle in known S³ give exactly the genuine creased torus T as in the adjacent theorem. Cutting T along a gives the annulus E; a is primitive. Every intermediate projected circle on T comes from an essential circle in E, therefore is an embedded primitive loop parallel (unoriented) to a. In particular its class equals a in mod-two homology of T. None meets the seam. The R/J-clear hypothesis ensures all of T misses K.
+
+Mayer–Vietoris in known S³ gives H₁(T;Z) ≅ H₁(W;Z) ⊕ H₁(V;Z) ≅ Z ⊕ Z, exactly as in @20:37:52. Along a the two closed distinct degree-one lifts imply identity monodromy. An actual path in E joining an identified endpoint pair gives a loop on T of nontrivial ordinary monodromy.
+
+Unlike the adjacent case, a wider band does not give a mapped inner disk entirely on a definite side. However if the image a_W were zero, primitivity and the actual MV isomorphism would make a generate H₁(V). Identity monodromy on a then kills the whole ordinary V representation, first its sign and then its abelian A₃ image, exactly as in the adjacent theorem. The actual nontrivial boundary transport gives a contradiction. Hence a_W≠0 in the torsionfree H₁(W)=Z. This does not imply that a_W is a generator or has odd coefficient.
+
+## 2. Genuine outside crossing circles and parity
+
+The actual ordinary double graph gives D∩p⁻¹(T) = E together with precisely the individual outside physical mates of the intermediate circles. There are no other graph occurrences above T, since an additional D antecedent of a point of p(E) would be an actual physical double mate or triple forbidden by the supplied isolated-circle guard. Every such outside mate lies wholly in int F or int G and is a simple closed genuine curve. Along it pD crosses the genuine smooth T transversely, since the two actual projected ordinary sheets are transverse. The crease seam has no other antecedent. The remaining parts of F and G therefore map to actual definite complementary sides, and at all outside mates the sides switch. Near λ₁ and λ₂ the same transverse-ray corner comparison as the adjacent theorem places both retained regions on the same side.
+
+If the retained side is V, the actual connected physical outer annulus G has its inner collar mapping into V and its outer R into W, so a path from inner collar to R must meet a genuine outside mate in G. This is independent of any homological side-generator guard.
+
+If the retained side is W, use the compact actual subsurface F_W consisting of closures of all regions of F mapping to W. Its boundary is λ₁ together with every outside mate circle in int F, each once. This holds even when F has nested circles, since across each mate exactly one adjacent F region maps into W. The map p:F_W→W is a continuous map of pairs. Integral orientations give (ε₀ + Σ ε_i)a_W=0 in H₁(W;Z), with every ε_i=±1 because each boundary circle maps homeomorphically onto a genuine parallel primitive lower circle of T. Since a_W is nonzero in the torsionfree H₁(W;Z), the integer sum vanishes. Hence the number n_F of outside mate circles in F is odd, regardless of the parity of a_W.
+
+Thus the unconditional claim (under the supplied wider annular stack and actual clean embedding except its own endpoint pair) is precisely that a_W≠0, and a real outside blocking mate exists with the above parity/location. No claim a is a side generator without a_V=0, and no bound on the number of intervening circles. Independent hostile whole requested.
