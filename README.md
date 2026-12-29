@@ -6,7 +6,9 @@ Which metric spaces admit one compatible system of tensor spectral prices? This 
 
 [English manuscripts, PDFs and verification programs](#manuscripts)
 
-**Latest topology research update (R706):** [Noncellular marked genus-two veto and actual cap topology](research/R706-noncellular-marked-genus-two-and-actual-spherical-cap-topology.md) — 12 exact reviewed reports. All results retain their stated hypotheses; no general Poincaré proof is claimed.
+**Latest topology research update (R707):** [Even-marked-face source recognition and genuine prime-preserving local caps](research/R707-even-marked-face-source-recognition-and-local-prime-caps.md) — 19 exact reviewed reports. All results retain their stated hypotheses; no general Poincaré proof is claimed.
+
+[Previous R706: Noncellular marked genus-two veto and actual cap topology](research/R706-noncellular-marked-genus-two-and-actual-spherical-cap-topology.md).
 
 [Previous R705: Zero-triple lower bound ten and genuine marked lower topology](research/R705-zero-triple-ten-contact-bound-and-actual-marked-chamber-geometry.md).
 
