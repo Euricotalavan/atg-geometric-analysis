@@ -6,7 +6,9 @@ Which metric spaces admit one compatible system of tensor spectral prices? This 
 
 [English manuscripts, PDFs and verification programs](#manuscripts)
 
-**Latest topology research update (R734):** [Maximal ordinary image index, equality source ribbons, and exact marked-chart recognition](research/R734-maximal-image-index-equality-ribbons-and-marked-chart-recognition.md) — 25 independently reviewed scoped mathematical notes and 91 auxiliary files. Supplied mono null-pair multisheet maximal-index branch excluded; unused-label equality source register excluded; other exact marked-chart restrictions and same-source genus-two recognitions. Arbitrary-source forcing is still unproved.
+**Latest topology research update (R735):** [Monochrome middle classification, equality-frontier obstruction, and finite marked-chart recurrences](research/R735-monochrome-middle-classification-equality-frontiers-and-finite-recurrences.md) — 30 independently reviewed scoped mathematical notes and 174 auxiliary files. The supplied normalized monochrome equality and multisheet middle cases are excluded; the remaining singleton two-HB2 chart needs at least twelve pure triples. The supplied onecap-M1 register and both-trivial W1313 recursion are closed under their exact hypotheses. Arbitrary-source forcing remains unproved.
+
+[Previous R734: Maximal ordinary image index, equality source ribbons, and exact marked-chart recognition](research/R734-maximal-image-index-equality-ribbons-and-marked-chart-recognition.md).
 
 [Previous R733: Visible triple bound, null-pair genus-two geometry, and exact local recognition](research/R733-visible-triple-bound-null-pair-genus-two-and-exact-local-recognition.md).
 
