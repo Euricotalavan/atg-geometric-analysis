@@ -6,7 +6,9 @@ Which metric spaces admit one compatible system of tensor spectral prices? This 
 
 [English manuscripts, PDFs and verification programs](#manuscripts)
 
-**Latest topology research update (R739):** [Algebraic HMT normalization and exact contact-descent registers](research/R739-algebraic-HMT-normalization-and-exact-contact-descent-registers.md) — 20 independently reviewed scoped mathematical notes and 223 supporting exact replay files. Every orientable integral homology sphere admits an actual HMT representation with embedded ramification disk and |lk(R,J)|≤2, an algebraic rather than geometric bound. Actual opposite-sign bridge and crossed interdisk descent criteria, type310 and all-H6 [4,4]/[4,2,2] scoped exclusions are established. General geometric contact reduction remains open.
+**Latest topology research update (R740):** [Equal-surgery covers, signed polygon closure, and essential surfaces](research/R740-equal-surgery-cover-signed-polygon-closure-and-essential-surfaces.md) — 33 independently reviewed notes and 144 supporting exact files. A genuine HMT normalization gives an ordinary threefold cover between equal surgeries on knots in original Q and known S³; the classical linking congruence leaves the zero-surgery case. Actual minimal punctured spanning surfaces are essential, and specified marked chart and polygon obstructions are refined. General arbitrary-source geometric descent remains open.
+
+[Previous R739: Algebraic HMT normalization and exact contact-descent registers](research/R739-algebraic-HMT-normalization-and-exact-contact-descent-registers.md).
 
 [Previous R738: Polygon closure, rational-cap obstructions, and arbitrary-source entry](research/R738-polygon-closure-rational-cap-obstructions-and-arbitrary-source-entry.md).
 

@@ -1,0 +1,12 @@
+const F=[[0,7,4,10],[1,9,3,6],[2,11,5,8]],V=Array.from({length:24},(_,i)=>i),key=r=>String.fromCharCode(...r.map(x=>65+x));
+const perm=a=>a.length?a.flatMap(x=>perm(a.filter(y=>x!==y)).map(b=>[x,...b])):[[]];
+const norm=q=>q.map(a=>{let b=a.indexOf(Math.min(...a));return a.slice(b).concat(a.slice(0,b)).join(",")}).sort().join("|");let local=[];
+for(let sw=0;sw<2;sw++)for(let a=0;a<3;a++)for(let b=0;b<3;b++)for(let v of perm([0,1,2]))for(let m=0;m<8;m++){let z=Array(12);for(let i=0;i<3;i++){z[i]=3*sw+(i+a)%3;z[3+i]=3*(1-sw)+(i+b)%3;for(let k=0;k<2;k++)z[6+2*i+k]=6+2*v[i]+(k^(m>>i&1))}if(norm(F.map(q=>q.map(x=>z[x])))===norm(F))local.push(z)}
+let f=Array(24);for(let b=0;b<4;b++)for(let q of F){let z=q.filter(x=>x<6).map(x=>6*b+x);f[z[0]]=z[1];f[z[1]]=z[0]}
+function diag(m){let P=V.slice(),root=i=>P[i]===i?i:P[i]=root(P[i]);for(let i of V){P[root(i)]=root(f[i]);P[root(i)]=root(m[i])}let K=new Map;for(let i of V){let a=root(i);if(!K.has(a))K.set(a,K.size)}let B=new Map;for(let i=0;i<8;i++){let a=0;for(let j=0;j<3;j++)a^=1<<K.get(root(3*i+j));while(a){let p=31-Math.clz32(a);if(B.has(p))a^=B.get(p);else{B.set(p,a);break}}}return{q:K.size,e:B.size}}
+let dom=[new Map,new Map],H=[{},{}];function rec(m,remain,d){if(!remain.length){let{q,e}=diag(m),h=q+"|"+e,k=key(m);if(dom[d].has(k))throw"dup";dom[d].set(k,{m:m.slice(),q,e});H[d][h]=(H[d][h]||0)+1;return}
+let a=remain[0];for(let b of remain.slice(1)){let next=remain.filter(x=>x!==a&&x!==b);for(let k=0;k<3;k++){for(let j=0;j<3;j++){let i=3*a+j,h=3*b+(k+3-j)%3;m[i]=h;m[h]=i}rec(m,next,d)}if(!d)for(let [x,y] of Array.from({length:9},(_,i)=>[i/3|0,i%3])){let u=3*a+x,v=3*b+y,aa=[0,1,2].filter(j=>j!==x).map(j=>3*a+j),bb=[0,1,2].filter(j=>j!==y).map(j=>3*b+j);m[u]=v;m[v]=u;m[aa[0]]=aa[1];m[aa[1]]=aa[0];m[bb[0]]=bb[1];m[bb[1]]=bb[0];rec(m,next,1)}}}
+rec(Array(24),[0,1,2,3,4,5,6,7],0);
+let G=[];for(let p of perm([0,1,2,3]))for(let a of local)for(let b of local)for(let c of local)for(let d of local){let L=[a,b,c,d],g=V.map(i=>6*p[i/6|0]+L[i/6|0][i%6]);G.push(g)}
+let out=[];for(let all of dom){let seen=new Set,orbits=[];for(let k of [...all.keys()].sort())if(!seen.has(k)){let r=all.get(k),Q=new Set;for(let g of G){let m=Array(24);for(let i of V)m[g[i]]=g[r.m[i]];let a=key(m);if(!all.has(a))throw"gauge";Q.add(a)}let words=[...Q].sort();if(words[0]!==k)throw"min";for(let a of words){if(seen.has(a))throw"overlap";seen.add(a)}orbits.push({m:r.m,q:r.q,e:r.e,n:Q.size,pass:r.q+1<=2*r.e,words})}out.push({total:all.size,orbits,pass:orbits.filter(x=>x.pass).length})}
+return{out,H,local,F};
