@@ -6,7 +6,9 @@ Which metric spaces admit one compatible system of tensor spectral prices? This 
 
 [English manuscripts, PDFs and verification programs](#manuscripts)
 
-**Latest topology research update (R735):** [Monochrome middle classification, equality-frontier obstruction, and finite marked-chart recurrences](research/R735-monochrome-middle-classification-equality-frontiers-and-finite-recurrences.md) — 30 independently reviewed scoped mathematical notes and 174 auxiliary files. The supplied normalized monochrome equality and multisheet middle cases are excluded; the remaining singleton two-HB2 chart needs at least twelve pure triples. The supplied onecap-M1 register and both-trivial W1313 recursion are closed under their exact hypotheses. Arbitrary-source forcing remains unproved.
+**Latest topology research update (R736):** [Monochrome spine closure, mixed rank, and genuine cap registers](research/R736-monochrome-spine-closure-mixed-rank-and-genuine-cap-registers.md) — 27 independently reviewed scoped mathematical notes and 88 supporting replay files. The supplied normalized monochrome I=4 four-plus-four chart is excluded for all triple counts; mixed frontier groups and actual marked meridians are narrowed. Exact finite OO8, OO6 and all-H6 branch exclusions and the D16 external-service narrowing retain their geometric hypotheses. Arbitrary-source forcing remains unproved.
+
+[Previous R735: Monochrome middle classification, equality-frontier obstruction, and finite marked-chart recurrences](research/R735-monochrome-middle-classification-equality-frontiers-and-finite-recurrences.md).
 
 [Previous R734: Maximal ordinary image index, equality source ribbons, and exact marked-chart recognition](research/R734-maximal-image-index-equality-ribbons-and-marked-chart-recognition.md).
 
