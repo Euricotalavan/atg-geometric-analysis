@@ -6,7 +6,9 @@ Which metric spaces admit one compatible system of tensor spectral prices? This 
 
 [English manuscripts, PDFs and verification programs](#manuscripts)
 
-**Latest topology research update (R698):** [Reviewed six-contact residues and relative spine constructions](research/R698-reviewed-six-contact-residues-and-relative-spine-constructions.md) — 12 exact reviewed reports. All results retain their stated hypotheses; no general Poincaré proof is claimed.
+**Latest topology research update (R699):** [Same-source hyperbolic lower-knot normalization and exterior structure](research/R699-same-source-hyperbolic-lower-knot-normalization-and-exterior-structure.md) — 11 exact reviewed reports. All results retain their stated hypotheses; no general Poincaré proof is claimed.
+
+[Previous R698: Reviewed six-contact residues and relative spine constructions](research/R698-reviewed-six-contact-residues-and-relative-spine-constructions.md).
 
 [Previous R697: Corrected prism exterior recognition and fixed-projection contact bound six](research/R697-corrected-prism-exterior-recognition-and-primary-contact-six-bound.md).
 
