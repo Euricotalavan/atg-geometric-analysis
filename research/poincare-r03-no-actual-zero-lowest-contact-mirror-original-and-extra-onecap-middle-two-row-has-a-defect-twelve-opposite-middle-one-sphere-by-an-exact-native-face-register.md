@@ -1,0 +1,72 @@
+# No actual zero-lowest-contact mirror original and extra onecap M2 row has a defect-twelve opposite M1 sphere, by an exact native face register
+
+**R722 genuine finite necessary exclusion of the remaining specified extra-onecap zero-j row.** Supply the actual complete-active-disk b8,s_m4,n_m8,t=2 mod8>0,M3 fixed-projection eligible known-ball minimum and the mirror original plus ONE additional one-square-cap M2 torus, all actual M1 boundaries spherical, both true native octagons O0,O1 on the actual common opposite M1 sphere A. Supply actual D_A=12 and zero TOTAL genuine lowest-theta omitted-arc contact of the two M2 singleton banks with P0, exactly the remaining actual genus-three marked row of @07:12:33.928622Z11897B. Then this supplied row is impossible by two independent exact necessary ribbon replays. We do NOT prove a general HB3 recognition or force its exposed theta route subgroup to be cyclic/free-factor; instead its specified actual contact chart already violates the true M1 spherical face register. D8 was separately excluded @07:30:23.082459Z10151B; positive lowest contact by @07:07:16.865025Z11950B. No arbitrary complete-disk M3 or global b8/source claim. All finite matchings below are necessary domains, not claims of chart realization.
+
+## 1. Actual component geometry fixes the native roster and excludes O sides from the F_L rim
+
+The exact original chart budgets and true middle-rim identities are @04:42:34.996837Z12377B, @04:42:09.340675Z5137B. Here O0 and O1 are distinct actual M2 onecap torus native octagonal disks, halfdegree4 each, together contributing actual D=8. Their opposite M1 sphere A has D=12. Its true lowest cap count is therefore five, with total genuine cap corner/edge-side occurrences 22 once F_L included. Indeed the unique genuine lowest hexagonal cap F_L must be on A: on every other actual M1 spherical boundary D=0, the connected native graph all degree2 gives one normal square cycle belt with two distinct actual cap lengths equal. It cannot contain a sole length6 cap. All other lowest thresholds are genuine cube spheres. Thus A's actual complete cap rim lengths are \(6,4,4,4,4\).
+
+The remaining positive native defect four is either one octagonal disk or two hexagonal disks; no other positive even decomposition. In the first case every genuine native halfdegree on A is even, whereas its connected actual bipartite M1 disk-band graph has degree sum11 in EACH ordinary exterior color (edge count11), contradiction. Hence the only genuine remaining positive native disks are TWO hexagons, with halfdegree3 each and opposite actual coherent colors (the only two odd degrees in the whole graph; sums11/11). All other native disks squares degree2. The true connected A ribbon has eight nodes by sphere Euler \(8-11+5=2\). All this is exactly the actual earlier marked row budget @07:12:33 §1.
+
+The actual total-zero-contact guard means NO h0 side occurrence of the actual F_L cap face walk can belong to either original native octagon O0 or O1. Indeed both real h0 side occurrences along each genuine lowest theta edge belong to the same actual M2 occupancy-two quadrant, and an O_i side there would put the literal omitted exterior arc in that removed actual M2 singleton bank. At its true two other exterior F_L lift sides the corresponding page direction is that same actual h0 side, not an arbitrary projected value. Zero total contact is exactly what guarantees the F_L cap rim walk uses no occurrence of either O_i. This is the actual local contact/ordinary sector statement of @07:07:16 §2 and @07:12:33 §1.
+
+In the actual coherent M1 color assignment the two octagons cannot have the same color. If they did, their common degree sum eight plus the required one odd hexagon degree3 would exhaust the whole color sum eleven. Thus the F_L true three occurrences of that color (colors alternate along its real even cap rim) would all be occurrences of that degree-three native hexagon, because O0 and O1 cannot occur on F_L. But a degree-three native node cannot appear three times along a genuine face walk of length six in a connected bipartite planar graph of minimum degree two: all three incident edges would have both sides on that face, hence be bridges; the walk must traverse all three twice and must make a nonempty excursion before reversing at any neighbor (minimum degree two). This exceeds six. This is the actual repeated-corner lemma @07:01:04.376359Z20656B §1(b), not an abstract cap-size bound. Therefore the two actual octagons have OPPOSITE coherent colors.
+
+Name the two color classes by choosing color0 to contain O0. Each actual color then consists of its one degree-four O, one degree-three H, and two degree-two S nodes. Indeed 4+3=7, leaving degree sum4, and the four square nodes repartition two/two. Give the native nodes the freely chosen labels
+\[
+ (O_0,H_0,S_0,S_1;\ O_1,H_1,S_2,S_3),
+ \qquad (4,3,2,2;\ 4,3,2,2).
+\]
+Here the two H denote the actual distinct hexagon disks, NOT a handlebody, and the order of the two square nodes in each real color can be chosen arbitrarily solely for the enumeration gauge. All native nodes are true distinct physical disks on A.
+
+The actual F_L rim has three corner/side occurrences per color, none O. Each degree-two native node occurs at most once on this genuine length-six face: a repeated degree-two node forces its two edges to be bridges (both sides same face), and the genuine path of the two bridges traversed out/back already costs four edges; at each opposite side a positive even excursion is necessary because endpoints degree≥2 and bipartite, costing at least four more, contradiction. Thus each actual H_i appears at least once on F_L (its two square nodes alone can contribute at most two). By the above degree-three lemma it appears at most twice. The only actual per-color F_L occurrence patterns are H once and both different square nodes once, or H twice and one square once. These restrictions are used in the first replay; the second deliberately drops the repetition bounds except the necessary presence of H0, exploring a larger conservative finite domain. They do NOT assume that a particular actual cap match is realized or force ordinary action on a differently connected region.
+
+## 2. Actual oriented native ribbon slots and the complete finite search domains
+
+The actual connected M1 disk-band graph uses the true h1 native band slots (there are 22), cyclic successor \(\rho\) around each native disk in the chosen genuine orientation, and fixed-point-free genuine band-mate involution \(\tau\). The ordinary oriented ribbon face successor is \(\sigma=\rho\tau\), rightmost first, with actual cap side occurrences ending at the given slots as in @05:09:33.291100Z14144B. This is the actual side-occurrence convention: traversing a band from a to \(\tau(a)\) and around its adjacent real native wedge to \(\rho\tau(a)\) is the actual successive directed cap-side slot. Thus the genuine F_L cap gives one length-six cycle of \(\sigma\), listed as six actual DISTINCT halfedge slots in order, even if some real native node names repeat. The other four genuine cap cycles have length4. The actual connected sphere condition is used by requiring precisely these face lengths, which would imply Euler characteristic two for this orientable ribbon graph with v=8,e=11.
+
+Fix consecutive labeled slots for each of the above eight native nodes in its actual cyclic order; this is always possible by choosing an arbitrary cyclic initial side on each actual disk. The global orientation may be chosen either way, actual degrees and cap lengths unchanged; no reflection symmetrization of actual ordinary labels is needed. The coherent colors force every true \(\tau\) matching between colors (native sides across the h1 band have opposite actual exterior labels), with exactly eleven slots in each color class. Since the actual F_L cycle contains H0, choose its cyclic start at an occurrence of H0 and choose H0's local cyclic initial slot to be that one, i.e. F_L begins at H0 slot0. If H0 occurs twice, either occurrence may be selected as start; both possible relative second-slot positions are covered. This gauge does not restrict the actual projection or a cap phase; the native slots are just local names chosen for an actual ribbon graph, not prescribed global corner identifiers.
+
+For a proposed sequence of six distinct F_L slots \(a_0,\ldots,a_5\), the genuine relation that they are successive \(\sigma\) values imposes the six actual equations
+\[
+                 \tau(a_j)=\rho^{-1}(a_{j+1}) \quad (j\bmod6).
+\]
+Involutivity also imposes the reverse mate equations. If any two equations conflict, the sequence cannot be an actual face. If some equations prescribe the same genuine unordered band (because both sides of a true band occur in the same face), count that band ONCE; this is not a distinct-edge assumption. When consistent, keep all these actual fixed pairings and enumerate all residual perfect bijections between the unmatched slots of the two colors. Connectivity and actual complete cap face cycles are then checked on the entire graph. No other cap-side incidences, h0 pairings, cube adjacencies or native realization tests are imposed. Thus even a permissive relaxed domain is sufficient for the contradiction.
+
+The first independent algorithm uses the true per-color occurrence patterns of §1 and the local cyclic-label gauge:
+- Plus side beginning at H0: if H0 occurs once, two square names may be assigned in their occurrence order, and their cyclic slot origins chosen at those occurrences; this gives [H0,S0,S1]. If H0 twice, the other H slot is offset1 or2 in its true three-cycle; the sole square may be named S0 and its used slot0. Its position is one of the two other even positions. Total five candidate plus sequences.
+- Minus side: if H1 once, it occupies one of three minus positions, square names allocated in their occurrence order, and all three unique occurring slots are the arbitrary native cyclic starts. If H1 twice, choose which of three positions holds the sole square, again name it S2 and its used slot0, and first H1 occurring slot0 with second slot1 or2. Total nine candidate minus sequences.
+Interleave actual plus/minus sequences. All possible coherent F_L face patterns of any actual chart are thereby covered among 45 choices, with actual rotation gauges chosen as indicated; no assumption that the face is simple. The first algorithm uses these 45 canonical sequences, actual mate consistency, then recursive residual opposite-color matching. Labels of unused square disks are arbitrary. The original O disks have no prescribed originating phase, so choosing their own consecutive cyclic labels is unconstrained.
+
+The second algorithm avoids EVEN these square and H1 renaming gauges and the per-color repetition bounds. It fixes only the necessary H0-start gauge and recursively lists directed paths of six distinct alternating-color slots, no O slots, on the freely fixed native cycles. Each next slot forces the genuine actual partial involution above; conflict checked immediately, and closing the face requires the last mate equation as well. Thus it enumerates a larger relaxed domain retaining all square local offsets and H1 local offsets. After each consistent closing it enumerates every residual opposite-color bijection by in-place permutations, and independently tests connectivity and cap cycles. Any physical chart must enter both searches, even if the first enumeration's local canonical count were not trusted, since the second needs only initial H0 slot0 relabeling.
+
+## 3. Exact archived independent replays, complete output
+
+All paths use prefix
+poincare-r03-r722-extra-onecap-zeroj-D12-sphere-register-
+and exact current stamps:
+- A-source.js @07:33:22.501112Z2031B; A-raw.json @07:33:24.502631Z4929B.
+- B-source.js @07:33:26.500085Z2271B; B complete raw split into B-raw-part-1.txt @07:33:35.772791Z40000B, B-raw-part-2.txt @07:33:38.618369Z37813B (concatenate exact ASCII with NO separator), manifest B-raw-manifest.md @07:33:40.736297Z295B.
+Run both independently with Function(source)(). JSON.stringify returned exact object compares to A raw or concatenated B raw respectively. The archives preserve every actual enumerated pattern, its mate consistency or successful close, all completion and connected counts, per-pattern complete connected sorted rim-length histograms and all actual sphere survivors (none), not merely the aggregate totals. No need to compare labeled pattern counts across the different enumeration gauges.
+
+The exact A results: 45 sequences, 5 consistent partial mate involutions, 1800 completed opposite-color matchings, 288 connected full native ribbon graphs, 0 actual sphere cap roster.
+
+The exact B results: 1587 attempted final face closures with all preceding mate equations consistent, 675 consistent closed F_L cycles, 259200 completed opposite-color matchings, 55296 connected full native ribbon graphs, 0 actual sphere cap roster.
+
+All connected cap-rim length histograms, prior to rejecting the sphere target, are as follows:
+
+| actual sorted rim-cycle lengths | A count | B count |
+|---|---:|---:|
+|6,6,10|64|12288|
+|4,6,12|32|6144|
+|6,8,8|48|9216|
+|2,6,14|96|18432|
+|2,2,4,6,8|32|6144|
+|2,2,6,6,6|16|3072|
+|4,4,4,4,6 (REQUIRED)|0|0|
+
+The exact full connected support is identical in both independently labeled searches (the observed count ratio192 is only a numerical cross-check, not an enumeration quotient premise). Some connected ribbon graphs have five rim cycles but the wrong actual rim lengths (including genuine forbidden digons); none have the supplied complete lowest sphere cap list. A and B raw survivor lists empty.
+
+## Scope
+
+Any genuine chart in the stated actual D12 extra-onecap total-zero-contact branch has the above eight true native disks, actual opposite O colors, actual F_L rim avoiding O and actual cap lengths; hence falls into these exhaustive necessary matching domains of its own connected oriented M1 sphere. No candidate has the actual required cap list. This excludes this particular previously marked HB3 residual without asserting more about arbitrary embeddings of a rank-two route subgroup, general genus-three recognition, old p extension, or arbitrary chart forcing. D8 was separately excluded by the actual cube-edge incidence proof @07:30:23; positive total lowest contact by @07:07:16. No public mutation. QED pending exact independent hostile proof review and fresh archive replays.

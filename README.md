@@ -6,7 +6,9 @@ Which metric spaces admit one compatible system of tensor spectral prices? This 
 
 [English manuscripts, PDFs and verification programs](#manuscripts)
 
-**Latest topology research update (R721):** [Per-cap genus recognition and marked cap reassembly](research/R721-per-cap-genus-recognition-and-marked-cap-reassembly.md) — 22 independently reviewed scoped proof notes and four replay artifacts, including per-cap genus at most two without a total genus budget, original-direction four-cap reassembly, conditional Seifert companion recognition and bounded actual spine complexity. Arbitrary-source forcing is not proved.
+**Latest topology research update (R722):** [Finite companion recognition and mixed four-plus-four reduction](research/R722-finite-companion-recognition-and-mixed-four-plus-four-reduction.md) — 19 independently reviewed scoped proof notes and 14 replay artifacts, including actual finite companion recognition, mirror extra-cap exclusions, mixed 4+4 reduction and genuine complexity-eight tools. Arbitrary-source forcing is not proved.
+
+[Previous R721: Per-cap genus recognition and marked cap reassembly](research/R721-per-cap-genus-recognition-and-marked-cap-reassembly.md).
 
 [Previous R720: One-visible separators, four-cap reassembly, and mixed negative-center recognition](research/R720-one-visible-separators-fourcap-reassembly-and-mixed-negative-center.md).
 

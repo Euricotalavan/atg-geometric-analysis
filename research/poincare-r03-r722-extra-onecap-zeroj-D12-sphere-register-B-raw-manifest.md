@@ -1,0 +1,1 @@
+B raw serialized JSON exact split into 2 contiguous ASCII parts; concatenate part-1 then part-2 with no separator. Total 77813 bytes, parts lengths 40000 and 37813. Source Function(Btext)() JSON.stringify output exactly equals concatenated raw. All patterns and per-pattern histograms preserved.
