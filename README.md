@@ -6,7 +6,9 @@ Which metric spaces admit one compatible system of tensor spectral prices? This 
 
 [English manuscripts, PDFs and verification programs](#manuscripts)
 
-**Latest topology research update (R708):** [Two-mark punctured-prime recognition and four-odd-face crossing lower bound](research/R708-two-mark-punctured-prime-recognition-and-odd-face-crossing-bound.md) — 17 exact reviewed reports. All results retain their stated hypotheses; no general Poincaré proof is claimed.
+**Latest topology research update (R709):** [Four-contact actual-prime and JSJ reductions](research/R709-four-contact-actual-prime-and-jsj-reductions.md) — five independently reviewed core reports. All results retain their actual-cover hypotheses; no general Poincaré proof is claimed.
+
+[Previous R708: Two-mark punctured-prime recognition and four-odd-face crossing lower bound](research/R708-two-mark-punctured-prime-recognition-and-odd-face-crossing-bound.md).
 
 [Previous R707: Even-marked-face source recognition and genuine prime-preserving local caps](research/R707-even-marked-face-source-recognition-and-local-prime-caps.md).
 
