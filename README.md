@@ -6,7 +6,9 @@ Which metric spaces admit one compatible system of tensor spectral prices? This 
 
 [English manuscripts, PDFs and verification programs](#manuscripts)
 
-**Latest topology research update (R744):** [Fibered unit-linking normalization and actual relative graph transfers](research/R744-fibered-unit-linking-normalization-and-actual-relative-graph-transfers.md) — 52 independently reviewed mathematical notes and 235 support files. An unmarked same-source fibered, strongly quasipositive, chiral hyperbolic branch can retain linking nonzero modulo three (not the old ramification disk or absolute linking two). Genuine normalized four-contact separating-circle and marked relative graph transfer results sharpen the independent route; all actual supplied sixteen-defect forest components are recognized. General source forcing remains open.
+**Latest topology research update (R745):** [Full marked sixteen-defect recognition and integral twist rigidity](research/R745-full-marked-sixteen-defect-recognition-and-integral-twist-rigidity.md) — 35 independently cross-reviewed mathematical notes and 43 support files. The supplied complete sixteen-defect known-bank charts are recognized, and the actual integral deck norm kernel and normalized transfer defect are preserved by the specified opposite-strand twists. Embedded singleton-access and genuine odd-twist linking operations refine the marked geometry. General source forcing remains open.
+
+[Previous R744: Fibered unit-linking normalization and actual relative graph transfers](research/R744-fibered-unit-linking-normalization-and-actual-relative-graph-transfers.md).
 
 [Previous R743: Contact-first hyperbolic normalization and integral geometric genus reduction](research/R743-contact-first-hyperbolic-normalization-and-integral-geometric-genus-reduction.md).
 

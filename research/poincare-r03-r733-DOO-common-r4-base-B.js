@@ -1,0 +1,5 @@
+const m=Array(16).fill(-1),N=[0,1,2,3,4,5,3,2,1,0,0,5,4,3],stat={all:0,conn:0,cap:0,pair:0},raw=[];
+function nd(i){return i<6?0:i<10?1:i<14?2:3}function rho(i){return i<6?(i+1)%6:i<10?6+(i-5)%4:i<14?10+(i-9)%4:i^1}
+function test(){stat.all++;let par=[0,1,2,3];function root(i){while(par[i]!==i)i=par[i];return i}for(let i=0;i<16;i++)par[root(nd(i))]=root(nd(m[i]));if(new Set(par.map((_,i)=>root(i))).size!==1)return;stat.conn++;let U=new Set(Array.from({length:16},(_,i)=>i)),cap=[];while(U.size){let x=U.values().next().value,c=[x];U.delete(x);let y=rho(m[x]);while(y!==x){c.push(y);U.delete(y);y=rho(m[y])}if(c.length!==4)return;cap.push(c)}if(cap.length!==4)return;stat.cap++;
+ let L=[];for(let i=0;i<14;i++)if(m[i]>i&&m[i]<14)L.push([i,m[i],N[i],N[m[i]]]);let pairOK=L.every(x=>x[2]!==x[3])&&new Set(L.map(x=>Math.min(x[2],x[3])*6+Math.max(x[2],x[3]))).size===L.length;if(pairOK)stat.pair++;raw.push({m:m.slice(),cap,L,pairOK})}
+function rec(){let i=m.lastIndexOf(-1);if(i<0){test();return}for(let j=0;j<i;j++)if(m[j]<0){m[i]=j;m[j]=i;rec();m[i]=m[j]=-1}}rec();raw.sort((a,b)=>a.m.join(",").localeCompare(b.m.join(",")));return{stat,raw};

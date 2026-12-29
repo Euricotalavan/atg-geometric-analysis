@@ -1,0 +1,1 @@
+let rows=[],yes=[],remain=[],hist={};for(let [id,j,max,C]of F.rows){if(max<=3)continue;let x=R.out[id],y=x.rem[j];let tag=C.every(c=>c[2]+c[3]<=3||c[3]===0)?"forest":x.H.length===4&&y.beta===3&&y.c>=4?"parallel":"remain";rows.push([id,j,tag]);if(tag==="remain"){remain.push([id,j]);hist[x.H.length]=(hist[x.H.length]||0)+1}else yes.push([id,j,tag])}return{rows,yes,remain,hist};

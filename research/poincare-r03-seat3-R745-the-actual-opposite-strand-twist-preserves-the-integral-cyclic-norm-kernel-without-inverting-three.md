@@ -1,0 +1,42 @@
+# The actual opposite-strand twist preserves the integral cyclic norm kernel without inverting three
+
+R745 exact strengthening of the genuine peripheral filling comparison in research/poincare-r03-seat3-R745-an-actual-opposite-strand-Montesinos-twist-preserves-the-entire-localized-noninvariant-cyclic-Alexander-module-and-its-rational-pairing.md @18:55:10.231771Z14415B. Retain every actual geometric hypothesis there, in particular the same drilled infinite cyclic ordinary covering, connected nontrivial degree-three torus lifts, exact diagonal marked slope map, actual normalized zero surgeries on knots in integral homology spheres, compatible primitive exponents and deck actions c,t. We use integral coefficients throughout. No assertion about arbitrary equivalent surgery descriptions.
+
+**Conclusion.** All the genuine upper integral modules ker(1+c+c²) are canonically isomorphic via the actual common drilled upper norm kernel, with its actual t and c actions. The submodule image(c−1) is also carried exactly to image(c−1), so the integral quotient ker(1+c+c²)/image(c−1) and its actual t action are unchanged. This strengthens localized invariance; it does not state that the entire integral module including the invariant sector or its extension is unchanged.
+
+## 1. Genuine filling kernel is generated freely by the actual indexed meridian slopes
+
+Write X=Ẑ_u and Y=Ẑ_l for the common ordinary infinite cyclic drilled upper/lower spaces of the cited theorem. Write X_n,Y_n for the filled upper and lower spaces in the actual n comparison. Write M_X=H1(X;Z), M_Y=H1(Y;Z), U_n=H1(X_n;Z), V_n=H1(Y_n;Z), and denote the covering projection on common homology p and on filled homology p_n. The actual filled upper spaces are regular C3 covers of the filled lower spaces. Use P,P_n for the integral transfer maps of these finite ordinary coverings. They commute with the inclusion maps, because transfer is the sum of all lifts of each actual singular simplex and the common regions are full inverse images.
+
+Each indexed boundary torus downstairs has exactly ONE connected degree-three upstairs torus; the geometric filling meridian upstairs maps degree one onto the downstairs filling meridian, and every downstairs meridian has three separate degree-one lifts. The actual indexed relative H2 groups of the fillings are direct sums of copies of Z, with basis the oriented true meridian disk, and relative H1 is zero. These are the actual pair excision groups for (X_n,X) and (Y_n,Y), with the same locally finite argument as in the cited theorem. Each module of relative H2 is a free cyclic module over Λ=Z[t,t⁻¹], where one generator is the meridian disk over a chosen index, and all remaining generators are its actual translates. One may also work as indexed direct sums. The same actual t shifts levels upstairs and downstairs.
+
+We verify that H2(X_n) and H2(Y_n) have zero Λ-rank over Q(t). Each actual X_n,Y_n is an infinite cyclic cover of a genuine closed oriented zero-surgery manifold on a knot in an integral homology sphere. The compact underlying manifold has finite CW type and Euler characteristic zero; its cyclic cellular chain complex over Q[t,t⁻¹] has alternating rank zero. H0 is torsion, H1 is the knot Alexander module, torsion, and H3 is zero by ordinary noncompact connected 3-manifold homology. Euler characteristic over the field Q(t) gives H2 rank zero. The same applies on each side. Since the integral H2 maps to the relative H2 module, which is Λ-free, the map vanishes: every element is annihilated by some nonzero integral Laurent polynomial after clearing the rational localization denominators. Thus the genuinely induced exact integral sequences are
+    0 → K_X(n) → M_X → U_n → 0,
+    0 → K_Y(n) → M_Y → V_n → 0,
+where K_X(n),K_Y(n) are free Λ modules on the actual upper/lower filling meridian homology classes at the chosen level. There is no assertion that these fixed kernel submodules of the drilled spaces coincide as n varies.
+
+For clarity, the H1 assertion used above has an actual ordinary knot argument independent of any reciprocal factorization. The zero-filling solid torus lifts to D²×R, its boundary to S¹×R, and the latter S¹ is the genuine preferred longitude. It is null-homologous in the cyclic knot exterior because a genuine Seifert surface lies in the exponent-zero subgroup and lifts. Mayer–Vietoris then identifies H1 of the filled infinite cyclic cover with the ordinary knot Alexander module. An actual integral Seifert matrix gives a square presentation tV−Vᵀ, determinant a nonzero Laurent polynomial Δ with Δ(1)=±1 (the knot lies in an integral homology sphere). In particular H1 has no abelian p-torsion for ANY prime p: if px=(tV−Vᵀ)y, reducing modulo p gives y=0 modulo p, since the determinant remains a nonzero polynomial over F_p and the ring is a domain. Thus y=pz and x=(tV−Vᵀ)z. This proves the claimed torsion-free abelian property for both U_n,V_n. Consequently M_X and M_Y are also torsion-free abelian, by their genuine kernel exact sequences with torsion-free K_X(n),K_Y(n).
+
+## 2. Integral mark of each filling kernel: projection is an isomorphism and transfer is three times its inverse
+
+The actual projection of a true upper filling meridian disk boundary has degree one onto the lower meridian disk boundary. With coherent orientation and matching deck index this means
+    p|K_X(n) : K_X(n) → K_Y(n)
+is an isomorphism of free Λ modules. Conversely each lower meridian slope circle has three degree-one lifts in the same connected upper boundary torus. They are homologous to the same genuine upper meridian class, with equal orientation by actual degree-one local meridian covering. Therefore
+    P(k) = 3 (p|K_X(n))⁻¹(k),  k∈K_Y(n).
+There is no division by three in this identity. Also each K_X(n) is pointwise fixed by c, since the genuine connected boundary torus has translation deck homotopies preserving all its slope homology classes. Projection and transfer satisfy the exact ordinary chain-cover identities
+    p P = 3,   P p = N:=1+c+c²
+on the common drilled homology, and likewise in the filled homology. These hold for the actual noncompact covers as finite covering transfer; finite chains have precisely three lifts. The actual deck t conjugates c→c⁻¹, so N and ker N and image(c−1) are t-stable.
+
+## 3. Surjectivity on the norm kernel without localization
+
+The map M_X→U_n sends the common integral ker N into the filled integral ker N. It is injective on that submodule: an element in K_X(n) fixed pointwise by c and killed by N is killed by 3, hence zero since K_X(n) is abelian torsion-free.
+
+Let u∈U_n satisfy Nu=0. Then p_n(u)=0, because 3p_n(u)=p_n(Nu)=0 and V_n is abelian torsion-free (proved above). Choose an actual common homology lift x∈M_X of u by the genuine surjection. Since p(x) maps to p_n(u)=0, we have p(x)∈K_Y(n). There is consequently a unique actual kernel class k=(p|K_X(n))⁻¹p(x)∈K_X(n). Then x−k maps to u and has p(x−k)=0, so
+    N(x−k)=Pp(x−k)=0.
+This is a genuine integral lift in the common norm kernel. It proves that the natural comparison on norm kernels is surjective. Equivalently the actual norm kernel is the projection kernel, since pP=3 and M_Y is torsion-free. This argument avoids choosing a 1/3 projector or assuming that the image of the common norm admits arbitrary division by three. The genuine filling slope is the indispensable integral correction class.
+
+## 4. Integral image(c−1) and its quotient
+
+Every u∈U_n has a common lift x, so any (c−1)u comes from (c−1)x. The image(c−1) is contained in ker N in both spaces by the finite-order deck relation. The already established injectivity on the common ker N therefore establishes an isomorphism of the two integral images as well. Taking quotient proves the stated preservation of ker N/image(c−1), including its genuine t action and possible 3-primary information. The rational pairing is preserved by the old common-chain argument under rationalization. We do not claim that every integral linking pairing extension involving the invariant quotient is determined, nor that the entire integral Alexander module is fixed. This result concerns exactly the genuine same-source winding-zero local twist family already supplied, not arbitrary knot twists or arbitrary Alexander modules.
+
+Independent hostile review requested, especially the actual free indexed filling kernels and the integral transfer correction, rather than a rational decomposition argument.

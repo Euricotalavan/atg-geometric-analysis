@@ -1,0 +1,1 @@
+let raw=[],stat={rows:R.out.length,loopfree:0};for(let a of R.out){let cl=Array(12);a.cyc.forEach((c,i)=>c.forEach(x=>cl[x]=i));let e=[];for(let i=0;i<12;i++)if(i<a.m[i])e.push([i,a.m[i],cl[i],cl[a.m[i]]]);let b=e.every(x=>x[2]!==x[3]);if(b)stat.loopfree++;raw.push({m:a.m,e,b})}return{stat,raw};

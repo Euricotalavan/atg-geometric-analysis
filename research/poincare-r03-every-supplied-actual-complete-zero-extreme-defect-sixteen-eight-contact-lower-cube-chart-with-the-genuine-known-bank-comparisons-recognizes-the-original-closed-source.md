@@ -1,0 +1,69 @@
+# Every supplied actual complete F=(0,16,0) eight-contact lower-cube chart with the genuine known-bank comparisons recognizes the original closed source
+
+R746 scoped actual integration. Supply the genuine positive ordinary-triple complete-active-disk connected physical simple-threefold classical knot chart of a closed orientable irreducible simply connected source Q. The actual eligible known B contains the whole actual ramified knot R and its genuine spanning disk. Require the actual fixed-projection primary/contact/triple-minimum guard where used, exactly eight true singleton contacts, actual defect tuple F=(0,16,0), genuine complete normalized threshold faces with the actual native/sector/corner correspondence and physical side occurrences, all cap-bearing, no hidden vertex-free component, and the genuine actual ordinary lower cube spheres. Retain all of the following substantive geometric hypotheses: actual compact one-boundary bank visibility and full genuine exterior exhaustion; true upper square/marked monogon cap repertoire; genuine actual ordinary cover action and singleton collar return across the branch; actual B/K known balls, actual P/T vertex banks known balls or genuine solid tori (or the prior proven actual marked same-closed-source classical ST substitutions retaining literal outer disk feet, coorientation and local crossing charts); genuine original cap-foot and dual native-foot marked Heegaard comparisons with the actual quarter-prism cuts/restorations and complete actual cap meridian/co-core systems. For a normalized M1 torus supply its actual branch-free one-torus compact core and literal complementary ordinary double action/return-collar comparison as in @08:15:55.806728Z7357B; this is required, not inferred from a numerical map. These are exactly the common guards of the cited complete chart theorems, with every applicable branch's actual geometric hypotheses retained. In particular the theorem does NOT claim that every simply connected source has such a chart or that F alone implies those known-bank hypotheses.
+
+Under these supplied hypotheses Q is S³. Equivalently, a genuinely nonstandard source cannot supply this particular complete eight-contact known-ball chart. Recognition below is entirely by previously frozen actual geometry and classical pre-Perelman recognition, not application of the general Poincaré theorem.
+
+## 1. Genuine normalized genus restriction and the exhaustive M1 dichotomy
+
+Use the actual complete-chart 13-defect-tuple and individual genus theorem CURRENT @12:02:59.409968Z10161B. Its hypotheses here are exactly the supplied genuine minimum and complete cap-bearing native chart, and every normalized M1 and M2 boundary is spherical or toroidal. F0=0 forces the true normalized lower cube spheres; F2=0 forces the actual upper sphere cap roster (including real marked dumbbells). The actual marked M2 torus veto @12:00:02.225053Z20215B excludes every marked M2 torus in this precise complete tuple. It is a genuine geometric two-monogon cancellation theorem; it does not use any general mark-free transfer or recognition of arbitrary compact torus banks. Every remaining actual M2 torus is unmarked. No degree, cap count or graph is treated as recognizing a compact bank type.
+
+Partition into:
+ (A) at least one true normalized M1 torus;
+ (B) all actual normalized M1 boundaries spherical.
+The individual genus and cap-bearing facts ensure this is exhaustive, not a choice of a convenient decomposition.
+
+## 2. Actual M1-torus branch
+
+Use the exact full M1-toroidal recognition chain culminating in
+[A] research/poincare-r03-no-actual-complete-zero-extreme-defect-sixteen-chart-with-a-middle-one-torus-survives-the-final-two-same-scar-intrinsic-count-keys.md @19:08:42.815433Z9225B.
+Its genuine dual splitting and complete marked bank scope are precisely supplied above. The original exact local oriented 104-layout and 3,723 conservative incidence register @18:08:51.610217Z10214B was independently whole/replayed by Seats 2 and 6; it considers all actual local spherical and toroidal maps with at least one M1 torus and genuine ordinary P roles, not just one torso configuration. Its actual relative square-bridge comparison separates the genuine high-incidence components with complete H fragment systems. Genuine genus-three and other local recognition, tree and four-parallel recognition reduce to 387 conservative original incidence rows. Exact relative graph transfer @19:07:23.421783Z20232B exhausts 47 genuine typed graph layouts and 76,972 necessary count keys with all literal crossing upper bounds, the two actual selfloop orientations, actual unit and sole-support transfers, true annular joins, and universal possible zero-row chamber location. The final two arithmetic failure keys (eleven earlier incidence rows) recognize by the true same-scar repeated-two bridge Euclidean intrinsic cancellation, actual resulting ball annex, true remaining zero-root intrinsic pivot, and genuine short cyclic genus-three recognition. Full [A] plus its exact predecessor raw archive are independently whole dual/triple 2/3/6; local map/104 upstream raw exact 2/6. Therefore every actual branch (A) is recognized; unresolved abstract phase choices are irrelevant to the existing sufficient actual topological certificates. This uses exactly the genuine marked known-ball/ST and irreducibility hypotheses, not an abstract proof that any balanced presentation is trivial.
+
+## 3. All actual M1 spherical: exact exhaustion of the high-degree lists
+
+Invoke the exact oriented spherical square-cap quadrangulation roster
+[B] research/poincare-r03-seat3-R741-every-actual-spherical-middle-one-square-cap-chart-with-total-defect-at-most-sixteen-has-a-complete-oriented-quadrangulation-roster-by-two-inverse-surgeries.md @17:02:37.986206Z14993B.
+Every actual positive M1 sphere has r genuine lower square caps, a literal connected orientable cellular native disk graph and defect 4(r−2). The sum of actual costs r−2 is four. D0 spheres are arbitrary further actual normal two-cap belts and do not enter this positive map sum. Each local positive map is one of the exact 32 local maps in [B]; it is not enough to enumerate arbitrary even length partitions. Two tiny independent full layout decoders certify the multiset exhaust: A decodes the actual rho cycles of literal canonical local map words and recursively chooses nondecreasing map indices until total cost four; B uses the independently checked native degree lists of exact Q and the fixed possible number of positive banks 1..4, then accumulates its literal map-index multisets. Every genuine actual positive bank appears once; allowing equal local map types never identifies distinct actual bank identities.
+
+Exact sources stem research/poincare-r03-r745-all-M1-spherical-F16-layout-audit-
+ A.js @19:11:37.392211Z461B
+ B.js @19:11:39.266011Z466B
+ raw.json @19:11:41.328610Z765B.
+Input research/poincare-r03-r743-M1-torus-F16-incidence-input.json @18:06:31.009744Z8204B, the exact independently reviewed 104-layout input with its complete spherical Q and torus T rosters; this replay reads only Q. Function("input",source)(actual exact input), whole A/B identical JSON and literal raw exactly. A and B independently verify EXACTLY 38 necessary positive lower local layouts and 13 full positive native LENGTH lists. This also verifies that h=0 and h=1 are ABSENT under the branch (B) hypotheses (although present in other M1-toroidal degree rosters). Write H=6 and O=8; all omitted native disks have rim length4. The complete list and number of actual necessary oriented local layouts:
+ h=2: (12,12) 2;
+ h=3: (12,8,8) 2; (16,6,6) 1;
+ h=4: (10,10,6,6) 6; (12,8,6,6) 2; (14,6,6,6) 1; O^4 5;
+ h=5: (10,8,6,6,6) 3; (12,6,6,6,6) 1; (8,8,8,6,6) 2;
+ h=6: OO+4H 8;
+ h=7: O+6H 1;
+ h=8: H^8 4.
+These counts are a necessary local roster, not an actual realization of any phase. The genuine complete local oriented map Q is the earlier independently reviewed input, not generated from the desired answer.
+
+## 4. Every supplied all-M1-spherical high roster
+
+- h=2, D12+D12: the genuine common or distinct cap-M2 dispatch
+[C] research/poincare-r03-no-actual-complete-zero-extreme-defect-eight-contact-all-middle-one-spherical-chart-with-exactly-two-positive-natives-occurs.md @13:15:40.714970Z3561B. Distinct or common sphere M2 allocations, distinct actual r2 toroidal M2 banks use real bipartite cap-dual and independent cap separator genus recognition; common r4 torus uses prior bipartite and alternating 1/3 or exact all2/nonbip exclusive two-column true cancellation. The latter is not a mere parity certificate. Compact dual2/6.
+
+- h=3, D12+OO:
+[D] research/poincare-r03-no-actual-complete-zero-extreme-defect-eight-contact-all-middle-one-spherical-chart-with-three-positive-dodecagon-two-octagon-natives-survives-any-middle-two-allocation.md @13:13:21.197298Z6137B. Exact true M2 partition/marked cap budgeting recognizes five grouping classes; both distinct O-torus mode, common OO r2 with D sphere/torus, D12+O r3 and other O onecap, all common r4 with the real two-triangle/full-cube incidence are excluded or recognized. The common r4 exact theorem @13:11:49.827232Z14477B plus all15 raw was independently whole/replayed by 2/6. The compact, including exact 24-row loopfree r3 cap decoder, is dual2/6. Exact known source prerequisites are not inferred from the roster.
+
+- h=3, D16+HH:
+[E] research/poincare-r03-no-actual-complete-zero-extreme-defect-eight-contact-all-middle-one-spherical-chart-with-three-positive-D16-H6-H6-natives-survives-any-middle-two-allocation.md @15:37:04.455878Z7047B. All positive common/split sphere and torus allocations dispatched by literal marked geometry, actual lower partial phases, and final genuine normal-path polygon Euler/cap-row-span obstruction on the real sixteen-port arrangement, independent of arbitrary future normal belt length. Exact final @15:32:32 dual/triple and root, compact locked.
+
+- h=4 or5, all seven distinct lists in §3:
+[F] research/poincare-r03-seat3-R743-no-actual-four-or-five-high-complete-zero-extreme-defect-cube-chart-with-spherical-middle-one-banks-survives-the-complete-marked-dual-and-cap-side-register.md @17:52:27.244661Z8693B. Actual all O4 allocation compact, every other genuine four/five-high role graph, true genus bound and essential cyclic weak reduction, intrinsic local torus cap vetoes, actual direct lower side placements. In particular the three-O two-H residual exact @17:50:07 raw was independently whole/replayed. All seven lists explicitly covered. No assumption that M2 tori are always bipartite.
+
+- h=6, OO+4H:
+[G] research/poincare-r03-every-actual-six-high-two-octagon-four-hexagon-complete-zero-extreme-defect-cube-chart-with-spherical-middle-one-banks-is-recognized-by-the-full-marked-allocation-register.md @19:17:49.577316Z9854B. Exact all eight positive M1 templates and eleven actual positive M2 grouping types with all eligible marks. Genuine dual s+β ≤3 cases have short actual cyclic edge when needed; actual two marked positive sphere cap rows recognize. Every remaining common sphere, separated two-O singleton torus and all remaining split allocation is dispatched by the exact geometric phase and signed cap-row proof with genuine marked sphere/torus corrections. The common raw191 exact dual2/6 and split159 exact dual2/3, actual two distinct onecap mode dual3/6. Use exact compact when independently locked.
+
+- h=7, O+6H:
+[H] research/poincare-r03-every-actual-seven-high-one-octagon-six-hexagon-complete-zero-extreme-defect-cube-chart-with-spherical-middle-one-banks-is-standard-under-the-full-marked-register.md @19:18:44.764307Z7119B. Unique true positive M1 5-cap plus HH theta lower layout. All actual M2 sphere/tori allocations and marked modes, true independent mono rows, full signed equality forced-circle/real cap register, actual lone O torus cap span and genuine partial polygon Euler excess with strict embedded partial component. Both actual main raw families exact dual3/6. Use exact compact when independently locked.
+
+- h=8, H^8:
+[I] research/poincare-r03-seat3-R741-no-actual-eight-hexagon-complete-zero-extreme-defect-cube-chart-survives-any-middle-bank-allocation-by-the-complete-signed-and-geometric-register.md @17:05:27.518608Z17289B. All actual M1/M2 spherical forced here by genuine corner bound. All 16 true positive allocation pairings and marked HH possibilities under supplied geometry, from actual cap placement, signed polygon and genuine geometric forest recognition. The source is independently locked, with actual exact respective subsidiary gate ledger.
+
+Each invoked result is the scoped actual chart theorem for the indicated high roster, not an assertion of arithmetic realization. In particular they allow arbitrary many true D0 normal banks and do NOT impose an artificial triple-count cutoff. In the two branches all high rosters are exhausted, so no supplied actual chart with F=(0,16,0) can represent nonstandard Q.
+
+## 5. Limits and exact dependency publication
+
+No general eight-contact complete-chart theorem for another tuple is inferred here. A hypothetical nonstandard source may fail any of the explicit complete-active, marked ordinary-cover, eligible known B, true compact bank/known HB, and exact literal comparison hypotheses; arbitrary forcing remains unresolved. There is no invocation of the classical Poincaré theorem or claim of an independent full proof of it. Exact branch and reproduction gates in the parent ledger, plus new compact whole reviews and this compact/38-layout fresh replay, are mandatory before publication of the integrated statement. This result merely recognizes the original same closed Q under all of the explicit genuine supplied hypotheses; it makes no arbitrary chart realization claim.
