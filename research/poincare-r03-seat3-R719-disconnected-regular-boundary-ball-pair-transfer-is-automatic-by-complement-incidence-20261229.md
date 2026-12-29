@@ -1,0 +1,35 @@
+# Automatic marked pair transfer for a genuine subball meeting boundary regularly: disconnected footprint relative rotation-lane iff
+
+R719 frozen 2026-12-29. This supplements the disconnected-footprint acyclic movie and conditional pair-partition test @06:10:06.489799Z9353B. The additional partition condition is in fact automatic for a genuine embedded subball meeting a ball boundary regularly. This gives full relative realization for nonempty disconnected finite graphs without an extra nesting hypothesis.
+
+## The elementary marked ball-pair lemma
+
+Let B be a genuine oriented PL ball. Let R⊂B be a genuine embedded PL subball meeting ∂B regularly, with nonempty genuine compact subsurface F=R∩∂B=∂R∩∂B, as in the derived-neighborhood setting. Assume the ordinary literal collar/corner model: along the boundary circles of F the two sphere patches meet in the genuine proper interface corner, and there is no other contact of R with ∂B. This is exactly what it means here for the derived neighborhood to meet the boundary regularly; F is a finite union of compact planar surfaces. If F=∂B (hence also all ∂R) the conclusion is immediate by ball extension. Otherwise every component under consideration has the usual nonempty interface boundary circles.
+
+Then there is a genuine PL homeomorphism ψ:B→R fixing the actual entire F pointwise, even if F has multiple components.
+
+Proof. Let b denote the number of actual distinct boundary circles of F and k its number of connected components. Let S_1,...,S_n be the closures of the connected components of ∂R minus F, and T_1,...,T_{n'} the corresponding components on ∂B. These are genuine connected compact planar surfaces, with nonempty boundary circles exactly from the literal circles of F; each such circle occurs once among the S_j and once among the T_k. The true sphere Euler computations give
+
+           χ(F)=2k-b,
+           2=χ(F)+Σ_j χ(S_j)=2k-b+2n-b,
+           2=χ(F)+Σ_k χ(T_k)=2k-b+2n'-b.
+
+The additivity uses gluing along actual circles of χ=0. Hence n=n'=b−k+1.
+
+Let C be the closure of B minus R (equivalently of the interior complement, with its actual ordinary boundary portions included). Use its connected components C_a and round corners if desired. The true regular contact model gives R∩C=⊔_j S_j. The interior side of each S_j outside R belongs to one connected C_a by its genuine short collar; hence its whole closed S_j is incident to precisely that C_a. No C_a can fail to meet R, by connectedness of the actual B. The actual Mayer–Vietoris H₀ for this genuine (collared) decomposition B=R∪C has an injective incidence map
+
+     ⊕_j H₀(S_j;F₂) → H₀(R;F₂) ⊕ ⊕_a H₀(C_a;F₂),
+
+because H₁(B;F₂)=0. One may use short genuine relative interface collars to obtain an open cover giving exactly this map. It is the connected bipartite ball-complement incidence graph with one R vertex and one vertex for each C_a; there is one edge per actual S_j. Injection means it is a tree, hence each C_a is incident to precisely ONE S_j (two would make parallel edges and a nonzero cycle). Consequently there are n genuine C components.
+
+Each T_k is also contained in one actual C_a: its interior lies in the actual outer boundary away from R, and its connected interior and normal outer collar lie in a single complement component. At every literal boundary circle of F the two patches S_j,T_k adjacent to that circle meet in the actual proper interface corner of precisely the SAME C_a, because locally the complement of the subball corner is one connected half-sector (the same true regular boundary-collar model). Thus each C_a, through its one S_j and the nonempty boundary of that S_j, contains at least one T_k. There are n C_a and exactly n'=n T_k, each T_k assigned to one. Therefore every C_a contains exactly one T_k as well. For this paired S_j,T_k, all actual boundary circles of S_j are adjacent to this T_k, and conversely every boundary circle of T_k attaches to the same paired S_j. The two sphere-complement partitions of the literal boundary circles of F consequently coincide, with no assumed nesting relation.
+
+By connected orientable planar surface classification the paired S_j,T_k admit a PL homeomorphism preserving the corresponding boundary circles individually. Correct the boundary maps by independent orientation-compatible ordinary annular collar isotopies to give the identity at each actual common boundary circle. Orientation compatibility holds because ∂B and ∂R inherit the same outward boundary orientation on the common regular F and thus the complementary pieces have the same induced circle orientation. Glue all these complementary maps to identity on the whole F. This yields a genuine sphere homeomorphism ∂B→∂R fixing every F point. Extend over the two known balls by PL ball extension. This is the claimed actual pair comparison, not an assertion that C_a themselves are known handlebodies or balls. QED.
+
+## Consequence: full disconnected relative spine criterion
+
+Supply any actual nonempty finite graph Γ⊂∂B (connected or disconnected), genuine marked surface regular neighborhood F of Γ on its actual sphere, and genuine exterior page counts a(e). The finite rotation-lane tests (A),(B),(C) of @05:57:26.239349Z14416B apply componentwise on the actual graph as before. Their necessity from a candidate integral-acyclic nonbranching embedded P is the disk-sheet and actual hemisphere extraction in that note. For sufficiency construct the genuine collapsible connected K⊂B with K∩∂B=Γ and the exact nonbranching page bounds by the disconnected cap movie plus actual interior connector tree @06:10:06 §1. Take a sufficiently small derived neighborhood R of K meeting the boundary regularly. The actual classical relative derived-neighborhood theorem (Hudson printed p.72, @05:23:24 §1) gives R∩∂B=F0, a genuine regular neighborhood of Γ on the sphere, and the real two-stage collapse R↘K∪F0↘K fixing F0 first. Since K genuinely collapses to an interior point, R is a known PL ball.
+
+Apply the just-proved marked ball-pair lemma to F0 with no connectedness assumption. It produces a genuine homeomorphism B→R fixing F0. Transport the collapse and K back into B. Ordinary boundary regular-neighborhood uniqueness relative Γ, extended over the known B, then transports F0 to the originally specified actual marked F. Thus there is a literal relative spine K_B with B↘K_B∪F↘K_B fixing F in the first stage and K_B∩∂B=Γ. This is the full relative realization criterion for disconnected graphs too. The connected-F proof's automatic singleton-circle partition is a special case; the new incidence argument replaces it when disconnected.
+
+For a global gluing require the same separate true exterior block collapse Q↘P_Q∪F relative F, P_Q∩F=Γ, exterior nonbranching and the actual N=B∪Q with literal interface F. Concatenate the actual relative collapses and F↘Γ to preserve the SAME actual marked N. Disconnected F regular neighborhood collapses to Γ componentwise. No claim that a particular unexamined chart supplies a known B, literal Γ or that exterior relative collapse. No arbitrary source-forcing conclusion, no public mutation.

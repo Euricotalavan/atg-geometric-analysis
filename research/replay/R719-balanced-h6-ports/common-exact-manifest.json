@@ -1,0 +1,159 @@
+{
+  "eqRegistry": true,
+  "eqCounts": true,
+  "eqDiag": true,
+  "registry": 11520,
+  "phases": 276480,
+  "passing": 0,
+  "sha256A": "d08adca646a558647a07a95bea3a8cd681e04ebb0f74938a4ccb6ff83551057d",
+  "sha256B": "d08adca646a558647a07a95bea3a8cd681e04ebb0f74938a4ccb6ff83551057d",
+  "rawBytes": 628681,
+  "packing": {
+    "types": [
+      12,
+      22,
+      40,
+      50
+    ],
+    "alphabet": "0123456789ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz-_",
+    "width": 33,
+    "record": "type ordinal1, base4 padded row-major matrix6 base64 digits, mask2 base64 digits, 24 phase flags 0..6",
+    "phaseOrder": "sh2*12 + rv6*6 + sh6",
+    "flag": "0 upper fail;1 planar fail;2 closed rimless comp;3 incompatible I assignment;4 mark allocation fail;5 maximal mirror-group connectivity fail;6 pass"
+  },
+  "counts": {
+    "matrix": 2008,
+    "rotations": 507904,
+    "rows": {
+      "12": {
+        "ribbon": 2304,
+        "phases": 55296,
+        "up": 0,
+        "planar": 0,
+        "closed": 0,
+        "leaf": 0,
+        "mark": 0,
+        "mirror": 0
+      },
+      "22": {
+        "ribbon": 4608,
+        "phases": 110592,
+        "up": 0,
+        "planar": 0,
+        "closed": 0,
+        "leaf": 0,
+        "mark": 0,
+        "mirror": 0
+      },
+      "40": {
+        "ribbon": 2304,
+        "phases": 55296,
+        "up": 18432,
+        "planar": 9216,
+        "closed": 9216,
+        "leaf": 9216,
+        "mark": 9216,
+        "mirror": 0
+      },
+      "50": {
+        "ribbon": 2304,
+        "phases": 55296,
+        "up": 18432,
+        "planar": 6912,
+        "closed": 6912,
+        "leaf": 0,
+        "mark": 0,
+        "mirror": 0
+      }
+    }
+  },
+  "diag": {
+    "[[[12,\"6,6\",4,0],[2,\"2\",0,4],[2,\"2\",0,4],[8,\"\",0,8]],3]": 4608,
+    "[[[12,\"6,6\",4,0],[2,\"2\",0,4],[2,\"2\",0,4],[4,\"\",0,4],[4,\"\",0,4]],9]": 4608
+  },
+  "cubeFingerprints": 13,
+  "manifest": [
+    {
+      "path": "common-registry-01.txt",
+      "updated_at": "2026-12-29T05:58:28.714675Z",
+      "n_lines": 1,
+      "size_in_bytes": 41976,
+      "rows": 1272,
+      "sha256": "6e03baf6bdb66bcf20a2d332886c8aecddb074bfc53c3998656ee67fce0186f0"
+    },
+    {
+      "path": "common-registry-02.txt",
+      "updated_at": "2026-12-29T05:58:31.162385Z",
+      "n_lines": 1,
+      "size_in_bytes": 41976,
+      "rows": 1272,
+      "sha256": "cba69824e565777589dc2fab6fc6f751eeb0d8e719cad165014f8b47b8b255c5"
+    },
+    {
+      "path": "common-registry-03.txt",
+      "updated_at": "2026-12-29T05:58:33.412961Z",
+      "n_lines": 1,
+      "size_in_bytes": 41976,
+      "rows": 1272,
+      "sha256": "8d0b8329cc6542f786dc0ec0de89c5a423fb8afed20b4dd8dac9a206251baaff"
+    },
+    {
+      "path": "common-registry-04.txt",
+      "updated_at": "2026-12-29T05:58:36.053679Z",
+      "n_lines": 1,
+      "size_in_bytes": 41976,
+      "rows": 1272,
+      "sha256": "5fdc0af49c521b3f94ba5b988f5c2bc5bc7e4fe08fd01646fec23445337fa0b1"
+    },
+    {
+      "path": "common-registry-05.txt",
+      "updated_at": "2026-12-29T05:58:38.380491Z",
+      "n_lines": 1,
+      "size_in_bytes": 41976,
+      "rows": 1272,
+      "sha256": "c81f0a5c376e779b6861fba46a7400cfffd325e998950793288ae533f927f7ae"
+    },
+    {
+      "path": "common-registry-06.txt",
+      "updated_at": "2026-12-29T05:58:40.600219Z",
+      "n_lines": 1,
+      "size_in_bytes": 41976,
+      "rows": 1272,
+      "sha256": "2780505ec0cf393fb66fed53145d5c7bfc8ee3edbc0cdcde477a63d49fdfc1fa"
+    },
+    {
+      "path": "common-registry-07.txt",
+      "updated_at": "2026-12-29T05:58:42.794171Z",
+      "n_lines": 1,
+      "size_in_bytes": 41976,
+      "rows": 1272,
+      "sha256": "be3d0fa2f1b66457cafd501bc91657839d200a960439ad9ad9bd30a2f0b6fc8f"
+    },
+    {
+      "path": "common-registry-08.txt",
+      "updated_at": "2026-12-29T05:58:45.217843Z",
+      "n_lines": 1,
+      "size_in_bytes": 41976,
+      "rows": 1272,
+      "sha256": "aa90d8638ac8446b47056fb6a0c0453a54a76506332e130930803490d23f2db9"
+    },
+    {
+      "path": "common-registry-09.txt",
+      "updated_at": "2026-12-29T05:58:47.553345Z",
+      "n_lines": 1,
+      "size_in_bytes": 41976,
+      "rows": 1272,
+      "sha256": "3b287e538d19c7c96a6c8bea8ea95b46850cfd7b357acb91fd55bf5ce81d11b0"
+    },
+    {
+      "path": "common-registry-10.txt",
+      "updated_at": "2026-12-29T05:58:50.187249Z",
+      "n_lines": 1,
+      "size_in_bytes": 2376,
+      "rows": 72,
+      "sha256": "cfcf2434fe6fe2de629a16a9eb4db33c758b5708b66abc1befc3d635a88e3e63"
+    }
+  ],
+  "registryOrder": "numeric type index, lexicographic matrixString, numeric mask (sort explicitly before digest and compact packing); original generators yield per-matrix order; flags unchanged",
+  "public_export_note": "Only archive path fields are rewritten relative to this directory; original registry flags, bytes and digests are unchanged."
+}

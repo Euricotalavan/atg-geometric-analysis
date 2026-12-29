@@ -1,0 +1,58 @@
+# R719 — Balanced genus-two closure and the relative spine rotation-lane criterion
+
+This release contains **18 independently reviewed, scoped proof notes** and **14 reproducibility files**. Classical three-dimensional Poincaré is already proved by Perelman; this is an independent research route, not a new general proof.
+
+## Main results and precise scope
+
+- **Complete supplied balanced vertex-bearing noncellular lower-genus-two branch.** In the specific fixed-projection known-ball minimum with eight singleton contacts, sole lowest sphere-slack and the actual balanced marked lower genus-two seven-register configuration, the preceding R718 exclusion resolves the eight-triple class. The remaining four external-square-mate types are excluded by the exact relative mirror-port necessary condition. Two independently implemented finite replays and a separate coordinating review matched all 11,520 keyed records, 276,480 tested phases and zero passing records. This is a finite local necessary-condition calculation, not a census of arbitrary realizable source charts or unbounded contact widths.
+- **Independent geometric exclusion of the same four six-rim residual registers.** Registers 12, 22 and 40 are excluded by a genuine exterior annular mod-two 2-cycle detected by a proper arc; register 50 is excluded by actual coherent labels and the true central-belt physical-component constraint. These arguments do not require the external cube phase enumeration. Wording correction to the first note: the regular cores on the lower genus-two surface T may be separating; primitivity is required only for the essential slopes on the actual middle-one torus T1, not in H1(T). The proofs use the exact supplied chart and previous structural register.
+- **Relative nonbranching spine criterion.** Every acyclic embedded nonbranching local polyhedron has actual disk sheets with a tree of point attachments. The necessary blockwise cofacial constraint, contraction test for cactus footprints, explicit PL face-rim movie, and exact finite rotation/physical-lane noninterlacement test characterize the indicated fixed boundary capacities. An actual marked subball incidence argument extends the relative realization to disconnected nonempty footprints. All are local statements for known PL balls with literal marked graph, not an inference that a global projected chart supplies that ball or the necessary outside collapse.
+- **Actual cap compression and hyperbolic fixed-lens control.** For supplied transitive trivial two-string caps in a nonstandard simply connected simple-threefold knot source, the actual companion exterior tori must be incompressible. In the explicit fixed L(3,1) companion with lower lens controls L(9,1), L(9,4), an actual common marked cap cannot have hyperbolic companion exterior by separately marked hyperbolic rigidification and the classical Smith theorem in the literal known universal sphere. This does not exclude other modules or nonhyperbolic controls. The pre-Poincaré primary results and prior topological hypotheses are stated in each note.
+- **Opposite spherical-bank reassembly and annular recognition.** The supplied one-cap M1 and opposite four- or five-cap spherical M2 gives a genuine known genus-one/two bank. A portable genus-at-most-two annular handlebody/solid-torus sum has genuine compatible double-branched-cover recognition under its explicit filling hypotheses. Together with the actual lowest-bank collar and retained flag geometry, this resolves the specified five-cap case with all other M1 boundaries spherical, without claiming the four-cap or mirror cases.
+- **Terminal ramification character and immersed pants.** In the supplied chart, the moving vertical annuli adjacent to a genuine terminal singleton Seifert lift are excluded by the full-inverse parity character. The degree-one hyperbolic leaf repair at arbitrary planar negative size additionally requires the stated absence of degree-two negatives and actual local same-prime chart predicates. Separately, the actual nonembedded geodesic-pants alternative and the generation argument in Agol's clasp proof force cyclic ordinary image when all three actual peripheral images are trivial. No general lower hyperbolization or arbitrary negative surface result is inferred.
+
+## Exact replay
+
+The two source implementations and ten literal compact registry chunks use canonical order: numeric type index, lexicographic matrix, then mask. Both independently regenerated keyed data, flags, per-type counts and diagnostics exactly; the canonical compact registry SHA-256 is `d08adca646a558647a07a95bea3a8cd681e04ebb0f74938a4ccb6ff83551057d`. The original matrix-first serialization has a different digest solely because of record order; all keyed records agree. The archived source replays ran in V8, not Lean; a Node wrapper is supplied for external reproducibility and was not itself executed as Node in this environment. See the exact manifest and both sources.
+
+## Proof records
+
+1. [every actual relative full lowest cube port completion obeys a two sided mirror group maximal connectivity criterion](poincare-r03-every-actual-relative-full-lowest-cube-port-completion-obeys-a-two-sided-mirror-group-maximal-connectivity-criterion.md)
+2. [no actual balanced eight contact lower noncellular genus two residual has its two exceptional square caps paired to external cubes by the relative mirror port connectivity replay](poincare-r03-no-actual-balanced-eight-contact-lower-noncellular-genus-two-residual-has-its-two-exceptional-square-caps-paired-to-external-cubes-by-the-relative-mirror-port-connectivity-replay.md)
+3. [no actual eight contact four marked sphere zero residue sole lowest sphere slack minimum has a vertex bearing noncellular lowest genus two threshold](poincare-r03-no-actual-eight-contact-four-marked-sphere-zero-residue-sole-lowest-sphere-slack-minimum-has-a-vertex-bearing-noncellular-lowest-genus-two-threshold.md)
+4. [no actual balanced eight contact lowest genus two six rim residual with register twelve twenty two or forty survives a genuine exterior annular cycle](poincare-r03-no-actual-balanced-eight-contact-lowest-genus-two-six-rim-residual-with-register-twelve-twenty-two-or-forty-survives-a-genuine-exterior-annular-cycle.md)
+5. [seat3 R719 no actual balanced six rim register50 by coherent label and central belt physical component veto 20261229](poincare-r03-seat3-R719-no-actual-balanced-six-rim-register50-by-coherent-label-and-central-belt-physical-component-veto-20261229.md)
+6. [seat3 R718 nonbranching ball spine disk sheet tree and cofacial boundary obstruction 20261229](poincare-r03-seat3-R718-nonbranching-ball-spine-disk-sheet-tree-and-cofacial-boundary-obstruction-20261229.md)
+7. [seat3 R719 enlarged known ball block full link contraction cactus criterion 20261229](poincare-r03-seat3-R719-enlarged-known-ball-block-full-link-contraction-cactus-criterion-20261229.md)
+8. [seat3 R719 actual boundary cofacial block nonbranching spine sufficient PL face movie 20261229](poincare-r03-seat3-R719-actual-boundary-cofacial-block-nonbranching-spine-sufficient-PL-face-movie-20261229.md)
+9. [seat3 R719 exact rotation lane criterion relative nonbranching ball spine 20261229](poincare-r03-seat3-R719-exact-rotation-lane-criterion-relative-nonbranching-ball-spine-20261229.md)
+10. [seat3 R719 disconnected graph footprint acyclic movie and exact marked pair transfer partition test 20261229](poincare-r03-seat3-R719-disconnected-graph-footprint-acyclic-movie-and-exact-marked-pair-transfer-partition-test-20261229.md)
+11. [seat3 R719 disconnected regular boundary ball pair transfer is automatic by complement incidence 20261229](poincare-r03-seat3-R719-disconnected-regular-boundary-ball-pair-transfer-is-automatic-by-complement-incidence-20261229.md)
+12. [every actual transitive trivial two string cap in a nonstandard simply connected simple threefold knot source has incompressible exterior companion terms](poincare-r03-every-actual-transitive-trivial-two-string-cap-in-a-nonstandard-simply-connected-simple-threefold-knot-source-has-incompressible-exterior-companion-terms.md)
+13. [no actual aligned transitive cap pair in the fixed singleton lens control has hyperbolic companion core exterior by a genuine two symmetry smith obstruction](poincare-r03-no-actual-aligned-transitive-cap-pair-in-the-fixed-singleton-lens-control-has-hyperbolic-companion-core-exterior-by-a-genuine-two-symmetry-smith-obstruction.md)
+14. [the actual one cap middle one torus with an opposite spherical boundary has a genuine genus one or two ball bank reassembly](poincare-r03-the-actual-one-cap-middle-one-torus-with-an-opposite-spherical-boundary-has-a-genuine-genus-one-or-two-ball-bank-reassembly.md)
+15. [an actual genus at most two handlebody filling of an annular handlebody solid torus sum recognizes the source by a genuine compatible double branched cover](poincare-r03-an-actual-genus-at-most-two-handlebody-filling-of-an-annular-handlebody-solid-torus-sum-recognizes-the-source-by-a-genuine-compatible-double-branched-cover.md)
+16. [no actual one cap middle one torus with opposite five cap spherical middle two and all other middle one boundaries spherical occurs by the genuine relative lowest bank and double branched reassembly](poincare-r03-no-actual-one-cap-middle-one-torus-with-opposite-five-cap-spherical-middle-two-and-all-other-middle-one-boundaries-spherical-occurs-by-the-genuine-relative-lowest-bank-and-double-branched-reassembly.md)
+17. [an actual terminal seifert lift excludes all moving vertical surface material by ramification character and isolates every degree one hyperbolic leaf at any negative size](poincare-r03-an-actual-terminal-seifert-lift-excludes-all-moving-vertical-surface-material-by-ramification-character-and-isolates-every-degree-one-hyperbolic-leaf-at-any-negative-size.md)
+18. [an actual nonembedded projected geodesic pants with trivial ordinary peripheral actions forces cyclic lower monodromy](poincare-r03-an-actual-nonembedded-projected-geodesic-pants-with-trivial-ordinary-peripheral-actions-forces-cyclic-lower-monodromy.md)
+
+## Reproducibility files
+
+- [A-source.js](replay/R719-balanced-h6-ports/A-source.js)
+- [B-source.js](replay/R719-balanced-h6-ports/B-source.js)
+- [common-registry-01.txt](replay/R719-balanced-h6-ports/common-registry-01.txt)
+- [common-registry-03.txt](replay/R719-balanced-h6-ports/common-registry-03.txt)
+- [common-registry-02.txt](replay/R719-balanced-h6-ports/common-registry-02.txt)
+- [common-registry-05.txt](replay/R719-balanced-h6-ports/common-registry-05.txt)
+- [common-registry-06.txt](replay/R719-balanced-h6-ports/common-registry-06.txt)
+- [common-registry-04.txt](replay/R719-balanced-h6-ports/common-registry-04.txt)
+- [common-registry-09.txt](replay/R719-balanced-h6-ports/common-registry-09.txt)
+- [common-registry-08.txt](replay/R719-balanced-h6-ports/common-registry-08.txt)
+- [common-registry-07.txt](replay/R719-balanced-h6-ports/common-registry-07.txt)
+- [common-registry-10.txt](replay/R719-balanced-h6-ports/common-registry-10.txt)
+- [common-exact-manifest.json](replay/R719-balanced-h6-ports/common-exact-manifest.json)
+- [replay.mjs](replay/R719-balanced-h6-ports/replay.mjs)
+
+## Unresolved scope
+
+This does not force an arbitrary simply connected hypothetical counterexample into any of these supplied chart classes. Vertex-free or cellular lowest genus-two modes, arbitrary larger widths, other cap and returning-center configurations, and the global recognition/Heegaard-lowering step remain distinct. Further candidate notes with unresolved predecessor gates are held for independent review. No formal Lean certification is claimed here for the topological results.

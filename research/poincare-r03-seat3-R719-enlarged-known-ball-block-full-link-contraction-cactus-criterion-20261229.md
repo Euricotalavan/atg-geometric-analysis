@@ -1,0 +1,44 @@
+# Enlarged genuine observation-ball/tube tree: full residual-link contraction cactus criterion
+
+R719 frozen 2026-12-29. This extends the forest-link test @05:42:27.377301Z5378B to arbitrary actual finite residual observation-link graphs, including ones with cycles. It is a finite topological graph criterion for the actual enlarged disk-foot ball block and the fixed outside-1 sheet constraint, not an assertion that every native chart meets the geometric hypotheses.
+
+## Actual block and graph
+
+Supply disjoint actual known PL observation balls and actual product page tubes, with their pairwise disjoint genuine boundary disk feet, joined with connected tree incidence. As in the preceding enlarged-block note their actual marked union B* is a known PL ball. On the real ∂B*, supply the actual footprint graph Γ obtained from the finite residual observation-sphere link graphs R_v (after the actual deleted tube disk stars) and the genuine lateral track arcs across the tube annuli. The residual R_v are disjoint finite graph subcomplexes, and distinct open tracks are disjoint; track endpoints belong to the real R_v vertices. Finite graph subdivision is permitted. A track may have both endpoints in one connected residual component. We do not require the R_v to be forests.
+
+Contract every connected component A of the disjoint union of the R_v to a distinct vertex; retain every track edge with its actual endpoint identification. This defines a finite multigraph L. Loops and parallel edges are interpreted by subdivision as ordinary simple graph cycles when appropriate. A cactus means a graph (not necessarily connected) whose distinct simple cycles share no edge, equivalently whose mod-two cycle space has an edge-disjoint simple-cycle basis. A bridge means an edge lying on no simple cycle in its connected component.
+
+## Exact criterion
+
+The actual graph Γ is cactus if and only if all four following tests hold:
+
+1. Each connected residual component A is cactus.
+2. The contracted track multigraph L is cactus.
+3. For every simple cycle C of L, at each of its contacted vertices A, the two real track endpoints that occur there are joined in A by a path of bridges only (allow a zero-length path when the endpoints coincide). Equivalently these endpoints have exactly one simple path in A.
+4. The paths required by test 3 for distinct simple cycles C are pairwise edge-disjoint inside each A.
+
+There is no cyclic-order inference in these combinatorial tests: A and its track endpoints are the actual embedded residual graph and actual endpoints. In particular test 4 cannot be checked from L alone.
+
+Proof. Write V for the union of all residual A. The edge-chain map that keeps track coefficients and discards residual coefficients induces a surjective linear map
+
+             q: H₁(Γ;F₂) → H₁(L;F₂),
+
+with kernel exactly ⊕_A H₁(A;F₂). In mod-two graph chains a closed cycle meets each A at an even number of track endpoints, hence gives a cycle on L. Conversely any simple cycle of L lifts to an actual simple cycle in Γ by choosing a simple path in each visited A joining its two endpoints. A simple cycle visits its vertices once, including the loop case with one visited vertex; the resulting paths are simple in disjoint components, and their only contacts with those cycle track edges are their own prescribed endpoints. If both endpoints coincide, take the zero-length path. Simple cycles span H₁(L), proving surjectivity. A cycle with zero track coefficients is precisely a sum of residual-component cycles, proving the claimed kernel. In particular any chosen lifts of an L cycle basis, together with a basis for the residual cycle spaces, form a basis of H₁(Γ).
+
+If Γ is cactus, its residual subgraphs are cactus. Contract an edge-disjoint simple-cycle basis of Γ: the nonzero resulting chains have disjoint track supports and span H₁(L). Split each resulting even chain into edge-disjoint simple cycles. The resulting family still has disjoint track supports, so is independent; it spans H₁(L), hence L is cactus. Next suppose two distinct simple paths existed in some A for a pair of endpoints belonging to a simple L cycle C, and choose arbitrary simple paths in each of C's other visited components. The two resulting lifted cycles are distinct actual simple cycles of Γ sharing all track edges of C, impossible. A unique simple path consists of bridges: if one edge lies on a cycle, deleting that edge leaves a walk between the endpoints of the path, which can be shortened to a simple path avoiding that edge. Conversely if the path consists of bridges, every endpoint-joining path must contain those bridges, and there is no room for another simple path. This also covers coinciding endpoints with the trivial path. Finally the unique lifts of distinct simple L cycles must have edge-disjoint supports in Γ, implying test 4.
+
+Conversely if all four tests hold, use all simple cycles of each residual cactus A as its disjoint basis, together with the unique lifts of all simple cycles in the cactus L. By the chain exactness these form a basis of H₁(Γ). The residual cycles have mutually disjoint edges. The quotient-cycle lifts have distinct track supports and by test 4 disjoint residual supports. By test 3 their residual supports consist of bridges, so share no edge with any residual cycle. This is an edge-disjoint simple-cycle basis of Γ and proves it is cactus. All arguments also hold for isolated residual vertices and disconnected Γ. For the usual equivalence with the cactus property, in an edge-disjoint simple-cycle basis a sum of at least two basis cycles cannot itself be one simple cycle: their union either disconnects or has a vertex of degree at least four. Thus distinct simple cycles are precisely the disjoint basis cycles. QED.
+
+## Geometric consequence for fixed marked footprints
+
+In addition to the actual known B* block above, suppose Γ is connected, F is its genuine PL regular neighborhood on ∂B*, the outside block Q has the actual compatible collapse Q↘P_Q∪F fixing F with P_Q∩F=Γ, and the exterior pages give exactly one actual outside triangle per edge of Γ and are otherwise nonbranching. If the four tests pass, the already established planar cactus relative-ball construction @05:23:24.098575Z11939B supplies a genuine replacement of B* by a collapsible relative nonbranching spine meeting Γ and respecting F. Concatenate the actual collapses of B* and Q and the F↘Γ boundary collapse. The resulting regular neighborhood is the same actual marked retained N, no alteration of the existing marked outer boundary.
+
+Conversely if one test fails, Γ is not cactus, and the earlier relative homology capacity obstruction @05:21:03.705630Z7464B excludes ANY acyclic nonbranching ball spine with this exact protected Γ and these exact exterior one-page incidences. This obstruction does not rely on the simplicial elementary deletions algorithm; expansions or alternative interior spines with unchanged geometric footprint and incidence are equally constrained. It is only an obstruction to the indicated fixed-interface replacement, not a claim that no other enlargement or exposure can work.
+
+The same sufficient implication holds when some true exterior incidences are zero: a cactus replacement uses at most one inside page per protected edge. The necessary implication in this case must instead use the variable capacity theorem; noncactus alone no longer obstructs. If Γ is disconnected the graph criterion is still exact, but we do not invoke the connected-F pair-transfer step.
+
+### Particularly useful local obstruction for a true interval
+
+Enlarge a single real m-page product tube by its two distinct actual known endpoint observation balls. Remove the two true open end disk stars from the endpoint link graphs. Suppose on each side all m remaining track endpoints lie in a single connected residual component, not necessarily a forest. Then L contains two distinct vertices joined by m actual parallel track edges. If m≥3, two distinct 2-edge cycles share an edge, so test 2 fails. Thus even after both old end stars become internal to one known ball, the fixed outside-one-per-remaining-edge condition still forbids a nonbranching spine. This is an actual stronger obstruction than requiring the residual endpoint links to be trees. For example removing a radial endpoint disk-star from a genuine theta link leaves a connected remaining star, so two genuine such endpoint links fall within this obstruction.
+
+No conclusion is claimed that every actual native branching interval has these endpoint link properties or that every feasible enlargement is a tree. A tube with a same-ball loop foot, cyclic tube incidence, or annular feet is not certified as a ball by this argument. Actual physical page exposures and the outside relative collapse still require independent geometric proof.
