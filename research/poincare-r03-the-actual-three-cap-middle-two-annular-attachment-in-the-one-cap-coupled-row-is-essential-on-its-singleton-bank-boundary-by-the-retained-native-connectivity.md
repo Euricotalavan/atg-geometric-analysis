@@ -1,0 +1,13 @@
+# The actual three-cap middle-two annular attachment in the one-cap coupled row is essential on its singleton bank boundary by retained native connectivity
+
+**R717 late scoped derivative.** Supply the actual M1→M2 coupled remaining phase row @05:09:33.291100Z14144B and the genuine annular bank footprint theorem @05:13:45.467125Z11831B, with actual A=∂P2∩H1 consisting of O* and all three true cap disks. Then A is essential on the true torus ∂P2; no claim for its slope on ∂H1. This sharpens the conditional bank assembly.
+
+The complementary region of A on the normalized true M2 torus is precisely the true regular neighborhood of the native disk-band graph with its O node and four incident bands removed: the actual cap disks and O tile are removed, and retain the other actual middle tile interiors and their actual band joins not incident to O (small regular collar trims merely preserve these genuine incidences). Its connected components are therefore the components of G−{O}. Because A is a genuine embedded annulus on a true torus, this complement is connected iff A's simple core is nonseparating, equivalently essential.
+
+Reopen every actual necessary raw key of @05:09:33 A-raw.json. In each surviving phase key reconstruct the true cap successor σ from its recorded cap lengths, actual band involution τ from the packed dot-separated integer string, native cycles ρ=στ. The recorded fourth-slot O cycle identifies its real native graph vertex. Delete that vertex and its four incident band edges and count the connected components of the remaining genuine native graph by adjacency of the remaining band mates. This is a finite register on literal actual incidence slots. Every survivor has exactly ONE connected retained component:
+- opposite M1 F+two cubes: 48 degree 2,2,4,6 and24 degree3,3,4,4, all one component;
+- opposite M2 F+two cubes: same 48+24, all one component;
+- opposite M2 D+two cubes: four degree4,4,4 and four degree2,4,6, all one component.
+The first line is only a raw comparator; this current actual annular interface theorem is for M1→M2 only. All 80 relevant keys yield connectivity, no favorable phase selection.
+
+Thus A's core is essential on the genuine singleton toroidal bank boundary ∂P2. It might still be inessential on ∂H1, or be a meridional essential slope on either side; the remaining actual marked slope and topology need independent work. No arbitrary source recognition. QED, author necessary and hostile peer gate requested.

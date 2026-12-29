@@ -6,7 +6,9 @@ Which metric spaces admit one compatible system of tensor spectral prices? This 
 
 [English manuscripts, PDFs and verification programs](#manuscripts)
 
-**Latest topology research update (R717):** [Nonbranching-spine recognition and the balanced eight-triple register](research/R717-nonbranching-spine-recognition-and-balanced-eight-triple-register.md) — 29 independently reviewed scoped proof notes plus exact replay archives. Genuine low-genus nonbranching-spine recognition, one of seven necessary eight-triple types remains as a single signed-ribbon class (subsequent exclusion in R718), and specified marked annular/returning-center cases are resolved. No arbitrary-source forcing or new Poincaré proof claimed.
+**Latest topology research update (R718):** [Balanced eight-triple exclusion and exact local nonbranching capacity](research/R718-balanced-eight-triple-exclusion-and-local-nonbranching-capacity.md) — 28 independently reviewed scoped proof notes and exact phase replays. The supplied balanced eight-contact/eight-triple branch is excluded, native theta capacity has an explicit iff construction, and specified two-middle and coupled middle-torus configurations are resolved. Arbitrary-source forcing is not proved.
+
+[Previous R717: Nonbranching-spine recognition and the balanced eight-triple register](research/R717-nonbranching-spine-recognition-and-balanced-eight-triple-register.md).
 
 [Previous R716: Nonabelian singleton obstruction and the balanced seven-register residue](research/R716-singleton-nonabelian-obstruction-and-balanced-seven-register.md).
 
