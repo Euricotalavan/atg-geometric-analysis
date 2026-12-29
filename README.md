@@ -6,7 +6,9 @@ Which metric spaces admit one compatible system of tensor spectral prices? This 
 
 [English manuscripts, PDFs and verification programs](#manuscripts)
 
-**Latest topology research update (R693):** [Lowest-seam bipartiteness, the exact four-triple residual roster, and its actual marked Conway bank](research/R693-lowest-seam-bipartiteness-exact-four-triple-roster-and-marked-Conway-bank.md) — 12 independently reviewed notes and 86 reproducibility files. Results retain their stated hypotheses; no general Poincaré proof is claimed.
+**Latest topology research update (R694):** [Cyclic-core recognition, eight-triple obstruction, and corrected belt constraints](research/R694-cyclic-core-recognition-eight-triple-homology-obstruction-and-portable-belt-constraints.md) — corrected scope with explicit errata and preserved reproducibility. No general source recognition is claimed.
+
+[Previous R693: Lowest-seam bipartiteness, the exact four-triple residual roster, and its actual marked Conway bank](research/R693-lowest-seam-bipartiteness-exact-four-triple-roster-and-marked-Conway-bank.md).
 
 [Previous R692: Lowest-seam monodromy, global marked-sphere pressure, and actual two-bank recognition](research/R692-lowest-seam-monodromy-global-marked-sphere-pressure-and-actual-two-bank-recognition.md).
 
