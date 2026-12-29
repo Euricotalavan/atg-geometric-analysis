@@ -6,7 +6,9 @@ Which metric spaces admit one compatible system of tensor spectral prices? This 
 
 [English manuscripts, PDFs and verification programs](#manuscripts)
 
-**Latest topology research update (R699):** [Same-source hyperbolic lower-knot normalization and exterior structure](research/R699-same-source-hyperbolic-lower-knot-normalization-and-exterior-structure.md) — 11 exact reviewed reports. All results retain their stated hypotheses; no general Poincaré proof is claimed.
+**Latest topology research update (R700):** [Global hyperbolic minimum, meridional character, and six-contact obstructions](research/R700-global-hyperbolic-minimum-meridional-character-and-six-contact-obstructions.md) — 15 exact reviewed reports. All results retain their stated hypotheses; no general Poincaré proof is claimed.
+
+[Previous R699: Same-source hyperbolic lower-knot normalization and exterior structure](research/R699-same-source-hyperbolic-lower-knot-normalization-and-exterior-structure.md).
 
 [Previous R698: Reviewed six-contact residues and relative spine constructions](research/R698-reviewed-six-contact-residues-and-relative-spine-constructions.md).
 
