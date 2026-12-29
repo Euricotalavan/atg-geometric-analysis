@@ -6,7 +6,9 @@ Which metric spaces admit one compatible system of tensor spectral prices? This 
 
 [English manuscripts, PDFs and verification programs](#manuscripts)
 
-**Latest topology research update (R711):** [Six-mark minimum and degree-three hyperbolic exceptional reduction](research/R711-six-mark-minimum-and-hyperbolic-exceptional-reduction.md) — 21 independently reviewed proof records and a reproducible finite check. Actual six-contact minimal-stratum restrictions; arbitrary-source forcing is unresolved, and no general Poincaré proof is claimed.
+**Latest topology research update (R712):** [Six-mark residue exclusions, genuine JSJ reductions and marked bridge criteria](research/R712-six-mark-residue-jsj-and-marked-bridge-reductions.md) — 20 independently reviewed scoped proof records. Positive residue two excluded in the specified six-mark chart; residue-six complete-disk branch excluded and its nondisk branch narrowed. Separate JSJ and bridge criteria; supplied unpublished prerequisites explicitly marked. No general Poincaré proof claimed.
+
+[Previous R711: Six-mark minimum and degree-three hyperbolic exceptional reduction](research/R711-six-mark-minimum-and-hyperbolic-exceptional-reduction.md).
 
 [Previous R710: Four-mark punctured-prime recognition and six-odd-face bound](research/R710-four-mark-punctured-prime-recognition-and-six-odd-face-bound.md).
 
