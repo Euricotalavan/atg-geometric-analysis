@@ -1,0 +1,9 @@
+const {enumerate,canonical,extract}=Function(mapSource)(),G=[];
+for(let n of [2,4,6]){let T=Array(n/2).fill(6),M=new Map,Q=enumerate(n,[T],m=>{let a=canonical(m);M.set(a.join(","),a)});G.push({n,root:Q.full,maps:[...M.values()].sort((a,b)=>a.join(",").localeCompare(b.join(",")))})}
+let regs=[];for(let m of G[2].maps)regs.push({m,fc:[0,0,0]});for(let a of G[1].maps)for(let b of G[0].maps)regs.push({m:[...a,...b.map(i=>i+a.length)],fc:[0,0,1]});
+const h1=[3,4,5,0,1,2,17,8,7,10,9,12,11,14,13,16,15,6],F=[[0,4,2,3,1,5],[6,16,14,12,10,8],[7,9,11,13,15,17]],R=[1,2,0,4,5,3,7,6,9,8,11,10,13,12,15,14,17,16],node=d=>d<6?Math.floor(d/3):2+Math.floor((d-6)/2);
+function DSU(n){let a=Array.from({length:n},(_,i)=>i);return{f:i=>{let x=i;while(a[x]!==x)x=a[x];return x},a}}function merge(D,a,b){D.a[D.f(a)]=D.f(b)}
+function key(h){let N=DSU(8),P=DSU(18);for(let d=0;d<18;d++){merge(N,node(d),node(h[d]));merge(P,d,R[h[d]])}return [[...new Set(N.a.map((_,i)=>N.f(i)))].length,[...new Set(P.a.map((_,i)=>P.f(i)))].length,Number(N.f(0)===N.f(1))].join(",")}
+function orient(Q){let A=[];for(let i=0;i<6;i++)A.push(...[Q.slice(i).concat(Q.slice(0,i)),Array.from({length:6},(_,j)=>Q[(i-j+6)%6])]);return A}
+let raw=[];
+for(let l of regs){let O=extract(l.m),Y=O.faces.map(orient),hist={},runs=0;for(let i=0;i<3;i++)for(let j=0;j<3;j++)if(i!==j){let k=3-i-j;if(l.fc.includes(1)&&l.fc[i]!==0)continue;for(let A of Y[i])for(let B of Y[j])for(let C of Y[k]){let to=Array(18),from=Array(18);for(let [f,Q]of [[0,A],[1,B],[2,C]])for(let d=0;d<6;d++){to[F[f][d]]=Q[d];from[Q[d]]=F[f][d]}let h=Array.from({length:18},(_,d)=>from[l.m[to[d]]]),K=key(h);hist[K]=(hist[K]||0)+1;runs++}}raw.push({m:l.m,fc:l.fc,runs,hist:Object.fromEntries(Object.entries(hist).sort())})}return{groups:G,h1,F,raw}
