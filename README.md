@@ -6,7 +6,9 @@ Which metric spaces admit one compatible system of tensor spectral prices? This 
 
 [English manuscripts, PDFs and verification programs](#manuscripts)
 
-**Latest topology research update (R733):** [Visible triple bound, null-pair genus-two geometry, and exact local recognition](research/R733-visible-triple-bound-null-pair-genus-two-and-exact-local-recognition.md) — 29 scoped mathematical notes and 173 auxiliary files. The supplied actual spherical outer broad mark minimum satisfies b≤t; the equality register and genuine genus-two null-pair restrictions narrow the monochrome chart. Further supplied local chart branches are excluded through true marked geometry and exact finite replays. Arbitrary-source forcing is still unproved.
+**Latest topology research update (R734):** [Maximal ordinary image index, equality source ribbons, and exact marked-chart recognition](research/R734-maximal-image-index-equality-ribbons-and-marked-chart-recognition.md) — 25 independently reviewed scoped mathematical notes and 91 auxiliary files. Supplied mono null-pair multisheet maximal-index branch excluded; unused-label equality source register excluded; other exact marked-chart restrictions and same-source genus-two recognitions. Arbitrary-source forcing is still unproved.
+
+[Previous R733: Visible triple bound, null-pair genus-two geometry, and exact local recognition](research/R733-visible-triple-bound-null-pair-genus-two-and-exact-local-recognition.md).
 
 [Previous R732: Exact marked ribbon exclusions, classical exterior substitution, and the monochrome handlebody frontier](research/R732-exact-marked-ribbons-exterior-substitution-and-monochrome-handlebody-frontier.md).
 

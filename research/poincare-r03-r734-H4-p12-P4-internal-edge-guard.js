@@ -1,0 +1,1 @@
+let P=Function(source)(),out=[];for(let z of rows.filter(z=>z.p==="1,2")){let t={};for(let x of P.initial(z))for(let y of P.force(x)){let G=y.gr,g=G.gs.find(g=>!g.full&&g.q.length===4),u=y.U.map(i=>y.F[i]).filter(f=>f.some(v=>g.q.includes(v))).map(f=>f.filter(v=>g.q.includes(v))),k=u.map(([a,b])=>G.A[a].includes(b)?1:0).sort().join("");t[k]=(t[k]||0)+1}out.push({z,t})}return out;
