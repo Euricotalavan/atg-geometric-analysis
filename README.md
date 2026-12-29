@@ -6,7 +6,9 @@ Which metric spaces admit one compatible system of tensor spectral prices? This 
 
 [English manuscripts, PDFs and verification programs](#manuscripts)
 
-**Latest topology research update (R704):** [Zero-residue exclusion and annular-tree topology](research/R704-zero-residue-elimination-and-annular-tree-topology.md) — 37 exact reviewed reports and 32 reproduction files. All results retain their stated hypotheses; no general Poincaré proof is claimed.
+**Latest topology research update (R705):** [Zero-triple lower bound ten and genuine marked lower topology](research/R705-zero-triple-ten-contact-bound-and-actual-marked-chamber-geometry.md) — 27 exact reviewed reports and 54 reproduction files. All results retain their stated hypotheses; no general Poincaré proof is claimed.
+
+[Previous R704: Zero-residue exclusion and annular-tree topology](research/R704-zero-residue-elimination-and-annular-tree-topology.md).
 
 [Previous R703: Free derived action, finite cube growth, and genuine handle obstructions](research/R703-free-derived-action-and-cube-frontier-growth.md).
 
