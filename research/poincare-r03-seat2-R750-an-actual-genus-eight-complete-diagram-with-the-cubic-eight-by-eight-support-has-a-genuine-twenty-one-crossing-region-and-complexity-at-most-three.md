@@ -1,0 +1,43 @@
+# An actual genus-eight complete diagram with the cubic eight-by-eight support has a genuine twenty-one-crossing region and complexity at most three
+
+R750. Supply an actual closed orientable irreducible **integral homology sphere** Q with a genuine genus-eight Heegaard splitting and two complete transverse meridian systems A_0,...,A_7 and B_0,...,B_7. Suppose its literal geometric count matrix, up to independent renamings, is
+```
+00000111
+00011001
+00101010
+01001100
+01110000
+10010010
+10100100
+11000001
+```
+Each indicated crossing is exactly once, each zero genuinely disjoint. No realization or existence of this support is asserted. Then the designated original Q is S³. This is a geometric recognition theorem independently of the earlier necessary count-tree search leading to this matrix.
+
+## 1. Actual signed cut-ball scar encoding
+
+Cut the first handlebody along its complete A system. Its boundary, after separating the two physical scar copies A_i^+,A_i^−, is a sphere. Each B_j cuts into precisely three genuine disjoint arcs on the sphere minus the sixteen scar interiors. Cap the scars by actual disks; contract each scar disk together with three short pairwise disjoint radial spokes (one to each incident crossing slot) to its central vertex. This obtains a genuine embedded trivalent graph G on a sphere, with 16 vertices and 24 arcs. The spokes can meet only at their common prescribed scar center. Its rotation at each scar is the actual cyclic order of the three crossing labels.
+
+Orient each B_j so its three distinct encountered A indices occur in increasing cyclic order (there are only two orientations of a cyclic triple). Orient each A_i so the first incident B_j in increasing name order has positive algebraic crossing sign. These independent orientation choices are always possible because each occurrence is genuine once. Hence there are precisely two remaining free crossing signs per row, 16 signs in total. The signed pairing determinant must be ±1 by the integral meridian isomorphism of an actual integral homology sphere; no sign of an arbitrary count is assumed. Enumerate all 2^16 normalized sign words.
+
+For a positive signed crossing with A_i the oriented B_j arc leaves one scar (name it +) and arrives at its negative mate; with negative sign interchange these. Thus an arc joining successive actual A indices i,i' on B_j connects the actual outgoing scar slot (i,s_ij,j) to (i',−s_i'j,j). Reversing this global outgoing convention simply exchanges every pair of scar names, yielding the same exhaustive register. The graph's edge involution is therefore completely determined by the 16 signs. On each scar the rotation of its three distinct labels is either of the two cyclic orders; the mate's rotation is reversed under the actual oriented scar boundary identification. This yields precisely 2^8 rotation choices, no assumption that any formal combination is realized. The convention is measured using the orientation of the cut sphere. Every genuine actual orientation-normalized diagram is contained in this candidate set.
+
+## 2. Actual region and exact replay
+
+For each signed word of determinant ±1, form the actual-incidence candidate dart permutation D and vertex rotation ρ. The cycles of ρD are the facial walks of the associated orientable thickened ribbon, with one cap per boundary cycle. Each component has Euler characteristic 2 iff its ribbon faces can lie on a sphere with the induced actual rotation. A genuine embedded graph on the cut sphere necessarily satisfies this per-component planar condition; because every abstract orientable closed component has characteristic ≤2, it is equivalent to the total inequality equality 16−24+f=2c, where c is the number of graph components. For a connected graph on the sphere this ribbon calculation actually reads the disk complementary faces; no unknown nesting.
+
+All 65,536 sign words and the actual necessary determinant gate give 19,200 words with determinant ±1. Check the 256 reversed-mate rotation choices for each. Precisely 48 sign words admit a planar choice; each has two choices, and every one of the 96 candidates has connected G. Its ten face-walk lengths are always [3,3,3,3,3,3,3,4,8,15]. For the length-fifteen face, count the distinct original crossing identifiers (i,j) at each end of each boundary arc, identifying the + and − scar copies of the SAME actual crossing. Exactly 21 distinct original crossings are incident to this face in every candidate. The other face data are retained as well. We count actual distinct crossing points, not 30 corner occurrences or a formal vertex count on the scar graph.
+
+The exact independent sources and full output are
+- research/poincare-r03-r750-genus8-cubic-paired-scar-A.js @21:34:30.162946Z2026B, signed Bareiss determinant and union-find component counts, bitset face traversal.
+- research/poincare-r03-r750-genus8-cubic-paired-scar-B.js @21:34:32.075773Z1944B, independent exact signed determinant from all perfect matchings and their permutation signs, BFS component counts and explicit permutation cycles.
+- research/poincare-r03-r750-genus8-cubic-paired-scar-raw.json @21:35:25.755029Z32669B. Each of 96 full records (sign mask b, rotation mask v, component count c, every actual face length and its sorted distinct original crossing IDs encoded 8i+j). Function(source)() fresh both entire raw objects literal identical. A 23513ms, B 28179ms. No numeric tolerance, random sampling or group order guess.
+
+In the actual diagram, the connected capped graph lies on the true cut sphere; its bounded faces uncap exactly to disk regions between the actual β arcs and actual scar boundary intervals (remove vertex-disc collar sectors). Gluing the original paired scar circles back restores precisely the original α curves. The interior of any such face is disjoint from all α and β curves and is therefore literally a complementary diagram region, not a union that requires crossing an α seam. The original crossing identifiers on its boundary are exactly those counted from the two ends of each β arc and the intervening scar intervals. Repeated identifiers count once. Hence an actual complementary region of the original *same Q* diagram has at least 21 of its 24 genuine crossings on its boundary.
+
+## 3. Classical noncircular recognition
+
+For a reduced complete Heegaard diagram with n actual crossing vertices and a diagram region incident to r distinct such vertices, the modified Heegaard complexity construction gives Matveev c(Q)≤n−r. See Cattabriga–Mulazzani–Vesnin, *Complexity, Heegaard diagrams and generalized Dunwoody manifolds*, definition at p.4 and Proposition 2.3, https://www.dm.unibo.it/~cattabri/Complexity.pdf ; both complete systems here are reduced. This spine inequality is constructive: the Heegaard surface plus both genuine systems of meridian disks forms the polyhedron with two complementary balls; opening the chosen face joins those true balls and removes the vertices incident to the face from the genuine spine after standard local collapse. It does not use simply-connected recognition or any classification of arbitrary manifolds. Thus c(Q)≤24−21=3.
+
+The needed classification is explicitly PRE-PERELMAN: Matveev–Fomenko, *Constant energy surfaces of Hamiltonian systems, enumeration of three-dimensional manifolds in increasing order of complexity, and computation of volumes of closed hyperbolic manifolds*, Russian Math. Surveys 43:1 (1988), §3 Theorem 8 and §5 beginning list of closed orientable irreducible manifolds with c≤6, https://www.mathnet.ru/links/4243fc3504e9e4bd73be02327233d578/rm1763_eng.pdf . Its c=0,1,2,3 list consists solely of S³, nontrivial lens spaces and the two nontrivial spherical quotients by Q_8,Q_12. Each nontrivial listed space has nonzero first integral homology (for quaternionic groups their abelianizations are nontrivial; equivalently simply connected already excludes all nontrivial deck groups). No unknown homotopy sphere was removed on the basis of Perelman, and no classification beyond this explicit low-complexity cutoff is needed. Therefore the supplied actual integral homology sphere Q is S³.
+
+This theorem is independent of whether the preceding backward count search produces this support as its sole residual. It does not say every possible cubic support, every genus-eight mixed diagram, or arbitrary simply connected Q is standard. Independent hostile whole and fresh exact replay requested.

@@ -1,0 +1,11 @@
+const M=['00000111','00011001','00101010','01001100','01110000','10010010','10100100','11000001'].map(s=>[...s].map(Number)),C=Array.from({length:8},(_,j)=>M.flatMap((r,i)=>r[j]?[i]:[])),R=M.map(r=>r.flatMap((v,j)=>v?[j]:[]));
+let sb=Array.from({length:8},()=>Array(8).fill(-1)),k=0;for(let i=0;i<8;i++)for(let j of R[i].slice(1))sb[i][j]=k++;
+function det(A){A=A.map(r=>r.slice());let d=1,prev=1;for(let k=0;k<7;k++){let p=k;while(p<8&&!A[p][k])p++;if(p===8)return 0;if(p!==k){[A[p],A[k]]=[A[k],A[p]];d=-d}let q=A[k][k];for(let i=k+1;i<8;i++)for(let j=k+1;j<8;j++)A[i][j]=(q*A[i][j]-A[i][k]*A[k][j])/prev;prev=q;for(let i=k+1;i<8;i++)A[i][k]=0}return d*A[7][7]}
+let rots=[];for(let b=0;b<256;b++){let rho=new Int16Array(48);for(let i=0;i<8;i++)for(let side=0;side<2;side++)for(let j=0;j<3;j++)rho[i*6+side*3+j]=i*6+side*3+(j+((b>>i&1)^side?1:2))%3;rots.push(rho)}
+let unimod=0,raw=[],hist={},p=x=>8*((x/6)|0)+R[(x/6)|0][x%3];
+for(let b=0;b<65536;b++){let S=M.map((r,i)=>r.map((v,j)=>v&&(sb[i][j]>=0&&(b>>sb[i][j]&1)?-1:1)));if(Math.abs(det(S))!==1)continue;unimod++;let D=new Int16Array(48);for(let j=0;j<8;j++)for(let n=0;n<3;n++){let i=C[j][n],q=C[j][(n+1)%3],x=6*i+(S[i][j]>0?0:3)+R[i].indexOf(j),y=6*q+(S[q][j]>0?3:0)+R[q].indexOf(j);D[x]=y;D[y]=x}
+let uf=Array.from({length:16},(_,k)=>k),find=x=>{while(uf[x]!==x)x=uf[x];return x};for(let x=0;x<48;x++)uf[find((x/3)|0)]=find((D[x]/3)|0);let c=new Set(uf.map((_,i)=>find(i))).size,req=8+2*c,nh=0;
+for(let v=0;v<256;v++){let rho=rots[v],lo=0,hi=0,f=0;for(let i=0;i<48;i++){if(i<32?(lo>>>i&1):(hi>>>(i-32)&1))continue;f++;let z=i;do{if(z<32)lo|=1<<z;else hi|=1<<(z-32);z=rho[D[z]]}while(z!==i)}if(f!==req)continue;nh++;
+let used=new Set,F=[];for(let i=0;i<48;i++){if(used.has(i))continue;let z=i,a=[];do{used.add(z);a.push(z);z=rho[D[z]]}while(z!==i);F.push([a.length,[...new Set(a.flatMap(x=>[p(x),p(D[x])]))].sort((a,b)=>a-b)])}F.sort((a,b)=>a[0]-b[0]||a[1].join(',').localeCompare(b[1].join(',')));raw.push({b,v,c,F})}
+hist[nh]=(hist[nh]||0)+1}
+return {unimod,hist,raw};
