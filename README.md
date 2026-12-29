@@ -6,7 +6,9 @@ Which metric spaces admit one compatible system of tensor spectral prices? This 
 
 [English manuscripts, PDFs and verification programs](#manuscripts)
 
-**Latest topology research update (R685):** [Genuine meridian-cut recognition, marked threshold compression, and exact dihedral filling arithmetic](research/R685-genuine-meridian-cut-recognition-marked-threshold-compression-and-dihedral-filling-arithmetic.md) — 15 independently reviewed notes and 3 reproducibility files. Results retain their stated hypotheses; no general Poincaré proof is claimed.
+**Latest topology research update (R686):** [Classical linking congruence, marked rational replacements, and local compression barriers](research/R686-classical-linking-congruence-marked-rational-replacements-and-local-compression-barriers.md) — 15 independently reviewed notes. Results retain their stated hypotheses; no general Poincaré proof is claimed.
+
+[Previous R685: Genuine meridian-cut recognition, marked threshold compression, and exact dihedral filling arithmetic](research/R685-genuine-meridian-cut-recognition-marked-threshold-compression-and-dihedral-filling-arithmetic.md).
 
 [Previous R684: Conditional marked-torus source recognition, exact contact-spectrum transfer, and further closed-pair exclusions](research/R684-conditional-marked-torus-source-recognition-exact-contact-spectrum-and-closed-pair-exclusions.md).
 
