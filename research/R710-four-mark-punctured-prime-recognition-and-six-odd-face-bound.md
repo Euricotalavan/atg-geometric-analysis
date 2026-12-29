@@ -1,0 +1,26 @@
+# R710 — Four-mark punctured-prime recognition and six-odd-face bound
+
+The classical three-dimensional Poincaré conjecture is known by Perelman's theorem. This project seeks an independent mathematical route; this release does not claim a new general proof.
+
+## Main theorem (precisely scoped)
+
+Let an actual connected oriented simple threefold branched covering over a nonempty classical link carry a compact connected region A that misses the ramification axis and has a single tame sphere boundary, transverse to the singleton axis at at most four points. Suppose capping that very boundary by a known ball gives an irreducible closed oriented simply connected integral homology sphere Q. Under these actual geometric hypotheses, Q is the standard sphere. No assumption is made that the ambient covering source is simply connected, that the lower link is connected, or that the ramification-enclosing complement is a known ball.
+
+The proof uses the prime-preserving four-mark normalization from [R709](R709-four-contact-actual-prime-and-jsj-reductions.md), pressure and true local Euler data, and separate exclusions of the zero and four modulo-eight triple residues. The zero-residue proof uses actual upper annular cuts and marked circle-product child fills; the final four-residue proof uses the genuine prism, two-hexagon and planar four-vertex alternatives. The main theorem and constituent steps were checked by independent readers. A supplied nonstandard one-sphere punctured prime must therefore have at least six odd physical marked faces and requires at least six pair-shadow seam crossings in the precise crossing model. This bound is not a Heegaard-genus bound for arbitrary methods.
+
+## Proof chain (12 independently reviewed reports)
+
+- [Total ramification is mod-two null-homologous; lowest ordinary monodromy is even](poincare-r03-every-actual-oriented-simple-threefold-link-source-has-mod-two-nullhomologous-total-ramification-and-every-sphere-boundary-enclosing-region-has-even-lowest-monodromy.md)
+- [Actual four-mark pressure without a known complementary enclosing ball](poincare-r03-the-actual-four-mark-ramification-free-punctured-prime-lexicographic-normalization-has-the-same-cube-and-marked-sphere-pressure-as-the-known-ball-four-contact-chart.md)
+- [Prism and complete active disk cases via the literal exterior spine](poincare-r03-no-actual-four-mark-punctured-prime-normalization-has-the-lowest-prism-alternative-or-a-complete-active-disk-lowest-cube-chart-by-a-vertex-free-spine-of-the-literal-prime-region.md)
+- [Complete upper self-paired annulus: actual prime cut](poincare-r03-no-actual-four-mark-punctured-prime-normalization-has-a-complete-unmarked-self-paired-upper-annulus-by-its-literal-exterior-torus-side-and-prime-cut.md)
+- [Multiple-of-eight residue: exact two-component annular remainder](poincare-r03-the-actual-four-mark-punctured-prime-multiple-of-eight-triple-row-has-the-same-genuine-two-component-two-two-upper-annular-residual-without-an-ambient-homology-sphere.md)
+- [Inactive torus child fiber-filling recognition](poincare-r03-no-actual-four-mark-prime-cube-inactive-connecting-annulus-survives-its-literal-circle-product-child-fillings-and-classical-torus-side-recognition.md)
+- [Multiple-of-eight residue exclusion: synthesis of exact premises](poincare-r03-no-actual-four-mark-punctured-prime-lexicographic-normalization-has-triple-count-divisible-by-eight-by-the-literal-exterior-annular-child-recognition.md)
+- [Actual inactive-annulus star and original-cap summands](poincare-r03-an-actual-four-mark-prime-cube-connecting-annulus-with-extra-circles-localizes-the-original-prime-to-one-meridionally-filled-ramification-free-torus-child.md)
+- [Main theorem: one-sphere punctured-prime recognition for at most four singleton marks](poincare-r03-no-actual-ramification-free-punctured-nonstandard-simply-connected-prime-has-a-single-sphere-boundary-with-at-most-four-singleton-marks.md)
+- [Two cellular lowest hexagons: genuine genus-two recognition in the original cap](poincare-r03-the-actual-four-mark-punctured-prime-normalization-has-no-two-cellular-lowest-hexagonal-rim-alternative-by-a-genuine-genus-two-splitting-of-its-original-cap.md)
+- [Planar four-vertex lowest torus: exact prime-preserving exclusion](poincare-r03-no-actual-four-mark-punctured-prime-normalization-has-the-planar-four-vertex-lowest-torus-by-real-square-label-placement-and-the-original-prime-cut.md)
+- [Six-odd-physical-face and six-pair-shadow-crossing lower bound](poincare-r03-every-actual-single-sphere-ramification-free-punctured-nonstandard-prime-has-at-least-six-odd-physical-marked-faces-and-six-pair-shadow-seam-crossings.md)
+
+The older R709 reports in this release supply required links of the final argument; the preceding public core R709 remains unchanged. Revision timestamps in proof cross-references identify checked research versions, and direct file links here identify the published counterparts. These are analytic proof records, not claims of complete Lean formalization. Neither forcing an arbitrary hypothetical source into one of these actual marked regions nor general recognition of all surviving six-mark cases has been established by this release.
