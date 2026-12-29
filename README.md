@@ -6,7 +6,9 @@ Which metric spaces admit one compatible system of tensor spectral prices? This 
 
 [English manuscripts, PDFs and verification programs](#manuscripts)
 
-**Latest topology research update (R731):** [Marked torus elimination, occupied-domain homology, and classical cap reductions](research/R731-marked-torus-elimination-occupied-domain-homology-and-classical-cap-reductions.md) — 38 scoped mathematical notes and 32 auxiliary files. Excludes a supplied marked M2 torus and a four-one-cap residual; proves spherical outer occupied boundaries in the supplied equivariant 4+4 chart, with explicit same-source cap comparisons. Arbitrary-source forcing is still unproved.
+**Latest topology research update (R732):** [Exact marked ribbon exclusions, classical exterior substitution, and the monochrome handlebody frontier](research/R732-exact-marked-ribbons-exterior-substitution-and-monochrome-handlebody-frontier.md) — 39 scoped mathematical notes and 191 auxiliary files. The supplied own-index monochrome I4 4+4 row requires a single genus-two handlebody frontier; exact complete-chart local exclusions, surviving visible seam homology, original-prime-preserving exterior substitution, and conditional handlebody comparisons. Arbitrary-source forcing is still unproved.
+
+[Previous R731: Marked torus elimination, occupied-domain homology, and classical cap reductions](research/R731-marked-torus-elimination-occupied-domain-homology-and-classical-cap-reductions.md).
 
 [Previous R730: Complete spherical chart exclusion, marked prime reassembly, and equivariant triples](research/R730-complete-spherical-chart-exclusion-marked-prime-reassembly-and-equivariant-triples.md).
 

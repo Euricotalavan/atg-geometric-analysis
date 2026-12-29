@@ -1,0 +1,173 @@
+{
+  "source": [
+    {
+      "path": "research/poincare-r03-r732-common-D12-D12-r4-M2-A.js",
+      "updated_at": "2026-12-29T12:28:17.254286Z",
+      "n_lines": 13,
+      "size_in_bytes": 1850
+    },
+    {
+      "path": "research/poincare-r03-r732-common-D12-D12-r4-M2-B.js",
+      "updated_at": "2026-12-29T12:28:19.271807Z",
+      "n_lines": 15,
+      "size_in_bytes": 2557
+    }
+  ],
+  "parts": [
+    {
+      "path": "research/poincare-r03-r732-common-D12-D12-r4-M2-raw-01.json",
+      "updated_at": "2026-12-29T12:28:21.192661Z",
+      "n_lines": 1,
+      "size_in_bytes": 47649,
+      "lo": 0,
+      "hi": 120
+    },
+    {
+      "path": "research/poincare-r03-r732-common-D12-D12-r4-M2-raw-02.json",
+      "updated_at": "2026-12-29T12:28:23.777641Z",
+      "n_lines": 1,
+      "size_in_bytes": 49273,
+      "lo": 120,
+      "hi": 240
+    },
+    {
+      "path": "research/poincare-r03-r732-common-D12-D12-r4-M2-raw-03.json",
+      "updated_at": "2026-12-29T12:28:25.901365Z",
+      "n_lines": 1,
+      "size_in_bytes": 47686,
+      "lo": 240,
+      "hi": 360
+    },
+    {
+      "path": "research/poincare-r03-r732-common-D12-D12-r4-M2-raw-04.json",
+      "updated_at": "2026-12-29T12:28:28.172776Z",
+      "n_lines": 1,
+      "size_in_bytes": 47466,
+      "lo": 360,
+      "hi": 480
+    },
+    {
+      "path": "research/poincare-r03-r732-common-D12-D12-r4-M2-raw-05.json",
+      "updated_at": "2026-12-29T12:28:30.358588Z",
+      "n_lines": 1,
+      "size_in_bytes": 47479,
+      "lo": 480,
+      "hi": 600
+    },
+    {
+      "path": "research/poincare-r03-r732-common-D12-D12-r4-M2-raw-06.json",
+      "updated_at": "2026-12-29T12:28:32.492454Z",
+      "n_lines": 1,
+      "size_in_bytes": 47479,
+      "lo": 600,
+      "hi": 720
+    },
+    {
+      "path": "research/poincare-r03-r732-common-D12-D12-r4-M2-raw-07.json",
+      "updated_at": "2026-12-29T12:28:34.795745Z",
+      "n_lines": 1,
+      "size_in_bytes": 48271,
+      "lo": 720,
+      "hi": 840
+    },
+    {
+      "path": "research/poincare-r03-r732-common-D12-D12-r4-M2-raw-08a.json",
+      "updated_at": "2026-12-29T12:29:35.331520Z",
+      "n_lines": 1,
+      "size_in_bytes": 26193,
+      "lo": 840,
+      "hi": 900
+    },
+    {
+      "path": "research/poincare-r03-r732-common-D12-D12-r4-M2-raw-08b.json",
+      "updated_at": "2026-12-29T12:29:38.290438Z",
+      "n_lines": 1,
+      "size_in_bytes": 25257,
+      "lo": 900,
+      "hi": 960
+    },
+    {
+      "path": "research/poincare-r03-r732-common-D12-D12-r4-M2-raw-09.json",
+      "updated_at": "2026-12-29T12:28:38.473477Z",
+      "n_lines": 1,
+      "size_in_bytes": 47331,
+      "lo": 960,
+      "hi": 1080
+    },
+    {
+      "path": "research/poincare-r03-r732-common-D12-D12-r4-M2-raw-10.json",
+      "updated_at": "2026-12-29T12:28:40.621450Z",
+      "n_lines": 1,
+      "size_in_bytes": 48975,
+      "lo": 1080,
+      "hi": 1200
+    },
+    {
+      "path": "research/poincare-r03-r732-common-D12-D12-r4-M2-raw-11a.json",
+      "updated_at": "2026-12-29T12:29:40.995279Z",
+      "n_lines": 1,
+      "size_in_bytes": 25099,
+      "lo": 1200,
+      "hi": 1260
+    },
+    {
+      "path": "research/poincare-r03-r732-common-D12-D12-r4-M2-raw-11b.json",
+      "updated_at": "2026-12-29T12:29:43.756397Z",
+      "n_lines": 1,
+      "size_in_bytes": 25619,
+      "lo": 1260,
+      "hi": 1320
+    },
+    {
+      "path": "research/poincare-r03-r732-common-D12-D12-r4-M2-raw-12.json",
+      "updated_at": "2026-12-29T12:28:44.390251Z",
+      "n_lines": 1,
+      "size_in_bytes": 48573,
+      "lo": 1320,
+      "hi": 1440
+    },
+    {
+      "path": "research/poincare-r03-r732-common-D12-D12-r4-M2-raw-13.json",
+      "updated_at": "2026-12-29T12:28:46.543968Z",
+      "n_lines": 1,
+      "size_in_bytes": 49201,
+      "lo": 1440,
+      "hi": 1560
+    },
+    {
+      "path": "research/poincare-r03-r732-common-D12-D12-r4-M2-raw-14.json",
+      "updated_at": "2026-12-29T12:28:49.198268Z",
+      "n_lines": 1,
+      "size_in_bytes": 47785,
+      "lo": 1560,
+      "hi": 1680
+    },
+    {
+      "path": "research/poincare-r03-r732-common-D12-D12-r4-M2-raw-15.json",
+      "updated_at": "2026-12-29T12:28:51.467727Z",
+      "n_lines": 1,
+      "size_in_bytes": 46929,
+      "lo": 1680,
+      "hi": 1800
+    },
+    {
+      "path": "research/poincare-r03-r732-common-D12-D12-r4-M2-raw-16.json",
+      "updated_at": "2026-12-29T12:28:53.640702Z",
+      "n_lines": 1,
+      "size_in_bytes": 30185,
+      "lo": 1800,
+      "hi": 1872
+    }
+  ],
+  "stat": {
+    "total": 2027025,
+    "conn": 1708560,
+    "cap": 1872,
+    "pair": 768,
+    "bip": 240,
+    "bad": 528,
+    "badMinOne": 528
+  },
+  "archiveCount": 1872,
+  "method": "Function(source)(); both full JSON.stringify result same; each part JSON.stringify(result.raw.slice(part.lo,part.hi)) exact. Lex mate key order; half chunks for former 08 and11."
+}
