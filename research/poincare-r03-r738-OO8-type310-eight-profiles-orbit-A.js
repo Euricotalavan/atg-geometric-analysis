@@ -1,0 +1,6 @@
+let key=r=>r.map(x=>x.toString(16)).join(""),dec=k=>[...k].map(x=>parseInt(x,16));
+function perm(a){if(!a.length)return [[]];return a.flatMap(x=>perm(a.filter(y=>y!==x)).map(z=>[x,...z]))}
+let G=[];for(let a of perm([0,1,2,3]))for(let m=0;m<16;m++)G.push(Array.from({length:16},(_,i)=>i<8?i:8+2*a[(i-8)>>1]+((i%2)^(m>>((i-8)>>1)&1))));
+let norm=a=>a.map(q=>q.slice().sort((a,b)=>a-b).join(",")).sort().join("|");
+return input.P.map(P=>{let C=norm(P.C),M=norm(P.mono.map(i=>P.C[i])),O=norm(P.opp),S=norm(P.shared),H=G.filter(p=>norm(P.C.map(q=>q.map(x=>p[x])))===C&&norm(P.mono.map(i=>P.C[i].map(x=>p[x])))===M&&norm(P.opp.map(q=>q.map(x=>p[x])))===O&&norm(P.shared.map(q=>q.map(x=>p[x])))===S),all=new Map(P.out.map(r=>[key(r.r),r])),vis=new Set,orbits=[],reps=[];
+for(let k of [...all.keys()].sort())if(!vis.has(k)){let r=dec(k),Q=new Set;for(let p of H){let z=Array(16);for(let i=0;i<16;i++)z[p[i]]=p[r[i]];let w=key(z);if(!all.has(w))throw"orbit";Q.add(w)}let q=[...Q].sort();if(q[0]!==k)throw"min";for(let w of q){if(vis.has(w))throw"overlap";vis.add(w)}orbits.push(q);reps.push(all.get(k))}return{name:P.name,group:H.length,orbits,reps,hist:orbits.reduce((a,q)=>(a[q.length]=(a[q.length]||0)+1,a),{})}})

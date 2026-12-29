@@ -6,7 +6,9 @@ Which metric spaces admit one compatible system of tensor spectral prices? This 
 
 [English manuscripts, PDFs and verification programs](#manuscripts)
 
-**Latest topology research update (R737):** [Mixed cyclic rational-cap closure and exact frontier kernel](research/R737-mixed-cyclic-rational-cap-closure-and-exact-frontier-kernel.md) — 22 independently reviewed scoped mathematical notes and 186 supporting exact replay files. Specified mixed rank-two, unused-own and cyclic E4+T2 branches are excluded by true marked topology. OO8 type220 four-belt case narrows to twelve necessary open states; OO6 identity and D16 corridor constraints are sharper. Arbitrary-source forcing remains unproved.
+**Latest topology research update (R738):** [Polygon closure, rational-cap obstructions, and arbitrary-source entry](research/R738-polygon-closure-rational-cap-obstructions-and-arbitrary-source-entry.md) — 30 independently reviewed scoped mathematical notes and 129 supporting exact replay and correction files. The supplied OO6 six-six mode, OO8 type220 four-separate-belt residue, D16-H6-H6 allocation, and one all-H6 allocation are excluded. Mixed unequal cyclic E4+E4 closes. Classical HMT gives a true finite-contact starting presentation for arbitrary orientable closed sources; universal contact lowering remains open.
+
+[Previous R737: Mixed cyclic rational-cap closure and exact frontier kernel](research/R737-mixed-cyclic-rational-cap-closure-and-exact-frontier-kernel.md).
 
 [Previous R736: Monochrome spine closure, mixed rank, and genuine cap registers](research/R736-monochrome-spine-closure-mixed-rank-and-genuine-cap-registers.md).
 
