@@ -6,7 +6,9 @@ Which metric spaces admit one compatible system of tensor spectral prices? This 
 
 [English manuscripts, PDFs and verification programs](#manuscripts)
 
-**Latest topology research update (R683):** [Sharp enclosing-sphere trace bound, canonical equality chart, and all-simple closed-roster exclusion](research/R683-sharp-enclosing-sphere-trace-bound-canonical-equality-chart-and-all-simple-closed-roster-exclusion.md) — 20 independently reviewed analytic notes. Sharp n≥b and actual n=b protected enclosing chart; marked residual handlebody exterior and balanced reciprocal caps; complete supplied all-simple positive closed roster at eight triples. Universal descent remains open.
+**Latest topology research update (R684):** [Conditional marked-torus source recognition, exact contact-spectrum transfer, and further closed-pair exclusions](research/R684-conditional-marked-torus-source-recognition-exact-contact-spectrum-and-closed-pair-exclusions.md) — 14 independently reviewed notes and 30 exact reproducibility files. All results retain their specified hypotheses; universal source recognition remains open.
+
+[Previous R683: Sharp enclosing-sphere trace bound, canonical equality chart, and all-simple closed-roster exclusion](research/R683-sharp-enclosing-sphere-trace-bound-canonical-equality-chart-and-all-simple-closed-roster-exclusion.md).
 
 [Previous R682: actual enclosing-ball reduction, marked exterior obstructions, and further exact four-contact exclusions](research/R682-actual-enclosing-ball-marked-exterior-obstructions-and-closed-roster-exclusions.md).
 
