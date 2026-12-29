@@ -1,0 +1,12 @@
+// Independent literal decoder of every proper-shared compatible row from the exact both-r3 source.
+// Does not filter by desired property except selecting proper rows (m!=15) with actual hits.
+function cycles(p){let rem=new Set(p.map((_,i)=>i)),cs=[];while(rem.size){let a=rem.values().next().value,c=[],x=a;do{rem.delete(x);c.push(x);x=p[x]}while(x!==a);cs.push(c)}return cs}
+let out2={total:0,lists:{},patterns:{}};
+for(let [l,R] of Object.entries(out.result)){let d=l.split("-").map(Number);for(let [s,subs] of R.raw)for(let [m,k,shift,hits] of subs)if(m!==15&&hits.length){let t=[...s].map(c=>c.charCodeAt(0)-97),pNative,Cp,pid=[],F,v=[];
+if(type==="A"){let p=0,rho=[];pNative=d.map(n=>{let c=Array.from({length:n},(_,j)=>p+j);p+=n;c.forEach((x,i)=>rho[x]=c[(i+1)%n]);return c});Cp=cycles(t.map(x=>rho[x]));F=Cp.find(c=>c.length===6)}
+else{let sig=[1,2,3,4,5,0,7,8,9,6,11,12,13,10];Cp=[[0,1,2,3,4,5],[6,7,8,9],[10,11,12,13]];F=Cp[0];pNative=cycles(t.map(x=>sig[x])).sort((a,b)=>a.length-b.length||a[0]-b[0])}
+Cp.forEach((a,i)=>a.forEach(x=>pid[x]=i));pNative.forEach((a,i)=>a.forEach(x=>v[x]=i));
+let pPat=[0,1,2].map(j=>[v[F[j]],v[F[j+3]]].sort().join("")).sort().join("/"),pSquares=pNative.filter((c,i)=>!(m>>i&1)),idsP=pSquares.map(c=>c.map(x=>pid[x]).find(i=>Cp[i].length===4)),ps=pSquares.map(c=>c.map(x=>Cp[pid[x]].length).sort().join(",")).sort().join(";");
+for(let ii of hits){let G=out.groups[k],[ss,qb,Fq,E]=G.fits[ii],tq=[...ss].map(x=>x.charCodeAt(0)-97),rho=[],qv=[],qNative=[],p=0;G.dd.forEach((n,i)=>{let c=Array.from({length:n},(_,j)=>p+j);p+=n;qNative.push(c);c.forEach((x,j)=>{qv[x]=i;rho[x]=c[(j+1)%n]})});let Q=cycles(tq.map(x=>rho[x])),qid=[];Q.forEach((c,i)=>c.forEach(x=>qid[x]=i));let qSquares=qNative.slice(G.shared),idsQ=qSquares.map(c=>c.map(x=>qid[x]).find(i=>Q[i].length===4)),qs=qSquares.map(c=>c.map(x=>Q[qid[x]].length).sort().join(",")).sort().join(";"),qPat=E.map(pair=>pair.map(x=>qv[x]).sort().join("")).sort().join("/");
+let sig=[pPat,qPat,ps,qs,new Set(idsP).size===idsP.length?"distinct":"repeated",new Set(idsQ).size===idsQ.length?"distinct":"repeated"].join("|");out2.total++;out2.lists[l]=(out2.lists[l]||0)+1;out2.patterns[sig]=(out2.patterns[sig]||0)+1;}}}
+return out2;

@@ -1,0 +1,3 @@
+// Decode all original P cap-compatible keys from the previous exact both-r3 packed records.
+// Input object map list -> concatenated raw digit string exactly as archive.
+let keys={};for(let [l,s] of Object.entries(raw)){let a=0,out=keys[l]=[];while(a<s.length){out.push(s.slice(a,a+14));a+=14;let n=parseInt(s.slice(a,a+2),36);a+=2;for(let j=0;j<n;j++){a+=7;let hits=parseInt(s.slice(a,a+2),36);a+=2+2*hits}}if(a!==s.length)throw Error("not exact input block");}return keys;

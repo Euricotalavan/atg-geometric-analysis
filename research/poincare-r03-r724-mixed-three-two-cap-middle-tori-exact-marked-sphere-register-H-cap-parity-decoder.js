@@ -1,0 +1,8 @@
+// Actual P native H-side occurrences in admitted mixed r3/r2 joins.
+// For each surviving exact original key/allocation, decode the two distinct degree3
+// disk slots in every genuine P cap cycle, and compare cyclic parity and IDs.
+function cyc(p){let rem=new Set(p.map((_,i)=>i)),C=[];while(rem.size){let a=rem.values().next().value,c=[],x=a;do{rem.delete(x);c.push(x);x=p[x]}while(x!==a);C.push(c)}return C}
+let out2={total:0,h:{}};
+for(let [l,R] of Object.entries(out.result))for(let [s,p,tg,f,m,gs,ok,hits] of R.raw)if(hits.length){let d=l.split("-").map(Number),t=[...s].map(c=>c.charCodeAt(0)-97),ns,C,v=[];
+if(type==="A"){let base=0,rho=[];ns=d.map(n=>{let c=Array.from({length:n},(_,j)=>base+j);base+=n;c.forEach((x,j)=>rho[x]=c[(j+1)%n]);return c});C=cyc(t.map(x=>rho[x]))}else{let sigma=[1,2,3,4,5,0,7,8,9,6,11,12,13,10];C=[[0,1,2,3,4,5],[6,7,8,9],[10,11,12,13]];ns=cyc(t.map(x=>sigma[x])).sort((a,b)=>a.length-b.length||a[0]-b[0])}ns.forEach((c,i)=>c.forEach(x=>v[x]=i));let bip=false;for(let z=0;z<16;z++)if(!t.some((x,i)=>(z>>v[x]&1)===(z>>v[i]&1))){bip=true;break}
+let D=C.map(c=>{let h=c.map((x,j)=>ns[v[x]].length===3?j:-1).filter(j=>j>=0),ids=h.map(j=>v[c[j]]);return [c.length,ids.length,new Set(ids).size,h.length===2&&h[0]%2!==h[1]%2?"opposite parity":"other"]}).sort((a,b)=>a[0]-b[0]);let sig=[l,+bip,JSON.stringify(D)].join("|");out2.total++;out2.h[sig]=(out2.h[sig]||0)+1;}return out2;

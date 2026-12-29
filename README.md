@@ -6,7 +6,9 @@ Which metric spaces admit one compatible system of tensor spectral prices? This 
 
 [English manuscripts, PDFs and verification programs](#manuscripts)
 
-**Latest topology research update (R723):** [Marked cap transfer and forward three-cap exclusion](research/R723-marked-cap-transfer-and-forward-three-cap-exclusion.md) — 17 independently reviewed scoped proof notes and 35 replay artifacts, including actual marked cap/base transfers, the forward M2 three-cap/all-spherical M1 exclusion, and genuine primitive-set reassembly. Arbitrary-source forcing is not proved.
+**Latest topology research update (R724):** [Opposite cap incidence and marked torus-tree reduction](research/R724-opposite-cap-incidence-and-marked-torus-tree-reduction.md) — 24 independently reviewed scoped proof notes and 102 replay artifacts, including specified three-cap and mixed-cap exclusions, the two-foot lowest star, A4/4 primary descent, and marked invariant-torus-tree reduction. Arbitrary-source forcing is not proved.
+
+[Previous R723: Marked cap transfer and forward three-cap exclusion](research/R723-marked-cap-transfer-and-forward-three-cap-exclusion.md).
 
 [Previous R722: Finite companion recognition and mixed four-plus-four reduction](research/R722-finite-companion-recognition-and-mixed-four-plus-four-reduction.md).
 
