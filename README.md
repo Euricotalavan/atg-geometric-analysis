@@ -6,7 +6,9 @@ Which metric spaces admit one compatible system of tensor spectral prices? This 
 
 [English manuscripts, PDFs and verification programs](#manuscripts)
 
-**Latest topology research update (R714):** [Full ordinary fixed-bank handlebody image and scoped eight-contact structure](research/R714-fixed-bridge-bank-handlebody-image-and-eight-contact-structure.md) — 40 independently reviewed scoped proof records, with exact reproducible finite network computations. The ordinary compatible image is the entire handlebody group on a fixed genuine bridge bank; boundary-only relative parity index is exact. Eight-contact local single-/two-sphere and degree-two Seifert branches are narrowed under specified hypotheses. No arbitrary-source forcing or new Poincaré proof claimed.
+**Latest topology research update (R715):** [Full-cube/square eight-contact exclusion and ramified-link placement](research/R715-full-cube-square-eight-contact-exclusion-and-ramified-placement.md) — 21 independently reviewed scoped proof records. The supplied eight-contact full-cube/square-middle branch is excluded for single-sphere and two-sphere allocations. Same-source prescribed ramified-link placement and further genuine local JSJ results are established under their stated hypotheses. Non-full residuals and arbitrary-source forcing remain open; no new Poincaré proof claimed.
+
+[Previous R714: Full ordinary fixed-bank handlebody image and scoped eight-contact structure](research/R714-fixed-bridge-bank-handlebody-image-and-eight-contact-structure.md).
 
 [Previous R713: Global total singleton-contact lower bound eight](research/R713-global-total-singleton-contact-lower-bound-eight.md).
 
