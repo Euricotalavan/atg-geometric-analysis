@@ -6,7 +6,9 @@ Which metric spaces admit one compatible system of tensor spectral prices? This 
 
 [English manuscripts, PDFs and verification programs](#manuscripts)
 
-**Latest topology research update (R728):** [Total marked M3 exclusion, global-energy descent and forced negative components](research/R728-total-marked-M3-exclusion-global-energy-descent-and-forced-negative-components.md) — 34 scoped mathematical notes and 16 auxiliary files. Complete supplied M3 chart exclusion, marked planar lowest torus energy descent, further geometric disk forests, and a forced negative component in a supplied marked core. Arbitrary-source forcing is not proved.
+**Latest topology research update (R729):** [Middle-boundary closure, equivariant pressure and mark-neutral access](research/R729-middle-boundary-closure-equivariant-pressure-and-mark-neutral-access.md) — 44 scoped mathematical notes and seven auxiliary files. Excludes specified M2-only and both-level toroidal charts, narrows the supplied M1-only register, and supplies actual equivariant and mark-neutral accessibility constraints. General arbitrary-source forcing is not proved.
+
+[Previous R728: Total marked M3 exclusion, global-energy descent and forced negative components](research/R728-total-marked-M3-exclusion-global-energy-descent-and-forced-negative-components.md).
 
 [Previous R727: Mixed-pants exclusion, marked disk forests, and torus-footprint splitting](research/R727-mixed-pants-exclusion-marked-disk-forests-and-torus-footprint-splitting.md).
 
