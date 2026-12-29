@@ -1,0 +1,15 @@
+# A genuine two-mark defect-two regular-trim physical disk cap cannot have its sole active nondisk end at middle level
+
+**R725 portable physical parity.** Supply an actual globally mark-minimal physical projection chart with its genuine nonnegative local face defects, and a genuine two-mark physical disk E cut along a true regular simple outer rim disjoint from the active ordinary graph. Its true marks are singleton contacts of level d2 (ramification-free region). Suppose its actual two-mark defect-two cap structure is as in @04:26:41.846477Z §5: one connected active graph, both marks on complete marked monogon disks, exactly one unmarked positive nondisk annular face with active rim length two and its other regular/inactive rim, all other regular face pieces zero defect (unmarked complete squares, marked monogons, graph-free unmarked annuli). The genuine regular trim on an indicated annular side preserves these local piece properties and cuts no active corner or any positive-defect disk face. No square-middle equality hypothesis.
+
+Then that unique positive nondisk end cannot be of middle level d1. In particular no actual positive-defect middle face may occur wholly in E. This is independent of whether the old actual annular trim was used in a square-middle or positive-middle row.
+
+Indeed count the actual active physical vertex occurrences V wholly inside this true regular-rim disk E. Each physical ordinary triple antecedent has the genuine four sectors d0,d1,d2,d1, up to cyclic reversal: the other two actual local ordinary sheets independently change occupancy by one across their actual transverse curves, giving the one minimum sector, one maximum, and two intermediate sectors on this physical sheet. Consequently its true active corner counts by level are
+\[
+ K_0=V,\qquad K_1=2V,\qquad K_2=V.
+\]
+These identities count the actual corner occurrences, including any true repeated corner names, not distinct lower triple values, and the actual regular trim cuts no active vertex or edge.
+
+If the unique positive nondisk end is d1, every d0 regular piece in this disk is zero defect and unmarked: its positive active pieces are genuine complete unmarked squares, contributing four corners each, and its inactive annular pieces zero. Thus V≡0 mod 4. But every d1 piece except that one genuine two-corner annulus is likewise an unmarked complete square or inactive annulus, so K_1≡2 mod 4. This contradicts K_1=2V. Therefore the unique positive nondisk end is either d0 or d2, regardless of the genuine middle face defect elsewhere.
+
+Finally every positive-defect middle regular face wholly in E would contribute positive even defect (unmarked true planar face with even total K); its presence is impossible unless it is that sole positive nondisk end, since the mandatory actual nondisk outer end already uses both available units. The just-proved parity rules out the middle end itself. All other pieces have zero defect. Thus every positive middle face is excluded from E, as claimed. QED pending exact whole review.

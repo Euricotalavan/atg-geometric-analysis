@@ -1,0 +1,9 @@
+const out={};
+function cyc(p){let rem=new Set(p.map((_,i)=>i)),C=[];while(rem.size){let a=rem.values().next().value,c=[],x=a;do{rem.delete(x);c.push(x);x=p[x]}while(x!==a);C.push(c)}return C}
+for(let sizes of [[4,4],[4,6]]){let n=sizes.reduce((s,x)=>s+x,0),sigma=[],base=0;for(let k of sizes){for(let j=0;j<k;j++)sigma.push(base+(j+1)%k);base+=k}let total=0;
+function rec(L,pairs){if(L.length){let a=L[0];for(let j=1;j<L.length;j++)rec(L.slice(1,j).concat(L.slice(j+1)),pairs.concat([[a,L[j]]]));return}total++;let t=Array(n);for(let [a,b] of pairs){t[a]=b;t[b]=a}let cs=cyc(t.map(x=>sigma[x])).sort((a,b)=>a.length-b.length||a[0]-b[0]);if(cs.length!==sizes.length+(sizes.includes(6)?1:0)||cs.some(c=>c.length<2))return;let d=cs.map(c=>c.length),v=[];cs.forEach((c,i)=>c.forEach(x=>v[x]=i));let stack=[0],seen=new Set(stack);while(stack.length){let a=stack.pop();for(let i of cs[a])if(!seen.has(v[t[i]])){seen.add(v[t[i]]);stack.push(v[t[i]])}}if(seen.size!==cs.length)return;
+let b=[],p=0;d.forEach(k=>{b.push(p);p+=k});let best,bmap;
+function order(L,o){if(L.length){for(let i of L)if(d[i]===d[o.length])order(L.filter(x=>x!==i),o.concat(i));return}function rot(s){if(s.length<d.length){for(let j=0;j<d[s.length];j++)rot(s.concat(j));return}let img=[];o.forEach((old,i)=>cs[old].forEach((x,j)=>img[x]=b[i]+(s[i]+j)%d[i]));let tau=[];for(let i=0;i<n;i++)tau[img[i]]=img[t[i]];let key=tau.map(x=>String.fromCharCode(97+x)).join("");if(best===undefined||key<best){best=key;bmap=img}}rot([])}order(cs.map((_,i)=>i),[]);
+let k=d.join("-"),G=out[k]||(out[k]={d,want:sizes.slice(),counts:{},raw:[]});G.counts[best]=(G.counts[best]||0)+1;G.raw.push([t.map(x=>String.fromCharCode(97+x)).join(""),best,bmap]);}
+rec([...Array(n).keys()],[]);}
+return out;

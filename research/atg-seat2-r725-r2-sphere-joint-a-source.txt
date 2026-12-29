@@ -1,0 +1,69 @@
+// R725 independent native-labelled T/S domain. Input exact canonical T archive.
+// Actual opposite sector membership partition, marked sphere capacity, full theta cycle early enumeration.
+const grp=(()=>{const source=[],groups={},rows={},f=(o)=>o*(o-1)/2-Math.max(0,o-3);
+function capacity(level,r,eps,m){let n=r-eps-m;if(level==="L")return 3*eps+f(n);let a=0;for(let s=0;s<=Math.min(4,n);s++)a=Math.max(a,s+Math.min(m,2*s)+f(n-s));return 3*eps+a}
+function slots(d){let v=[],rho=[],inv=[],b=[],p=0;d.forEach((n,i)=>{b.push(p);for(let j=0;j<n;j++){v.push(i);rho.push(p+(j+1)%n);inv.push(p+(j+n-1)%n)}p+=n});return {v,rho,inv,b,n:p}}
+function cycles(t,r){let C=[],seen=0;for(let i=0;i<t.length;i++)if(!(seen>>i&1)){let c=[],x=i;do{seen|=1<<x;c.push(x);x=r[t[x]]}while(x!==i);C.push(c)}return C}
+const S=[
+{eps:0,m:0,d:[3,3,2,2,2],s:"gikhljadbfce"},
+{eps:1,m:0,d:[3,3,2,2,2,2],s:"dgkanjbihfcmle"},
+{eps:0,m:2,d:[3,3],s:"bafedc"},
+{eps:1,m:2,d:[3,3,2],s:"bagedhcf"}
+];
+for(let level of ["L","U"])for(let [l,R] of Object.entries(input))for(let tk of Object.keys(R.counts))for(let ss of S){let epsT=+R.want.includes(6);if(epsT+ss.eps!==1||level==="L"&&ss.m)continue;let td=R.d,d=td.concat(ss.d),ps=slots(d),nt=td.length,st=slots(td).n,tau=[...tk].map(c=>c.charCodeAt(0)-97).concat([...ss.s].map(c=>c.charCodeAt(0)-97+st)),F=cycles(tau,ps.rho).find(c=>c.length===6),E=[0,1,2].map(i=>[F[i],F[i+3]]),id=[level,l,tk,ss.s].join("|");
+let caps=[capacity(level,2,epsT,0),capacity(level,3,ss.eps,ss.m)],P={id,level,td,sd:ss.d,d,tau,F,nt,st,epsT,epsS:ss.eps,mS:ss.m,caps};source.push(P);let rr=rows[id]=[];
+// Collapse true F pair-connected native node blocks for partition enumeration.
+let par=d.map((_,i)=>i);function find(i){while(par[i]!==i)i=par[i];return i}for(let [a,b] of E)par[find(ps.v[a])]=find(ps.v[b]);let blocks=[];for(let i=0;i<d.length;i++){let b=blocks.find(g=>find(g[0])===find(i));if(!b)blocks.push([i]);else b.push(i)}
+function part(p,max){if(p.length<blocks.length){for(let j=0;j<=max+1;j++)part(p.concat(j),Math.max(max,j));return}
+let gs=Array.from({length:1+max},()=>[]);blocks.forEach((b,i)=>gs[p[i]].push(...b));let D=gs.map(g=>g.reduce((s,i)=>s+2*d[i]-4,0));if(D.some(q=>q%4))return;let gpart=[];gs.forEach((g,j)=>g.forEach(i=>gpart[i]=j));
+let ec=gs.map(()=>0);for(let i=0;i<tau.length;i++)if(i<tau[i]&&gpart[ps.v[i]]===gpart[ps.v[tau[i]]])ec[gpart[ps.v[i]]]++;
+for(let tg of [-1,...D.map((x,i)=>x===8?i:-2).filter(x=>x>=0)]){for(let fg=0;fg<gs.length;fg++)if(D[fg]>0){let opts=gs.map((g,j)=>{let tor=j===tg,r=tor?2:2+D[j]/4,eps=+(j===fg),a=[];for(let m=0;m<=r-eps&&m<=8;m+=2){if((level==="U"||tor)&&m)continue;let e=2*r+eps-3*m/2,n=e+2-r-2*(tor?1:0);if(n<g.length||2*e!==g.reduce((s,i)=>s+d[i],0)+2*(n-g.length)||ec[j]>capacity(level==="L"?"U":"L",r,eps,m))continue;
+if(!tor&&!m){let good=false;for(let z=0;z<(1<<g.length);z++){if(E.some(([a,b])=>gpart[ps.v[a]]===j&&(z>>g.indexOf(ps.v[a])&1)===(z>>g.indexOf(ps.v[b])&1)))continue;let q=[0,0];g.forEach((i,k)=>q[z>>k&1]+=d[i]);if(q.every(x=>x<=e&&(e-x)%2===0)){good=true;break}}if(!good)continue}a.push(m)}return a});if(opts.some(a=>!a.length))continue;
+function alloc(m,total){if(total>8)return;if(m.length<gs.length){for(let x of opts[m.length])alloc(m.concat(x),total+x);return}
+let gkeys=[];for(let j=0;j<gs.length;j++){let inc=gs[j].slice().sort((a,b)=>d[a]-d[b]||a-b),nd=inc.map(i=>d[i]),tor=j===tg,r=tor?2:2+D[j]/4,eps=+(j===fg),e=2*r+eps-3*m[j]/2,n=e+2-r-2*(tor?1:0),dd=nd.concat(Array(n-inc.length).fill(2)),qs=slots(dd),fix=E.filter(([a,b])=>gpart[ps.v[a]]===j),used=new Set(fix.flat().map(x=>ps.v[x])),pat=null,best=null;
+function sh(s){if(s.length<inc.length){let q=used.has(inc[s.length])?nd[s.length]:1;for(let x=0;x<q;x++)sh(s.concat(x));return}let img=Array(tau.length).fill(-1);inc.forEach((z,i)=>{for(let k=0;k<nd[i];k++)img[ps.b[z]+k]=qs.b[i]+(k+s[i])%nd[i]});let k=fix.map(pair=>pair.map(x=>img[x]).sort((a,b)=>a-b).join(",")).sort().join(";");if(pat===null||k<pat){pat=k;best=img}}
+sh([]);let cap=Array(m[j]).fill(1).concat(Array(r-m[j]-eps).fill(4),eps?[6]:[]),key=(tor?"T":"S")+"|"+dd.join(",")+"|"+cap.join(",")+"|"+inc.length+"|"+pat,G=groups[key]||(groups[key]={torus:tor,dd,cap,shared:inc.length,pat,mul:0});G.mul++;gkeys.push([key,best]);}
+rr.push([gpart,tg,fg,m,gkeys]);}
+alloc([],0);}
+}}
+part([0],0);}
+return {source,groups,rows};})();
+const comp=(()=>{const input=Object.fromEntries(Object.entries(grp.groups).filter(([k,G])=>!G.cap.includes(6)));const out={};
+for(let [key,G] of Object.entries(input)){let d=G.dd,n=d.length,v=[],rho=[],inv=[],p=0;d.forEach((a,i)=>{for(let j=0;j<a;j++){v.push(i);rho.push(p+(j+1)%a);inv.push(p+(j+a-1)%a)}p+=a});let t=Array(p).fill(-1),E=G.pat?G.pat.split(";").map(s=>s.split(",").map(Number)):[];for(let [a,b] of E){t[a]=b;t[b]=a}let R=out[key]={all:0,conn:0,fit:0,fits:[]},want=G.cap.join(",");
+function test(){R.all++;let got=1,last=0;while(got!==last){last=got;for(let i=0;i<p;i++)if(got>>v[i]&1)got|=1<<v[t[i]]}if(got!==(1<<n)-1)return;R.conn++;let seen=0,l=[],F;for(let i=0;i<p;i++)if(!(seen>>i&1)){let c=[],x=i;do{seen|=1<<x;c.push(x);x=rho[t[x]]}while(x!==i);if(c.length===6)F=c;l.push(c.length)}if(l.sort((a,b)=>a-b).join()!==want)return;R.fit++;
+let h=F?[0,1,2].map(i=>[inv[F[i]],inv[F[i+3]]]):[];R.fits.push([t.map(x=>String.fromCharCode(97+x)).join(""),h]);}
+if(G.torus||G.cap.includes(1)){function rec(){let a=t.indexOf(-1);if(a<0){test();return}for(let b=a+1;b<p;b++)if(t[b]<0){t[a]=b;t[b]=a;rec();t[a]=t[b]=-1}}rec()}
+else for(let z=0;z<(1<<n);z++){if(z&1||d.reduce((s,x,i)=>s+((z>>i&1)?x:0),0)!==p/2)continue;if(E.some(([a,b])=>(z>>v[a]&1)===(z>>v[b]&1)))continue;let bad=false;for(let i=G.shared+1;i<n;i++)if((z>>(i-1)&1)>(z>>i&1))bad=true;if(bad)continue;let a=[],b=[];for(let i=0;i<p;i++)if(t[i]<0)((z>>v[i]&1)?b:a).push(i);function rec(i){if(i===a.length){test();return}for(let y of b)if(t[y]<0){let x=a[i];t[x]=y;t[y]=x;rec(i+1);t[x]=t[y]=-1}}rec(0)}
+}return out;})();
+const joined=(()=>{function directF(G,profile,img){let d=G.dd,n=d.length,v=[],rho=[],inv=[],p=0;d.forEach((a,i)=>{for(let j=0;j<a;j++){v.push(i);rho.push(p+(j+1)%a);inv.push(p+(j+a-1)%a)}p+=a});let back=Array(p).fill(-1);img.forEach((x,i)=>{if(x>=0)back[x]=i});
+let allowed=[];for(let x=0;x<p;x++)for(let y=x+1;y<p;y++){let a=back[inv[x]],b=back[inv[y]];if((a<0)!==(b<0)||a>=0&&profile.tau[a]!==b)continue;allowed.push([x,y]);}
+let base=Array(p).fill(-1),fix=G.pat?G.pat.split(";").map(s=>s.split(",").map(Number)):[];for(let [a,b] of fix){base[a]=b;base[b]=a}
+let colors=[];if(!G.torus&&!G.cap.includes(1)){for(let z=0;z<(1<<n);z++){if(z&1||d.reduce((s,x,i)=>s+((z>>i&1)?x:0),0)!==p/2||fix.some(([a,b])=>(z>>v[a]&1)===(z>>v[b]&1)))continue;let bad=false;for(let j=G.shared+1;j<n;j++)if((z>>(j-1)&1)>(z>>j&1))bad=true;if(!bad)colors.push(z)}}else colors=[-1];
+let R={cycles:0,consistent:0,all:0,fit:0,fits:[]},want=G.cap.join(",");
+function run(F){R.cycles++;let t=base.slice();for(let j=0;j<6;j++){let a=F[j],b=inv[F[(j+1)%6]];if(a===b||t[a]>=0&&t[a]!==b||t[b]>=0&&t[b]!==a)return;t[a]=b;t[b]=a}R.consistent++;
+function test(){R.all++;let got=1,last=0;while(got!==last){last=got;for(let i=0;i<p;i++)if(got>>v[i]&1)got|=1<<v[t[i]]}if(got!==(1<<n)-1)return;let seen=0,l=[];for(let i=0;i<p;i++)if(!(seen>>i&1)){let x=i,a=0;do{seen|=1<<x;a++;x=rho[t[x]]}while(x!==i);l.push(a)}if(l.sort((a,b)=>a-b).join()!==want)return;R.fit++;R.fits.push([t.map(x=>String.fromCharCode(97+x)).join(""),[0,1,2].map(i=>[inv[F[i]],inv[F[i+3]]])]);}
+for(let z of colors){if(z<0){function rec(){let a=t.indexOf(-1);if(a<0){test();return}for(let b=a+1;b<p;b++)if(t[b]<0){t[a]=b;t[b]=a;rec();t[a]=t[b]=-1}}rec()}
+else{if(t.some((x,i)=>x>=0&&(z>>v[x]&1)===(z>>v[i]&1)))continue;let a=[],b=[];for(let j=0;j<p;j++)if(t[j]<0)((z>>v[j]&1)?b:a).push(j);function rec(i){if(i===a.length){test();return}for(let y of b)if(t[y]<0){let x=a[i];t[x]=y;t[y]=x;rec(i+1);t[x]=t[y]=-1}}rec(0)}
+}}
+for(let i=0;i<allowed.length;i++)for(let j=i+1;j<allowed.length;j++){let a=allowed[i],b=allowed[j];if(a.some(x=>b.includes(x)))continue;for(let k=j+1;k<allowed.length;k++){let c=allowed[k];if(c.some(x=>a.includes(x)||b.includes(x)))continue;let ps=[a,b,c].sort((a,b)=>Math.min(...a)-Math.min(...b)),p0=ps[0].slice().sort((a,b)=>a-b);for(let order of [[ps[1],ps[2]],[ps[2],ps[1]]])for(let mask=0;mask<4;mask++){let q=order[0],r=order[1],u=mask&1,w=mask>>1&1;run([p0[0],q[u],r[w],p0[1],q[1-u],r[1-w]])}}}
+return R;}
+const cache={},out={};function cap(level,r,eps,m){let n=r-eps-m,f=o=>o*(o-1)/2-Math.max(0,o-3);if(level==="L")return 3*eps+f(n);let a=0;for(let s=0;s<=Math.min(4,n);s++)a=Math.max(a,s+Math.min(m,2*s)+f(n-s));return 3*eps+a}
+for(let P of grp.source){let R=out[P.id]={rows:grp.rows[P.id].length,theta0:0,nonF:0,Ffit:0,local:0,aggregate:0,raw:[],survivors:[]},pv=[],pc=[];P.d.forEach((d,i)=>{for(let j=0;j<d;j++){pv.push(i);pc.push(+(i>=P.nt))}});
+for(let [p,tg,fg,m,gs] of grp.rows[P.id]){
+let stage=0,og=p[pv[P.F[0]]],whole=P.F.every(x=>p[pv[x]]===og);
+if(whole&&grp.groups[gs[og][0]].cap.length<=3&&m[og]===0){R.raw.push([p,tg,fg,m,stage]);continue}R.theta0++;stage=1;
+if(gs.some(([k],j)=>j!==fg&&!comp[k].fit)){R.raw.push([p,tg,fg,m,stage]);continue}R.nonF++;stage=2;
+let [fk,fimg]=gs[fg],FG=grp.groups[fk],map=fimg.map((x,i)=>x<0?"-":x+":"+fimg[P.tau[i]]).filter(x=>x!=="-").sort().join(";"),ck=fk+"|"+map,FC=cache[ck]||(cache[ck]=directF(FG,P,fimg));
+if(!FC.fit){R.raw.push([p,tg,fg,m,stage]);continue}R.Ffit++;stage=3;
+let ec=gs.map(()=>0);for(let i=0;i<P.tau.length;i++)if(i<P.tau[i]&&p[pv[i]]===p[pv[P.tau[i]]])ec[p[pv[i]]]++;
+let allowed=[],opts=[];for(let j=0;j<gs.length;j++){let [k,img]=gs[j],G=grp.groups[k],back=Array(G.dd.reduce((s,x)=>s+x,0)).fill(-1);img.forEach((x,i)=>{if(x>=0)back[x]=i});let cand=j===fg?FC.fits:comp[k].fits,fits=[],vv={};
+for(let i=0;i<cand.length;i++){let [s,E]=cand[i];if(j===fg){let known=E.flat().map(x=>back[x]),cnt=E.filter(([a,b])=>back[a]>=0&&back[b]>=0).length;if(known.every(x=>x>=0)){let g0=pc[known[0]];if(known.every(x=>pc[x]===g0)&&(!g0||P.mS===0))continue}if(ec[j]-cnt>cap(P.level==="L"?"U":"L",G.cap.length,1,m[j])-3)continue;}
+let t=[...s].map(c=>c.charCodeAt(0)-97),c=[0,0];for(let a=0;a<t.length;a++)if(a<t[a]&&back[a]>=0&&back[t[a]]>=0&&pc[back[a]]===pc[back[t[a]]])c[pc[back[a]]]++;
+if(c.some((x,i)=>x>P.caps[i]))continue;fits.push([i,c]);let v=c.join(",");vv[v]=(vv[v]||0)+1;}
+allowed.push(fits);opts.push(vv);}
+if(allowed.some(a=>!a.length)){R.raw.push([p,tg,fg,m,stage]);continue}R.local++;stage=4;
+let states=new Map([["0,0",1]]);for(let G of opts){let next=new Map();for(let [s,x] of states){let c=s.split(",").map(Number);for(let [v,y] of Object.entries(G)){let d=v.split(",").map(Number),a=c[0]+d[0],b=c[1]+d[1];if(a<=P.caps[0]&&b<=P.caps[1]){let k=a+","+b;next.set(k,(next.get(k)||0)+x*y)}}}states=next}
+if(!states.size){R.raw.push([p,tg,fg,m,stage]);continue}stage=5;R.aggregate++;R.raw.push([p,tg,fg,m,stage]);R.survivors.push({p,tg,fg,m,gs,ck,allowed,states:[...states],ec});
+}}
+return {cache,result:out};})();
+return {source:grp.source,groups:grp.groups,comp,cache:joined.cache,result:joined.result};

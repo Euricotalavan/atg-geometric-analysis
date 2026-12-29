@@ -6,7 +6,9 @@ Which metric spaces admit one compatible system of tensor spectral prices? This 
 
 [English manuscripts, PDFs and verification programs](#manuscripts)
 
-**Latest topology research update (R724):** [Opposite cap incidence and marked torus-tree reduction](research/R724-opposite-cap-incidence-and-marked-torus-tree-reduction.md) — 24 independently reviewed scoped proof notes and 102 replay artifacts, including specified three-cap and mixed-cap exclusions, the two-foot lowest star, A4/4 primary descent, and marked invariant-torus-tree reduction. Arbitrary-source forcing is not proved.
+**Latest topology research update (R725):** [Actual two-cap registers, planar marked cuts, and norm-minimal companion presentations](research/R725-two-cap-registers-planar-marked-cuts-and-norm-minimal-companions.md) — 37 scoped notes (including a priority crosswalk) and 78 replay artifacts. The specified two-cap/D4 register, scoped planar-torus necessary constraints, separated simultaneous torus mode, marked planar cuts and global regular-companion norm minimum have been independently audited. Arbitrary-source forcing is not proved.
+
+[Previous R724: Opposite cap incidence and marked torus-tree reduction](research/R724-opposite-cap-incidence-and-marked-torus-tree-reduction.md).
 
 [Previous R723: Marked cap transfer and forward three-cap exclusion](research/R723-marked-cap-transfer-and-forward-three-cap-exclusion.md).
 

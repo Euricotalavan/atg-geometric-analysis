@@ -1,0 +1,35 @@
+# Actual middle band pairs shared by an opposite component obey a true extreme cap-edge capacity bound, even with marked monogons
+
+**R725 portable necessary local bound.** Supply the actual complete-active-disk eight-contact s_m4,n_m8,t≡2 mod8,M3 known-ball chart and exact genuine extreme roster @04:42:34.996837Z12377B/@04:42:09.340675Z5137B. Let V be any actual normalized middle boundary on one level with r complete genuine extreme cap disks, m marked monogon caps (zero on M1), and indicator eps for its level's unique theta hexagonal cap. The other caps are ordinary square cube faces or, on the upper level only, possibly the four-corner outer moving square of a marked dumbbell. In this roster r≤5. Count all actual native band occurrences on the OPPOSITE level (across all its normalized components), whose TWO incident d1 native disk side occurrences both lie on V. This count is at most the explicit capacity below. This is a necessary actual count, not a sufficient realization condition or whole source recognition.
+
+## 1. Genuine incidence and injection into the actual extreme edge set
+
+Use the direct ordinary h0/h1 real two-plane sector lemma @08:50:00.460808Z8490B §§1–2. At a true h0 open interval (occupancy quadrants 0,1,1,2), its unique M2 band has two actual native side germs in the indicated occupancy-two sector, each adjoining one different real M1 sector. Each of those M1 sectors touches its genuine d0 cap-side occurrence along the same true h0 interval. Thus if both M2 band native occurrences are on V=M1, BOTH true lower d0 side occurrences at that actual h0 interval belong to genuine caps of V. This concerns the respective actual normal sectors, not the false same-physical-antecedent identification. Since there is only one actual occupancy-two sector, there is at most one actual normalized M2 band at each genuine h0 edge. Similarly a true h1 chart has occupancy1,2,2,3, the unique M1 band side germs adjoin the two true M2 sectors, each touching a genuine d2 cap side at that actual h1 edge. Both native germs on V=M2 place both adjacent upper h1 cap sides among V. The unique occupancy-one quadrant gives at most one actual M1 band at that true edge. Hence in BOTH orientations the total indicated set of distinct opposite band occurrences injects to the set of genuine extreme edges whose two real cap-side occurrences are among the caps of V. This injection holds even summing across different actual opposite normalized components. Repeated cap-side occurrences count as distinct true incidences of one actual edge, not as extra edges.
+
+## 2. The actual extreme cap capacity
+
+Let \(f(o)=\binom{o}{2}-\max(0,o-3)\) for integers \(0\le o\le5\). This bounds the number of real shared edges among o genuine ordinary cube-square disks. Indeed two different square faces of an actual cube either are opposite, or share one genuine edge. Distinct actual cube components share no edges. On one cube with o faces the six faces have three pairs of actual opposite faces; among o≥4 at least o−3 actual opposite pairs must be selected. Thus at most f(o) actual edges internal to the selected squares, each one between distinct faces and no self-edge. For a collection across cubes this remains an upper bound: for total≤5, the values f(0),...,f(5)=(0,0,1,3,5,8) are superadditive under splitting o among cubes (their successive nonnegative increments are nondecreasing), so summing per-cube bounds never exceeds f(o).
+
+The unique actual theta cap, if selected, has the three genuine true paired side edges both occurrences on itself, and none in any other genuine cap (different actual extreme components). This contributes exactly 3 eps.
+
+On the uppermost level, if s selected square caps are the actual outer moving squares of genuine marked two-vertex dumbbells, each such cap has one genuine repeated bridge counted once as an internal self-side edge. Its other two edge sides are the two loop edges, each shared with that component's own actual marked monogon. Selecting also a monogon contributes that genuine loop once if its own outer square is among these s, and not otherwise. Distinct marked dumbbell components share no actual vertices or edges; no ordinary cube has a shared edge with any such cap. Since there are m genuine selected marked monogons, at most min(m,2s) such loop edges can contribute. A monogon alone is not an internal self-edge (its one loop side's other face is its outer square). Thus in any actual allocation with s upper moving squares and o=r−eps−m−s ordinary cube squares, the capacity is at most 3eps+s+min(m,2s)+f(o). Taking maximum over all physically allowed s is a conservative necessary bound; no assertion they occur. Since exactly four actual marked dumbbell upper spheres in this extreme roster, s≤4.
+
+In particular a lower M1 boundary's capacity is
+\[
+      C_{\rm low}(r,\varepsilon)=3\varepsilon+f(r-\varepsilon).
+\]
+An upper M2 boundary's capacity is bounded by
+\[
+      C_{\rm up}(r,\varepsilon,m)=3\varepsilon+
+      \max_{0\le s\le\min(4,r-\varepsilon-m)}
+           \{s+\min(m,2s)+f(r-\varepsilon-m-s)\}.
+\]
+If actual upper cap squares are already known ordinary, set s=0 instead of maximizing. These are genuine upper bounds on actual extreme edges, not counts of graph embeddings supplied by abstract cap geometry. For example any true two-cap lower torus with two square caps has capacity≤1. An upper unmarked two-cap torus whose squares may be moving has relaxed capacity≤2, but if both actual squares ordinary it too has capacity≤1. A true unmarked F+one-square r2 torus has lower capacity3, upper relaxed capacity4 (if the other is moving). The local injection applies to the exact actual selected cap-side occurrences, irrespective of the actual complementary ordinary C2 action. No bipartite labeling of marked M2 sphere is used.
+
+## 3. Optional degree-only consequence, not a sufficiency test
+
+For a genuine connected native graph P on the opposite middle level let e(P) be its total genuine band-edge count (loops count once), and let U be the subset of its actual native nodes lying on V. The number E_internal(U) of actual band edges both endpoints in U, counted with their true loop or multiple-edge multiplicities, satisfies
+\[
+ E_{\rm internal}(U)\ \ge\ \sum_{i\in U}d_i-e(P)
+\]
+because e(P)=E_internal+E_cross+E_outside and sum_U d=2E_internal+E_cross. Thus the actual shared degree subtotal cannot exceed e(P)+C(V). For a specific exact native band registry one should use E_internal directly, or sum it over all known distinct normalized P components before comparing once to the same capacity of V. These are only necessary filters; an actual realization also requires exact individual cap-side incidence and physical chart geometry. No generic b8/nonstandard-source forcing. QED independent hostile review requested.

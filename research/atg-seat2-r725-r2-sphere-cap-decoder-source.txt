@@ -1,0 +1,13 @@
+
+function geom(d,key){let t=[...key].map(c=>c.charCodeAt(0)-97),rho=[],v=[],p=0;for(let [i,n] of d.entries()){for(let j=0;j<n;j++){rho.push(p+(j+1)%n);v.push(i)}p+=n;}let id=[],C=[];for(let a=0;a<p;a++)if(id[a]===undefined){let c=[],x=a;do{id[x]=C.length;c.push(x);x=rho[t[x]]}while(x!==a);C.push(c)}return {t,rho,v,id,C}}
+const out={};
+function opts(s){return s.allowed.map(A=>[...new Set(A.map(([i,v])=>v.join(",")))].map(z=>z.split(",").map(Number)))}
+function feasible(O,j,c,P){let states=new Set([c.join(",")]);for(let k=0;k<O.length;k++)if(k!==j){let next=new Set();for(let key of states){let u=key.split(",").map(Number);for(let v of O[k]){let w=u.map((x,i)=>x+v[i]);if(w.every((x,i)=>x<=P.caps[i]))next.add(w.join(","))}}states=next}return states.size>0}
+function add(O,k){O[k]=(O[k]||0)+1}
+for(let P of D.source){let R=D.result[P.id];if(!R.aggregate)continue;out[P.id]=[];let g=geom(P.d,P.tau.map(x=>String.fromCharCode(97+x)).join("")),V=variant==="A"?g.v:P.v;
+for(let s of R.survivors){let ag=s.p[0],FG=s.fg,row={p:s.p,tg:s.tg,fg:s.fg,states:s.states,A:{},f:{},exactA:[],exactF:[]},O=opts(s);
+for(let j of [ag,FG]){let [k,img]=s.gs[j],G=D.groups[k],C=j===FG?D.cache[s.ck]:D.comp[k],ok=new Set(O[j].filter(c=>feasible(O,j,c,P)).map(c=>c.join(",")));for(let [i,c] of s.allowed[j])if(ok.has(c.join(","))){let M=geom(G.dd,C.fits[i][0]);if(j===ag){let edges={},o=[[],[]],Sel=[];for(let a=0;a<M.t.length;a++)if(a<M.t[a]){let u=M.v[a],v=M.v[M.t[a]],a1=G.dd[u]===4?"O":"S",b1=G.dd[v]===4?"O":"S";add(edges,[a1,b1].sort().join(""))}
+for(let a=0;a<P.st;a++){let x=img[a],cv=M.id[variant==="A"?M.rho[x]:x],l=V[a];o[l].push(cv);if(a<P.tau[a]){let y=img[P.tau[a]],w=M.id[variant==="A"?M.rho[y]:y];Sel.push([l,V[P.tau[a]],cv,w])}}
+let eo=Sel.map(e=>e.slice(2).sort((a,b)=>a-b).join("-")).sort(),loops=eo.filter(k=>k.split("-")[0]===k.split("-")[1]).length,distinct=new Set(eo).size,self=Sel.filter(x=>x[0]===x[1]),selfID=new Set(self.flatMap(x=>x.slice(2))).size, sig=JSON.stringify([c,Object.fromEntries(Object.entries(edges).sort()),o.map(a=>new Set(a).size),loops,distinct,selfID]);add(row.A,sig);row.exactA.push([i,c,Sel,o,edges]);}
+else{let truepairs=[0,1,2].map(q=>[P.F[q],P.F[q+3]]).filter(([a,b])=>img[a]>=0&&img[b]>=0);let ids=truepairs.map(([a,b])=>[M.id[img[a]],M.id[img[b]]]),len=ids.map(z=>z.map(x=>M.C[x].length)),sig=JSON.stringify([c,truepairs.length,ids.map(x=>x[0]===x[1]),len]);add(row.f,sig);row.exactF.push([i,c,ids,len]);}}}
+out[P.id].push(row)}}return out;
