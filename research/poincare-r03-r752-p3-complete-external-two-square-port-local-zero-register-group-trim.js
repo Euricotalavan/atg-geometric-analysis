@@ -1,0 +1,1 @@
+return G.map(x=>({h:x.h,o:x.o,n:x.n,L:x.L,full:x.full,H:Object.fromEntries(Object.entries(x.H).sort()),maps:x.maps.map(O=>({m:O.m,faces:O.faces,degree:O.degree,role:O.role,footOrb:O.footOrb})).sort((a,b)=>a.m.join(",")<b.m.join(",")?-1:1)}))

@@ -1,0 +1,2 @@
+const {enumerate,canonical,extract}=Function(mapSource)(),out=[];
+for(let h=0;h<=4;h++)for(let o=0;o<=2;o++)if(h+o){let n=2*h+4*o,L=[...Array(o).fill(4),...Array(h).fill(6),...Array(o).fill(8)],M=new Map,R=enumerate(n,[L],m=>{let q=canonical(m);M.set(q.join(","),q)}),maps=[...M.values()].map(extract),H={};maps.sort((a,b)=>a.m.join(",")<b.m.join(",")?-1:1);for(let Q of maps){let k=Q.degree.slice().sort((a,b)=>a-b).join(",");H[k]=(H[k]||0)+1}out.push({h,o,n,L,full:R.full,H,maps})}return out
