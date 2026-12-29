@@ -6,7 +6,9 @@ Which metric spaces admit one compatible system of tensor spectral prices? This 
 
 [English manuscripts, PDFs and verification programs](#manuscripts)
 
-**Latest topology research update (R719):** [Balanced genus-two closure and the relative spine rotation-lane criterion](research/R719-balanced-genus-two-closure-and-relative-spine-rotation-lane-criterion.md) — 18 independently reviewed scoped proof notes and 14 reproducibility files. The specified vertex-bearing noncellular lowest genus-two balanced branch is excluded, with exact four-register phase replays and separate geometric proofs; the marked local relative spine criterion covers disconnected footprints. Arbitrary-source forcing is not proved.
+**Latest topology research update (R720):** [One-visible separators, four-cap reassembly, and mixed negative-center recognition](research/R720-one-visible-separators-fourcap-reassembly-and-mixed-negative-center.md) — 20 independently reviewed scoped proof notes, including a genuine one-visible separator dichotomy, specified T4 positive-contact exclusion, true relative local spine resolutions and spherical-rest four-cap modes, and precise supplied all-pants/mixed center exclusions. Arbitrary-source forcing is not proved.
+
+[Previous R719: Balanced genus-two closure and the relative spine rotation-lane criterion](research/R719-balanced-genus-two-closure-and-relative-spine-rotation-lane-criterion.md).
 
 [Previous R718: Balanced eight-triple exclusion and exact local nonbranching capacity](research/R718-balanced-eight-triple-exclusion-and-local-nonbranching-capacity.md).
 
