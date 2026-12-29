@@ -1,0 +1,4 @@
+let key=r=>r.map(x=>x.toString(16)).join(""),all=new Map(rows.map(r=>[key(r.r),r])),ks=[...all.keys()].sort(),seen=new Set,out=[],representatives=[];
+function perm(a){if(!a.length)return [[]];return a.flatMap(x=>perm(a.filter(y=>y!==x)).map(p=>[x,...p]))}
+let P=[];for(let a of perm([0,1,2,3]))for(let b=0;b<16;b++){let p=Array.from({length:16},(_,i)=>i<8?i:8+2*a[(i-8)>>1]+((i%2)^(b>>((i-8)>>1)&1)));P.push(p)}
+for(let k of ks)if(!seen.has(k)){let r=all.get(k).r,Q=new Set;for(let p of P){let z=Array(16);for(let j=0;j<16;j++)z[p[j]]=p[r[j]];let t=key(z);if(!all.has(t))throw"orbit outside domain";Q.add(t)}let q=[...Q].sort();if(q[0]!==k)throw"canonical";for(let w of q){if(seen.has(w))throw"orbit overlap";seen.add(w)}out.push(q);representatives.push(all.get(k))}return {out,representatives}

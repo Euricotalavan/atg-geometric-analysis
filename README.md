@@ -6,7 +6,9 @@ Which metric spaces admit one compatible system of tensor spectral prices? This 
 
 [English manuscripts, PDFs and verification programs](#manuscripts)
 
-**Latest topology research update (R736):** [Monochrome spine closure, mixed rank, and genuine cap registers](research/R736-monochrome-spine-closure-mixed-rank-and-genuine-cap-registers.md) — 27 independently reviewed scoped mathematical notes and 88 supporting replay files. The supplied normalized monochrome I=4 four-plus-four chart is excluded for all triple counts; mixed frontier groups and actual marked meridians are narrowed. Exact finite OO8, OO6 and all-H6 branch exclusions and the D16 external-service narrowing retain their geometric hypotheses. Arbitrary-source forcing remains unproved.
+**Latest topology research update (R737):** [Mixed cyclic rational-cap closure and exact frontier kernel](research/R737-mixed-cyclic-rational-cap-closure-and-exact-frontier-kernel.md) — 22 independently reviewed scoped mathematical notes and 186 supporting exact replay files. Specified mixed rank-two, unused-own and cyclic E4+T2 branches are excluded by true marked topology. OO8 type220 four-belt case narrows to twelve necessary open states; OO6 identity and D16 corridor constraints are sharper. Arbitrary-source forcing remains unproved.
+
+[Previous R736: Monochrome spine closure, mixed rank, and genuine cap registers](research/R736-monochrome-spine-closure-mixed-rank-and-genuine-cap-registers.md).
 
 [Previous R735: Monochrome middle classification, equality-frontier obstruction, and finite marked-chart recurrences](research/R735-monochrome-middle-classification-equality-frontiers-and-finite-recurrences.md).
 
