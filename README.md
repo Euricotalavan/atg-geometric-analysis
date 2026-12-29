@@ -6,7 +6,9 @@ Which metric spaces admit one compatible system of tensor spectral prices? This 
 
 [English manuscripts, PDFs and verification programs](#manuscripts)
 
-**Latest topology research update (R715):** [Full-cube/square eight-contact exclusion and ramified-link placement](research/R715-full-cube-square-eight-contact-exclusion-and-ramified-placement.md) — 21 independently reviewed scoped proof records. The supplied eight-contact full-cube/square-middle branch is excluded for single-sphere and two-sphere allocations. Same-source prescribed ramified-link placement and further genuine local JSJ results are established under their stated hypotheses. Non-full residuals and arbitrary-source forcing remain open; no new Poincaré proof claimed.
+**Latest topology research update (R716):** [Nonabelian singleton obstruction and the balanced seven-register residue](research/R716-singleton-nonabelian-obstruction-and-balanced-seven-register.md) — 14 independently reviewed scoped proof records, plus exact reproducible finite register computations. After genuine local bridge perturbations, all individual singleton trajectories can vanish without admissible same-source marked regluing. The supplied known-ball lower genus-two branch narrows to seven open balanced necessary types. No arbitrary-source forcing or new Poincaré proof claimed.
+
+[Previous R715: Full-cube/square eight-contact exclusion and ramified-link placement](research/R715-full-cube-square-eight-contact-exclusion-and-ramified-placement.md).
 
 [Previous R714: Full ordinary fixed-bank handlebody image and scoped eight-contact structure](research/R714-fixed-bridge-bank-handlebody-image-and-eight-contact-structure.md).
 

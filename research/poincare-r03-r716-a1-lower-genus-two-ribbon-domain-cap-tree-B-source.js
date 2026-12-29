@@ -1,0 +1,18 @@
+function replay(S){
+let keys=[],freq={},seenRows=new Set;
+function combos(n,lo=0){if(!n)return [[]];let out=[];for(let i=lo;i<S.length&&S[i].n<=n;i++)for(let L of combos(n-S[i].n,i))out.push([i,...L]);return out}
+function partitions(A){if(!A.length)return [[]];let [h,...r]=A,out=[];for(let xs of partitions(r)){out.push([[h],...xs]);for(let j=0;j<xs.length;j++)out.push(xs.map((x,i)=>i===j?[h,...x]:x))}return out}
+function sorted(arr){return arr.slice().sort((a,b)=>a-b)}
+function parity(A){let C={};for(let x of A)C[x]=(C[x]||0)+1;return Object.values(C).every(x=>!(x%2))}
+function rimChoices(g){let X=Object.entries(g.L.reduce((m,l)=>(m[l]=(m[l]||0)+1,m),{})).map(([l,c])=>[+l,c]);let a=[];function rec(i,D,I){if(i===X.length){a.push({D:sorted(D),I:sorted(I)});return}let [l,c]=X[i];for(let d=0;d<=(l>=4?c:0);d++)rec(i+1,[...D,...Array(d).fill(l)],[...I,...Array(c-d).fill(l)])}rec(0,[],[]);return a}
+function cart(a){if(!a.length)return [[]];let [h,...r]=a;return h.flatMap(x=>cart(r).map(y=>[x,...y]))}
+function options(G,g){let actual=G.map(i=>S[i]);if(actual.reduce((x,y)=>x+y.g,0)>g)return [];let n=actual.reduce((x,y)=>x+y.n,0);let U=[];for(let cs of cart(actual.map(rimChoices))){if(cs.some((x,i)=>!x.I.length&&(actual.length>1||actual[i].g!==g)))continue;let I=cs.flatMap(x=>x.I),D=cs.flatMap(x=>x.D);if(g===2&&!I.length)continue;let k=D.length-(n/2+2-2*g);if(k<0||(!I.length&&k))continue;U.push({I,D,k,key:actual.map((x,i)=>x.key+"@"+cs[i].D.join(",")).sort().join("+")})}return U}
+function allot(t,c){if(c===1)return[[t]];let R=[];for(let j=0;j<=t;j++)for(let a of allot(t-j,c-1))R.push([j,...a]);return R}
+function possible(I,D,c,a){let extra=D.filter(l=>l>4).map(l=>l-4);let count={};for(let l of I)count[l]=(count[l]||0)+1;let ts=Object.keys(count).map(Number).sort((u,v)=>u-v);
+let marks=allot(4,c).map(A=>A.map(x=>2*x));let extraSums=new Set;for(let w of Array.from({length:1},()=>[])){let s=Array(c).fill(0);function rec(i){if(i===extra.length){extraSums.add(s.join(","));return}for(let j=0;j<c;j++){s[j]+=extra[i];rec(i+1);s[j]-=extra[i]}}rec(0)}
+let E=Array(c).fill(0),d=Array(c).fill(0);let ok=false;
+function walk(i){if(ok)return;if(i===ts.length){if(d.some(x=>x<1||x>a))return;for(let m of marks){let v=m.map((x,j)=>3*x-8+E[j]);if(v.every(x=>x>=0)&&extraSums.has(v.join(","))){ok=true;return}}return}let l=ts[i];for(let w of allot(count[l],c)){if(w.some((x,j)=>x+d[j]>a))continue;for(let j=0;j<c;j++){d[j]+=w[j];E[j]+=w[j]*(4-l)}walk(i+1);for(let j=0;j<c;j++){d[j]-=w[j];E[j]-=w[j]*(4-l)}}}walk(0);return ok}
+let spheres={2:[[10,...Array(8).fill(4)],[8,6,...Array(7).fill(4)],[6,6,6,...Array(6).fill(4)]],4:[[6,6,...Array(6).fill(4)]],8:[[]]};
+for(let n of [2,4,8])for(let C of combos(n)){let gs=new Set;for(let mask=1;mask<1<<C.length;mask++){let T=C.filter((_,i)=>mask>>i&1),Q=C.filter((_,i)=>!(mask>>i&1));for(let other of partitions(Q)){let G=[T,...other.map(a=>sorted(a)).sort((a,b)=>a.join(",").localeCompare(b.join(",")))];let key=G.map(a=>a.join(",")).join("/");if(gs.has(key))continue;gs.add(key);for(let V of cart(G.map((g,i)=>options(g,i?1:2))))for(let s of spheres[n]){let I=V.flatMap(v=>v.I),D=[...s,...V.flatMap(v=>v.D)],k=V.reduce((a,b)=>a+b.k,0);if(!parity([...I,...D]))continue;let a=(I.length-k)/2,c=1+a+k;if(a<1||!Number.isInteger(a)||c<2||I.length<c||I.length>a*c)continue;if(D.reduce((s,l)=>s+l-4,0)+I.reduce((s,l)=>s+l,0)+4*k!==16)continue;if(!possible(I,D,c,a))continue;let K=[n,s.join(","),V[0].key,V.slice(1).map(x=>x.key).sort().join("/")].join("|");if(!seenRows.has(K)){seenRows.add(K);keys.push(K);let f=[n,k,c,sorted(I).join(",")].join("|");freq[f]=(freq[f]||0)+1}}}}}
+return {keys:keys.sort(),freq}
+}
