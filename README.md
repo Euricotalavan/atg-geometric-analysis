@@ -6,7 +6,9 @@ Which metric spaces admit one compatible system of tensor spectral prices? This 
 
 [English manuscripts, PDFs and verification programs](#manuscripts)
 
-**Latest topology research update (R741):** [Normalized zero-surgery, marked source recognition, and dual graph presentations](research/R741-normalized-zero-surgery-marked-source-recognition-and-dual-graph-presentations.md) — 37 independently reviewed mathematical notes and 157 support files. Classical linking congruence forces normalized HMT |L|=2 and a genuine same-Q ordinary zero-surgery cover, with exact genus and Alexander constraints. The supplied all-H6 and one-component all-lowest-spherical (8,8,0) marked chart rosters are closed; specified trivial-lower E4+T2 is excluded. Arbitrary-source forcing remains open.
+**Latest topology research update (R742):** [Normalized hyperbolic branch and geometric dual destabilization](research/R742-normalized-hyperbolic-branch-and-geometric-dual-destabilization.md) — 33 independently reviewed mathematical notes and 102 support files. Actual normalized HMT disk-bounding ramification and absolute linking two can be retained simultaneously with a classical hyperbolic branch of the same hypothetical Q. Actual marked dual Heegaard geometry gives genuine cancellation and genus bounds. Arbitrary geometric contact control remains open.
+
+[Previous R741: Normalized zero-surgery, marked source recognition, and dual graph presentations](research/R741-normalized-zero-surgery-marked-source-recognition-and-dual-graph-presentations.md).
 
 [Previous R740: Equal-surgery covers, signed polygon closure, and essential surfaces](research/R740-equal-surgery-cover-signed-polygon-closure-and-essential-surfaces.md).
 

@@ -1,0 +1,46 @@
+# Actual two-O4H zero-extreme b8 chart: exact eight lower rosters, true upper alternatives and immediate marked cap recognitions
+
+R742 supplied genuine complete-active-disk known-ball F=(0,16,0) eight-contact chart with exactly two O8 and four H6 positive native disks, all actual lowest cubes, all normalized M1 spherical and normalized M2 sphere or torus, true F2=0 ordinary-square/marked-monogon cap roster. For source-recognition portions additionally supply the genuine same-source marked cap-foot/co-core comparison, all actual L vertex balls, true M2 torus singleton solid-torus comparison when present. This note narrows an actual necessary register; no arbitrary chart realization or total h6 closure.
+
+## 1. Exactly eight abstract oriented positive M1 rosters
+
+Use the complete local spherical oriented quadrangulation roster @17:02:37.986206Z14993B, actual r−2 partition4. List the actual positive M1 allocations:
+ A: all OOHHHH on one r6 sphere, three oriented maps;
+ B: OOHH on one r5 sphere, HH separate r3, one pair of maps;
+ C: OO on one r4 sphere and H4 on one r4 sphere, two OO maps, one H4 map;
+ D: OO on one r4 sphere and HH,HH on two r3 spheres, same two OO maps.
+Why exhaustive: each actual lower spherical local defect multiple4, so even number H on each, and the exact local degree list roster excludes sole O, sole H, OHH, any odd H count. O+4H r5 would leave other O alone, impossible. Two O must lie same actual positive lower sphere and can have 0,2,4 H with precisely the indicated other local allocations. All remaining D0 normal spheres are separate actual square belts. The eight ordered template lists of literal canonical α/ρ words are (ordering is only naming):
+ 0: BAEFCDJKLGHIOQMTNSRPWXUVCDAGHIBLMNJEPRSFTKUVOQXW
+ 1: BAEFCDJKMGHPIQRLNOVWXSTUCDAGHIBLNOJMEFSTUQKXRWVP
+ 2: BAEFCDJKMGHPIQSLNVOWXRTUCDAGHIBLNOJMERKTUFVXQWSP
+ 3: BAEFCDJKLGHIOQMTNSRPCDAGHIBLMNJEPRSFTKOQ ; BAEFCDJKLGHICDAGHIBLFKJE
+ 4: BAEFCDIKGMHNJLPOCDABGHJLFKEIOPMN ; BAEFCDJKLGHIOPMNCDAGHIBLMNJEFKPO
+ 5: BAEFCDJLNGPHOIMKCDAGHIKMFOBPNEJL ; BAEFCDJKLGHIOPMNCDAGHIBLMNJEFKPO
+ 6: BAEFCDIKGMHNJLPOCDABGHJLFKEIOPMN ; BAEFCDJKLGHICDAGHIBLFKJE ; BAEFCDJKLGHICDAGHIBLFKJE
+ 7: BAEFCDJLNGPHOIMKCDAGHIKMFOBPNEJL ; BAEFCDJKLGHICDAGHIBLFKJE ; BAEFCDJKLGHICDAGHIBLFKJE
+Within each local map the true physical lower cap faces are φ=ρ∘α cycles. Each coherent actual assignment therefore has one of these eight positive templates with actual high labels, up to oriented graph isomorphism; not a lower physical placement.
+
+## 2. Exact allocation rules and local marked/torus registers on M2
+
+If a true M2 component contains o actual O and h actual H, its local defect4o+2h, hence h even. For genus g=0 or1, actual cap count r=2−2g+o+h/2, native vertex count V=r+2−2g−3m/2 where m actual monogon marks is even (true physical mark parity). Thus its square-native count V−o−h=4−4g−h/2−3m/2. In particular toroidal component must have h=m=0, and marked spherical positive component has m=2 and h=0 or2. No more marks in such component. Unmarked spherical local maps same exact square-cap quadrangulation roster.
+
+For h=0,o=1,m2 impossible by the earlier actual h7 intrinsic [4,2] result @17:07:52 §2. For h=2,o=1,m2 the actual local O+2H marked intrinsic36 rows of that theorem. H-only positive components are actual HH unmarked theta or two-mark dumbbell, or H4 unmarked. New cases common two O:
+ OO-only marked sphere has degrees[4,4,2], cap lengths1,1,4,4; every actual oriented local matching is among exact64 rows, graph edge roster one loop on each O, one O–O band, one S–O band to each (connected triangle + two loops).
+ OOHH marked sphere has degrees[4,4,3,3], cap lengths1,1,4,4,4; exact576 rows. The actual graph has one loop on each O in all rows. 288 rows additionally have one loop on each H and genuine connected O–O edge plus each H attached to one O (144 for each labeled H assignment). The other288 have no H loops and each H joins both O plus the H–H edge; O–O absent. (The two actual monogon caps are not assumed on a specified native from graph alone; full literal face words retained.)
+ OO-only r2 unmarked torus degrees[4,4], cap lengths4,4; exact12 rows as already in intrinsic M2 r2 theorem current @12:43:54. Four genuine fourparallel modes (all cap dual edges spanning two actual caps), eight actual one-loop-each plus two inter-native band modes (some dual loops). Reproduced here independently.
+
+Thus if both O on the SAME M2 component: common 0/2/4 H on a sphere, unmarked; or 0/2 H on its marked sphere; or OO r2 unmarked torus. Remaining H are H4 or two HH (if 0 H used), one HH (if 2), none (if 4). If O on DIFFERENT M2 components: either O+4H unmarked sphere with other O r1 torus; two marked O+2H spheres; one marked O+2H sphere plus other O r1 torus and remaining HH; or two O r1 tori with residual H4 or two HH. Each O r1 torus is actual opposite selfbands. Each listed HH may have actual zero or two marks. These are all necessary local possibilities, some may be physically impossible. No actual ordinary action inferred from intrinsic genus.
+
+## 3. Actual immediate recognition subfamilies by cap-disk selections
+
+Use supplied real genus bound/marked cap comparison @12:05:41.707314Z14249B and @12:07:50.150041Z10367B. Sum original positive contributions Σ(g+r−1)=4+N_sph (where N_sph number of actual positive M2 spheres); choose one actual bridge-free cap row per sphere and none per torus by the latter theorem. Then need two extra independent genuine rows (with no selected-selected h0 band), to reach genus≤2. Normal D0 components each contribute one genus and one chosen actual cap row; no selected-selected band. Each genuine chosen spherical component leaves at least one cap unselected. A marked HH or OHH or OO or OOHH sphere can always choose both actual monogon caps, giving one extra: their actual cap dual pair has no loops and no edge between the two mono vertices, directly checked in the intrinsic face registers (HH known actual dumbbell). Hence any two marked positive M2 sphere components already recognize the source. E.g. two marked OHH spheres, or OHH marked +HH marked with other O torus, or two marked HH plus any O tori.
+
+Unmarked OO sphere has genuine cap dual bipartite (even native degrees on sphere), two actual nonadjacent cap choices, extra one. Unmarked OOHH sphere r5 actual map has cap dual nonadjacent pair (e.g. canonical face indices0 and4), actual graph edge list verified from literal word; again extra one. Thus either plus a genuine marked HH sphere also recognizes. Fourparallel OO r2 torus permits choose one actual cap of its two (all true bands span), extra one, so together with marked HH recognizes subject to actual singleton ST comparison. The other OO r2 loop modes DO NOT permit this choice automatically.
+
+For the OOHH marked sphere, exactly288 of the actual576 literal rows have a three-cap independent subset containing BOTH mono caps and one ordinary square cap (remaining288 max2). In those288 choose that actual trio, extra two directly, so total source recognized regardless remaining actual HH. This is a true cap incidence test, not arbitrary physical phase. The OO-only marked sphere maximum independent cap set2, so no analogous third automatic cap. All these choices are independent within actual cap-parallel meridian systems and have each real h0 seam ≤1 selected crossing; no geometric high-column forest inference needed. This does not claim closure of other intrinsic OOHH marked modes, unmarked common OOHHHH, or mixed toroidal branches.
+
+## 4. Reproduction
+
+Exact stem research/poincare-r03-r742-H6-OO-four-H-marked-and-torus-intrinsic- A.js @17:32:54.991492Z1125B, B.js @17:32:57.049237Z1272B. Function(source)() independently first-free/last-free full mate enumeration and separate connected/face cycle tracing. Full connected counts768,128160,96 respectively; survivors64,576,12. A's hist keys insertion order normalize by lexical key before comparing full JSON (rows already sorted). All literal face circuits and mates archived in manifest.json @17:33:16.023160Z1386B,5 raw parts (OO-marked0, OOHH-marked0/250/500, OO-torus0), exact stamps/sizes and range lo/hi; compare JSON.stringify(result[i].rows.slice(lo,hi)). To independently verify cap choices, for each row map each dart to its literal face-cycle index, each band i<tau[i] contributes genuine cap-dual edge (including loop); enumerate all actual cap subsets and test each band has at most one selected endpoint. For ordinary+mono maximum use both actual singleton face indices required. Exact 64 OO marked rows max2 with both mono; 576 OOHH marked rows 288 max3 both mono,288 max2 both mono; 12 OO torus rows4 choose1,8 choose0. Every marked row's two actual monogons form independent cap pair. No claimed lower phase or arbitrary actual completion.
+
+Independent hostile whole and exact intrinsic raw review requested. This is a genuine scoped upper/lower structural reduction with actual cap-based recognitions only in explicitly identified subfamilies.

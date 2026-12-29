@@ -1,0 +1,1 @@
+{"type":"C1","keys":405,"hist":{"3,3,2,false":108,"5,3,3,true":54,"2,2,2,false":216,"4,4,2,false":12,"6,4,3,true":12,"8,4,4,true":3},"proper":66,"phaseA":66,"capA":{"phase":66,"proper":66,"calls":6133,"fit":4,"fail":0,"timeout":0,"circle":245,"forestPrune":4},"capB":{"calls":5324,"proper":66,"forest":5,"fit":4}}

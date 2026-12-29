@@ -1,0 +1,17 @@
+const C=[[4,6,2,0],[1,3,7,5],[1,5,4,0],[2,6,7,3],[2,3,1,0],[4,5,7,6]],mod=x=>(x%4+4)%4,OP=[];
+for(let f=0;f<6;f++)for(let k=0;k<4;k++)for(let g=0;g<6;g++)if(g!==f)for(let l=0;l<4;l++)if(C[f][k]===C[g][mod(l+1)]&&C[f][mod(k+1)]===C[g][l])OP[4*f+k]=[g,l];
+function make(L){let F=[],V=[],roles=[],HF=[],HS=[],nativeH=[],occ=[],P=[];let fo=0,vo=0,eo=0;for(let z of L){let who=[];z.V.forEach((q,j)=>q.forEach(x=>who[x]=j));let col=Array(z.V.length).fill(-1),Q=[0];col[0]=0;for(let u of Q)for(let x of z.V[u]){let v=who[z.A[x]];if(col[v]<0){col[v]=col[u]^1;Q.push(v)}}
+for(let q of z.F)F.push(q.map(x=>x+eo));for(let i=0;i<z.V.length;i++)if(z.V[i].length===4){let h=roles.length;roles.push(2*vo+col[i]);let q=z.V[i].map(x=>x+eo);nativeH.push(q);for(let j=0;j<4;j++)occ[q[j]]=4*h+j}fo+=z.F.length;vo++;eo+=z.A.length}
+F.forEach((q,f)=>q.forEach((x,k)=>{let h=occ[x];if(h!==undefined){HF[h]=f;HS[h]=k}}));return{F,HF,HS,roles,occ,nativeH}}
+
+// actual O4 mixed with one sphere containing 2 O; two residual O toroidal
+let localW=[];
+for(let phase=0;phase<4;phase++)for(let mode=0;mode<3;mode++){let m=[],l=[];for(let i=0;i<4;i++){let j=4+mod(phase-i);m[i]=j;m[j]=i;l[i]=l[j]=mode===0?2:((i+mode)%2?1:3)}localW.push({m,l,mark:0})}
+let markMap=new Map;for(let w of MARK){let m=[],l=[];for(let i=0;i<8;i++){let j=w.m[i],k=1;if(j>=8){j=w.m[17-j];k=2}m[i]=j;l[i]=k}let key=m.join(",")+"|"+l.join(",");if(!markMap.has(key))markMap.set(key,{m,l,mark:2,F:w.F,raw:w.m})}localW.push(...markMap.values());
+let maps=R.filter(x=>x.r===6&&x.d.filter(y=>y>2).length===4&&x.d.filter(y=>y>2).every(y=>y===4)),two=R.filter(x=>x.r===4&&x.d[0]===4),L=maps.map(x=>[x]);for(let i=0;i<2;i++)for(let j=i;j<2;j++)L.push([two[i],two[j]]);
+function place(z,m,l){let e=z.F.map(()=>[]),set=new Set;for(let x=0;x<16;x++){let y=m[x];if(x>y||l[x]!==1)continue;let f=z.HF[x],g=z.HF[y];if(f===g)return null;let a=Math.min(f,g)+","+Math.max(f,g);if(set.has(a))return null;set.add(a);e[f].push([g,z.HS[x],z.HS[y]]);e[g].push([f,z.HS[y],z.HS[x]])}let P=Array(e.length).fill(-1),groups=[],W=Array(e.length);
+for(let i=0;i<e.length;i++)if(P[i]<0){let q=[i];P[i]=0;W[i]=groups.length;let used=new Set([0]);for(let t of q){let [f,k]=[P[t]>>2,P[t]%4];for(let [u,a,b]of e[t]){let [g,j]=OP[4*f+mod(k+a)],p=4*g+mod(j-b);if(P[u]>=0){if(P[u]!==p)return null}else{if(used.has(g))return null;used.add(g);P[u]=p;W[u]=groups.length;q.push(u)}}}if(q.length>6)return null;groups.push(q);
+for(let f of q)for(let g of q)if(f<g){let u=P[f]>>2,v=P[g]>>2;for(let k=0;k<4;k++){let [v2,j]=OP[4*u+k];if(v2!==v)continue;let a=z.occ[z.F[f][mod(k-P[f]%4)]],b=z.occ[z.F[g][mod(j-P[g]%4)]];if(a!==undefined&&b!==undefined&&(l[a]!==1||m[a]!==b))return null;if(a!==undefined&&l[a]===1&&(b===undefined||m[a]!==b)||b!==undefined&&l[b]===1&&(a===undefined||m[b]!==a))return null}}}
+return{P,groups,W}}
+let out=[];for(let [id,Q] of L.entries()){let z=make(Q);for(let a=0;a<4;a++)for(let b=a+1;b<4;b++){let w=[a,b],t=[0,1,2,3].filter(i=>!w.includes(i));for(let [wi,W] of localW.entries())for(let ti=-1;ti<local.local[1].out.length;ti++){let m=[],l=[],f=x=>4*w[x>>2]+x%4,g=x=>4*t[x>>2]+x%4;for(let x=0;x<8;x++){m[f(x)]=f(W.m[x]);l[f(x)]=W.l[x]}let T=ti<0?[2,3,0,1,6,7,4,5]:local.local[1].out[ti].m;for(let x=0;x<8;x++){m[g(x)]=g(T[x]);l[g(x)]=1}let P=place(z,m,l);if(P)out.push({id,w,t,wi,ti,m,l,P})}}}
+return{localW,out};

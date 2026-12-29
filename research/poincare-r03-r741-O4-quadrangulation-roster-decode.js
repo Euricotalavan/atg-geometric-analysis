@@ -1,0 +1,3 @@
+// Decode complete exact oriented map roster to actual face/native labels.
+function cyc(P){let S=new Set(P.map((_,i)=>i)),out=[];while(S.size){let a=S.values().next().value,q=[],x=a;do{if(!S.delete(x))throw"cycle";q.push(x);x=P[x]}while(x!==a);out.push(q)}return out}
+let out=[];for(let v of r)for(let [i,{k,d}]of v.rows.entries()){let n=k.length/2,A=[...k.slice(0,n)].map(x=>x.charCodeAt(0)-65),R=[...k.slice(n)].map(x=>x.charCodeAt(0)-65),V=cyc(R),F=cyc(A.map(x=>R[x])),who=[];V.forEach((q,j)=>q.forEach(x=>who[x]=j));let f=F.map(q=>q.map(x=>V[who[x]].length));out.push({r:v.r,i,d,capHigh:f.map(q=>q.filter(x=>x>2).length),F,V,A,R})}return out;

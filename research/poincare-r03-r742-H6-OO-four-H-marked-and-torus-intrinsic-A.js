@@ -1,0 +1,6 @@
+const domains=[{ds:[4,4,2],F:[1,1,4,4],tag:"OO-marked"},{ds:[4,4,3,3],F:[1,1,4,4,4],tag:"OOHH-marked"},{ds:[4,4],F:[4,4],tag:"OO-torus"}];let out=[];
+for(let {ds,F,tag}of domains){let n=ds.reduce((a,b)=>a+b),R=Array(n),N=Array(n),u=0;ds.forEach((d,j)=>{for(let i=0;i<d;i++){R[u+i]=u+(i+1)%d;N[u+i]=j}u+=d});let t=Array(n).fill(-1),cnt=0,rows=[],hist={};
+ function visit(){let q=[0],seen=new Set([0]);for(let x of q)for(let y of [t[x],R[x]])if(!seen.has(y)){seen.add(y);q.push(y)}if(q.length!==n)return;cnt++;
+ let U=new Set,fs=[];for(let i=0;i<n;i++)if(!U.has(i)){let a=[],x=i;do{U.add(x);a.push(x);x=R[t[x]]}while(x!==i);fs.push(a)}if(fs.map(x=>x.length).sort((a,b)=>a-b).join()!==F.join())return;let D=[];for(let i=0;i<n;i++)if(i<t[i]){let x=N[i],y=N[t[i]];D.push(Math.min(x,y)+""+Math.max(x,y))}D.sort();let h=D.join(",");hist[h]=(hist[h]||0)+1;rows.push({tau:t.slice(),f:fs})}
+ function rec(){let i=t.indexOf(-1);if(i<0){visit();return}for(let j=i+1;j<n;j++)if(t[j]<0){t[i]=j;t[j]=i;rec();t[i]=t[j]=-1}}rec();rows.sort((a,b)=>a.tau.join(",").localeCompare(b.tau.join(",")));out.push({tag,ds,F,cnt,rows,hist})}
+return out;
