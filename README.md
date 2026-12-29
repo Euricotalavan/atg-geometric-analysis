@@ -6,7 +6,9 @@ Which metric spaces admit one compatible system of tensor spectral prices? This 
 
 [English manuscripts, PDFs and verification programs](#manuscripts)
 
-**Latest topology research update (R712):** [Six-mark residue exclusions, genuine JSJ reductions and marked bridge criteria](research/R712-six-mark-residue-jsj-and-marked-bridge-reductions.md) — 20 independently reviewed scoped proof records. Positive residue two excluded in the specified six-mark chart; residue-six complete-disk branch excluded and its nondisk branch narrowed. Separate JSJ and bridge criteria; supplied unpublished prerequisites explicitly marked. No general Poincaré proof claimed.
+**Latest topology research update (R713):** [Global total singleton-contact lower bound eight](research/R713-global-total-singleton-contact-lower-bound-eight.md) — verified global minimum bound for supplied ramification-free punctured-prime presentations. The normalized six-contact case is exhausted through all positive even triple residues. A scoped independent research theorem, not arbitrary-source forcing or a new Poincaré proof.
+
+[Previous R712: Six-mark residue exclusions, genuine JSJ reductions and marked bridge criteria](research/R712-six-mark-residue-jsj-and-marked-bridge-reductions.md).
 
 [Previous R711: Six-mark minimum and degree-three hyperbolic exceptional reduction](research/R711-six-mark-minimum-and-hyperbolic-exceptional-reduction.md).
 
