@@ -6,7 +6,9 @@ Which metric spaces admit one compatible system of tensor spectral prices? This 
 
 [English manuscripts, PDFs and verification programs](#manuscripts)
 
-**Latest topology research update (R700):** [Global hyperbolic minimum, meridional character, and six-contact obstructions](research/R700-global-hyperbolic-minimum-meridional-character-and-six-contact-obstructions.md) — 15 exact reviewed reports. All results retain their stated hypotheses; no general Poincaré proof is claimed.
+**Latest topology research update (R701):** [Compatible minimizers, cyclic covers, and the finite two-group obstruction](research/R701-compatible-minimizers-and-cyclic-cover-finite-two-group-obstruction.md) — 21 exact reviewed reports. All results retain their stated hypotheses; no general Poincaré proof is claimed.
+
+[Previous R700: Global hyperbolic minimum, meridional character, and six-contact obstructions](research/R700-global-hyperbolic-minimum-meridional-character-and-six-contact-obstructions.md).
 
 [Previous R699: Same-source hyperbolic lower-knot normalization and exterior structure](research/R699-same-source-hyperbolic-lower-knot-normalization-and-exterior-structure.md).
 
