@@ -6,7 +6,9 @@ Which metric spaces admit one compatible system of tensor spectral prices? This 
 
 [English manuscripts, PDFs and verification programs](#manuscripts)
 
-**Latest topology research update (R738):** [Polygon closure, rational-cap obstructions, and arbitrary-source entry](research/R738-polygon-closure-rational-cap-obstructions-and-arbitrary-source-entry.md) — 30 independently reviewed scoped mathematical notes and 129 supporting exact replay and correction files. The supplied OO6 six-six mode, OO8 type220 four-separate-belt residue, D16-H6-H6 allocation, and one all-H6 allocation are excluded. Mixed unequal cyclic E4+E4 closes. Classical HMT gives a true finite-contact starting presentation for arbitrary orientable closed sources; universal contact lowering remains open.
+**Latest topology research update (R739):** [Algebraic HMT normalization and exact contact-descent registers](research/R739-algebraic-HMT-normalization-and-exact-contact-descent-registers.md) — 20 independently reviewed scoped mathematical notes and 223 supporting exact replay files. Every orientable integral homology sphere admits an actual HMT representation with embedded ramification disk and |lk(R,J)|≤2, an algebraic rather than geometric bound. Actual opposite-sign bridge and crossed interdisk descent criteria, type310 and all-H6 [4,4]/[4,2,2] scoped exclusions are established. General geometric contact reduction remains open.
+
+[Previous R738: Polygon closure, rational-cap obstructions, and arbitrary-source entry](research/R738-polygon-closure-rational-cap-obstructions-and-arbitrary-source-entry.md).
 
 [Previous R737: Mixed cyclic rational-cap closure and exact frontier kernel](research/R737-mixed-cyclic-rational-cap-closure-and-exact-frontier-kernel.md).
 
