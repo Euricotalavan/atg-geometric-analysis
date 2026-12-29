@@ -1,0 +1,12 @@
+// Native-labelled stage1 input and split obstruction: target positive pair H/D or O/O.
+const out={};for(let [l,ns,want] of [["2-3-4-5",[1,3],[4,4,4,6]],["3-3-4-4",[2,3],[4,4,4,4]]]){let d=l.split("-").map(Number),base=[],v=[],rho=[],p=0;d.forEach((k,i)=>{base.push(p);for(let j=0;j<k;j++){v.push(i);rho.push(p+(j+1)%k)}p+=k});
+let nd=ns.map(i=>d[i]),e=want.reduce((s,x)=>s+x,0)/2,n=e+2-want.length,dd=nd.concat(Array(n-2).fill(2)),vv=[],rr=[],b=[],p1=0;dd.forEach((k,i)=>{b.push(p1);for(let j=0;j<k;j++){vv.push(i);rr.push(p1+(j+1)%k)}p1+=k});
+let groups={},raw=[];for(let key of input[l]){let t0=[...key].map(c=>c.charCodeAt(0)-97),seen=new Set(),F;for(let i=0;i<14;i++)if(!seen.has(i)){let c=[],x=i;do{seen.add(x);c.push(x);x=rho[t0[x]]}while(x!==i);if(c.length===6)F=c}
+let E=[0,1,2].map(i=>[F[i],F[i+3]]);if(E.some(([x,y])=>ns.includes(v[x])!==ns.includes(v[y])))continue;let pairs=E.filter(([x,y])=>ns.includes(v[x]));if(pairs.length!==2)continue;
+let pkey=null,shift=null;for(let a=0;a<nd[0];a++)for(let z=0;z<nd[1];z++){let s=[a,z],k=pairs.map(pair=>pair.map(x=>{let i=ns.indexOf(v[x]);return b[i]+(x-base[v[x]]+s[i])%nd[i]}).sort((a,b)=>a-b).join(",")).sort().join(";");if(pkey===null||k<pkey){pkey=k;shift=s}}
+raw.push([key,pkey,shift]);groups[pkey]=(groups[pkey]||0)+1;}
+let rows={};for(let [pkey,mult] of Object.entries(groups)){let pairs=pkey.split(";").map(x=>x.split(",").map(Number)),t=Array(2*e).fill(-1);for(let [a,b] of pairs){t[a]=b;t[b]=a}let R=rows[pkey]={mult,colors:{}};
+for(let mask=0;mask<(1<<n);mask++){if(mask&1)continue;if(dd.reduce((s,x,i)=>s+((mask>>i&1)?x:0),0)!==e)continue;if(pairs.some(([a,b])=>(mask>>vv[a]&1)===(mask>>vv[b]&1)))continue;if(Array.from({length:n-3},(_,i)=>(mask>>(i+2)&1)>(mask>>(i+3)&1)).some(Boolean))continue;let a=[],b=[];for(let i=0;i<2*e;i++)if(t[i]<0)((mask>>vv[i]&1)?b:a).push(i);let q=R.colors[mask]={all:0,connected:0,cap:{},fits:[]};
+function rec(i){if(i<a.length){for(let y of b)if(t[y]<0){let x=a[i];t[x]=y;t[y]=x;rec(i+1);t[x]=t[y]=-1}return}q.all++;let got=1,last=0;while(got!==last){last=got;for(let j=0;j<2*e;j++)if(got>>vv[j]&1)got|=1<<vv[t[j]]}if(got!==(1<<n)-1)return;q.connected++;let seen=0,c=[];for(let i=0;i<2*e;i++)if(!(seen>>i&1)){let x=i,z=0;do{seen|=1<<x;z++;x=rr[t[x]]}while(x!==i);c.push(z)}c.sort((a,b)=>a-b);let k=c.join();q.cap[k]=(q.cap[k]||0)+1;if(k===want.join())q.fits.push(t.map(x=>String.fromCharCode(97+x)).join(""));}rec(0)}}
+out[l]={dd,raw,rows};
+}return out;

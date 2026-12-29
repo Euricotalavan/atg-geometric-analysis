@@ -6,7 +6,9 @@ Which metric spaces admit one compatible system of tensor spectral prices? This 
 
 [English manuscripts, PDFs and verification programs](#manuscripts)
 
-**Latest topology research update (R722):** [Finite companion recognition and mixed four-plus-four reduction](research/R722-finite-companion-recognition-and-mixed-four-plus-four-reduction.md) — 19 independently reviewed scoped proof notes and 14 replay artifacts, including actual finite companion recognition, mirror extra-cap exclusions, mixed 4+4 reduction and genuine complexity-eight tools. Arbitrary-source forcing is not proved.
+**Latest topology research update (R723):** [Marked cap transfer and forward three-cap exclusion](research/R723-marked-cap-transfer-and-forward-three-cap-exclusion.md) — 17 independently reviewed scoped proof notes and 35 replay artifacts, including actual marked cap/base transfers, the forward M2 three-cap/all-spherical M1 exclusion, and genuine primitive-set reassembly. Arbitrary-source forcing is not proved.
+
+[Previous R722: Finite companion recognition and mixed four-plus-four reduction](research/R722-finite-companion-recognition-and-mixed-four-plus-four-reduction.md).
 
 [Previous R721: Per-cap genus recognition and marked cap reassembly](research/R721-per-cap-genus-recognition-and-marked-cap-reassembly.md).
 
