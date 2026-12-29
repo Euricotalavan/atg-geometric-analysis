@@ -1,0 +1,1 @@
+[{"ds":[4],"all":3,"face":1,"conn":1,"rows":[{"w":"BADCCDBA","bip":false,"count":1}]}]

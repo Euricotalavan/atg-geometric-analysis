@@ -1,0 +1,173 @@
+{
+  "source": [
+    {
+      "path": "research/poincare-r03-r744-parallel4-intrinsic-pivot-A.js",
+      "updated_at": "2026-12-29T18:23:26.530306Z",
+      "n_lines": 25,
+      "size_in_bytes": 1901
+    },
+    {
+      "path": "research/poincare-r03-r744-parallel4-intrinsic-pivot-B.js",
+      "updated_at": "2026-12-29T18:23:26.836859Z",
+      "n_lines": 33,
+      "size_in_bytes": 1964
+    }
+  ],
+  "codec": {
+    "path": "research/poincare-r03-r743-OO4H-beta4-codec.js",
+    "updated_at": "2026-12-29T17:55:08.848581Z",
+    "size_in_bytes": 1316
+  },
+  "packed": [
+    {
+      "path": "research/poincare-r03-r744-parallel4-intrinsic-pivot-packed-00.txt",
+      "updated_at": "2026-12-29T18:23:28.838199Z",
+      "n_lines": 1,
+      "size_in_bytes": 48000
+    },
+    {
+      "path": "research/poincare-r03-r744-parallel4-intrinsic-pivot-packed-01.txt",
+      "updated_at": "2026-12-29T18:23:28.797273Z",
+      "n_lines": 1,
+      "size_in_bytes": 48000
+    },
+    {
+      "path": "research/poincare-r03-r744-parallel4-intrinsic-pivot-packed-02.txt",
+      "updated_at": "2026-12-29T18:23:28.783823Z",
+      "n_lines": 1,
+      "size_in_bytes": 48000
+    },
+    {
+      "path": "research/poincare-r03-r744-parallel4-intrinsic-pivot-packed-03.txt",
+      "updated_at": "2026-12-29T18:23:28.797319Z",
+      "n_lines": 1,
+      "size_in_bytes": 48000
+    },
+    {
+      "path": "research/poincare-r03-r744-parallel4-intrinsic-pivot-packed-04.txt",
+      "updated_at": "2026-12-29T18:23:31.119381Z",
+      "n_lines": 1,
+      "size_in_bytes": 48000
+    },
+    {
+      "path": "research/poincare-r03-r744-parallel4-intrinsic-pivot-packed-05.txt",
+      "updated_at": "2026-12-29T18:23:31.175286Z",
+      "n_lines": 1,
+      "size_in_bytes": 48000
+    },
+    {
+      "path": "research/poincare-r03-r744-parallel4-intrinsic-pivot-packed-06.txt",
+      "updated_at": "2026-12-29T18:23:31.429933Z",
+      "n_lines": 1,
+      "size_in_bytes": 48000
+    },
+    {
+      "path": "research/poincare-r03-r744-parallel4-intrinsic-pivot-packed-07.txt",
+      "updated_at": "2026-12-29T18:23:31.365234Z",
+      "n_lines": 1,
+      "size_in_bytes": 48000
+    },
+    {
+      "path": "research/poincare-r03-r744-parallel4-intrinsic-pivot-packed-08.txt",
+      "updated_at": "2026-12-29T18:23:33.787044Z",
+      "n_lines": 1,
+      "size_in_bytes": 26530
+    }
+  ],
+  "raw_bytes": 1582597,
+  "packed_bytes": 410530,
+  "format": "Canonical JSON.stringify(source()) arrays, every rank3 record [column-major fixed one-digit count key, witness]. Witness null means no sufficient actual pivot sequence; otherwise pairs of digits are sequential current matrix row/column (0-based), optional terminal 'w'+row+column means actual remaining genus3 odd-certified zero pair. No omission of failure records. Concatenate packed chunks exactly and unpack via shared codec.",
+  "summary": [
+    {
+      "g": 4,
+      "ds": [
+        6,
+        4,
+        3,
+        3
+      ],
+      "first": 9,
+      "domain": 8547,
+      "full": 3045,
+      "fail": 0,
+      "strong": 244,
+      "weak": 2801
+    },
+    {
+      "g": 4,
+      "ds": [
+        5,
+        5,
+        3,
+        3
+      ],
+      "first": 6,
+      "domain": 8988,
+      "full": 4356,
+      "fail": 0,
+      "strong": 269,
+      "weak": 4087
+    },
+    {
+      "g": 4,
+      "ds": [
+        4,
+        4,
+        4,
+        4
+      ],
+      "first": 5,
+      "domain": 5048,
+      "full": 576,
+      "fail": 0,
+      "strong": 142,
+      "weak": 434
+    },
+    {
+      "g": 5,
+      "ds": [
+        6,
+        4,
+        3,
+        3
+      ],
+      "first": 10,
+      "domain": 29724,
+      "full": 12894,
+      "fail": 127,
+      "strong": 1549,
+      "weak": 11218
+    },
+    {
+      "g": 5,
+      "ds": [
+        5,
+        5,
+        3,
+        3
+      ],
+      "first": 7,
+      "domain": 35928,
+      "full": 22053,
+      "fail": 377,
+      "strong": 2874,
+      "weak": 18802
+    },
+    {
+      "g": 5,
+      "ds": [
+        4,
+        4,
+        4,
+        4
+      ],
+      "first": 5,
+      "domain": 20352,
+      "full": 3892,
+      "fail": 0,
+      "strong": 1123,
+      "weak": 2769
+    }
+  ],
+  "verified": true
+}

@@ -1,0 +1,18 @@
+# Actual OO+4H high-incidence register sharpened by true dual genus-three weak reduction
+
+R743 scoped conditional refinement. Supply the genuine complete-active F=(0,16,0) known-ball all-M1-spherical OO+4H actual chart and true normalized cap-bearing native/S-square/marked structures of @17:34:14.693361Z9052B. Supply its genuine dual all-ball K and actual known P/T vertex handlebody comparison (torus marked solid-torus substitutions preserve actual collars and native feet), actual retained geometric square-column cancellation and irreducible simply connected original source, as in
+research/poincare-r03-seat3-R742-an-actual-cyclic-high-native-column-with-at-most-five-crossings-in-the-genuine-dual-genus-three-splitting-forces-classical-weak-reduction.md @17:43:07.213061Z7372B.
+Do not infer these genuine hypotheses or irreducibility from a cap count. Actual s equals the actual number of positive M2 toroidal banks (all true P spherical, all other true T spherical), so s≤2 since only two O and every torus contains at least one O. All actual true high native rim lengths6 or8; true exact half-rim crossing j≤4. If s+β_H=3 then β_H>0, so there is a true cyclic high graph edge with j≤4. The supplied weak reduction theorem, with actual retained crossing parity ensuring essentiality, gives genus≤2 same-source recognition in that case. Thus ALL allocations with actual s+β_H≤3 suffice (even marked variants, subject to actual bank hypotheses). No inference of recognition from numerical rank alone, and no genus≥4 claim.
+
+Refine the exact role/group table of @17:43:37.403998Z5102B. In the same 11-type order all, OOHH+HH, OO+H4, OO+2HH, OOtor+H4, OOtor+2HH, OH4+Otor, 2OHH, OHH+Otor+HH, 2Otor+H4, 2Otor+2HH, the remaining counts where actual s+β_H≥4 are:
+ 0: 1,0,1,0,1,3,2,0,0,1,3
+ 1: 1,0,0,0,1,0,2,1,2,1,1
+ 2: 1,0,0,0,1,0,2,1,2,1,1
+ 3: 0,0,0,0,1,1,0,0,0,1,1
+ 4: 0,0,0,0,0,0,0,0,0,1,1
+ 5: 0,0,0,0,1,1,0,0,0,1,1
+ 6: 0,0,0,0,0,0,0,0,0,1,1
+ 7: 0,0,0,0,1,1,0,0,0,1,1.
+The exact literal remaining allocation groups, actual β_H,s and total in research/poincare-r03-r743-H6-OO-four-H-dual-genus-three-remaining-raw.json @17:51:37.720395Z5256B. Obtain by genuine high incidence multigraph vertices actual continuing P1 roles and actual M2 banks, 6 high edges retaining multiplicity, β=6−v+c, filter ≥4. Independent author DSU component count agrees with earlier exact BFS/mod2 incidence rank histograms, not a new finite-chart realization.
+
+Combine known separate supplied actual results: common all-positive M2 sphere already exact @17:40:15.211539Z10978B; two O separate onecap tori already exact @17:49:46.625456Z9158B including both marked HH earlier; two OHH marked spheres genuine both mono independent cap recognition. The ALL-M2-SPHERICAL residual reduces to only actual lower i0 common six-cap M1 sphere, actual OO on one spherical M2 bank and H4 on other (OO unmarked or marked intrinsic modes). All further remaining cases involve actual O torus: OOtor+H4 (i0,1,2,3,5,7), OOtor+2HH (i0 any partition and i3,5,7 one each), O+4H sphere+Otor (i0,1,2 both O choices), marked OHH sphere+Otor+HH (i1/i2 two pairings each, and remaining HH unmarked since two marked recognize). These are necessary actual incidence groupings only, no conclusion any realized, no remaining h6 or broad b8 closure. Independent hostile whole requested of actual classical reduction applicability and exact group arithmetic.

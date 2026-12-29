@@ -1,0 +1,1 @@
+[{"ds":[6,2],"all":105,"face":6,"conn":6,"rows":[{"w":"BADCGHEFCDEFBAHG","bip":false,"count":6}]},{"ds":[5,3],"all":105,"face":0,"conn":0,"rows":[]},{"ds":[4,4],"all":105,"face":13,"conn":12,"rows":[{"w":"BADCFEHGCDEFGHAB","bip":true,"count":4},{"w":"BAEFCDHGCDBAGHFE","bip":false,"count":8}]}]

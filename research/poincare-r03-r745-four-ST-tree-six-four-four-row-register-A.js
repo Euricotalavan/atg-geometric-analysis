@@ -1,0 +1,4 @@
+function comp(n,g){if(g===1)return[[n]];return Array.from({length:n+1},(_,i)=>comp(n-i,g-1).map(r=>[i,...r])).flat()}
+const R=Array.from({length:4},(_,i)=>i),C=[0,1,2],rows=[];function peel(M,r,c){return !c.length||r.some(i=>c.filter(j=>M[i][j]>0).length===1&&M[i][c.find(j=>M[i][j]>0)]===1&&peel(M,r.filter(k=>k!==i),c.filter(j=>M[i][j]===0)))}
+for(let a of comp(3,4))for(let b of comp(2,4))for(let c of comp(2,4)){let M=R.map(i=>[a[i],b[i],c[i]]);if([a,b,c].some(q=>q.filter(v=>v>0).length<2)||M.some(q=>q.every(v=>v===0)))continue;let k=M.flat().join(""),tag=peel(M,R,C)?"P":[1,2].some(j=>M.filter(r=>r[j]===1&&r.every((v,k)=>k===j||!v)).length===2)?"S":"Z";rows.push([k,tag])}
+rows.sort((a,b)=>a[0].localeCompare(b[0]));return rows;

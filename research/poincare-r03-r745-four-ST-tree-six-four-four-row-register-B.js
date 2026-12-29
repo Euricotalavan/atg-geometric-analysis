@@ -1,0 +1,4 @@
+function cols(n){let out=[];for(let a=0;a<=n;a++)for(let b=0;b<=n;b++)for(let c=0;c<=n;c++)for(let d=0;d<=n;d++)if(a+b+c+d===n&&[a,b,c,d].filter(Boolean).length>=2)out.push([a,b,c,d]);return out}
+let P=[[0,1,2],[0,2,1],[1,0,2],[1,2,0],[2,0,1],[2,1,0]],R=[];for(let i=0;i<4;i++)for(let j=0;j<4;j++)for(let k=0;k<4;k++)if(new Set([i,j,k]).size===3)R.push([i,j,k]);
+let rows=[];for(let a of cols(3))for(let b of cols(2))for(let c of cols(2)){let M=a.map((v,i)=>[v,b[i],c[i]]);if(M.some(q=>!q.some(Boolean)))continue;let success=P.some(p=>R.some(r=>p.every((j,k)=>M[r[k]][j]===1&&p.slice(k+1).every(z=>!M[r[k]][z])))),mask=M.map(q=>q.reduce((n,v,i)=>n+(v?1<<i:0),0)),same=[1,2].some(j=>mask.filter((x,i)=>x===(1<<j)&&M[i][j]===1).length===2);rows.push([M.flat().join(""),success?"P":same?"S":"Z"])}
+rows.sort((a,b)=>a[0]<b[0]?-1:a[0]>b[0]?1:0);return rows;

@@ -1,0 +1,65 @@
+# Every actual fibered simple-threefold IHS branch has a no-disk ordinary zero cover with an exact fourth-root square and a genus-two linking roster
+
+R745 portable genuine algebraic derivative compatible with the new no-disk fibered/hyperbolic same-source normalization. Supply ANY actual connected simple irregular degree-three branched covering p:Q→known S³ of a single oriented classical FIBERED knot K of genus g, with Q a closed oriented integral homology sphere. Orient actual ramification R and singleton J by their degree-one projections to K, let L=lk_Q(R,J), and write L=2ℓ. The actual Cappell–Shaneson parity (primary Thm I printed167–168, independently verified @16:52:44) gives ℓ odd and nonzero in this actual IHS case. NO actual spanning disk, unknot R, or |L|=2 assumption. In particular the actual new fibered chiral hyperbolic branch reduction @18:55:21.679117Z15836B with 3∤L meets these hypotheses.
+
+We construct the true ordinary threefold covering of lower zero surgery by filling the two actual upper axes at their true marked slopes; the upper ambient manifold is not claimed to be the original Q after these arbitrary surgeries. Both filled manifolds are genuine closed surface bundles, upstairs fiber genus 3g−2, and upper H1=Z⊕C_k where k=|ℓ| is odd. Define their integral symmetric monodromy polynomials normalized respectively to value 1 and k at t=1. Their quotient is a symmetric integral Laurent polynomial F(t²) of symmetric s-degree g−1 with unit leading coefficient, and
+                         F(1)=k,     |F(−1)|=q²
+for a positive odd integer q. Every negative real root of F(s) has even multiplicity (genuine semilinear norm argument). As an actual new consequence, if g=2 and 3∤L then
+                         k=q²−4,       3|q,
+so |L|=2(q²−4)≥10, q is odd and divisible by three, and F(s)=k+2−(s+s⁻¹). In particular no actual fibered genus-two presentation with 3∤L and |L|<10 exists. This extends the earlier normalized fibered genus-two exclusion to a new explicit arithmetic residual, without falsely applying an Alexander polynomial of a knot in Q after arbitrary R surgery.
+
+## 1. Actual no-disk ordinary filling and the real closed surface bundles
+
+In the genuine ordinary exterior Z=Q minus the two real branch tubes, use the actual preferred longitude formulas from @16:30:44.145996Z4950B (true IHS link marking, no disk needed):
+ μ_R↦2μ_K, λ_R↦λ_K+Lμ_K,
+ μ_J↦μ_K,  λ_J↦λ_K+2Lμ_K.
+The two true longitudes have identity meridional sign as needed. On the lower E_K fill by its actual preferred longitude λ_K. On the genuine two upstairs tori fill by the primitive slopes
+ m_R=λ_R−ℓ μ_R,     m_J=λ_J−2L μ_J.
+Each maps degree one to λ_K. Under the actual boundary cover the companion basis vector μ_R maps to 2μ_K and μ_J to μ_K; hence in the new meridian/core coordinates the R cap extends as a standard ordinary degree-two solid-torus cover, meridian degree one and core degree two, and the J cap as degree one. They are actual ordinary completions of the true boundary covers, not branch completions or an inferred abstract surgery cover. This gives a genuine connected ordinary degree-three cover
+                    Y→X=S³_0(K)
+with the genuine full S3 monodromy (original meridian transposition, longitude maps identity; filling does not shrink its image since killed longitudes already map identity). The true meridional primitive exponent φ of X pulls back to values (2,1) on (μ_R,μ_J).
+
+Since Q is IHS, H1(Z)=Z² on those actual meridians with [λ_R]=L μ_J, [λ_J]=L μ_R. Hence the two actual filling relations are
+ −ℓ μ_R+2ℓ μ_J=0,       2ℓ μ_R−4ℓ μ_J=0.
+The second is −2 times the first. The actual resulting H1(Y)=Z⊕C_k, k=|ℓ|; the true pulled-back integer character is primitive, taking the free part to a generator since μ_J↦1 and killing the indicated torsion. Its genuine reduction modulo any integer is the actual pulled-back character, not chosen from another filling.
+
+As K is genuinely fibered, its true zero surgery X fibers with closed oriented genus-g fiber, by extending the true longitude fiber boundaries across its actual filling-disk bundle. Pull back this real fibration by the ordinary degree-three cover. Its fiber inverse is connected: in a bundle over S¹ with possibly disconnected compact fibers and connected total space, the monodromy permutes the connected fiber components transitively and the image of π1(total)→Z is the subgroup whose index is their number (follow the lift of base winding on a chosen component); here the genuine pulled-back character is primitive. The actual upper closed fiber therefore is a connected degree-three cover of the genus-g closed lower fiber, has genus G=3g−2. The genuine cyclic deck action on the cut-fiber bank is C3, since the real lower fiber loops have exponent zero and the connected three-sheet cover transitive, so their image is exactly A3=C3; the stable letter transverse to fiber has odd exponent and transposition monodromy, inverting the genuine C3. Thus on rational H1 of the true upper fiber the cyclic deck c and its actual monodromy T satisfy T c T⁻¹=c⁻¹ (up to replacing monodromy by its inverse, harmless for all symmetric polynomials).
+
+Let A_X,A_Y be the actual integral orientation-preserving fiber homology monodromy matrices on free H1 ranks 2g,2G. They preserve their true surface symplectic forms, so their characteristic polynomials are monic reciprocal, constant term one, and no root zero. For the lower mapping torus det(I−A_X)=±1 from H1(X)=Z. For the actual upper mapping torus |det(I−A_Y)|=k from H1(Y)=Z⊕C_k (Wang exact sequence, genuine connected fibers). In particular both determinants are odd and nonzero. Set
+ Δ_X(t)=sign(det(I−A_X)) t^{-g} det(tI−A_X),
+ Δ_Y^*(t)=sign(det(I−A_Y)) t^{-G} det(tI−A_Y).
+They are integral symmetric Laurent normalized to positive value1 and k at 1 respectively. Δ_X is the genuine classical knot Alexander polynomial because capping the single puncture of a fiber does not change H1 or its monodromy. Δ_Y^* is the true closed upper monodromy polynomial, NOT asserted to be an Alexander polynomial of a knot in the original Q.
+
+Ordinary degree-three fiber transfer splits the rational H1 upper into c-invariant lower fiber homology and D=ker(1+c+c²). On real D the cyclotomic field E=Q(ζ3) acts via c, T conjugate-semilinear, and T² E-linear. The genuine block-swapping determinant of @18:10:45.825887Z6147B gives char_Q(T|D)(t)=P(t²)=char_E(T²|D)(t²), with P monic rational polynomial (fixed by conjugation), symmetrized to the exact F(s) in Δ_Y^*(t)=Δ_X(t) F(t²). The quotient of two monic integral char polys is monic integral by usual exact polynomial division (leading coefficient 1 and exact rational divisibility); after incorporating the symmetric shifts and actual signs, F(s) is integral symmetric Laurent degree (G−g)/2=g−1, unit top coefficient, F(1)=k. In particular no monicity of an arbitrary upper knot is inferred. The general genuine odd-multiplicity primary norm proof applies verbatim to the actual semilinear D: each irreducible factor with negative real conjugate has even exponent, so F(s) cannot change sign on the negative real half-line except passing through even-multiplicity zeros.
+
+## 2. Actual regular cyclic fourth-cover anti torsion and fourth-power comparison
+
+The actual pair (ρ,φ mod4) on π1(X) has image the order-twelve group {(a,j): sign(a)=(−1)^j}. Indeed the actual commutator subgroup supplies C3 with φ=0, and the true meridional exponent-one transverse letter maps to (transposition,1). The connected ordinary fourth cyclic cover Y_4 of the actual upper Y (primitive pulled-back character) is precisely its normal cover ker(ρ,φ mod4) on X, since an element of the true sheet stabilizer with even φ is identity. The true lower X_4 is ker(φ mod4), so Y_4→X_4 is an actual ordinary regular C3 cover. There are genuine deck translations c order3 and h order4 with hch⁻¹=c⁻¹, h² central. These are literal ordinary closed covers, as in the normalized fourth-root square proof but here NO assumed homology-sphere upper cap or C3 trivial action on an intermediate double cover.
+
+Let mathcal A^-,mathcal B^- denote the minus eigensummands of h² on H1(Y_4;Z[1/2]) and H1(X_4;Z[1/2]). They are genuine finite odd torsion groups. Indeed a connected cyclic fourth cover of an actual mapping torus is the mapping torus of its true fourth-power monodromy. Its H1 fits over Z into the free base generator and the actual coker(A^4−I) of its integral fiber matrix; deck h acts on the fiber quotient by the actual original monodromy (or its inverse), and h² acts trivially on the free base quotient. Over Z[1/2] the factors A²−I and A²+I split the torsion quotient by their coprime polynomials, and the minus summand is exactly coker(A²+I). The determinant of A²+I is odd nonzero: modulo two A²+I=(A−I)², and the determinant of A−I is odd. Similarly det(A+I) odd nonzero. Hence all these torsion groups are finite and odd, and
+ |mathcal A^-|=|det(A_Y²+I)|=|Δ_Y^*(i)|²,
+ |mathcal B^-|=|det(A_X²+I)|=|Δ_X(i)|².
+The last equality uses real integral coefficients, product det(iI−A)det(−iI−A), and Laurent unit modulus 1.
+
+The ordinary C3 cover five-term group homology sequence has H2(C3;Z)=0 and gives
+ 0→H1(Y_4)_{C3}→H1(X_4)→C3→0.
+It is equivariant under h², which acts trivially on the final C3 because it centralizes c. After localizing at2 and applying the minus idempotent (exact), it gives a true isomorphism
+             mathcal A^-_{C3} ≅ mathcal B^- .
+No need to assume that c acts trivially on some other h²-positive subgroup, which would generally be false for arbitrary L. Thus, writing D_f=(c−1)mathcal A^-, we have
+     |mathcal A^-|=|mathcal B^-| |D_f|.
+
+The actual closed oriented Y_4 has its perfect torsion linking form (nonsingular on torsion even though the manifold has a free H1 summand). Restriction to its odd h²-minus subgroup is perfect, because h² is an orientation-preserving involution and its ± summands are orthogonal in odd torsion. On the actual D_f use exactly the Cayley pairing of the genuine normalized proof @17:20:40.347708Z10231B §§3–4, NOW restricted to this already-minus group: s=(c−1)(c+1)⁻¹ is skew-adjoint for actual linking, im s=D_f, and the genuine omega(sx,sy)=b(sx,y) is well-defined perfect alternating. The genuine h is anti-isometric for omega since hsh⁻¹=−s; h²=−I by definition of the minus summand. On D_f, s²=−3. For completeness at every odd p adjoin i over the unramified DVR if needed, split the actual h eigenvalues ±i. The eigensummands are orthogonal because omega is anti-invariant, each has its own perfect alternating pairing and therefore even length. Their lengths agree by field conjugation when i is not in Z_p (including p=3), and by invertible s anti-commuting with h when i∈Z_p and p≠3. Unramified scalar extension preserves length. Thus len_p D_f divisible by four, and its actual odd group order is q⁴ for positive odd q. This proves by the preceding exact orders
+                  |F(−1)|² = |mathcal A^-|/|mathcal B^-|=q⁴,
+hence |F(−1)|=q² as claimed. The use of a single actual anti-invariant summand is the important difference from the prior normalized ±4 closed surgery proof.
+
+## 3. Genuine genus-two fibered arithmetic and unit residue restriction
+
+For g=2 the integral symmetric Laurent F(s) has symmetric degree one and unit top coefficient d∈{+1,−1}. Since F(1)=k>0,
+                 F(s)=k+d(s+s⁻¹−2).
+Thus F(−1)=k−4d. Our actual general field-norm theorem ensures all negative real roots have even multiplicity. The sign on the whole negative axis away from zeros is therefore that of the leading term as s→−∞, namely −d. It is nonzero at −1 from the actual fourth-root argument.
+
+If d=+1, F(−1)=k−4<0, so the odd positive k is 1 or 3. The value k=1 gives −3, whose absolute value is not an odd square. The only remaining k=3 has F(−1)=−1 and L divisible by 3, excluded by actual 3∤L when supplied. If d=−1, F(−1)=k+4=q²>0, so k=q²−4 with q odd at least three. The actual 3∤L means 3∤k, since L=±2k. Reducing k=q²−4 modulo3, if 3∤q then k≡1−1=0, contradiction. Thus 3|q and k≥5, exactly the stated necessary genus-two row. This is an arithmetic necessity, not existence for any q.
+
+More generally symmetry gives F(−1)≡F(1)=k mod4, because a paired odd exponent contributes a multiple of four to the difference. Its actual odd absolute square is 1 modulo4. Therefore its sign is positive when k≡1 and negative when k≡3 modulo4. Combining with sign at negative infinity from the actual norm factors gives the unit leading coefficient of F equal to (-1)^(g−1+(k−1)/2). This also uses the actual sign normalization to positive k, not an arbitrary Laurent-unit sign. For g=1 the degree-zero F is a unit so k=1.
+
+All statements are for the genuine two-axis ordinary fillings of a true simple3 IHS presentation with FIBERED known classical branch. They do NOT assume R disk or local unknot, NOR identify the filled Y as a knot zero surgery in original Q if those extra actual guards fail. No geometric contact bound, arbitrary genus recognition, or Poincaré claim. Independent whole requested.

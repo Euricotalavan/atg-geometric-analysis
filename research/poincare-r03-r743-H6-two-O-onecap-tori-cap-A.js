@@ -1,0 +1,7 @@
+const C=[[4,6,2,0],[1,3,7,5],[1,5,4,0],[2,6,7,3],[2,3,1,0],[4,5,7,6]],mod=x=>(x%4+4)%4;function opp(f,k){let a=C[f%6][k],b=C[f%6][mod(k+1)];for(let g=0;g<6;g++)if(g!==f%6){let j=C[g].indexOf(b);if(j>=0&&C[g][mod(j+1)]===a)return[6*(f/6|0)+g,j]}}
+function fit(A,P,z){let slot=[];A.F.forEach((q,f)=>q.forEach((x,j)=>slot[x]=[P[f][0],mod(P[f][1]+j)]));let f=new Map(slot.map((q,j)=>[q.join(),j])),N=new Map,over=[],own=new Set,diag=[];
+for(let i=0;i<20;i++){let j=z.m[i];if(i>=j)continue;let a=opp(...slot[i]),b=opp(...slot[j]),x=f.get(a.join()),y=f.get(b.join());if(z.d[i]){if(x!==j||y!==i)return{bad:"direct",i,j,a,b,x:x??-1,y:y??-1};continue}
+if(x!==undefined||y!==undefined){if(x===undefined||y===undefined||x<20||y<20||x!==(y^1)||own.has(x)||own.has(y))return{bad:"overlap",i,j,x:x??-1,y:y??-1};own.add(x);own.add(y);over.push([i,j,x,y]);continue}
+if(a[0]===b[0])return{bad:"self",i,j,a,b};let k=mod(a[1]+b[1]+1);for(let [u,v]of [[a[0],b[0]],[b[0],a[0]]])if(N.has(u)&&N.get(u).join()!==[v,k].join())return{bad:"mate-conflict",i,j,a,b,old:N.get(u)};N.set(a[0],[b[0],k]);N.set(b[0],[a[0],k]);diag.push([i,j,a,b,k])}
+let E=[...N].filter(([f,[g]])=>f<g).map(([f,[g,k]])=>[f,g,k]).sort((a,b)=>a[0]-b[0]);return{bad:"",E,over,diag}}
+return rows.map(z=>({id:z.i,...fit(A,P,z)}))

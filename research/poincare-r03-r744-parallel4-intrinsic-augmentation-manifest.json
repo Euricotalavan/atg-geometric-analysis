@@ -1,0 +1,54 @@
+{
+  "parts": [
+    {
+      "path": "research/poincare-r03-r744-parallel4-intrinsic-augmentation-A.js",
+      "updated_at": "2026-12-29T18:29:43.237675Z",
+      "n_lines": 15,
+      "size_in_bytes": 1236
+    },
+    {
+      "path": "research/poincare-r03-r744-parallel4-intrinsic-augmentation-B.js",
+      "updated_at": "2026-12-29T18:29:43.397030Z",
+      "n_lines": 26,
+      "size_in_bytes": 1546
+    },
+    {
+      "path": "research/poincare-r03-r744-parallel4-intrinsic-augmentation-raw.json",
+      "updated_at": "2026-12-29T18:29:43.240373Z",
+      "n_lines": 1,
+      "size_in_bytes": 16038
+    }
+  ],
+  "base": "research/poincare-r03-r744-parallel4-intrinsic-pivot-manifest.json @18:23:38.317289Z4197B; prior A/B source respective inputs.",
+  "summary": [
+    {
+      "g": 5,
+      "ds": [
+        6,
+        4,
+        3,
+        3
+      ],
+      "summary": {
+        "zero": 127,
+        "star": 0,
+        "other": 0
+      }
+    },
+    {
+      "g": 5,
+      "ds": [
+        5,
+        5,
+        3,
+        3
+      ],
+      "summary": {
+        "zero": 365,
+        "star": 12,
+        "other": 0
+      }
+    }
+  ],
+  "verified": true
+}

@@ -6,7 +6,9 @@ Which metric spaces admit one compatible system of tensor spectral prices? This 
 
 [English manuscripts, PDFs and verification programs](#manuscripts)
 
-**Latest topology research update (R743):** [Contact-first hyperbolic normalization and integral geometric genus reduction](research/R743-contact-first-hyperbolic-normalization-and-integral-geometric-genus-reduction.md) — 30 independently reviewed mathematical notes and 259 support files. The normalized contact-first minimum can be chosen hyperbolic, its two-contact case recognizes a known sphere, and its genuine fibered genus-two case is excluded without a contact bound. Integral geometric dual-cycle and relative compact-bank genus tools are sharpened. The supplied four-/five-high and both all-ball six-high registers are closed. General source forcing remains open.
+**Latest topology research update (R744):** [Fibered unit-linking normalization and actual relative graph transfers](research/R744-fibered-unit-linking-normalization-and-actual-relative-graph-transfers.md) — 52 independently reviewed mathematical notes and 235 support files. An unmarked same-source fibered, strongly quasipositive, chiral hyperbolic branch can retain linking nonzero modulo three (not the old ramification disk or absolute linking two). Genuine normalized four-contact separating-circle and marked relative graph transfer results sharpen the independent route; all actual supplied sixteen-defect forest components are recognized. General source forcing remains open.
+
+[Previous R743: Contact-first hyperbolic normalization and integral geometric genus reduction](research/R743-contact-first-hyperbolic-normalization-and-integral-geometric-genus-reduction.md).
 
 [Previous R742: Normalized hyperbolic branch and geometric dual destabilization](research/R742-normalized-hyperbolic-branch-and-geometric-dual-destabilization.md).
 
