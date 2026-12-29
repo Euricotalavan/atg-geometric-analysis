@@ -1,0 +1,103 @@
+{
+  "input": "research/poincare-r03-r724-c1-shared-octagonal-core-manifest.json @08:38:58.714075Z4236B",
+  "files": [
+    {
+      "path": "research/poincare-r03-r728-shared-O-HH-six-cap-belt-exact-A-source.js",
+      "updated_at": "2026-12-29T10:23:06.333992Z",
+      "n_lines": 54,
+      "size_in_bytes": 5865
+    },
+    {
+      "path": "research/poincare-r03-r728-shared-O-HH-six-cap-belt-exact-B-source.js",
+      "updated_at": "2026-12-29T10:23:08.733269Z",
+      "n_lines": 44,
+      "size_in_bytes": 5466
+    },
+    {
+      "path": "research/poincare-r03-r728-shared-O-HH-six-cap-belt-exact-raw.json",
+      "updated_at": "2026-12-29T10:23:10.570305Z",
+      "n_lines": 1,
+      "size_in_bytes": 6082
+    }
+  ],
+  "keys": [
+    "13,45,19,29,0,35,36,9,38,10,44,15,18,27,30,4",
+    "44,15,27,18,30,4,10,38,9,36,13,45,29,19,0,35"
+  ],
+  "counts": {
+    "keys": 2,
+    "permutations": 12,
+    "perPairBeltMateTrials": 24,
+    "complete": 12,
+    "capLengthFail": 6,
+    "sameCubeVertexSet": 2,
+    "pairwiseAdjacentNoCommonVertex": 4,
+    "pass": 0
+  },
+  "matchGrid": [
+    [
+      [
+        1,
+        1,
+        1
+      ],
+      [
+        1,
+        1,
+        1
+      ],
+      [
+        1,
+        1,
+        1
+      ],
+      [
+        1,
+        1,
+        1
+      ],
+      [
+        1,
+        1,
+        1
+      ],
+      [
+        1,
+        1,
+        1
+      ]
+    ],
+    [
+      [
+        1,
+        1,
+        1
+      ],
+      [
+        1,
+        1,
+        1
+      ],
+      [
+        1,
+        1,
+        1
+      ],
+      [
+        1,
+        1,
+        1
+      ],
+      [
+        1,
+        1,
+        1
+      ],
+      [
+        1,
+        1,
+        1
+      ]
+    ]
+  ]
+}

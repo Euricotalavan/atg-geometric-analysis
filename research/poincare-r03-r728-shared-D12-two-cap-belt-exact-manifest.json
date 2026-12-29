@@ -1,0 +1,32 @@
+{
+  "input": "research/poincare-r03-r724-c1-shared-octagonal-core-manifest.json @08:38:58.714075Z4236B",
+  "files": [
+    {
+      "path": "research/poincare-r03-r728-shared-D12-two-cap-belt-exact-A-source.js",
+      "updated_at": "2026-12-29T10:33:40.566878Z",
+      "n_lines": 53,
+      "size_in_bytes": 6149
+    },
+    {
+      "path": "research/poincare-r03-r728-shared-D12-two-cap-belt-exact-B-source.js",
+      "updated_at": "2026-12-29T10:33:42.644300Z",
+      "n_lines": 45,
+      "size_in_bytes": 5670
+    },
+    {
+      "path": "research/poincare-r03-r728-shared-D12-two-cap-belt-exact-raw.json",
+      "updated_at": "2026-12-29T10:33:44.807375Z",
+      "n_lines": 1,
+      "size_in_bytes": 4808
+    }
+  ],
+  "counts": {
+    "keys": 6,
+    "beltBijectionsPerKey": 24,
+    "compatiblePerKey": 1,
+    "bipartite": 2,
+    "nonbipartite": 4,
+    "bothOrdinarySquareCaps": 6,
+    "allFourBandsSpanTwoCaps": 6
+  }
+}

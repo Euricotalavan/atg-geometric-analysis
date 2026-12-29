@@ -6,7 +6,9 @@ Which metric spaces admit one compatible system of tensor spectral prices? This 
 
 [English manuscripts, PDFs and verification programs](#manuscripts)
 
-**Latest topology research update (R727):** [Mixed-pants exclusion, marked disk forests, and torus-footprint splitting](research/R727-mixed-pants-exclusion-marked-disk-forests-and-torus-footprint-splitting.md) — 26 scoped mathematical notes and 10 auxiliary files. Actual mixed-pants exclusion, geometric destabilization for supplied long-cap charts, marked three-bank transfer, and independently replayed necessary core restrictions. Arbitrary-source forcing is not proved.
+**Latest topology research update (R728):** [Total marked M3 exclusion, global-energy descent and forced negative components](research/R728-total-marked-M3-exclusion-global-energy-descent-and-forced-negative-components.md) — 34 scoped mathematical notes and 16 auxiliary files. Complete supplied M3 chart exclusion, marked planar lowest torus energy descent, further geometric disk forests, and a forced negative component in a supplied marked core. Arbitrary-source forcing is not proved.
+
+[Previous R727: Mixed-pants exclusion, marked disk forests, and torus-footprint splitting](research/R727-mixed-pants-exclusion-marked-disk-forests-and-torus-footprint-splitting.md).
 
 [Previous R726: Middle-boundary exclusions, actual marked knot transfer, and finite slot-capacity verification](research/R726-middle-boundary-exclusions-marked-knot-transfer-and-slot-capacity.md).
 
