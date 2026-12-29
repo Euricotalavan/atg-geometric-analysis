@@ -6,7 +6,9 @@ Which metric spaces admit one compatible system of tensor spectral prices? This 
 
 [English manuscripts, PDFs and verification programs](#manuscripts)
 
-**Latest topology research update (R729):** [Middle-boundary closure, equivariant pressure and mark-neutral access](research/R729-middle-boundary-closure-equivariant-pressure-and-mark-neutral-access.md) — 44 scoped mathematical notes and seven auxiliary files. Excludes specified M2-only and both-level toroidal charts, narrows the supplied M1-only register, and supplies actual equivariant and mark-neutral accessibility constraints. General arbitrary-source forcing is not proved.
+**Latest topology research update (R730):** [Complete spherical chart exclusion, marked prime reassembly, and equivariant triples](research/R730-complete-spherical-chart-exclusion-marked-prime-reassembly-and-equivariant-triples.md) — 44 scoped mathematical notes and 90 auxiliary files. Excludes the supplied all-exterior-spherical complete-active eight-contact chart; actual global mark descent in a specified two-foot middle-one torus; forced triples in the specified equivariant 4+4 core. Arbitrary-source forcing is still unproved.
+
+[Previous R729: Middle-boundary closure, equivariant pressure and mark-neutral access](research/R729-middle-boundary-closure-equivariant-pressure-and-mark-neutral-access.md).
 
 [Previous R728: Total marked M3 exclusion, global-energy descent and forced negative components](research/R728-total-marked-M3-exclusion-global-energy-descent-and-forced-negative-components.md).
 
