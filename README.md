@@ -6,7 +6,9 @@ Which metric spaces admit one compatible system of tensor spectral prices? This 
 
 [English manuscripts, PDFs and verification programs](#manuscripts)
 
-**Latest topology research update (R695):** [Saturated-belt constraints and corrected scope of finite triple-count replays](research/R695-exact-twelve-sixteen-twenty-triple-exclusions-and-general-saturated-belt-constraints.md) — corrected scope with explicit errata and preserved reproducibility. No general source recognition is claimed.
+**Latest topology research update (R696):** [Corrected prism saturation and verified zero-contact obstructions](research/R696-corrected-prism-saturation-and-verified-zero-contact-obstructions.md) — 9 exact reviewed reports. All results retain their stated hypotheses; no general Poincaré proof is claimed.
+
+[Previous R695: Saturated-belt constraints and corrected scope of finite triple-count replays](research/R695-exact-twelve-sixteen-twenty-triple-exclusions-and-general-saturated-belt-constraints.md).
 
 [Previous R694: Cyclic-core recognition, eight-triple obstruction, and corrected belt constraints](research/R694-cyclic-core-recognition-eight-triple-homology-obstruction-and-portable-belt-constraints.md).
 
