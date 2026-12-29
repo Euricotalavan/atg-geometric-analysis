@@ -6,7 +6,9 @@ Which metric spaces admit one compatible system of tensor spectral prices? This 
 
 [English manuscripts, PDFs and verification programs](#manuscripts)
 
-**Latest topology research update (R713):** [Global total singleton-contact lower bound eight](research/R713-global-total-singleton-contact-lower-bound-eight.md) — verified global minimum bound for supplied ramification-free punctured-prime presentations. The normalized six-contact case is exhausted through all positive even triple residues. A scoped independent research theorem, not arbitrary-source forcing or a new Poincaré proof.
+**Latest topology research update (R714):** [Full ordinary fixed-bank handlebody image and scoped eight-contact structure](research/R714-fixed-bridge-bank-handlebody-image-and-eight-contact-structure.md) — 40 independently reviewed scoped proof records, with exact reproducible finite network computations. The ordinary compatible image is the entire handlebody group on a fixed genuine bridge bank; boundary-only relative parity index is exact. Eight-contact local single-/two-sphere and degree-two Seifert branches are narrowed under specified hypotheses. No arbitrary-source forcing or new Poincaré proof claimed.
+
+[Previous R713: Global total singleton-contact lower bound eight](research/R713-global-total-singleton-contact-lower-bound-eight.md).
 
 [Previous R712: Six-mark residue exclusions, genuine JSJ reductions and marked bridge criteria](research/R712-six-mark-residue-jsj-and-marked-bridge-reductions.md).
 

@@ -1,0 +1,23 @@
+// Reproduce the archived necessary-domain computations; no geometric realization is inferred.
+const fs = require('node:fs');
+const path = require('node:path');
+const assert = require('node:assert/strict');
+const cp = 'poincare-r03-r713-five-segment-filled-disk-chord-';
+const ap = 'poincare-r03-r714-five-segment-extreme-path-arrangement-';
+const fp = 'poincare-r03-r714-five-segment-triangular-flip-exact-replay-';
+const f = n => fs.readFileSync(path.join(__dirname,n),'utf8');
+const j = n => JSON.parse(f(n));
+const eq = (a,b) => assert.equal(JSON.stringify(a), JSON.stringify(b));
+const a = Function(f(cp+'A-source.js'))(), b = Function(f(cp+'B-source.js'))();
+assert.equal(a.n,19584); assert.equal(b.n,19584); assert.equal(a.rows.length,408);
+eq(a.rows,b.rows); eq(a.rows,j(cp+'A-raw.json')); eq(b.rows,j(cp+'B-raw.json'));
+const input = j(ap+'input72.json'); eq(input,a.rows.map(JSON.parse).filter(x=>x.E.length>4));
+const x=Function('input',f(ap+'A-source.js'))(input), y=Function('input',f(ap+'B-source.js'))(input);
+const nor=Function(f(ap+'common-normalizer.js')+';return nor;')();
+const xr=x.result.map(nor).sort(), yr=y.rows.map(nor).sort();
+assert.equal(x.tested,870912); assert.equal(y.tested,870912); assert.equal(xr.length,288);
+eq(xr,yr); eq(xr,[...j(ap+'A-common-raw-part-1.json'),...j(ap+'A-common-raw-part-2.json')]); eq(yr,[...j(ap+'B-common-raw-part-1.json'),...j(ap+'B-common-raw-part-2.json')]);
+const rows=xr.map(JSON.parse);
+const u=Function('rows','input',f(fp+'A-source.js'))(rows,input), v=Function('rows','input',f(fp+'B-source.js'))(rows,input);
+eq(u,v); eq(u,j(fp+'A-raw.json')); eq(v,j(fp+'B-raw.json')); assert.equal(u.directed,480); eq(u.hist,{'1':24,'2':24});
+console.log(JSON.stringify({chord:a.rows.length,arrangements:rows.length,flips:u.directed,paths:u.hist,all_exact:true},null,2));

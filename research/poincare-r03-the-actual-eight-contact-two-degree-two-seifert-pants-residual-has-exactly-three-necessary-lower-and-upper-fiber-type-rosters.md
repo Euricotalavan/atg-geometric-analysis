@@ -1,0 +1,41 @@
+# The actual eight-contact two-degree-two Seifert pants residual has exactly three necessary lower and upper fiber-type rosters
+
+> **R714 publication record.** At least two independent readers and the project integrator reviewed this exact scoped proof. Original author-status wording is retained as a drafting record. Historical timestamp-only references are supplied predecessor results, not an assertion that this file independently proves every predecessor. No general Lean verification is claimed.
+
+R714 author exact analytic refinement of @03:18:53 and [poincare-r03-the-actual-eight-contact-degree-two-four-hole-center-is-hyperbolic-and-a-seifert-returning-two-pants-pair-cuts-its-lift-into-two-literal-pants-products.md](poincare-r03-the-actual-eight-contact-degree-two-four-hole-center-is-hyperbolic-and-a-seifert-returning-two-pants-pair-cuts-its-lift-into-two-literal-pants-products.md) @03:20:45. Supply the true two returning degree-two exceptional pants P,Q in the same actual connected Seifert lift Y over embedded lower X. Its genuine ordinary restricted action on its moving orbit is the transposition subgroup C2. Let f be the actual oriented lower regular fiber, let h be either actual horizontal pants' degree over the upper orbifold base, and use the actual torus markings of @03:20:45. Then only these three necessary possibilities remain:
+
+I. Lower and upper bases genuine pants, no exceptional fibers; ρ(f)=τ, regular fiber degree two, base degree one, h=1. There are three actual boundary tori of Y, each degree two upstairs over its distinct lower torus. Each contains one actual rim of P and one of Q, with intersection one with the upper regular fiber.
+
+II. ρ(f)=id, lower base annulus with one order-two exceptional fiber, upper base pants, no cones, h=1. Base degree two, true regular fiber degree one. Exactly one lower boundary torus has connected degree-two genuine frontier; the other has TWO distinct degree-one frontiers in Y. Each of the three actual upper tori contains one actual rim of P and one of Q, with intersection one with regular fiber.
+
+III. ρ(f)=id, lower base disk with true exceptional orders 2 and 3, upper base disk with two order-three exceptional fibers, h=3. Base degree two, true regular fiber degree one. Sole lower torus has one real degree-two frontier, the only boundary torus of Y. It contains three actual P and three actual Q rims; each meets regular fiber once.
+
+No occurrence or recognition asserted. The true returning C outside Y and remaining leaf pieces still require genuine topology.
+
+## 1. Complete upper-base possibilities from the actual horizontal pants
+
+By the preceding product theorem both actual P,Q horizontal with equal h. Each meets every boundary torus of genuine Y, and its three distinct real rim occurrences are counted at those tori. The oriented upper orbifold base has genus zero: extend the actual horizontal covering by filling its boundary circles with ordinary/branched disks, obtaining a genuine branched covering from capped P=S² to the underlying closed oriented base surface. The elementary Riemann–Hurwitz formula excludes positive genus. The actual same argument applies to the lower base (compose actual base covering and cap); hence both planar. Write k≥1 true upper boundary circles, c cone points of orders a_j≥2; k≤3 by boundary visibility. The actual horizontal orbifold cover satisfies
+    1 = h( k−2 + Σ_{j=1}^c(1−1/a_j) ),
+with each a_j dividing h. On any one real boundary torus all P rims have the same primitive slope, so h equals the count of P rims there times a positive integer distance to actual regular fiber.
+
+If k=3, the parenthesis ≥1; hence h=1, c=0. If k=2, parenthesis is sum of cone deficits. Zero cones impossible; two or more give ≥1 and h≥2. Exactly one a gives h=a/(a−1), and divisibility leaves a=2,h=2. If k=1, at least two cones for negative Euler. Four or more give deficit sum ≥2 and h≥2, impossible. Three cones require h≤2, all a=2, h=2, impossible since the sole actual torus has three rims and h is a multiple of three. For two orders a≤b:
+- a=2 requires b>2, h=2b/(b−2)=2+4/(b−2), so b=3,4,6; b=6 fails divisibility by6, b=4 gives h4 not divisible by the three rims, and b=3 gives h6.
+- a≥3 forces h≤3 and h≥b, hence both a=b=3,h3.
+Thus the complete upper list is pants/no cones/h1 (χabs1), annulus(2)/h2 (χabs1/2), disk(2,3)/h6 (χabs1/6), disk(3,3)/h3 (χabs1/3). This is actual boundary-slope multiplicity counting, not just possible orbifold covers.
+
+## 2. Lower coprime orders and actual fiber-degree alternatives
+
+Actual X is compact connected embedded in known S³ with all boundary tori separating and sole-torus complementary sides. The usual Mayer–Vietoris H₁ sequence across those actual tori (H₂(S³)=H₁(S³)=0) identifies the sum of H₁ of the true compact sides, including H₁(X), with the free H₁ of all its boundary tori. Hence H₁(X) is torsion-free. In the oriented Seifert presentation of a planar base with boundary, eliminate one boundary generator using its actual base boundary relation. The independent cone relations on the remaining generators are a_j x_j+b_j f=0, with gcd(a_j,b_j)=1, plus the independent free remaining boundary generators. If two cone orders have a common prime p, their relation rows reduce mod p to nonzero multiples of the single f coefficient row (each b_j unit mod p); rank drops relative to the independent rational cone rows. This would yield p-torsion in H₁(X), impossible. Thus all true lower cone orders pairwise coprime. No need for unproved general link Seifert classification.
+
+The actual degree-two ordinary Seifert cover over X factors into regular fiber degree e_f=order of ρ(f) (one or two) and base orbifold degree 2/e_f, as seen in the actual local oriented fiber covering charts. If ρ(f)=τ, then e_f=2 and lower/upper orbifold bases identical. The Seifert relation on a lower cone a x+b f=0 in C2 forces a odd (if even, b odd and contradiction). The upper list of §1 leaves only no-cone pants or disk(3,3); the latter violates lower coprimality. Hence I; true each lower peripheral has τ from f, giving exactly one connected moving degree-two frontier. There are three, and actual h1 gives one rim each.
+
+If ρ(f)=id, then e_f=1, base covering degree2. The lower absolute orbifold Euler characteristic must be half the corresponding upper value, i.e. 1/2,1/4,1/12,1/6. All are ≤1/2. With planar connected lower base and boundary, k_lower≥3 is impossible (χabs≥1); k_lower=2 requires exactly one cone order2 and χabs1/2 (zero gives 0). k_lower=1 requires at least two cones. Three or more yield χabs≥1/2, with equality only three order-two cones, contrary to coprimality. For two cones a≤b coprime, χabs=1−1/a−1/b≤1/2.
+- χabs=1/2 would require 1/a+1/b=1/2. Integer positive solutions a≤b are (3,6),(4,4) (a=2 would force infinite b), neither coprime.
+- χabs=1/4 would require sum3/4, only (2,4), noncoprime.
+- χabs=1/12 sum11/12 has no integer solution with a,b≥2 (a≥3 gives ≤2/3, a2 gives b=12/5).
+- χabs=1/6 sum5/6 gives unique (2,3), coprime.
+Thus the only lower types are annulus(2) and disk(2,3).
+
+For annulus(2)→upper pants/no cones, the real cone order2 generator must map τ under actual base double action, losing the cone in the covering. Its actual base relation with the two boundary loops gives their C2 images opposite: one τ, one id. Together with regular f=id this means one connected degree-two moving frontier over one lower boundary torus, and two distinct degree-one frontiers in Y over the other. These are the three actual upper boundaries with h1 and one rim each. This gives II.
+
+For disk(2,3)→upper disk(3,3), the actual order-two base generator maps τ (to lose its cone), order-three maps id by its relation, so the sole real lower boundary loop maps τ. The actual base cover has two order-three points. Its true peripheral action C2 gives a single degree-two moving frontier; h3 one primitive regular-fiber crossing per each of three actual P (and three Q) rims there. This is III. These computations use the actual orbifold and peripheral monodromy of Y, not hypothetical arbitrary relabeling across the source. QED pending independent hostile review.
