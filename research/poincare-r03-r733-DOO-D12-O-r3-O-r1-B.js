@@ -1,0 +1,7 @@
+// Independent last-free pairing, native-graph union, cap walk, exact actual lower pair and connected tests.
+const n=12,p=Array(n).fill(-1),N=[0,1,2,3,4,5,3,2,1,0],stat={all:0,conn:0,cap:0,pair:0,closed:0},out=[];
+function rho(x){if(x<6)return (x+1)%6;if(x<10)return 6+(x-5)%4;return x^1}
+function test(){stat.all++;let a=[0,1,2];function root(i){while(a[i]!==i)i=a[i];return i}function v(i){return i<6?0:i<10?1:2}for(let i=0;i<n;i++)a[root(v(i))]=root(v(p[i]));if(new Set(a.map((_,i)=>root(i))).size!==1)return;stat.conn++;
+ let cyc=[],u=new Set(Array.from({length:n},(_,i)=>i));while(u.size){let x=u.values().next().value,q=[x];u.delete(x);let y=rho(p[x]);while(y!==x){q.push(y);u.delete(y);y=rho(p[y])}if(q.length!==4)return;cyc.push(q)}if(cyc.length!==3)return;stat.cap++;
+ let L=[[0,4],[3,5]];for(let i=0;i<10;i++)if(p[i]>i&&p[i]<10){let x=N[i],y=N[p[i]];L.push([Math.min(x,y),Math.max(x,y)])}let pair=L.every(e=>e[0]!==e[1])&&new Set(L.map(e=>6*e[0]+e[1])).size===L.length;let nodes=[];if(pair){stat.pair++;let adj=Array.from({length:6},()=>[]);for(let [x,y]of L){adj[x].push(y);adj[y].push(x)}nodes=[0];for(let i=0;i<nodes.length;i++)for(let y of adj[nodes[i]])if(!nodes.includes(y))nodes.push(y);if(nodes.length===6)stat.closed++}out.push({m:p.slice(),cyc,L,pair,nodes})}
+function go(k){let i=p.lastIndexOf(-1);if(i<0){test();return}for(let j=0;j<i;j++)if(p[j]<0){p[i]=j;p[j]=i;go(k+1);p[i]=p[j]=-1}}go(0);out.sort((a,b)=>a.m.join(",").localeCompare(b.m.join(",")));return{stat,out};

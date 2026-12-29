@@ -1,0 +1,1 @@
+let P=Function(source)(),out=[];for(let z of rows){let counts={},ends={};for(let x of P.initial(z)){counts[x.typ]=(counts[x.typ]||0)+1;for(let y of P.force(x)){let k=x.typ+":"+P.reg(y);ends[k]=(ends[k]||0)+1}}out.push({z,counts:Object.fromEntries(Object.entries(counts).sort()),ends:Object.fromEntries(Object.entries(ends).sort())})}return out;

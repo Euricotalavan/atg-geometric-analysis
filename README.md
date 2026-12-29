@@ -6,7 +6,9 @@ Which metric spaces admit one compatible system of tensor spectral prices? This 
 
 [English manuscripts, PDFs and verification programs](#manuscripts)
 
-**Latest topology research update (R732):** [Exact marked ribbon exclusions, classical exterior substitution, and the monochrome handlebody frontier](research/R732-exact-marked-ribbons-exterior-substitution-and-monochrome-handlebody-frontier.md) — 39 scoped mathematical notes and 191 auxiliary files. The supplied own-index monochrome I4 4+4 row requires a single genus-two handlebody frontier; exact complete-chart local exclusions, surviving visible seam homology, original-prime-preserving exterior substitution, and conditional handlebody comparisons. Arbitrary-source forcing is still unproved.
+**Latest topology research update (R733):** [Visible triple bound, null-pair genus-two geometry, and exact local recognition](research/R733-visible-triple-bound-null-pair-genus-two-and-exact-local-recognition.md) — 29 scoped mathematical notes and 173 auxiliary files. The supplied actual spherical outer broad mark minimum satisfies b≤t; the equality register and genuine genus-two null-pair restrictions narrow the monochrome chart. Further supplied local chart branches are excluded through true marked geometry and exact finite replays. Arbitrary-source forcing is still unproved.
+
+[Previous R732: Exact marked ribbon exclusions, classical exterior substitution, and the monochrome handlebody frontier](research/R732-exact-marked-ribbons-exterior-substitution-and-monochrome-handlebody-frontier.md).
 
 [Previous R731: Marked torus elimination, occupied-domain homology, and classical cap reductions](research/R731-marked-torus-elimination-occupied-domain-homology-and-classical-cap-reductions.md).
 
