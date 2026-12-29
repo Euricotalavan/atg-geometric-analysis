@@ -1,0 +1,56 @@
+# An actual compatible boundary class extends over a fixed simple-threefold bridge bank if and only if its singleton-marked class extends
+
+**R717 genuine bank-extension sharpening and constructive search reduction.** Supply the genuine fixed connected simple-threefold trivial bridge bank \(p:W\to V\) with its actual jointly trivial proper R,J systems and their literal disjoint boundary marks; use \(K_p\) for actual compatible full-marked boundary classes, \(L_p\) for actual compatible whole-bank classes, and \(E_J\) for ordinary relative-J boundary classes which have genuine upper extensions over \((W,\mathcal J)\), **with no requirement to preserve the ramified arcs or their marks in those extensions**. Let \(\eta_J\) forget all R marks. Then
+\[
+ \boxed{L_p=K_p\cap\eta_J^{-1}(E_J).}
+\tag{1}
+\]
+This strengthens the exact joint criterion @03:52:51.297459Z (which required genuine joint-marked upper extensions). In the actual positive-genus boundary case \(N\ge6\), use the faithful forget-R theorem @04:51:24.349704Z to regard the genuine compatible group as a subgroup of \(\operatorname{Mod}(F,J)\). Its intersection with the ordinary genuine singleton-extension group of one bank is exactly the actual compatible whole-bank subgroup. Thus a nontrivial same-original-source stationary-J modification cannot be obtained merely by absorbing a compatible singleton-marked class by ONE actual bank map. However the product of the TWO actual bank extension groups supplies a precise constructive comparison condition, described in §3. No claim that product covers a prescribed class, or that all stationary-J modifications are impossible.
+
+## 1. Actual extension sufficiency after forgetting R
+
+Necessity of (1) is immediate from actual genuine compatibility and local strata. For the converse choose an actual compatible full-marked boundary representative \(h\) with actual lower map \(\phi\), and an actual upper homeomorphism \(f\) of the given W preserving its entire literal singleton proper arc system \(\mathcal J\), with boundary in the same relative-\(J\) class as \(\eta_J(h)\). The ordinary marked isotope from \(f|F\) to \(h\) fixes the positions of the genuine J marks throughout (after matching the prescribed actual endpoint permutation). Extend it over a sufficiently short genuine collar of F preserving their actual proper arc segments, by the actual normal straight segment charts and the usual boundary isotope extension. There is NO need to fix or preserve the actual R positions in this extension: the correcting collar and the resulting actual ordinary upper map \(f_h\) may move them freely. This yields a literal actual ordinary homeomorphism of W preserving J, whose boundary map is exactly \(h\).
+
+For each genuine original lower bridge shadow \(\alpha_i\) choose its actual little lower pair disk \(E_i\) and genuine middle moving core \(c_i\) of the actual annular moving inverse. Its actual original upper moving one-string ball yields a genuine proper disk bounded by \(c_i\) and disjoint from every singleton proper arc. Apply \(f_h\) to those actual disks; each literal \(h(c_i)\) bounds a genuine proper disk entirely missing \(\mathcal J\), because the actual map \(f_h\) preserves that entire system. We make no statement that these disks miss R or that \(f_h\) respects p in their interiors. The actual boundary cover equation still gives that \(h(c_i)\) is exactly the moving core above the true disjoint lower image interval \(\phi(\alpha_i)\), and its two transported branch transpositions agree.
+
+Invoke the exact independently reviewed genuine criterion
+poincare-r03-an-actual-equal-color-lower-pair-is-a-genuine-bridge-shadow-exactly-when-its-regular-moving-core-is-nullhomotopic.md
+@01:58:39.105953Z13821B,
+especially its conditions (3)⇒(2)⇒(1) and its simultaneous form. Its condition (3) requires precisely a genuine proper disk missing the actual J branch arcs of the companion double; it explicitly allows the actual ramified endpoints on the core and treats them as ordinary for that double. Thus our \(f_h\)-image disks meet exactly that genuine hypothesis. The actual regular equivariant free-rim disk construction produces disjoint genuine lower branch-free separator disks and genuine lower bridge shadows for the entire \(\phi(\alpha_i)\) system.
+
+The exact actual lower marked pair-rim extension theorem
+poincare-r03-an-actual-pointed-compatible-boundary-map-of-a-simple-threefold-bridge-bank-extends-compatibly-exactly-when-all-its-literal-pair-rim-words-vanish.md
+@03:21:28.144680Z9090B
+then supplies a genuine lower trivial-tangle homeomorphism \(\Phi\) agreeing literally with \(\phi\) on the boundary. Its true ordinary complement monodromy relation is the actual boundary one supplied by h, since the punctured lower sphere inclusion surjects onto the genuine lower tangle exterior group. Thus it lifts to the actual connected upper cover with the specified sheet matching, agreeing on the boundary with h, and completes in genuine local degree-two ramified and degree-one singleton charts. In particular this new genuinely compatible extension preserves BOTH actual proper systems, whether or not the initially supplied \(f_h\) preserved R. This proves (1).
+
+This is an exact sufficiency using the ordinary J-only relative marked extension and the genuine J-clean disks. Ordinary unmarked upper extension alone is not substituted; the singleton branch avoidance is necessary in this argument.
+
+## 2. Actual ordinary pair extensions surject after forgetting R
+
+The ordinary extension group \(E_{RJ}\) of both genuine jointly trivial systems projects surjectively to ordinary \(E_J\). This is the exact symmetric version of @03:52:51 §2, using no simple-branch compatibility assumption. Starting with an actual map preserving the literal singleton proper system, its moved R proper system and old literal R proper system each has genuine disjoint boundary parallelism disks missing the singleton arcs (the actual images of the original jointly disjoint disks, and the original ones). Move each system to genuine shallow pushoffs of its literal disjoint shadows by the actual thin parallelism-disk isotopes off J. In the connected surface \(F\setminus J\), transport the finite systems of disjoint compact shadow-disk neighborhoods by actual ordinary ambient isotope rel the J positions, with prescribed endpoint label matching. Extend those genuine motions in a sufficiently shallow collar avoiding the literal singleton proper arcs (compactness and genuine proper arc endpoint collars), and reverse the target shrinking isotopy. This gives a true ordinary pair correction fixing the proper singleton system pointwise, from identity relative J; it returns the moved R proper system onto the actual R proper system. Hence \( \eta_J(E_{RJ})=E_J\). Endpoint purity can be respected by the designated final labels. No compatible response of the other system is asserted in this ordinary correction.
+
+## 3. Exact two-bank constructive comparison retaining literal J
+
+Now use two actual supplied trivial bridge banks \(W_A,W_B\) glued by their actual shared cover marking of F, in an actual integral homology sphere Q (the following gluing test itself does not need its homology condition). Use pure full-marked subgroups for definiteness and define
+\[
+ P^J=\ker(\eta_J),\qquad
+ P^J_A=P^J\cap E_{RJ,A},\qquad
+ P^J_B=P^J\cap E_{RJ,B}.
+\]
+Take an actual compatible pure upper boundary class \(k\in K_p\), with actual lower boundary lift. Suppose one can exhibit actual ordinary singleton-extendible boundary classes \(a_J\in E_{J,A}\) and \(b_J\in E_{J,B}\) with
+\[
+                         \eta_J(k)=a_J b_J .
+\tag{2}
+\]
+This is a **constructive sufficient test**, even though neither indicated factor individually need be compatible. Choose actual full jointly extendible upper maps \(a,b\) lifting these two classes by §2, with the prescribed pure labels. Then
+\[
+                          d=a^{-1}k b^{-1}\in P^J .
+\tag{3}
+\]
+Literal actual marked collar adjustments realize the boundary gluing of this class by its ordinary isotope relative J. The actual new upper gluing by \(k\), which is a genuine simple-threefold presentation over the two actual lower known balls, is identified as a genuine **pair** (both proper systems) with the gluing by \(d\), using the actual pair-preserving bank extensions of \(a\) and \(b^{-1}\) (in the convention \(k=a d b\)). Its lower branch is still a knot if the old one was a knot, since the entire actual endpoint pairing roster is pure. Since \(d\in P^J\), its actual ordinary isotope to identity keeps the singleton points stationary, extending over literal singleton normal collars on one side. The new upper ordinary source is thus the SAME old Q with the SAME literal J knot, while R is the actual modified knot obtained by the genuine relative R motion \(d\). No assumption that the new R remains an unknot or has smaller contact count follows from the product condition itself.
+
+Conversely any pure \(d\in P^J\) whose full actual marked pair gluing is realized by an actual compatible k via genuine pair-preserving A,B bank extensions belongs to the indicated double product \(E_{RJ,A}K_pE_{RJ,B}\), and then its compatible representative necessarily has property (2) (apply the actual forgetting map to this literal equation with pure \(d\)). Thus this is the exact search criterion in **this actual marked-bank comparison framework**, not a classification of arbitrary ambient knot isotopies across different bridge displays. Given a factorization (2), the set of possible \(d\) from changing only the genuine ordinary pair lifts of \(a_J,b_J\) lies in a single double coset \(P^J_A d P^J_B\), directly by (3). In the positive-genus actual cover the compatible \(k\) is uniquely determined by its singleton-marked class, by @04:51:24. This makes the constructive task an actual intersection of the true compatible singleton-marked image with \(E_{J,A}E_{J,B}\), together with actual geometric control of the resulting \(d\).
+
+If \(\eta_J(k)\) lies in just ONE of the indicated singleton-extension subgroups, §1 already gives a genuine compatible whole-bank extension over that bank. Using that actual extension in the gluing shows the new marked pair is the old marked pair by an actual bank identification; it cannot by itself supply a new geometric link type. Thus a nontrivial source-fixed literal-J modification by this strategy must genuinely exploit the two-bank comparison rather than mere one-bank absorption of an actual J braid. This does not prove that all possible two-factor products collapse, or that a useful actual \(d\) cannot be found. It isolates the precise constructive target without polarizing the asymmetric compatible kernels into an unsupported symmetry.
+
+**Status:** exact author sharpening and constructive comparison, pending independent hostile review. The real J-clean moving-core criterion and actual lower extension are previously exact and independently reviewed. No new arbitrary source/contact recognition.

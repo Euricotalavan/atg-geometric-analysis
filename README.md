@@ -6,7 +6,9 @@ Which metric spaces admit one compatible system of tensor spectral prices? This 
 
 [English manuscripts, PDFs and verification programs](#manuscripts)
 
-**Latest topology research update (R716):** [Nonabelian singleton obstruction and the balanced seven-register residue](research/R716-singleton-nonabelian-obstruction-and-balanced-seven-register.md) — 14 independently reviewed scoped proof records, plus exact reproducible finite register computations. After genuine local bridge perturbations, all individual singleton trajectories can vanish without admissible same-source marked regluing. The supplied known-ball lower genus-two branch narrows to seven open balanced necessary types. No arbitrary-source forcing or new Poincaré proof claimed.
+**Latest topology research update (R717):** [Nonbranching-spine recognition and the balanced eight-triple register](research/R717-nonbranching-spine-recognition-and-balanced-eight-triple-register.md) — 29 independently reviewed scoped proof notes plus exact replay archives. Genuine low-genus nonbranching-spine recognition, one of seven necessary eight-triple types remains as a single signed-ribbon class (subsequent exclusion in R718), and specified marked annular/returning-center cases are resolved. No arbitrary-source forcing or new Poincaré proof claimed.
+
+[Previous R716: Nonabelian singleton obstruction and the balanced seven-register residue](research/R716-singleton-nonabelian-obstruction-and-balanced-seven-register.md).
 
 [Previous R715: Full-cube/square eight-contact exclusion and ramified-link placement](research/R715-full-cube-square-eight-contact-exclusion-and-ramified-placement.md).
 
