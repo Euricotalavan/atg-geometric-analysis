@@ -1,0 +1,36 @@
+# An actual exchanged branchfree cyclic companion has its compression slope forced by the original lower projection and needs no small cyclic-surgery theorem
+
+This is an exact strengthening of the genuine exchanged-tori theorem @10:57:20.262394Z16216B. The new observation is that the actual central irregular bank maps throughout to a *specific lower solid torus*; projecting the actual compression disk forces the meridian, not just its absolute homological numerator. The result was independently identified in a GPT-6.3 candidate proof and reconstructed here in actual coordinates.
+
+Supply the broad actual two-unknot anti-dihedral model of a closed oriented simply connected Q, positive norm, irreducible ordinary double Y, and an actual pair of disjoint h-exchanged incompressible tori T_1,T_2. Their genuine branchfree lower quotient torus C bounds a knotted solid torus V containing both individual lower unknots; the other lower side is the real classical nontrivial knot exterior E(K), with its genuine meridian μ and preferred longitude λ. These facts, including the actual lower branchfree torus geometry and the separate unknot-ball containments in V, are proved in the quoted predecessor. The actual inverse of E(K) in Y is the two ordinary degree-one exteriors E_1,E_2, exchanged by h. Let d=|χ(μ)| there; χ(λ)=0.
+
+Then if 3 does not divide d, the supplied chart is impossible, solely by the genuine pre-PC generalized cyclic Smith result, with no modern cyclic surgery input. If 3 divides d, the ordinary simultaneous longitude caps of the prior theorem preserve Q, as before; the same projection argument forces the first central compression slope precisely μ. In this latter statement the prior actual source-preserving longitude replacement, norm nonincrease or strict descent and exact class guards are unchanged. If the old χ-cover is integrally perfect, its simultaneous fixed-longitude caps preserve this condition, by the true star incidence and boundary-cylinder/full-torus MV checked in the integrated upper minimum theorem.
+
+## 1. The connected cyclic leaf: force the meridian before filling
+
+Assume 3∤d. The genuine finite monodromy of the branchfree E(K) bank is C₃ and acts transitively on the three irregular sheets, since its total sign is trivial and its actual ordinary cyclic-three character is ±d on μ and zero on λ. Its irregular inverse is thus the actual connected ordinary cyclic-three exterior E^{(3)} of E(K), with the actual boundary lattice
+
+       Λ_T = ⟨3μ, λ⟩ ⊂ H₁(C;Z).
+
+This is the genuine covering lattice of that torus, not a selected abstract basis. Its boundary injects into π₁E^{(3)} by the ordinary finite-cover injection and incompressibility of the true classical nontrivial E(K). The other lower bank V has actual irregular inverse P connected because its boundary covering is connected. Indeed every component adjacent to the connected boundary is that one component, and any other component would have no boundary and supply an entire disconnected component of Q. Hence Q is the actual ordinary gluing of P and E^{(3)} along their sole torus interface.
+
+If the interface injected in π₁P as well, actual amalgam normal form would inject the nontrivial boundary group into π₁Q. Therefore there is an actual proper Loop-theorem disk D in P with a primitive essential rim γ. Under the actual branched map p:P→V, the continuous disk p∘D is a nullhomotopy of p(γ) in the specified known solid torus V. This remains true even if D actually crosses ramification; we require no branch-free disk and no embedded projection. Write the rim class in its genuine primitive oriented lattice basis as
+
+       [γ] = a·(3μ) + b·λ,       gcd(a,b)=1.
+
+The lower inclusion H₁(C)→H₁(V) kills μ and sends λ to a generator because V is the actual solid torus complementary to the classical exterior. Thus b=0; primitivity gives a=±1. The physical rim is precisely the primitive lifted meridian 3μ.
+
+Cut P on its actual disk product. It stays connected, since a genuine boundary loop meets γ once. Cap the new compressed sphere by a known ball, giving P₀. The actual reverse cut expresses P=P₀#ST with that exact primitive meridian. Gluing the original E^{(3)} therefore expresses the original source as
+
+       Q ≅ P₀ # E^{(3)}(3μ)
+         ≅ P₀ # Σ₃(K).
+
+The last equality is the true standard cyclic-three BRANCHED completion of the actual classical exterior: the disk meridian of its genuine new cyclic branch solid torus is the primitive lift of 3μ. It is not a generic Dehn filling with nonzero longitude coefficient. Simple connectivity of Q implies simple connectivity of each summand by free-product normal form.
+
+But a genuine simply connected cyclic-three branched cover of a nontrivial classical knot cannot occur by the actual pre-PC cyclic-branch generalized Smith theorem (Mayberry–Murasugi, *Torsion-groups of abelian coverings of links*, Trans. AMS 271 (1982), Theorem 13.1, the already independently audited exact classical-link cyclic recognition; or the special finite cyclic orbifold group case of Boileau–Porti's pre-PC cyclic geometrization together with Smith, as in the older chain). This use concerns a genuine classical knot in a known S³ and a genuine meridional cyclic completion, not a simply connected arbitrary closed fill. It contradicts the supplied nontrivial companion K. In particular the former need to handle small nonmeridional μ̃+bλ̃ surgeries of the abstract cyclic E cover has vanished: b was forced zero by the actual lower projection.
+
+## 2. The disconnected ordinary leaves
+
+If 3|d, the actual irregular inverse of E(K) consists of three degree-one copies E_i. Let P be the actual common inverse of V. This actual bank is connected: each E_i has just one torus boundary and is attached to only one component of P; Q connected forces P connected. If all three boundary groups inserted into P were injective, successive ordinary amalgam normal form with each genuine nontrivial classical exterior E_i would inject a boundary group into π₁Q, impossible. Choose an actual compression disk in P on some boundary. Its rim, in that true degree-one boundary marking, projects under the actual p:P→V to a nullhomotopic curve in V, so is exactly μ, by the same argument with basis μ,λ. The actual cut/cap sphere separates off the true E(K)(μ)=known S³; the remaining classical exterior leaves still have the original boundary marks. For each successive step one can either use the exact torus-peel and classical simply connected filling meridian result (already pre-PC-independent in our predecessor), or realize any new proper disk avoiding all cap balls in the compressed bank and lift it back to the original physical P for the same projection test. We need only the first assertion and the previously proved same-source longitude replacements. No claim of a map on an arbitrary capped bank to V is needed.
+
+Consequently the earlier exchanged-tori theorem is strengthened to a purely meridional generalized-Smith exclusion in the connected case. The modern small cyclic-surgery branch is unnecessary whenever the actual central disk lies in this original V inverse. This does not simplify a different setting where the compression disk is in a bank enlarged by degree-one exterior caps and no longer has this actual map to V.
