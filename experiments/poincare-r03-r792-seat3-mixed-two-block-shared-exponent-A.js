@@ -1,0 +1,9 @@
+// Method A: multiply lower polynomial matrices for two pairs.
+const add=(a,b)=>{let c=new Map(a);for(let [k,v] of b)c.set(k,(c.get(k)||0)+v);return c};
+const mul=(a,b)=>{let c=new Map;for(let [k,v] of a)for(let [l,w] of b){let [i,j]=k.split(",").map(Number),[p,q]=l.split(",").map(Number),s=[i+p,j+q].join(",");c.set(s,(c.get(s)||0)+v*w)}return c};
+const E=(i=0,j=0)=>new Map([[i+","+j,1]]),Z=new Map;
+const mm=(A,B)=>A.map((r,i)=>B[0].map((_,j)=>add(mul(A[i][0],B[0][j]),mul(A[i][1],B[1][j]))));
+const odd=t=>t===1||t===4;
+function low(t,pos){let col=[0,0,0];col[pos]=1;let M=[[E(),Z],[Z,E()]];for(let i=0;i<4;i++){let upper=i%2===0,ty=t[i],n=ty<=2?ty:3,diag=E(),off=Z,c0=col.slice();for(let j=0;j<n;j++){off=add(off,diag);let c=upper?col[0]:col[2],sgn=upper?1:-1,m=E(c?0:sgn,c?sgn:0);diag=mul(diag,m);if(upper)[col[0],col[1]]=[col[1],col[0]];else [col[1],col[2]]=[col[2],col[1]];}if(ty>2){diag=Z;col=c0;if(odd(ty)){if(upper)[col[0],col[1]]=[col[1],col[0]];else [col[1],col[2]]=[col[2],col[1]]}}
+M=mm(M,upper?[[diag,off],[Z,E()]]:[[E(),Z],[off,diag]])}return add(M[0][0],M[1][1])}
+let rows=[];for(let mask=0;mask<256;mask++){let q=mask,t=[];for(let i=0;i<4;i++){t.push(q%4+1);q=Math.floor(q/4)}if((t[0]<=2&&t[0]===t[2])||(t[1]<=2&&t[1]===t[3]))continue;let perm=[0,1,2];for(let i=0;i<4;i++)if(odd(t[i])){let j=i%2;[perm[j],perm[j+1]]=[perm[j+1],perm[j]]}if(perm.every((v,i)=>v===i))continue;let pos=perm.findIndex((v,i)=>v===i);if(pos<0)continue;let p=low(t,pos),v=[...p.values()];rows.push({mask,t,pos,max:Math.max(...v),ex:v.reduce((s,x)=>s+Math.max(x-2,0),0),trace:[...p].sort((a,b)=>a[0].localeCompare(b[0]))})}return rows;

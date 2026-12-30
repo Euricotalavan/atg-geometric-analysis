@@ -1,0 +1,95 @@
+# Every actual exterior connector has uniform oriented ordinary crossing sign, and the six-tip four-active slice has no positive-inactive-root minimum
+
+**Theorem (supplied actual slice only).** For the previously supplied actual X=4,d=6,p=q=4 nonstandard/minimum chart, each actual exterior connector has one common normalized oriented sign at all of its ordinary opposite-root crossings. Consequently every actual connector has an even number of inactive roots. Together with the previously verified arbitrary-even-terminal-triplet theorem, this excludes every actual chart in this specified slice having any positive number of inactive roots (in particular the supplied b≥6 slice), independently of the bridge count. No theorem forcing an arbitrary hypothetical source into this slice is asserted. The proof below is a length-independent four-root argument, not a larger finite length census. It uses the actual earlier adjacent reversed-order theorem, true exterior ordinary crossing rule, same-connector active-terminal crossing veto, and the oriented thin-lens sign theorem.
+
+## 1. A true minimum-gap wrong pair yields an actual bounded four-root subdiagram
+
+Orient a nonzero actual exterior connector along its genuine physical path. Its two end pieces are active tethers, and all internal pieces inactive roots. All opposite-signed pairs containing an inactive root have exactly one actual ordinary transverse crossing; same-signed root interiors are disjoint, and the two opposite-signed ACTIVE ends of the SAME connector cannot cross ordinarily by the actual previously proved permutation-partner/one-component guard. The current thin-lens theorem gives a common normalized oriented negative/positive sign ε for all actual adjacent ordinary crossings of this path. It also shows that every actual odd connector has two wrong far contacts, but does not by itself rule them out.
+
+Suppose a wrong ordinary crossing exists: its normalized sign differs from ε. Select a wrong pair of MINIMUM separation in the actual ordered root path. Its separation d is odd (the two roots have opposite sign), and d≥3 (adjacent signs are correct). Rename these two roots as 0 and 3 in the following retained subdiagram, and rename their respective next and previous actual neighbors as 1 and 2. Thus the true contiguous subpath runs through root0,root1, an actual intervening alternating chain (possibly empty), root2,root3. Root1 and root2 are distinct real inactive roots. The gap of root1 versus root2 in the original path is d−2, so their actual crossing is correct by minimality. Their signs are, in this order, −,+,−,+ after exchanging the names of the sign families if necessary. Reflecting the orientation convention if necessary, normalize ε to the positive tangent-determinant sign in negative-then-positive order. These are global label/orientation choices for the necessary local diagram, not alterations of the actual source.
+
+RETAIN the two actual terminal pairs of this contiguous subpath, and forget ALL other roots, including any roots outside the subpath for now. Each of the four retained pieces has exactly TWO actual ordinary crossings with the retained roots. The crossings are 0:1 correct, 0:3 wrong, 1:2 correct, 2:3 correct. All their actual orders along each piece, and their transverse rotations, survive the deletion. Every same-sign constituent pair is disjoint. The actual physical tip between 0 and 1, and between 2 and 3, is retained. If d=3, the original physical tip between 1 and 2 is split by shortening both arcs in an arbitrarily small crossing-free neighborhood, leaving two distinct degree-one ends. Otherwise the inward free ends of roots1,2 are already distinct physical tips. All other endpoints of these pieces are simply retained as degree-one tips (possibly the actual rim terminals). The result is a genuine graph drawn on the sphere, with two physical two-root paths, ordinary crossings treated as graph vertices, and no assumed positions of the four degree-one ends. No claim is made that this truncated diagram is a branched cover, a new source, or a complete exterior chart. It is only a necessary embedded subdiagram, regardless of all omitted roots.
+
+Write its physical endpoints as a,b,c (first path from a through b to c) and d,e,f (second path from d through e to f); the symbol d for this endpoint is not the earlier integer gap. Orient all four retained pieces in the ORIGINAL path direction, from a→b, b→c, d→e, e→f. Each root has two ordinary crossing labels and three intervening oriented edge segments, in traversal order indexed p=0,1,2.
+
+## 2. Exact rotation convention and finite full four-root register
+
+For a crossing between roots with smaller index i and larger index j, the bit0 rotation in the chosen sphere orientation is the cyclic order [i incoming, j incoming, i outgoing, j outgoing]. Bit1 reverses this. In the oriented plane local model the bit is 0 exactly when det(t_i,t_j)>0, since the directions of incoming/outgoing half-edges are −t_i,−t_j,t_i,t_j. Conversion to negative-root-first normalization swaps the ordered vectors exactly when i is positive. Therefore the required four bits, in the order 0:1,0:3,1:2,2:3, are [0,1,1,0]. In particular the wrong terminal-pair contact 0:3 is not accidentally gauged away.
+
+Each retained root has just two ordinary visits, so its written crossing word has two possibilities. Starting with words [[0:1,0:3],[0:1,1:2],[1:2,2:3],[0:3,2:3]], use a four-bit mask to reverse the word of root i iff bit i is set. This is the entire 16-word-order domain. The graph is connected, with ten vertices (four ordinary crossings and six physical/free tips) and twelve edges. A genuine spherical rotation system has four faces, by Euler. At each physical degree-two or degree-one vertex cyclic rotation is unique. Following the reverse dart then the next dart in the fixed cyclic vertex rotation enumerates its face boundary walks, with distinct dart occurrences even when an edge is a bridge. The graph remains connected without any outer rim graph; every actual retained arrangement has this spherical rotation system, so the Euler test is a necessary filter. There is no assumed geometric straight-line realization of a rotation word.
+
+Exactly three masks 1,8,9 have four faces. The resulting words are:
+```
+mask  root0        root1        root2        root3
+1     03,01        01,12        12,23        03,23
+8     01,03        01,12        12,23        23,03
+9     03,01        01,12        12,23        23,03
+```
+The other 13 exact rotation systems fail the spherical Euler test. Their literal face walks are in the frozen raw.
+
+For reproducibility, use a dart name r.p+ (forward on root r's segment p) or r.p- (reverse); give each face the lexicographically first rotation of its dart-word, and sort the four face words lexicographically. All exact face walks for the three admissible masks are:
+```
+mask 1
+F0: 0.0+ 3.1+ 2.2+ 3.0+ 0.0-
+F1: 0.1+ 1.0- 0.2- 1.1+ 2.1+ 3.1-
+F2: 0.1- 3.0- 2.2- 3.2+ 3.2- 2.1- 1.2+ 1.2- 2.0- 2.0+ 1.1-
+F3: 0.2+ 1.0+
+mask 8
+F0: 0.0+ 1.0- 0.2- 3.1- 2.1- 1.2+ 1.2- 2.0- 2.0+ 1.1- 0.0-
+F1: 0.1+ 3.2+ 3.2- 0.2+ 1.0+
+F2: 0.1- 1.1+ 2.1+ 3.0- 2.2- 3.1+
+F3: 2.2+ 3.0+
+mask 9
+F0: 0.0+ 3.2+ 3.2- 0.1+ 1.0- 0.2- 1.1+ 2.1+ 3.0- 2.2- 3.1+ 0.0-
+F1: 0.1- 3.1- 2.1- 1.2+ 1.2- 2.0- 2.0+ 1.1-
+F2: 0.2+ 1.0+
+F3: 2.2+ 3.0+
+```
+These walks are obtained by the actual above rotation tracing. They also permit the following checks directly by hand.
+
+## 3. The physical omitted MIDDLE of the contiguous subpath eliminates two masks
+
+In each of the three masks root1's crossing with 0 precedes its crossing with 2, and root2's crossing with 1 precedes its crossing with 3. If d=3 (no middle roots), the two split tips c,d must reconnect to the same physical tip. BUT actual reversal on root1 requires crossing 2 before 0, and on root2 requires crossing 3 before 1. Both requirements fail in every one of the three written orders. Therefore d=3 is impossible. The gap is odd, so in the remaining case there are at least TWO actual omitted middle roots.
+
+The first actual omitted middle root, leaving physical c, has negative sign. It avoids the two retained negatives, crosses retained positives 1 and 3 exactly once each, and both normalized signs are ε: the first is an adjacent contact and the second has smaller original gap than the chosen wrong pair. Its crossing of root1 must be before the retained 0:1 crossing along the ORIENTED root1 by actual reversal on root1. In every candidate word this permits precisely the segment 1.0. Forgetting all other removed roots only relaxes the restriction, since every actual such root still follows a face path in the four-root graph.
+
+To see the directed face transition unambiguously, in our cyclic orientation the face boundary traced by reverse-then-next has its region on the RIGHT side of its oriented dart. Thus crossing the old root from the face of its forward dart to the face of its reverse dart gives raw orientation bit0 for (old-root tangent,new-root tangent), and the reverse traversal gives bit1. Normalized ε=0 requires old-root-first raw bit0 if the old root is negative, bit1 if positive. In particular for this first omitted negative root both target darts must be reverse (minus). A crossing through a named edge segment changes from the face containing that dart to the face containing its reverse, independent of any other roots that were deleted. The actual new path must perform its two crossings in some order. We allow arbitrary paths within faces, omit all noncrossing chord restrictions, and impose no final endpoint face restriction here. This is a deliberately larger necessary route domain.
+
+For mask1, physical c is in F2. The required 1.0- dart lies in F1, not F2. Crossing root3 first from F2 can use 3.0- (to F0) or 3.2- (to F2); neither destination has 1.0-. Thus no such first omitted root exists. Mask1 impossible for every positive middle length.
+
+For the last omitted middle root, use its REVERSED traversal starting from the actual inner right tip d. In its original forward traversal it has positive sign, crosses retained negatives 0 and 2 each once with normalized sign ε (adjacent or smaller gap), and avoids other retained roots. Reversal of JUST this new root flips both its normalized intersection signs, so in the reversed route the two target negative darts must be reverse (minus). Its crossing with root2 must occur AFTER the retained 2:3 crossing along the ORIGINAL oriented root2, by actual reversal on root2 (successor crossing precedes predecessor crossing). In every candidate word this permits precisely segment 2.2. This is not the incorrect before-guard for the forward right end.
+
+For mask8, physical d is in F0. The required 2.2- dart lies in F2, not F0. Crossing root0 first from F0 can use 0.2- (to F1) or 0.0- (to F0); neither destination has 2.2-. Thus no such reversed last omitted root exists. Mask8 impossible for every positive middle length. The only remaining possibility is mask9. It is NOT asserted that its entire omitted middle is realizable. (The coarse first route in it is 3.1-,1.0-; the coarse reversed last is 0.1-,2.2-. These merely confirm those necessary checks do not by themselves exclude it.)
+
+## 4. The remaining mask cannot admit a physical next root on its right
+
+Suppose there is any actual root following the last retained root3 in the original FULL connector, not merely in the selected contiguous subpath. Its sign is negative. In particular root3 is then inactive, so actual adjacent reversal applies to it. The following root crosses retained positives 1 and 3 exactly once each (root1 and now root3 are inactive); it is disjoint from the retained negatives. Its crossing with root3 is adjacent, hence normalized correct, and must be BEFORE root3's preceding ordinary crossing 2:3 in the oriented original root3. This is the unique permitted segment 3.0. Its ordinary crossing with retained root1 is allowed EITHER sign. In particular we do NOT assume this crossing is correct if it happens to be another minimum-gap wrong crossing. The resulting route test is again a necessary larger domain, ignoring all relations with the many other roots that were omitted.
+
+In mask9 the right terminal physical tip f is in F0. To perform the two mandatory crossings:
+- If crossing root3 FIRST, required correct oriented crossing 3.0- goes from F0 into F3. F3 has only 2.2+ (same sign, forbidden) and 3.0+ (already crossed root). There is no root1 crossing available.
+- If crossing root1 FIRST, from F0 the possibilities are 1.0- (to F2) or 1.1+ (to F1), allowing either sign. F2 has only 0.2+ (same sign) and 1.0+ (already crossed). F1 has root3 dart 3.1- but its segment p=1 is AFTER the required preceding 2:3 crossing, hence violates actual reversal on root3. F1 has no 3.0- dart. No continuation.
+
+This is a direct finite obstruction of the true face paths, even without requiring the new arc to be individually simple, even permitting either sign at its nonadjacent crossing, and even ignoring all omitted roots. Thus the necessary retained mask9 cannot have any actual following root. The selected wrong pair's right endpoint MUST be the last root of the full connector.
+
+Apply precisely the same argument to the reversed orientation of the FULL actual connector. The reversed root path still alternates signs and obeys the previous-neighbor/successor reversed order, since both the path direction and the names previous/next reverse. Reversing both oriented tangent vectors preserves the normalized crossing sign, so the selected minimum-gap wrong pair is still a minimum-gap wrong pair. If its first original endpoint had an actual preceding root, this would be a following root in the reversed argument, which is impossible. Consequently the selected wrong pair MUST consist of BOTH FULL exterior terminal active roots.
+
+That is impossible: if these actual ends have equal sign they are disjoint, and if opposite sign their physical same-connector active-active ordinary crossing is forbidden by the prior exact exterior permutation-partner/one-knot theorem. Hence no wrong ordinary crossing exists. This proves uniform sign without extrapolating any finite prefix census. In particular the author-observed counterexample to uniform signs in a free-ended alternating *prefix* is not a counterexample to this theorem: a free prefix does not have the actual active-terminal crossing veto, and the four-root argument explicitly only proves an extremal wrong pair cannot extend. The result pertains to full actual connectors.
+
+## 5. Exact independent implementation and conclusion
+
+Both exact independent implementations reproduce the entire 16-order face registry, the three spherical rows, the one middle-necessary row and no extending row. A constructs integer half-edge darts and recursively traces routes; B constructs named directed darts, independently builds crossing rotations and face cycles, and checks the two possible crossing orders by independent Cartesian dart choices and exact face-transition tests. Both entire literal outputs coincide. The route code follows exactly the before/after and direction guards proved above and uses no arbitrary cap or probability.
+
+- [poincare-r03-r792-seat4-minimum-wrong-sign-four-root-extension-A.js](../experiments/poincare-r03-r792-seat4-minimum-wrong-sign-four-root-extension-A.js) @18:21:27.705346Z2940B
+- [poincare-r03-r792-seat4-minimum-wrong-sign-four-root-extension-B.js](../experiments/poincare-r03-r792-seat4-minimum-wrong-sign-four-root-extension-B.js) @18:21:29.622652Z2942B
+- [poincare-r03-r792-seat4-minimum-wrong-sign-four-root-extension-raw.json](../experiments/poincare-r03-r792-seat4-minimum-wrong-sign-four-root-extension-raw.json) @18:21:31.989193Z5313B
+
+Run Function(source)() independently for each source and compare JSON.stringify(result) literally with the same frozen raw. The final arrays are planar=[1,8,9], middle=[9], extended=[]. All invalid Euler and full face walks, all two-crossing route traces for each first/last/extension, and endpoint faces are retained in the literal artifact. Independently of either script, the preceding displayed face walks give the short hand obstruction.
+
+Now the prior actual oriented thin-lens theorem proves that any odd connector would have TWO definite wrong ordinary contacts (first active versus penultimate inactive, first inactive versus last active): its last actual bounded wide terminal inactive lens has thin sphere side containing the outer rim, and the far active tether with the sign of its first constituent must leave the thin disk although the correct normalized sign enters. That contradicts the proven uniformity. Therefore all four actual connector inactive lengths are even. The prior verified arbitrary-even-terminal-triplet theorem excludes every such actual supplied slice chart with at least one nonzero inactive connector. This is the complete arbitrary-length exclusion in the supplied six-tip four-active slice with positive inactive roots; no upper bound or favorable terminal order is assumed. In the original actual chart count 2(b−5) inactive roots, this applies to every supplied b≥6. Other genus/defect/active-count configurations and the global forcing problem are not addressed.
+
+Exact dependencies:
+- [poincare-r03-seat4-R784-actual-one-slit-minimality-forces-reversed-endpoint-crossings-on-every-inactive-common-shadow-and-excludes-length-one-connectors.md](poincare-r03-seat4-R784-actual-one-slit-minimality-forces-reversed-endpoint-crossings-on-every-inactive-common-shadow-and-excludes-length-one-connectors.md) @14:19:28.124502Z11912B (actual ordinary reversal)
+- [poincare-r03-seat4-R783-actual-four-unit-six-tip-minimum-outer-active-tethers-can-cross-only-their-real-permutation-partners.md](poincare-r03-seat4-R783-actual-four-unit-six-tip-minimum-outer-active-tethers-can-cross-only-their-real-permutation-partners.md) @14:08:13.810520Z5153B (actual same-connector terminal crossing veto and exterior pair register)
+- [poincare-r03-seat4-R791-an-actual-exterior-connector-has-a-sharp-oriented-thin-lens-wrong-crossing-propagation-register-and-every-odd-connector-requires-two-far-sign-defects.md](poincare-r03-seat4-R791-an-actual-exterior-connector-has-a-sharp-oriented-thin-lens-wrong-crossing-propagation-register-and-every-odd-connector-requires-two-far-sign-defects.md) CURRENT @18:11:27.540889Z14765B (adjacent signs, actual thin odd obstruction; previous underlying terminal lens trapping @14:20:54.855228Z8174B and no3/4 @14:22:57.273321Z12373B there).
+- [poincare-r03-seat4-R790-no-actual-four-even-connector-residual-in-the-six-tip-four-active-slice-survives-the-length-independent-terminal-triplet-truncation.md](poincare-r03-seat4-R790-no-actual-four-even-connector-residual-in-the-six-tip-four-active-slice-survives-the-length-independent-terminal-triplet-truncation.md) @17:37:08.323290Z16148B (arbitrary even closure, triple whole reviewed and exact A/B literal; only needed final combination).
+no claim of global arbitrary-source forcing or Poincare proof.

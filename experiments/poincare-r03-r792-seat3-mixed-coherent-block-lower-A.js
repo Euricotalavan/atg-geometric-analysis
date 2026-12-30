@@ -1,0 +1,7 @@
+// Independent method A: polynomial matrix multiplication.
+const add=(a,b)=>{let c=new Map(a);for(let [k,v] of b)c.set(k,(c.get(k)||0)+v);return c};
+const mul=(a,b)=>{let c=new Map;for(let [k,v] of a)for(let [l,w] of b){let [i,j]=k.split(",").map(Number),[p,q]=l.split(",").map(Number),s=[i+p,j+q].join(",");c.set(s,(c.get(s)||0)+v*w)}return c};
+const E=(i=0,j=0)=>new Map([[i+","+j,1]]),Z=new Map;
+const mm=(A,B)=>A.map((r,i)=>B[0].map((_,j)=>add(mul(A[i][0],B[0][j]),mul(A[i][1],B[1][j]))));
+function low(types,pos){let col=[0,0,0];col[pos]=1;let M=[[E(),Z],[Z,E()]];for(let i=0;i<types.length;i++){let a=i%2?2:1,t=types[i],c=a===1?col[0]:col[2],m=E(c?0:(a===1?1:-1),c?(a===1?1:-1):0);let U=a===1?(t===1?[[m,E()],[Z,E()]]:[[Z,add(E(),m)],[Z,E()]]):(t===1?[[E(),Z],[E(),m]]:[[E(),Z],[add(E(),m),Z]]);M=mm(M,U);if(t%2){if(a===1)[col[0],col[1]]=[col[1],col[0]];else [col[1],col[2]]=[col[2],col[1]]}}return add(M[0][0],M[1][1])}
+let rows=[];for(let k of [1,2,3])for(let mask=0;mask<3**(2*k);mask++){let q=mask,t=[];for(let i=0;i<2*k;i++){t.push(q%3+1);q=Math.floor(q/3)}let perm=[0,1,2];for(let i=0;i<2*k;i++)if(t[i]%2){let j=i%2;[perm[j],perm[j+1]]=[perm[j+1],perm[j]]}if(perm.every((v,i)=>v===i))continue;let pos=perm.findIndex((v,i)=>v===i);if(pos<0)continue;let p=low(t,pos),v=[...p.values()];rows.push({k,mask,t,pos,max:Math.max(...v),ex:v.reduce((s,x)=>s+Math.max(x-2,0),0),trace:[...p].sort((a,b)=>a[0].localeCompare(b[0]))})}return rows;
