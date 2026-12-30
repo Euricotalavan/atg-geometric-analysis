@@ -1,0 +1,66 @@
+# An actual rational quadrilateral tangle disk has the opposite-type signed parity from its genuine two singleton shadows
+
+R762 supplies the extra congruence of the actual quadrilateral signed-cost theorem @03:28:51.392847Z13025B in its rational old-tangle case. Keep the exact supplied genuine normalized cover, known-ball entire irregular inverse W_B, one disk C with alternating two actual R arcs and two actual rim arcs projecting homeomorphically to a disjoint lower marked arc pair whose pairing is DIFFERENT from the old branch tangle pairing. Write s=C·J, h=s/2, ε=0 for type E equal colors and 1 for type O distinct colors of the two projected rims. Require in addition that the ACTUAL old lower tangle B is rational. Then
+
+                            h ≡ 1−ε mod2.
+
+Thus the exact previously proved opposite-type quadrilateral signed replacement is available with no extra parity condition in this actual rational case. Combined with @03:24:36.160587Z13925B, every supplied clean marked quadrilateral chamber with entire known-ball inverse in a nonstandard irreducible atoroidal regular completion satisfies it. No assertion of existence or old contact-minimum in that family. The proof is a concrete signed calculation on the actual rational-tangle pillow cover, retaining real singleton endpoints and their arrows, not a numerical surrogate for the earlier geometric collar construction.
+
+## 1. Actual rational model and signed count as a boundary intersection
+
+Since the old tangle is rational, identify it by a real orientation-preserving ball-and-tangle homeomorphism with the standard trivial two-string tangle having horizontal bridge shadows on the lower pillow. The genuine transitive simple3 monodromy of this tangle is two distinct meridian transpositions, unique up to sheet conjugation. Therefore its actual connected ball cover is isomorphic to the literal threefold pillow model q[x,y]=[x,3y] of the preceding theorem, filled by the actual type E trivial tangle along the two horizontal lower shadows. The two real upper ramification arcs have genuine zero-singleton-intersection half-bridge caps with shadows along the horizontal source arcs
+
+                          e_-: y=1/6, 0≤x≤1/2,
+                          e_+: y=1/3, 0≤x≤1/2.
+
+They project to the lower horizontal shadows at y=1/2 and 0 respectively. The genuine singleton arcs likewise each have an actual separate bridge cap with horizontal shadow
+
+                          j_-: y=1/2, 0≤x≤1/2,
+                          j_+: y=0,   0≤x≤1/2.
+
+These are exactly their actual singleton-to-singleton shadow lifts, with orientation given by the prescribed branch directions on the old tangle. In particular the cap shadows e_-,e_+ miss both j's, as well as all singleton endpoints. The pillow is oriented by the actual torus orientation; all signs below may share a simultaneous global reversal, immaterial for parity.
+
+Use the actual oriented two half-bridge caps to replace the two interior R portions of the oriented boundary of C by the corresponding actual e shadows, at the level of oriented chains. More precisely subtract the two signed bridge-cap chains along these real R portions; those caps miss J and their actual boundary terms leave a genuine oriented closed 1-cycle on the boundary sphere consisting of the two d rims and the two e shadows (possibly immersed where d crosses e). This chain still has signed intersection s with the true proper J arcs of W_B. Any two fillings of this same boundary 1-cycle in the known ball have the same signed intersection with the proper singleton arcs, by H₂(W_B)=0 with relative intersection. Equivalently take a 2-chain in the actual boundary sphere spanning the oriented 1-cycle, push it slightly inward in a genuine singleton endpoint collar, and its signed intersection is the algebraic intersection of the oriented 1-cycle with the two oriented j shadows on the boundary sphere (common sign convention). To see this last identity, the signed endpoint count of each component J arc in a pushed-in region equals the signed boundary intersection of that region with its genuine joining j shadow; for a 2-chain it follows by linearity on the regions of the embedded/immersed closed cycle, or by the actual boundary formula for the true bridge cap of J. This is the usual relative-intersection identity in a known ball. The e shadows contribute zero; consequently, up to a common sign, s equals the sum of the actual signed intersections of d₁,d₂ with j_-∪j_+.
+
+The orientation of C around its four alternating R/d boundary pieces guarantees each d rim connects an incoming to an outgoing old branch endpoint. This matters when choosing a moving lift alternative below. Also each d pair joins one endpoint from each horizontal old tangle arc, because its pairing differs from the actual horizontal pairing of R.
+
+## 2. Integer pillow slope and a harmless choice of moving rim lift for this signed calculation
+
+The two actual projected d shadows on the lower four-point sphere are disjoint proper arcs joining their specified endpoint pairs. Their separator is the usual essential curve dividing the two pairs. By the elementary genuine four-point pillow slope correspondence, isotope the separator rel its four marked points to the straight separator of a primitive unoriented torus slope (m,n). Then within the two twice-marked actual disks isotope the two connector arcs to the genuine two half-period arcs of that slope. These are actual marked surface isotopies (each arc in its twice-marked disk is unique up to isotopy rel the two points and boundary). They lift to genuine isotopies of the upper covering boundary, fixing the actual four singleton and four ramification points. Such a rim isotope leaves the signed cap count unchanged, by an actual pushed boundary trace away from all singleton endpoints, or by the signed boundary intersection formula of §1. Since the d pairing differs from horizontal, n is odd; take n>0 by orienting the primitive slope, with m any signed integer coprime to n.
+
+Accordingly the lower d₁ can be taken as the actual half-period path from (0,1/2) in slope (m,n); it ends at (m/2,0) modulo the lattice. The other lower d₂ is its translation by (1/2,0), disjoint in the lower pillow. A real moving-to-moving lifted path of d₁ in the source torus before folding to the pillow is
+
+                 t↦(m t/2, y_s+n t/6),    0≤t≤1,
+
+where y_s is +1/6 or −1/6 (the two representatives of the ramified start). The end is a genuine ramification point rather than singleton exactly when y_s+n/6≡±1/3 modulo 1. The source translate by (1/2,0) lifts d₂ with that same starting y_s, and has the same actual required ramified endpoints over the translated lower arc. The explicit covering path classification is:
+- n=6q+1: only y_s=+1/6 is allowed, end q+1/3 (type O).
+- n=6q+5: only y_s=−1/6 is allowed, end q+2/3 (type O).
+- n=6q+3: both starting choices are allowed, end respectively q+2/3 or q+1/3 (type E).
+Here q≥0 since n>0. The formulas just lift the actual affine half-period path through [x,3y], retaining the actual R versus J endpoint labels; source pillow folding supplies the genuine path. No interior point is over a lower branch mark (primitive half-period arc), so the respective actual moving rims are simple and all intersections with the horizontal singleton shadows occur away from their endpoints. The type assertion also follows directly from the actual two-moving versus one-moving and singleton companion lifts.
+
+In type O the two moving rims are unique, so the source translation gives the actual choices. In type E the old chosen d₂ may be the OTHER moving-to-moving lift. For the signed calculation ONLY it can be replaced by the translate of the chosen d₁ without changing s. Indeed the two alternative moving lifts of that actual projected arc together form a simple circle on the upper boundary sphere; both singleton-to-singleton companion lifts of the two lower d arcs are disjoint from this circle (the first is the separate singleton component of its own inverse, the second has disjoint lower shadow). The four actual singleton endpoints thus lie on the two sides of that circle in complete groups given by the d pairing, not necessarily the actual J strand pairing. But each such group contains one incoming and one outgoing endpoint: the actual oriented quadrilateral boundary forces that for each d rim, and the singleton arrows are inherited from the same lower branch arrows as the ramification. The signed endpoint sum of either side of the alternative-lift circle is therefore zero. A genuine boundary disk between the two alternative lifts, pushed slightly into the actual collar, has signed singleton intersection zero. Replacing the boundary path by the alternative changes the signed count by precisely that zero by §1. No claim that a new embedded C with altered rims has been produced or that geometric count stays the same; this is a signed chain comparison in the known ball. This argument is the needed cross-pair adaptation of the old two-cap alternative-rim test.
+
+We may therefore use for calculating s the two straight moving paths with the same y_s and actual x offsets 0,1/2.
+
+## 3. True sign duplication and count modulo two of the first moving path
+
+The oriented quadrilateral boundary traverses its two d rims in OPPOSITE directions with respect to the above parametrization from the old horizontal R_- strand to the old R_+ strand: each such arc connects those two distinct strands, and following the genuine oriented four-edge cycle goes from one to the other and back. This is true for either cross pairing (m even or odd); it does not assume that the two old R strands themselves are parallel oriented.
+
+The two actual d paths are related by the orientation-preserving source pillow translation τ_x:(x,y)↦(x+1/2,y). It preserves each horizontal singleton shadow set j_-,j_+ and reverses its actual direction as a path on the pillow: the half-period translate folds back in reverse order along y=0 or y=1/2. Thus the actual d₂ intersections with the oriented singleton shadows are in bijection with those of d₁. The reversal of d₂ traversal and the reversal of the corresponding singleton-shadow direction cancel in each local algebraic sign (τ_x preserves the sphere orientation). This holds irrespective of whether the two singleton shadows have the same or opposite orientations. Consequently their signed contributions to s are EQUAL. If S₁ denotes the signed boundary intersection of the chosen d₁ with the two singleton shadows, then s=±2 S₁, and
+
+                          h ≡ S₁ ≡ i(d₁,j_-∪j_+) mod2,
+
+where the final geometric count is computed on the actual affine representative, with all crossings true transverse.
+
+The only preimages of the two singleton horizontal shadow arcs in the torus are the full horizontal level circles y=0 and y=1/2 modulo one, because these circles fold to the indicated arcs. Thus the number of actual crossings of the first moving path in the pillow equals the number of half-integer heights strictly between its start y_s and end y_s+n/6. As argued above none occurs at a singleton endpoint; the true moving rim is simple and the projection is locally one-to-one at these crossings. There is no double-count inference from the source torus: one traversal of this path is the actual chosen pillow rim, with no two interior points identified, since its lower projected arc is embedded.
+
+The counts are exact:
+- n=6q+1, interval (1/6,q+1/3), has 2q half-integer crossings, even.
+- n=6q+5, interval (−1/6,q+2/3), has 2q+2, even.
+- n=6q+3, interval (1/6,q+2/3) OR (−1/6,q+1/3), has 2q+1, odd.
+
+Hence h is even in type O, odd in type E; equivalently h≡1−ε mod2. This proves the required actual rational-quadrilateral congruence, independently of the winding size m,n and of the initially chosen type E rim alternatives.
+
+## 4. Actual geometric consequence and precise scope
+
+The previous conditional quadrilateral signed-cost theorem can now be applied to every such supplied rational old tangle without extra signed parity. Together with the independently proved two-cap rational parity, both actual disk-component pairing patterns have their appropriate automatic parity in a genuine supplied rational chamber. By the genuine atoroidal marked-known-ball rationality result @03:24:36.160587Z13925B, in an actual nonstandard atoroidal regular completion with the inverse ball guard this rational hypothesis is automatic. Consequently both local signed-cost replacements are available in these two true geometric configurations, if the actual projected rim arcs are disjoint as supplied and the disk intersection really has only those pieces. Neither occurrence of a chamber nor a suitable global disk minimizer of the new atoroidal presentation has been deduced; no guarantee the actual contact-lowering replacement preserves closed hyperbolicity. Independent hostile WHOLE requested especially the signed chain correction for type E cross-paired alternate rims, actual straight pillow half-period transport, source translation's reversal of the two genuine singleton-shadow directions, and geometric crossing parity calculation.
