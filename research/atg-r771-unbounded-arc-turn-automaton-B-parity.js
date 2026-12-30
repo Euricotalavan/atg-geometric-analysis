@@ -1,0 +1,20 @@
+
+function solve(g,max=350000){const {n,E,req}=g,f=E.length,ALL=(1<<req.length)-1,hit=Array.from({length:n},()=>Array(f).fill(0));for(let i=0;i<req.length;i++)hit[req[i][0]][req[i][1]]=1<<i;
+const pairs=[];for(let a=0;a<f;a++)for(let b=0;b<f;b++)if(a!==b)pairs.push([a,b]);const mate=pairs.map(([a,b])=>pairs.findIndex(([x,y])=>x===b&&y===a));
+const zero="0".repeat(pairs.length);const updates=new Map;function append(p,e){let key=p+"/"+e;if(updates.has(key))return updates.get(key);let arr=pairs.map(([a,b],i)=>{let l=Number(p[i]);if(!l)return e===a?1:0;let last=l%2?a:b,other=l%2?b:a;return e===other?Math.min(l+1,4):l});let r=arr.join("");updates.set(key,r);return r}
+function noncross(a,b){for(let i=0;i<mate.length;i++)if(Number(a[i])+Number(b[mate[i]])>=4)return false;return true}
+function other(e,u){if(e<0)return -1;let[x,y]=E[e];return u===x?y:u===y?x:-1}
+let seen=new Map,Q=[],qi=0,states=0,steps=0,ans=false,cut=false;
+function enqueue(a,b,e,d,u,v,p,mask){let configs=[],ms=new Set,all=mask;function add(u,v,p){let key=String(u)+v+p;if(!ms.has(key)){ms.add(key);configs.push([u,v,p])}}add(u,v,p);
+for(let j=0;j<configs.length;j++){let[x,y,z]=configs[j];if(e>=0){let q=other(e,x);if(q>=0){all|=hit[y][e];add(q,y,1-z)}}if(d>=0){let q=other(d,y);if(q>=0){all|=hit[x][d];add(x,q,1-z)}}}
+configs.sort((a,b)=>a[0]-b[0]||a[1]-b[1]||a[2]-b[2]);let key=[a,b,e,d,...configs[0]].join("/");
+let old=seen.get(key)||[];if(old.some(x=>(x&all)===all))return;old=old.filter(x=>(x&all)!==x);old.push(all);seen.set(key,old);states++;
+if(all===ALL&&configs.some(([x,y,z])=>x===y&&z===1)){ans=true;return}
+for(let i=0;i<req.length;i++)if(!(all>>i&1)){let z=req[i][1];if(z!==e&&z!==d&&!noncross(append(a,z),b)&&!noncross(a,append(b,z)))return}
+if(states>max){cut=true;return}Q.push({a,b,e,d,configs,mask:all,key});
+}
+for(let s=0;s<n&&!ans&&!cut;s++)enqueue(zero,zero,-1,-1,s,s,0,0);
+while(qi<Q.length&&!ans&&!cut){let x=Q[qi++];if(!seen.get(x.key).includes(x.mask))continue;steps++;
+for(let side=0;side<2&&!ans&&!cut;side++){let last=side===0?x.e:x.d;for(let z=0;z<f&&!ans&&!cut;z++)if(z!==last){let a=side===0?append(x.a,z):x.a,b=side===1?append(x.b,z):x.b;if(!noncross(a,b))continue;for(let[u,v,p]of x.configs){let to=other(z,side===0?u:v);if(to<0)continue;enqueue(a,b,side===0?z:x.e,side===1?z:x.d,side===0?to:u,side===1?to:v,1-p,x.mask|hit[side===0?v:u][z]);if(ans||cut)break}}}}
+return {ok:ans?true:cut?null:false,states,steps,keys:seen.size}
+}return solve
