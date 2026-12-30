@@ -1,0 +1,12 @@
+import fs from 'node:fs';
+import path from 'node:path';
+import {fileURLToPath} from 'node:url';
+const root=path.dirname(fileURLToPath(import.meta.url));
+const read=n=>fs.readFileSync(path.join(root,n),'utf8');
+const check=(label,a,b)=>{if(JSON.stringify(a)!==b)throw Error(label+' literal mismatch');console.log(label+' exact');};
+const s='poincare-r03-r789-seat2-N6-two-ribbon-one-clasp-t2-circlefree-register-',p='poincare-r03-r789-seat2-N6-r2-t2-embedded-projective-plane-register-',m='poincare-r03-r789-seat2-N6-r2-t2-one-tip-meridian-register-';
+const raw=read(s+'raw-1.json.part')+read(s+'raw-2.json.part'),R=JSON.parse(raw);
+for(const k of ['A','B'])check('necessary '+k,Function(read(s+k+'.js'))(),raw);
+for(const k of ['A','B'])check('RP2 '+k,Function('raw',read(p+k+'.js'))(R),read(p+'raw.json'));
+for(const k of ['A','B'])check('one-hit meridian '+k,Function('raw',read(m+k+'.js'))(R),read(m+'raw.json'));
+console.log('ALL 6 literal comparisons passed');

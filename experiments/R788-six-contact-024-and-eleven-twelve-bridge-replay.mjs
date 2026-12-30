@@ -1,0 +1,23 @@
+import fs from 'node:fs';
+import path from 'node:path';
+import {fileURLToPath} from 'node:url';
+const root=path.dirname(fileURLToPath(import.meta.url));
+const read=n=>fs.readFileSync(path.join(root,n),'utf8'), json=n=>JSON.parse(read(n)), run=(n,args,values)=>Function(...args,read(n))(...values);
+const check=(label,a,b)=>{if(JSON.stringify(a)!==JSON.stringify(b))throw Error(label+' literal mismatch');console.log(label+' exact');};
+const raw=json('poincare-r03-r785-seat2-N6-three-clasp-t2-circlefree-normal-raw.json');
+const a='poincare-r03-r788-seat2-N6-024-small-folded-rim-', b='poincare-r03-r789-seat2-N6-024-gap-connector-pairs-', c='poincare-r03-r789-seat2-N6-024-main-two-cap-pairs-';
+const rim=json(a+'raw.json'),gap=json(b+'raw.json'),main=json(c+'raw.json');
+check('024 small folded A',run(a+'A.js',['raw'],[raw]),rim);
+check('024 gap A',run(b+'A.js',['raw','rim'],[raw,rim]),gap);
+check('024 gap B',run(b+'B.js',['raw'],[raw]),gap);
+check('024 main A',run(c+'A.js',['G'],[gap]),main);
+check('024 main B',run(c+'B.js',['raw'],[raw]),main);
+const f='poincare-r03-r788-seat4-b11-two-six-',g='poincare-r03-r789-seat4-b11-two-six-inner-invariant-tethers-',q='poincare-r03-r789-seat4-b12-even-connector-rim-';
+const S=json(f+'inactive-face-raw.json'),EXT=Function(read(f+'exterior-planar-codec.js'))().decode(json(f+'exterior-planar-raw.json'));
+for (const k of ['A','B']) {const v=run(g+k+'.js',['S','EXT'],[S,EXT]);check('b11 '+k+' part 0',{ctl:v.ctl,charts:v.charts.slice(0,6)},json(g+'raw-part0.json'));check('b11 '+k+' part 1',{ctl:v.ctl,charts:v.charts.slice(6)},json(g+'raw-part1.json'));}
+const I=json('poincare-r03-r787-seat4-incremental-planar-connector-raw.json'),tuples=[[16,2,2,2],[10,8,2,2],[10,2,8,2],[10,2,2,8]],D=json(q+'raw.json');
+for(const k of ['A','B'])check('b12 exterior '+k,tuples.map(lens=>run(q+k+'.js',['I','LENS'],[I,lens])),D);
+const EXT12=[{pos:1,rows:D.flatMap(x=>x.regs.map(v=>v.row))}];let j=0;
+const S12=D.map(x=>({occ:x.regs.map(v=>[1,j++])}));
+for(const k of ['A','B'])check('b12 inner '+k,run(g+k+'.js',['S','EXT'],[S12,EXT12]),json(q+'inner-raw.json'));
+console.log('ALL 13 literal comparisons passed');
