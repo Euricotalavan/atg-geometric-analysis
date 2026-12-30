@@ -1,0 +1,9 @@
+function inv(w){return w.slice().reverse().map(x=>-x)}
+function red(w){let r=[];for(let x of w){if(r.at(-1)===-x)r.pop();else r.push(x)}return r}
+const perm=a=>a.length===0?[[]]:a.flatMap(x=>perm(a.filter(y=>y!==x)).map(p=>[x,...p]));
+const P=perm([0,1,2,3,4]).filter(p=>p.reduce((n,x,i)=>n+p.slice(i+1).filter(y=>y<x).length,0)%2===0),mul=P.map(a=>P.map(b=>P.findIndex(c=>c.join()==b.map(x=>a[x]).join()))),inverse=mul.map(x=>x.indexOf(0));
+function maps(r,s){let e=0;function ev(w,p){let t=0;for(let x of w)t=mul[t][x>0?p[x]:inverse[p[-x]]];return t}for(let a=0;a<60;a++)for(let b=0;b<60;b++)for(let c=0;c<60;c++)for(let d=0;d<60;d++){let p=[0,a,b,c,d];if(!ev(r,p)&&!ev(s,p))e++}return e}
+function gcd(a,b){return b?gcd(b,a%b):Math.abs(a)}
+return O.rows.map((x,j)=>{let [Y,a,c]=x.gens,R=x.remaining[0],signs=[];for(let A of [0,1])for(let C of [0,1]){let sig={[Y]:1,[a]:A,[c]:C},v=w=>w.reduce((z,e)=>z^sig[Math.abs(e)],0);if(!v(R)&&!v(x.marked[0])&&v(x.marked[1]))signs.push([A,C])}if(signs.length!==1||signs[0].join()!=="1,1")throw Error("sign");
+function rs(w){let sh=0,out=[];for(let e of w){let k=Math.abs(e);if(k!==Y){let i=k===a?0:2;out.push(Math.sign(e)*(e>0?i+sh+1:i+(sh^1)+1))}sh^=1}if(sh)throw Error("odd");return red(out)}
+let r=rs(R),s=r.map(e=>Math.sign(e)*[0,2,1,4,3][Math.abs(e)]),v=Array(4).fill(0),vv=Array(4).fill(0);for(let e of r)v[Math.abs(e)-1]+=Math.sign(e);for(let e of s)vv[Math.abs(e)-1]+=Math.sign(e);let g1=v.concat(vv).reduce(gcd,0),g2=0;for(let i=0;i<4;i++)for(let k=i+1;k<4;k++)g2=gcd(g2,v[i]*vv[k]-v[k]*vv[i]);let cap=red(r.map(e=>Math.sign(e)*[0,1,2,1,2][Math.abs(e)]));return {j,gens:x.gens,signs,r,s,v,vv,g1,g2,cap,A5:g2===1?maps(r,s):null}})
