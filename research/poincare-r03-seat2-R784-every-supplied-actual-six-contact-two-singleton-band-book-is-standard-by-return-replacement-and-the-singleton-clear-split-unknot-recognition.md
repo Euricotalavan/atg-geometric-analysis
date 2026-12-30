@@ -1,0 +1,57 @@
+# Every supplied actual six-contact two-singleton-band book is standard by return replacement and the singleton-clear split-unknot recognition
+
+This closes the supplied true two-singleton-band connected vertexless book at six contacts, with a genuine alternative recognition for the spanning side. It uses NO local knot merger in the spanning case, and therefore no claimed disjointness from physical short-side cap disks. In particular it does not require the new regular completion to remain hyperbolic or IHS. It does not force an arbitrary hypothetical source to have the initial chart.
+
+Supply an actual connected simple threefold knot presentation p:Q→S³ of an independently irreducible simply connected closed oriented source Q. Supply the actual normalized closed hyperbolic regular integral homology sphere completion W, with genuine distinct three fixed geodesic axes, and an actual fixed-cover lex minimum physical ramification disk D with N=6, |L|=2. Supply one actual connected vertexless book having exactly TWO physical bands, each enclosing one actual minority and one majority mark, with the two DIFFERENT minority marks. Their actual lower band crossing graph is connected, so their two literal ordinary sheet labels differ. Use the exact whole-product, embedded two-contact meridian disk and no-circular-track results as specified below.
+
+Then Q is the genuine known S³, whether its chosen known irregular sphere bank is returning or spanning and whether that bank uses the long or short original terminal interval.
+
+## 1. Actual two-band cut, at least one known upper bank
+
+By the actual two-contact embedded-meridian theorem, the two inner physical disks Δ_1,Δ_2 project to genuine embedded disjoint proper meridian disks E_1,E_2 in the same actual lower solid torus V, each with two genuine opposite-sign singleton/branch contacts. The actual two-cut-balls theorem implies one lower bank returns and the other spans between these two true scars. On their actual sphere boundaries the two scar transpositions are different under the common trivial ordinary connector framing, so the actual irregular inverse of either sphere is a single sphere. At N=6, |L|=2 the two-singleton-class no-circle theorem gives that the only normalized physical track in either Δ_i is its literal J-to-J interval, whose mate a_i is embedded in the actual other-sheet annulus over the embedded E_i. Arbitrary ordinary self-crossing lower images of b_i are allowed.
+
+By the independently supplied irreducibility of the ordinary Q, at least one of the two actual V-cut upper regions is a KNOWN ball. To verify this when one lower sphere's complement includes ordinary Z: if its own upper cut region is the known ball, use it; otherwise its exterior upper complement is the known ball. That complement contains the other genuine V-cut upper region with its sphere boundary and no external boundary component of the known complement. The ordinary Schoenflies theorem inside that known ball implies this contained region is the known ball bounded by its actual sphere. Thus an actual known irregular bank is available, either the returning or the spanning one. No assertion about which side follows from signs or homology.
+
+## 2. The returning known-bank case
+
+Use the actual returning known-ball recognition construction of
+research/poincare-r03-seat2-R782-an-actual-two-band-returning-known-ball-replacement-needs-no-triple-free-inner-disks-or-short-interval-guard.md @13:20:06.280117Z17767B.
+It is a true source-compatible return-to-return ball replacement with exact boundary cover, valid for either short or long interval. Its genuine carved singleton caps and actual unmarked X_i disk arc matching need only the embedded upper a_i; they permit arbitrary self-crossings of the old lower b_i. The four physical contacts of Δ_1,Δ_2 are discarded and all new pieces miss J, so the resulting actual simple threefold KNOT presentation of SAME Q has an embedded R'-spanning disk with N'≤2. The lower pairings remain return/span and the lower knot connected. This is an actual known-ball replacement, not a claimed isotopy in the old fixed covering.
+
+Because the ordinary Q is an integral homology sphere, apply the universal linking congruence of Cappell–Shaneson, *Linking numbers in branched covers*, Four-Manifold Theory, Contemporary Mathematics 35 (1984), Theorem I, printed p.167/PDF p.170, https://www.maths.gla.ac.uk/~mpowell/1982_Gordon%20C.%20Kirby%20R.%20%28eds%29%20-%20Four-Manifold%20Theory%20-%200821850334.pdf#page=170, with independent actual parity-surgery proof
+research/atg_r771_an_actual_odd_degree_dihedral_cover_cut_by_an_oriented_sign_surface_has_a_mod_two_betti_parity_lemma_and_recovers_linking_two_mod_four.md CURRENT @14:08:06.133124Z9774B §4.
+The congruence L'≡2 mod4 holds for the genuine new simple threefold knot presentation of ordinary IHS Q, irrespective of its regular normalization. Thus N'≥|L'|≥2, and N'≤2 gives N'=|L'|=2. Choose a lex minimum disk in this actual new fixed covering, orient with L'=+2, and use the independently verified actual two-contact minimum recognition
+research/poincare-r03-seat2-R770-every-actual-lex-minimum-two-contact-positive-clasp-disk-is-triple-free-and-circle-free-by-peripheral-residual-loops-and-equal-slope-norms.md @07:35:38.869389Z19043B.
+It handles arbitrary t,c and identifies the same source Q with the known S³ in the simply connected case through its genuine cyclic companion. Thus the returning-known case is recognized.
+
+## 3. The spanning known-bank case, no merger at all
+
+Use the actual genuine PRE-MERGER spanning replacement theorem
+research/poincare-r03-seat2-R784-an-actual-known-spanning-bank-with-two-singleton-band-scars-admits-a-same-source-return-link-replacement-with-two-disjoint-disks-losing-four-contacts.md @14:19:43.164786Z13537B.
+It applies for either the short or long original terminal interval. If long, include the actual whole ordinary Z and its three ordinary upstairs product collars; the new sphere then has only the two embedded a_i arc interfaces. If short, there are also the two actual singleton Δ circle interfaces γ_i, precisely the indicated holes in the exterior end pieces. The new lower two-color return tangle is a genuine known-ball replacement with the actual full tagged boundary covering. It forms a TWO-component lower link because the untouched exterior tangle returns as well. The reconstructed two true physical R disks are disjoint: fill any γ holes by the genuine new J-free singleton cap disks, then attach the real disjoint R half-disks whose old arc attachments were matched on the actual unmarked X_i disks. Both initial balanced Δ disks and their four physical contacts were discarded. Thus the actual total unsigned singleton contacts of the two disks is
+                            N_0 ≤ N−4=2.
+All of this is BEFORE any possible merger. We do not attempt to merge across the actual retained cap disk interfaces in the short case and do not assert a disjoint clean box there.
+
+Apply the actual even-row contact lemma in
+research/poincare-r03-seat2-R783-an-actual-two-component-simple-threefold-link-with-disjoint-ramification-disks-has-an-even-row-symmetric-cross-contact-register.md @14:03:06.465236Z6251B §1.
+For each real ramification component, its inverse in the ordinary double branched cover of Q over all singleton circles consists of two distinct actual degree-one circles: they are the fixed circles of the two other reflections in the S3 regular completion. Hence the actual boundary monodromy along each R_i is zero, and the corresponding physical disk's total unsigned number of singleton contacts is even. This is a genuine covering condition, requiring no regular IHS or hyperbolicity.
+
+There are two genuine disjoint physical disks and total N_0≤2, so at least ONE of the two disks is entirely singleton-clear. Its interior also misses all ramification circles since the two actual disks are embedded and disjoint. Apply the genuine split-unknot recognition theorem
+research/poincare-r03-seat2-R784-a-genuine-simple-threefold-two-component-link-presentation-with-a-singleton-clear-ramification-disk-recognizes-its-simply-connected-source.md @14:17:50.351851Z12684B.
+Its actual clear disk projects to a singular spanning disk of the corresponding lower K_i with interior disjoint from the full link; the true radial collar pushes it to a primitive preferred longitude bounding a nullhomotopy in the entire lower link exterior. The actual Dehn lemma proper disk isolates K_i as a true split unknot in a genuine lower ball. The inverse split-unknot ball is the actual singleton ball plus S²×I (standard double branched unknot with two known caps removed). On the other branch-knot ball its actual monodromy is either full S3, in which case joining the two different scar spheres of the same connected upper bank by S²×I yields a surjection H_1(Q)→Z, impossible, or C2 with different fixed label. In the latter case the actual three labels give a true tree of known-ball caps, exhibiting Q as the genuine ordinary double branched cover of the other lower knot. The actual simply connected Q is then S³ by the pre-Poincare cyclic-cover generalized Smith no-fake-ball theorem. This recognizes the SAME ordinary Q preserved by the spanning-to-return replacement.
+
+This argument needs neither a knot merger nor any signed-contact orientation choice on the temporary link. In particular it is valid when its two positive residual contacts are both on one self-component disk: the OTHER disk is singleton-clear, which suffices. The short-spanning cap obstruction is thus bypassed, not presumed repaired. It remains true that the old proposed clean merger cannot be applied through actual retained singleton cap disks.
+
+## 4. Exact scope and dependency register
+
+The conclusion is for this supplied actual N6,L magnitude2 connected vertexless book with two actual singleton-minority-class bands in the initial normalized hyperbolic regular IHS setting and independently irreducible SC ordinary source. It does not force existence of a vertexless book, two singleton classes, or this N for arbitrary hypothetical sources. The real source Q is preserved in the two separate replacement routes; any loss of regular normalization in the new presentation is irrelevant to their genuine recognition theorems.
+
+Exact actual geometric prerequisites:
+- research/poincare-r03-seat2-R780-the-actual-hyperbolic-vertexless-book-completes-to-a-real-solid-torus-product-with-one-circle-per-alternating-band-pair.md CURRENT @12:43:12.104230Z13374B.
+- research/poincare-r03-seat2-R781-an-actual-two-contact-innermost-vertexless-band-gives-a-real-embedded-meridian-disk-of-wrapping-two.md @12:58:14.772650Z13864B.
+- research/poincare-r03-seat2-R781-two-actual-unlike-singleton-band-disks-cut-the-lower-pattern-into-returning-and-spanning-tangles-with-connected-upper-sphere.md @13:07:21.598824Z10828B.
+- research/poincare-r03-seat2-R781-at-six-contacts-a-real-two-singleton-band-book-has-no-circular-tracks-inside-its-two-contact-disks.md CURRENT @13:13:20.129506Z7045B.
+- exact returning and standalone PRE-merger spanning replacement notes named above; no dependency on the held old full unsigned or merger-based N6 candidates.
+- exact universal linking, N2 recognition, even-row register and split-unknot theorem named above.
+
+Independent WHOLE requested on the exact source-compatible pre-merger replacement, even-row implication and clear-disk split recognition. No public mutation.
