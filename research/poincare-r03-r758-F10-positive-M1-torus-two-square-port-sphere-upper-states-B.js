@@ -1,0 +1,8 @@
+
+let [c,l,k]=cfg,T=Function(nativeSource)().native([c])[k],N=T.D.length,R=T.R.slice(),V=T.node.slice();for(let j=0;j<(38-c)/2;j++){let a=R.length;R.push(a+1,a);V.push(N+j,N+j)}
+let C=T.F,ports=[[23,25,27,29],[31,33,35,37]],open=ports.flat(),high=T.D.flatMap((d,i)=>d===3?Array.from({length:d},(_,j)=>T.off[i]+j):[]),S=new Set,stats=[],glob=[4,4,c,l,l].sort((a,b)=>a-b).join(',');
+function parts(n,a=1){if(!n)return[[]];let O=[];for(let b=a;b<=n;b++)for(let W of parts(n-b,b))O.push([b,...W]);return O}
+function layouts(G,fn){let L=[];function rec(i){if(i===G.length)return fn(L);for(let M of maps.filter(q=>q.n===2*G[i]).flatMap(q=>q.rows)){if(i&&G[i]===G[i-1]&&M.m.join(',')<L[i-1].m.join(','))continue;L.push(M);rec(i+1);L.pop()}}rec(0)}
+for(let G of parts(5)){let lay=0,count=0,touch=0,start=S.size;layouts(G,L=>{let F=[],alpha=[],off=0;for(let M of L){for(let Q of M.faces)F.push(Q.map(d=>d+off));for(let d of M.m)alpha.push(d+off);off+=M.m.length}if(F.map(x=>x.length).sort((a,b)=>a-b).join(',')!==glob)return;lay++;let S0=F.filter(q=>q.length===4),Q=F.find(q=>q.length===c),B=F.filter(q=>q.length===l),U=Array(38).fill(-1);for(let i=0;i<2;i++)for(let j=0;j<4;j++)U[22+8*i+2*j]=S0[i][j];for(let j=0;j<l;j++)U[c+2*j]=B[0][j];
+for(let a=0;a<c;a++)for(let e of [1,-1]){for(let j=0;j<c;j++)U[C[0][j]]=Q[(a+e*j+c)%c];for(let b=0;b<l;b++)for(let f of [1,-1]){for(let j=0;j<l;j++)U[c+1+2*j]=B[1][(b+f*j+l)%l];count++;let inv=[];U.forEach((x,j)=>{if(x>=0)inv[x]=j});let h=U.map(q=>q<0?0:inv[alpha[q]]+1),u=high.filter(d=>high.includes(h[d]-1)).length;if(u!==2&&u!==4)continue;touch++;S.add(String.fromCharCode(...h.map(x=>65+x)))}}});stats.push({G,lay,count,touch,states:S.size-start})}
+return{R,V,C,ports,open,high,stats,states:S}

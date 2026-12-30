@@ -1,0 +1,11 @@
+
+function match(L){if(!L.length)return[[]];let a=L[0],O=[];for(let i=1;i<L.length;i++)for(let Q of match(L.filter((_,j)=>j&&j!==i)))O.push([[a,L[i]],...Q]);return O}
+function regs(D){let off=[0],node=[],R=[];for(let k of D)off.push(off.at(-1)+k);for(let i=0;i<D.length;i++)for(let j=0;j<D[i];j++){node[off[i]+j]=i;R[off[i]+j]=off[i]+(j+1)%D[i]}return{off,node,R}}
+function extract(m,D){let{off,node,R}=regs(D),F=[],seen=new Set;for(let d=0;d<m.length;d++)if(!seen.has(d)){let Q=[],j=d;do{seen.add(j);Q.push(j);j=R[m[j]]}while(j!==d);F.push(Q)}let C=Array(D.length).fill(-1),Q=[0],b=true;C[0]=0;for(let a of Q)for(let d=off[a];d<off[a+1];d++){let v=node[m[d]];if(C[v]<0){C[v]=1-C[a];Q.push(v)}else if(C[v]===C[a])b=false}if(Q.length!==D.length)return null;return{D,m,off,node,R,F,C:b?C:C.map(()=>0),b}}
+function canon(m,D){let {node,R}=regs(D),best,key;for(let a=0;a<m.length;a++){let from=[],ids=[],deg=[];function put(d){let k=D[node[d]];deg.push(k);for(let j=0;j<k;j++,d=R[d]){ids[d]=from.length;from.push(d)}}put(a);for(let i=0;i<from.length;i++)if(ids[m[from[i]]]===undefined)put(m[from[i]]);let M=from.map(d=>ids[m[d]]),K=deg.join(',')+'|'+M.join(',');if(best===undefined||K<key){key=K;best={D:deg,m:M,key}}}return best}
+function compositions(n,k){if(k===1)return[[n]];let O=[];for(let i=0;i<=n;i++)for(let Q of compositions(n-i,k-1))O.push([i,...Q]);return O}
+let cache=new Map;
+function native(L){let key=L.slice().sort((a,b)=>a-b).join(',');if(cache.has(key))return cache.get(key);let n=L.reduce((a,b)=>a+b,0),O=new Map;
+for(let H of [[4],[3,3]]){let sum=H.reduce((a,b)=>a+b),s=(n-sum)/2;if(s<0||s%1)continue;let D=H.concat(Array(s).fill(2)),{off}=regs(D);
+for(let E of match(Array.from({length:sum},(_,i)=>i)))for(let S of compositions(s,E.length)){let m=Array(n),v=H.length;for(let i=0;i<E.length;i++){let[a,b]=E[i];for(let j=0;j<S[i];j++){let k=off[v++];m[a]=k;m[k]=a;a=k+1}m[a]=b;m[b]=a}let X=extract(m,D);if(!X||X.F.map(Q=>Q.length).sort((a,b)=>a-b).join(',')!==key||L.length===3&&!X.b)continue;let C=canon(m,D);if(!O.has(C.key))O.set(C.key,extract(C.m,C.D))}}let out=[...O.entries()].sort((a,b)=>a[0].localeCompare(b[0])).map(x=>x[1]);cache.set(key,out);return out}
+return {native,cache}
