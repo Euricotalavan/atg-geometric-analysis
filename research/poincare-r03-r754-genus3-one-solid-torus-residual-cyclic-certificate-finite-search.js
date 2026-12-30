@@ -1,0 +1,39 @@
+
+const arr=(n,f)=>Array.from({length:n},(_,i)=>f(i)),cmp=(a,b)=>JSON.stringify(a)<JSON.stringify(b)?-1:JSON.stringify(a)>JSON.stringify(b)?1:0,abs=Math.abs,inv=w=>w.slice().reverse().map(x=>-x),ab=w=>[1,2,3].map(i=>w.filter(x=>x===i).length-w.filter(x=>x===-i).length),det=(a,b,c)=>a[0]*(b[1]*c[2]-b[2]*c[1])-a[1]*(b[0]*c[2]-b[2]*c[0])+a[2]*(b[0]*c[1]-b[1]*c[0]);
+function red(w){w=w.slice();for(let k=1;k<w.length;k++)if(w[k]+w[k-1]===0){w.splice(k-1,2);k=Math.max(0,k-2)}while(w.length>1&&w[0]+w.at(-1)===0){w=w.slice(1,-1)}return w}
+function cycEq(a,b){return[a,inv(a)].some(x=>x.length===b.length&&x.some((_,i)=>cmp(x.slice(i).concat(x.slice(0,i)),b)===0))}
+function face(V,D){let next=[],prev=[];for(let L of V)for(let i=0;i<L.length;i++){next[L[i]]=L[(i+1)%L.length];prev[L[(i+1)%L.length]]=L[i]}let ids=Array(D.length).fill(-1),F=[];for(let i=0;i<D.length;i++)if(ids[i]<0){let Q=[],q=i;do{ids[q]=F.length;Q.push(q);q=next[D[q]]}while(q!==i);F.push(Q)}return{next,prev,ids,F}}
+function word(start,D,P,col){let Q=[],u=start;do{Q.push({u,w:(col[u]%2?-1:1)*(1+(col[u]>>1))});u=P[D[u]];if(Q.length>7)throw Error("not 7")}while(u!==start);if(Q.length!==7)throw Error("not full");return Q}
+function verifyTie(W,T){let G=[1,2,3];W=W.map(red);for(let q of T.steps){let r=W[q.i];if(cmp(r,q.rel)!==0||r.filter(x=>abs(x)===q.g).length!==1||!G.includes(q.g))throw Error("Tietze rel");let j=r.findIndex(x=>abs(x)===q.g),R=r.slice(j+1).concat(r.slice(0,j)),rhs=r[j]>0?inv(R):R;if(cmp(rhs,q.rhs)!==0)throw Error("Tietze rhs");G=G.filter(x=>x!==q.g);W=W.filter((_,i)=>i!==q.i).map(r=>red(r.flatMap(x=>abs(x)===q.g?(x>0?rhs:inv(rhs)):[x])))}if(cmp(G,T.G)!==0||cmp(W,T.W)!==0||!W.every(x=>!x.length)||G.length!==T.freeRank)throw Error("Tietze final");return G.length}
+function decode(row){let[paths,rs,C,match]=row.key,D=[],V=arr(6,()=>[]),col=[];for(let L of paths)for(let j=0;j<L.length-1;j++){let u=D.length,a=L[j],b=L[j+1];D.push(u+1,u);col.push(a,b);V[a].push(u);V[b].push(u+1)}V[1].reverse();let X=face(V,D),P=[],W=[];for(let i=0;i<3;i++){let A=V[2*i],B=V[2*i+1];for(let j=0;j<A.length;j++){let a=A[j],b=B[(rs[i]+A.length-j)%A.length];P[a]=b;P[b]=a;W[a]=C[i][j]}}for(let u=0;u<14;u++)if(W[u]!==undefined)W[P[X.next[u]]]=W[u];
+let V2=[],col2=col.slice(),pts=[];for(let L of V){let Z=[];for(let u of L){Z.push(u);pts[u]=[];for(let j=0;j<W[u];j++){pts[u].push(col2.length);Z.push(col2.length);col2.push(col[u])}}V2.push(Z)}let D2=D.slice(),P2=P.slice();for(let[a,b]of match){D2[a]=b;D2[b]=a}for(let u=0;u<14;u++){let v=P[X.next[u]];for(let j=0;j<W[u];j++)P2[pts[u][j]]=pts[v][W[u]-1-j]}let R=face(V2,D2),r0=word(0,D2,P2,col2),r1=word(14,D2,P2,col2),rel=[r0.map(x=>x.w),r1.map(x=>x.w)];if(cmp(rel,[row.first.w,row.second.w])!==0)throw Error("words");
+
+let verts=[],label=[],M=[],Q=[],vertex=[];
+for(let i=0;i<4;i++){let L=i<2?r0:r1,after=i%2===0,V=[],seq=[];let data=after?L:L.slice().reverse();for(let d of data){let u=d.u,a=after?u:R.prev[u];let s=Math.min(a,P2[R.next[a]]),j=label.length,l=after?col2[u]:col2[P2[u]];V.push(j);label.push((l%2?-1:1)*(1+(l>>1)));seq.push(label[j]);Q.push(s);vertex.push(i)}if(!cycEq(rel[i>>1],seq))throw Error("peripheral scar word");verts.push(V)}
+for(let [i,v]of Q.entries())M[i]=Q.findIndex((x,j)=>x===v&&j!==i);if(M.some((v,i)=>v<0||M[v]!==i||label[v]!==-label[i]))throw Error("duality");let O=face(verts,M),du=M.flatMap((v,u)=>u<v?[[O.ids[u],O.ids[v],label[u],u,v]]:[]);if(O.F.length!==10)throw Error("actual torus");let adj=arr(10,()=>[]);du.forEach(([a,b,l],i)=>{adj[a].push([b,l,i,1]);adj[b].push([a,-l,i,-1])});
+return{V:verts,M,label,vertex,du,adj,rel,F:O.F};
+}
+function homology(T){let{du,vertex,adj}=T,pa=arr(4,()=>[]);du.forEach(([_a,_b,_l,u,v],i)=>{let x=vertex[u],y=vertex[v];pa[x].push([y,i,1]);pa[y].push([x,i,-1])});let root=0,Q=[root],S=new Set(Q),paths=[[]],pTree=new Set;for(let u of Q)for(let[v,e,s]of pa[u])if(!S.has(v)){S.add(v);Q.push(v);pTree.add(e);paths[v]=paths[u].concat([[e,s]])}if(S.size!==4)throw Error("primal tree");
+Q=[0];S=new Set(Q);let dTree=new Set,dpath=[[]];for(let u of Q)for(let[v,l,e,s]of adj[u])if(!pTree.has(e)&&!S.has(v)){S.add(v);Q.push(v);dTree.add(e);dpath[v]=dpath[u].concat([[e,s]])}if(S.size!==10)throw Error("dual tree");
+let rest=du.flatMap((_,i)=>pTree.has(i)||dTree.has(i)?[]:[i]);if(rest.length!==2)throw Error("rest");let coord=rest.map(e=>{let [,,,u,v]=du[e],x=vertex[u],y=vertex[v],A=arr(14,()=>0);A[e]++;for(let[i,s]of paths[x])A[i]+=s;for(let[i,s]of paths[y])A[i]-=s;return A});let basis=rest.map(e=>{let[a,b]=du[e];return dpath[a].concat([[e,1]],dpath[b].slice().reverse().map(([i,s])=>[i,-s]))});
+return{coord,basis,rest,pTree:[...pTree],dTree:[...dTree]}}
+const words=(path,T)=>path.map(([i,s])=>T.du[i][2]*s),counts=w=>[1,2,3].map(i=>w.filter(x=>abs(x)===i).length),keyW=w=>JSON.stringify(w);
+
+function gcd(a,b){return b?gcd(b,a%b):abs(a)}function egcd(a,b){if(!b)return[a<0?-1:1,0,abs(a)];let[x,y,g]=egcd(b,a%b);return[y,x-Math.trunc(a/b)*y,g]}
+function finite(k){let L=[],canon,prod,id;
+if(k==="A5"){function perm(a){if(!a.length)return[[]];return a.flatMap((x,i)=>perm(a.filter((_,j)=>i!==j)).map(y=>[x,...y]))}L=perm([0,1,2,3,4]).filter(a=>a.reduce((n,x,i)=>n+a.slice(i+1).filter(y=>x>y).length,0)%2===0);canon=x=>x;prod=(a,b)=>b.map(x=>a[x]);id=[0,1,2,3,4]}
+else {let p=7,mod=x=>(x%p+p)%p;canon=a=>{a=a.map(mod);let b=a.map(x=>mod(-x));return cmp(a,b)<0?a:b};let S=new Set;for(let a=0;a<p;a++)for(let b=0;b<p;b++)for(let c=0;c<p;c++)for(let d=0;d<p;d++)if(mod(a*d-b*c)===1){let x=canon([a,b,c,d]),s=JSON.stringify(x);if(!S.has(s)){S.add(s);L.push(x)}}prod=(x,y)=>canon([x[0]*y[0]+x[1]*y[2],x[0]*y[1]+x[1]*y[3],x[2]*y[0]+x[3]*y[2],x[2]*y[1]+x[3]*y[3]]);id=canon([1,0,0,1])}
+L.sort(cmp);let I=new Map(L.map((a,i)=>[JSON.stringify(a),i])),N=L.length,e=I.get(JSON.stringify(id)),M=L.map(a=>L.map(b=>I.get(JSON.stringify(prod(a,b))))),inv=M.map(r=>r.indexOf(e));if(M.some(r=>r.includes(undefined))||inv.includes(-1))throw Error("group");
+let conj=L.map((_,g)=>L.map((_,x)=>M[M[g][x]][inv[g]])),T=[];for(let x=0;x<N;x++)if(conj.every(r=>r[x]>=x)){let cent=arr(N,i=>i).filter(i=>conj[i][x]===x);for(let y=0;y<N;y++)if(cent.every(i=>conj[i][y]>=y)){let cc=cent.filter(i=>conj[i][y]===y);for(let z=0;z<N;z++)if(cc.every(i=>conj[i][z]>=z)&&!(x===e&&y===e&&z===e))T.push([x,y,z])}}
+let pow=(x,n)=>{if(n<0){x=inv[x];n=-n}let a=e;while(n--){a=M[a][x]}return a},ord=x=>{let a=x,n=1;while(a!==e){a=M[a][x];n++;if(n>N)throw Error("order")}return n};
+let ev=(w,t)=>w.reduce((a,l)=>M[a][l>0?t[l-1]:inv[t[-l-1]]],e);
+return{k,L,N,e,M,inv,T,pow,ord,ev};}
+let groups=["A5","PSL2(7)"].map(finite),out=[],hist={};
+for(let O of gauge.out){let r=input.raw[O.rep],T=decode(r),H=homology(T),[v,w]=[r.first.v,r.second.v],basis=H.basis.map(p=>words(p,T)),p=basis.map(x=>det(v,w,ab(x))),bez=egcd(...p);if(bez[2]!==1){out.push({rep:O.rep,n:O.members.length,basis,p,kind:"homologyVeto"});hist.homologyVeto=(hist.homologyVeto||0)+1;continue}let [a,b]=bez;
+let powWord=(x,n)=>Array.from({length:abs(n)},()=>n>0?x:inv(x)).flat();
+let mu=powWord(basis[0],a).concat(powWord(basis[1],b)),lambda=powWord(basis[0],-p[1]).concat(powWord(basis[1],p[0]));
+let cover=Array(420).fill(false),cert=[],stats=[];
+for(let F of groups){let count=0;for(let t of F.T){if(!T.rel.every(w=>F.ev(w,t)===F.e))continue;count++;let x=F.ev(mu,t),y=F.ev(lambda,t);if(F.M[x][y]!==F.M[y][x])throw Error("peripheral commutation");let ord=F.ord(y);if(420%ord)throw Error("lcm");for(let k=0;k<ord;k++)if(F.M[x][F.pow(y,k)]===F.e){let adds=0;for(let j=k;j<420;j+=ord)if(!cover[j]){cover[j]=true;adds++}if(adds)cert.push({group:F.k,t:t.map(i=>F.L[i]),ord,k,adds})}if(cover.every(Boolean))break}stats.push({g:F.k,count})}
+let covered=cover.filter(Boolean).length,kind=covered===420?"veto":"remain";hist[kind]=(hist[kind]||0)+1;out.push({rep:O.rep,n:O.members.length,basis,p,bez,mu,lambda,covered,cert,stats,kind});
+}
+return{hist,groups:groups.map(F=>({k:F.k,N:F.N,T:F.T.length})),out};
