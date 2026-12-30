@@ -1,0 +1,7 @@
+let g=Function("GEO","CERTS",GROUP)(B,A.g);
+function normW(row,D,l,par){return JSON.stringify({rim:row.rim,S:row.S,masks:row.masks,D,W:l.W,R:Object.fromEntries(Object.entries(l.R).sort()),par:par.slice().sort()})}
+let ca=[],cb=[];for(let x of A.geo.lower)for(let l of x.lower)for(let f of l.ra.common){let m=BigInt(l.ra.masks[f]),par=[];for(let s=4;s<8;s++)for(let p=0;p<l.ra.eds[s].length;p++)if(m>>BigInt(l.ra.eds[s][p])&1n)par.push(s+"_"+p);ca.push(normW(x.row,x.D,l,par))}
+for(let x of B.lower)for(let l of x.lower)for(let f of l.rare)cb.push(normW(x.row,x.D,l,f.positiveRare));
+let norm=x=>JSON.stringify({row:x.row.row,P:x.row.P,R:Object.fromEntries(Object.entries(x.row.R).sort()),rim:x.row.rim,n:x.n});let oa=A.geo.outer.map(norm).sort(),ob=B.outer.map(norm).sort();let ga=A.g.map(x=>JSON.stringify(x)).sort(),gb=g.map(x=>JSON.stringify(x)).sort();
+let cmp={lower:[ca.length,cb.length],lowerEqual:JSON.stringify(ca.sort())===JSON.stringify(cb.sort()),outer:[oa.length,ob.length],outerEqual:JSON.stringify(oa)===JSON.stringify(ob),groups:[ga.length,gb.length],groupsEqual:JSON.stringify(ga)===JSON.stringify(gb),dets:g.reduce((a,x)=>(a[x.d]=(a[x.d]||0)+1,a),{}),all:g.every(x=>Math.abs(x.d)!==1||x.A5)};
+return {cmp,g}

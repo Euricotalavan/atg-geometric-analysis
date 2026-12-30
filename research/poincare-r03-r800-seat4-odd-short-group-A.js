@@ -1,0 +1,11 @@
+
+let pmap={0:0,2:4,4:1,6:2,8:3};function red(a){let r=[];for(let x of a){if(r.at(-1)===-x)r.pop();else r.push(x)}return r}
+function word(out,lo,D,j,face,gauge){let P=out.P.flat(),idx=[3,5,7,9][j],outer=P[idx].map(x=>{let a=x.split(":").map(Number);return pmap[a.find(k=>k%2===0)]}),seq=outer.map(i=>[0,i]),W=lo.W[j+4],m=BigInt(lo.ra.masks[face]);for(let p=0;p<=W.length;p++){let e=lo.ra.eds[j+4][p];if(m>>BigInt(e)&1n)seq.push([1,-1]);if(p<W.length)seq.push([0,+W[p].split(":")[0]])}let end=D[j]>=0?[0,D[j]]:[1,-1],start=[0,j===0?4:j],events=seq.concat([end],seq.slice().reverse(),[start]),w=[],l=gauge;for(let [t,i] of events){if(t===1){if(l!==0)l=3-l}else if(l<2){if(i!==4)w.push(l===0?i+1:-(i+1));l=1-l}}if(l!==gauge)throw Error("lift not closed");return red(w)}
+function perms(a){return a.length?a.flatMap((x,i)=>perms(a.filter((_,j)=>j!==i)).map(y=>[x,...y])):[[]]}
+function det(M){let ans=0;for(let p of perms([0,1,2,3])){let a=1;for(let i=0;i<4;i++){a*=M[i][p[i]];for(let j=0;j<i;j++)if(p[j]>p[i])a=-a}ans+=a}return ans}
+function grp(n,even){let ps=perms(Array.from({length:n},(_,i)=>i)).filter(p=>!even||p.reduce((s,x,i)=>s+p.slice(i+1).filter(y=>y<x).length,0)%2===0),ind=new Map(ps.map((p,i)=>[p.join(),i])),mul=ps.map(p=>ps.map(q=>ind.get(q.map(x=>p[x]).join()))),inv=ps.map((_,i)=>mul[i].indexOf(0));return{ps,mul,inv}}
+function find(rel,G){let {mul,inv}=G,N=mul.length,a=[0,0,0,0],b=[0,0,0,0],first=null;function evalw(w){let x=0;for(let v of w)x=mul[x][v>0?a[v-1]:b[-v-1]];return x}
+ function rec(i){if(i===4){if(a.some(x=>x!==0)&&rel.every(w=>evalw(w)===0)){first=a.slice();return true}return false}for(let x=0;x<N;x++){a[i]=x;b[i]=inv[x];if(rec(i+1))return true}return false}rec(0);return first?first.map(x=>G.ps[x]):null}
+let ret=[],G=grp(5,true);
+for(let x of GEO.lower){let key=x.row.rim.join()+":"+x.row.masks.reduce((s,v,j)=>s|(v<<(4*j)),0);for(let o of GEO.outer){if(o.row.row.rim.join()+":"+o.row.row.m!==key)continue;for(let l of x.lower)for(let f of l.ra.common){let rels=[0,1,2,3].map(j=>word(o.row,l,x.D,j,f,0)),M=rels.map(w=>[1,2,3,4].map(g=>w.reduce((a,x)=>a+(x===g?1:x===-g?-1:0),0))),d=det(M),A5=Math.abs(d)===1?find(rels,G):null;ret.push({rim:x.row.rim,D:x.D,outer:o.row.P,rels,M,d,A5})}}}
+return ret

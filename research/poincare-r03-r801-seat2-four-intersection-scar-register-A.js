@@ -1,0 +1,11 @@
+// A. Exact rotation and integer fraction-free face-chain rank.
+function permutations(a){if(!a.length)return [[]];return a.flatMap((x,i)=>permutations(a.filter((_,j)=>i!==j)).map(p=>[x,...p]))}
+function rank(rows){let a=rows.map(v=>v.map(BigInt)),m=a.length,n=a[0]?.length||0,r=0;for(let c=0;c<n&&r<m;c++){let p=r;while(p<m&&a[p][c]===0n)p++;if(p===m)continue;[a[p],a[r]]=[a[r],a[p]];for(let j=r+1;j<m;j++){let q=a[j][c],h=a[r][c];if(q!==0n)a[j]=a[j].map((x,k)=>h*x-q*a[r][k])}r++}return r}
+function faces(order,s){let n=Array(16),opp=Array(16),ev=Array(16);for(let i=0;i<4;i++){let o=s[i]?[0,2,1,3]:[0,3,1,2];for(let k=0;k<4;k++)n[4*i+o[k]]=4*i+o[(k+1)%4];let a=4*i,b=4*((i+1)%4)+1;opp[a]=b;opp[b]=a;ev[a]=[i,1];ev[b]=[i,-1];let j=order[(order.indexOf(i)+1)%4],c=4*i+2,d=4*j+3;opp[c]=d;opp[d]=c;ev[c]=[4+i,1];ev[d]=[4+i,-1]}let f=[],seen=new Set();for(let d=0;d<16;d++){if(seen.has(d))continue;let ds=[],v=Array(8).fill(0);for(let x=d;!seen.has(x);x=n[opp[x]]){seen.add(x);ds.push(x);let [e,s]=ev[x];v[e]+=s}f.push({ds,v})}return f}
+function inside(v,R){return rank([...R,v])===rank(R)}
+const av=[1,1,1,1,0,0,0,0],cv=[0,0,0,0,1,1,1,1],diff=cv.map((x,i)=>x-av[i]);let stats=[0,0,0],counts={tested:[0,0],bigons:[0,0],equal:[0,0],essential:[0,0]},out=[];
+for(let p of permutations([1,2,3]))for(let mask=0;mask<16;mask++){let sg=Array.from({length:4},(_,i)=>(mask>>i)&1);if(sg.reduce((a,b)=>a+b,0)!==2)continue;let order=[0,...p],f=faces(order,sg),k=f.length,g=(6-k)/2;stats[g]++;if(g!==0&&g!==1)continue;
+let annuli=g===1?[[]]:Array.from({length:k},(_,i)=>Array.from({length:k-i-1},(_,j)=>[i,i+j+1])).flat();
+for(let ann of annuli){counts.tested[g]++;let disk=f.map((_,i)=>i).filter(i=>!ann.includes(i)),big=disk.filter(i=>f[i].ds.length===2);if(big.length!==2)continue;counts.bigons[g]++;let rel=disk.filter(i=>!big.includes(i)).map(i=>f[i].v);if(ann.length)rel.push(f[ann[0]].v.map((x,z)=>x+f[ann[1]].v[z]));if(!inside(diff,rel))continue;counts.equal[g]++;let all=rel.concat(big.map(i=>f[i].v));if(inside(av,all))continue;counts.essential[g]++;
+out.push({order,sign:sg,g,ann,big,faces:f.map(x=>x.ds),other:disk.filter(i=>!big.includes(i)).map(i=>f[i].ds.length)})}}
+return {stats,counts,out};
