@@ -1,0 +1,8 @@
+function perms(a){return a.length?a.flatMap((x,i)=>perms(a.filter((_,j)=>i!==j)).map(y=>[x,...y])):[[]]}
+function det(M){let ans=0;for(let p of perms([0,1,2,3,4])){let a=1;for(let i=0;i<5;i++){a*=M[i][p[i]];for(let j=0;j<i;j++)if(p[j]>p[i])a=-a}ans+=a}return ans}
+function word(events){let r=[],s=0;for(let j of events){if(j===-1){if(s!==0)s=3-s}else if(s<2){if(j!==5){let q=(j+1)*(s===0?1:-1);if(r.at(-1)===-q)r.pop();else r.push(q)}s=1-s}}if(s!==0)throw Error("open");return r}
+let pmap={0:0,2:5,4:4,6:1,8:2,10:3};function outer(P,z){return P[z].map(x=>pmap[x.split(":").map(Number).find(n=>n%2===0)])}
+function active(P,l,D,j,f){let seq=outer(P,[3,7,9,11][j]);if(j===0)seq.reverse();let W=l.W[j+4],m=BigInt(l.ra.masks[f]);for(let p=0;p<=W.length;p++){if(m>>BigInt(l.ra.eds[j+4][p])&1n)seq.push(-1);if(p<W.length)seq.push(+W[p].split(":")[0])}return word(seq.concat([D[j]],seq.slice().reverse(),[j===0?4:j]))}
+function sorted(R){return Object.entries(R).sort((a,b)=>a[0].localeCompare(b[0]))}
+let ret=[];for(let F of GEO.outer){let key=F.key,rs=GEO.lower.filter(x=>x.row.rim.join()===key.rim.join()&&x.row.masks.reduce((m,z,j)=>m|(z<<(4*j)),0)===key.m);if(!rs.length)throw Error("missing");for(let r of rs){let P=F.P.flat(),z=outer(P,5),last=word(z.concat([5],z.slice().reverse(),[4]));for(let l of r.lower)for(let f of l.ra.common){let rel=[0,1,2,3].map(j=>active(P,l,r.D,j,f)).concat([last]),M=rel.map(w=>[1,2,3,4,5].map(g=>w.reduce((s,x)=>s+(x===g?1:x===-g?-1:0),0))),d=det(M),mask=BigInt(l.ra.masks[f]),rare=l.ra.eds.slice(4).flatMap((v,j)=>v.map((e,p)=>[j+4,p,(mask>>BigInt(e))&1n]).filter(x=>x[2]).map(x=>x[0]+"_"+x[1])).sort();ret.push({key,D:r.D,outer:F.P,OR:sorted(F.R),inner:l.W,IR:sorted(l.R),rare,rel,M,d})}}}
+return ret.map(x=>JSON.stringify(x)).sort()
