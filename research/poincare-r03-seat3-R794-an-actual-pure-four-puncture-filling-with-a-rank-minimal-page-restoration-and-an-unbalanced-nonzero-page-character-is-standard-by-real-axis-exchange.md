@@ -1,0 +1,90 @@
+# An actual pure four-puncture filling with a rank-minimal page restoration and an unbalanced nonzero page character is standard by real axis exchange
+
+Supply an actual pseudo-Anosov sphere suspension with four individually fixed punctures, arbitrary real primitive caps giving closed simply connected orientable Q, and one actual puncture whose restoration along its true PAGE slope (instead of its old Q cap) gives a nonzero-order rational homology instanton L-space. Require the actual exterior of the corresponding Q-cap core J irreducible. Let χ be its primitive meridian character. On the oriented sphere page the four actual oriented peripheral circle values sum to zero; orient them all coherently as boundary circles. Supply all four nonzero, with three of one sign and one of the other sign.
+
+Then Q is the known sphere. In particular the old rank-restored puncture can itself be the unique minority sign. This is a theorem on supplied actual four-puncture pure charts and rank-minimal restorations, not an existence theorem for them. The balanced 2+2 signs or any zero page weight remain outside the assertion.
+
+## 1. Actual selection of the minority-sign outer axis and retention of the rank target
+
+Because each actual puncture is fixed individually, any of them may be chosen as genuine new outer axis. For clarity, physically fill the other three cusp tubes along their actual page slopes temporarily. Doing so caps the three corresponding punctures of the actual fiber sphere-minus-disks, giving a true disk suspension, hence an ordinary known solid torus. Attach the missing new axis solid torus with a primitive meridian meeting its actual disk page slope once (degree-one time). This is literally a genus-one filling of a known solid torus, yielding known sphere. Restore the other three physical filled core neighborhoods as the actual singleton closed braids. Each has one point per capped disk fiber, so each is a true one-strand closed braid, and the remaining exterior is the given original actual manifold with its marked cusps. This is the fixed-puncture reembedding used in the exact physical mixed axis-exchange construction
+[poincare-r03-seat3-R791-the-actual-two-plus-one-plus-one-planar-suspension-admits-a-literal-axis-exchange-with-exact-hopf-cap-and-prong-markings.md](poincare-r03-seat3-R791-the-actual-two-plus-one-plus-one-planar-suspension-admits-a-literal-axis-exchange-with-exact-hopf-cap-and-prong-markings.md) @18:08:17.783474Z7164B,
+now with all punctures individually fixed. It is an actual manifold marking transport, not a claim that all old preferred longitudes remain the same. Transport all original Q caps literally. The actual old restored PAGE slope on its cusp transports to the new physical page slope there. Thus the given rank-minimal partial target and its actual knot exterior/character are unchanged: it is the same filling on the same marked exterior, with only the auxiliary ambient known-sphere meridian basis changed. For whichever cusp becomes outer, its new preferred longitude is the disk page slope; each new inner preferred meridian is its actual local puncture rim. Orient inner braids by positive time and axis with linking +1 to each. The outer page circle and the inner meridians in the actual page relation have opposite boundary conventions: under these standard axis conventions the actual homological relation is (up to common sign) λ_A=μ_B+μ_C+μ_K, equivalent to the oriented page sum zero. Choosing the unique minority-sign boundary as outer therefore makes the three actual inner meridian weights all one sign. Negate χ if necessary to make them positive. The central shear to put the new pure braid into the actual Murasugi alternating form changes the auxiliary outer meridian and preferred inner longitudes but does not change these actual inner meridian weights or any page-slope filling. These are genuine actual page identifications.
+
+If the supplied rank-restored cusp now lies among the inner three, the theorem follows immediately from the exact same-sign actual inner restoration
+[poincare-r03-seat3-R794-every-actual-pure-three-braid-filling-with-a-rank-minimal-partial-target-and-same-sign-page-characters-is-standard-by-the-real-excursion-count.md](poincare-r03-seat3-R794-every-actual-pure-three-braid-filling-with-a-rank-minimal-partial-target-and-same-sign-page-characters-is-standard-by-the-real-excursion-count.md) @19:12:53.829853Z20937B.
+It remains to prove that theorem also with the actual rank-restored cusp outer. This is the case where the rank-restored cusp was the unique minority sign.
+
+## 2. Outer restoration has the exact same span bound and physical excursion reduction
+
+Use A for the actual outer axis, B,C,K for the literal three inner singleton components, and put w_B,w_C,w_K>0 for χ on their actual old meridians. Let S=w_B+w_C+w_K, x_A=χ(μ_A). The old Q cap on each cusp is p_i μ_i+q_i λ_i. The actual page-cap recognition in §1 of the earlier three-cap note
+[poincare-r03-seat3-R793-an-actual-pure-three-braid-filling-has-a-physical-three-cap-rank-minimal-gate-and-a-five-block-coherent-transfer-bound.md](poincare-r03-seat3-R793-an-actual-pure-three-braid-filling-has-a-physical-three-cap-rank-minimal-gate-and-a-five-block-coherent-transfer-bound.md) @18:53:12.380534Z13179B
+allows assuming p_A≠0 and all inner q_i≠0, else Q already recognized. In this outer restoration the character vanishes on all THREE actual inner Q cap rows, and evaluates ±1 on the actual outer Q cap row. In particular
+    p_A x_A+q_A S=±1,       gcd(x_A,w_B,w_C,w_K)=1.               (1)
+The three inner actual filled cores have values R_i=−w_i/q_i, hence all nonzero. The actual alternate filling on J (now outer Q-cap core) is restoration of λ_A, which has χ-value S and true distance |p_A| from the old Q cap slope. The preverified general rational instanton genus inequality gives 2g(J)−1≤S/|p_A|, and the alternating-chain Alexander polynomial has degree span 2g and unit endpoints exactly as in the inner restoration (Baldwin–Sivek Th4.2 gives rank-one from the trivial representation set, not sphere recognition).
+
+The identical actual reduced Fox mapping-torus torsion, with the THREE INNER cap corrections now used, gives
+    F(t)=det(I−t^{x_A}M_β(t))
+         ≍ [(t^{R_B}−1)(t^{R_C}−1)(t^{R_K}−1)/(t−1)] Δ_J(t).
+All three genuine filled-core characters are nonzero; this is the same local solid-torus twisted homology comparison as in the earlier three-cap theorem, simply using the other three actual filled cusp neighborhoods. Thus F has unit leading/trailing coefficients and
+    span(F) ≤ S/|p_A|+w_B/|q_B|+w_C/|q_C|+w_K/|q_K|≤2S.          (2)
+Equality in the last bound again forces all four absolute denominators to be one.
+
+Everything in §§2–4.1 of the exact inner-restoration same-sign proof cited in §1 uses only this span/monicity bound, true colored normal form and actual purity, not the position of the restored cusp. In particular the unique trace endpoints have signs (−1)^(number U or L factors), the two explicit unit exponents pair both endpoints if either coincides, and cancellation is possible only for even numbers of both letters. In that case the exact span loses precisely δ_U+δ_L, the minimal last-U and last-L selected actual weight, by the genuine single-excursion nearest-extreme calculation. If all selected color counts N_i≥3, either the no-cancellation span exceeds 2S or cancellation forces every last-U/L selected color to be the same dominant color, hence all runs even and N_i=N_j+N_k≥6, yielding span>2S. Thus some N_i≤2. The actual one-excursion and even two-excursion literal words, as well as equal-exponent return words, have the genuine cusp-fixing reflection and are recognized by the real all-cap strong inversion. Only the odd excursion patterns remain.
+
+Use actual positive weights w_i,w_j,w_k on the three physical colors with i the small-count color, as in the preceding proof. Mirror and exchange outer positions in the page if necessary to have i first on the left. The mirror transports all cap marks, positivity after changing the sign of χ, and rank-minimality. The literal odd two-excursion forms are
+    return: U² L^a U² L^b,
+    switch: U L U^a L U L^b,
+where a,b positive odd. Their actual selected counts are 2,m,m, where m=1+(a+b)/2; actual return exponents equality is already recognized. The exact physical permutation and sign calculations from the previous proof apply unchanged. In the absence of endpoint cancellation, (2) forces m=2, a=b=1 and all four denominator magnitudes one. The return form then recognized, leaving only the literal Borromean switch (UL)^3.
+
+If endpoint cancellation, the odd switch is impossible since its numbers of U,L factors are odd. The odd return has exact same losses δ_U=δ_L=min(w_j,w_k), hence (m−2)(w_j+w_k)≤2min(w_j,w_k)≤w_j+w_k. Either m=2 already recognized or m=3 with w_j=w_k=b₀, w_i=a₀, all denominator magnitudes one, and actual word U² L U² L³ up to cyclic conjugacy. Its extreme alignment forces x_A=−2(a₀+b₀) or x_A=4b₀. We finish each of these two genuine residual branches separately using the new outer character equation (1).
+
+## 3. Borromean literal word: exact integral roster and genuine physical blowdowns
+
+The literal word (UL)^3 has every inner pairwise linking number zero by the actual crossings and permutations; deletion of any one or two of the actual inner strands gives respectively the true zero-exponent pure two-braid unlink or the single unknot. Its selected U and L weight sums each equal S. Thus the trace endpoints are x_A−S,x_A+S and the two explicit unit exponents 0,2x_A. By (2) and no cancellation, |x_A|≤S; equality would give actual leading/trailing coefficient 2 because three U and three L signs are negative, contrary to monicity. So |x_A|<S.
+
+Orient actual caps with p_A=1 and q_B=q_C=q_K=1, permissible by the proved denominator equalities. Then (1) is x_A+q_A S=ε, ε=±1. Since S≥3, the only possibilities with |x_A|<S are:
+    q_A=0 and x_A=±1;
+    q_A=−1 and x_A=S−1;
+    q_A=+1 and x_A=−(S−1).
+Indeed absolute q_A≥2 makes |x_A|≥2S−1>S. For each actual inner cap, because inner linkings are zero and its link to A is +1, the vanishing character row says
+    p_i w_i+x_A=0.
+In particular x_A is nonzero in all rows, no inner p_i zero.
+
+There is also an exact integer cofactor identity
+    |x_A|=|p_B p_C p_K|.                                        (3)
+Indeed the full four actual surgery rows form a unimodular integer basis. The actual primitive character vanishes on the three inner rows and evaluates a unit on the remaining row. It is therefore, up to sign, the integer cofactor vector of the first three rows. The A entry is the determinant of the true inner diagonal submatrix diag(p_B,p_C,p_K). This is a genuine necessity of the supplied SC filling, not a sufficiency claim.
+
+### 3.1. The literal outer meridian row q_A=0
+
+Here x_A=±1, so w_i=1 and all three p_i=−x_A=∓1. The actual outer meridian refills the omitted classical sphere axis tube, leaving the actual Borromean inner closure in known S³ with these three unit integer framings. Perform surgery first on any actual inner unknot with framing ±1. The ambient remains a known S³ by genus-one unknot surgery. The next component remains an actual unknot: its actual sublink with the first was a split two-component unlink, so a real disk for the second can be kept disjoint from the first surgery tube. Its framing remains ±1 because the actual original mutual linking was zero (ordinary Schur complement, or direct disjoint push-off). Perform its genuine unit surgery too. The resulting known S³ contains the remaining actual knot, not presumed unknotted, and the remaining original surgery gives Q by a nonzero integral slope of absolute value one, because the total Q homology is zero and a one-knot surgery in the known sphere has first homology of order its numerator. The denominator remains one under these genuine integral blowdowns. The classical Property P theorem of Kronheimer–Mrowka says a nontrivial knot in known S³ has nontrivial fundamental group after the nontrivial unit surgery. Hence this actual final knot must be unknotted and Q is the known sphere. This does not recognize a hypothetical source by its own group: every ambient BEFORE the last surgery has been explicitly the known sphere.
+
+### 3.2. The two actual ±1 outer surgery rows
+
+Now let D=|x_A|=S−1, and d_i=|p_i|=D/w_i positive integers. By (3), D=d_B d_C d_K. Since S=D+1,
+    1/d_B + 1/d_C + 1/d_K = S/D = 1+1/(d_B d_C d_K).            (4)
+Order these three positive integers. None is one: if first is 1 then multiplying the remaining relation by the other two gives their sum equal to 1, impossible. If the smallest is at least 3 the left side at most one. Thus smallest is 2; second cannot be 2 (extra 1/d would have to equal 1/(4d)), cannot be at least 4 (sum≤1), hence second is 3. Equation (4) gives the third exactly 5. Therefore the actual inner absolute framings are (2,3,5), with all signs opposite the sign of x_A. From x_A=S−1 and q_A=−1, or x_A=−(S−1) and q_A=+1, the actual outer integral framing is sign opposite x_A as well; it has magnitude one.
+
+Blow down the actual outer unknot at that signed unit framing. Its real filling is a known sphere. In the actual braid chart this fills the axis by one integral full twist of the disk pages with the matching sign: it is the usual meridional disk twist of its known complementary solid torus, extending over that chosen actual filling. The actual inner diagram is the old pure braid with a genuine central full twist (or its inverse). As each original inner pair had zero linking and its real two-strand deletion was the zero-exponent pure two-braid, after this actual single twist each inner pair is a genuine signed Hopf link (pure two-braid exponent +2 or −2). Each actual single inner component is still a true one-strand closed braid, hence actual unknot.
+
+For exact signs, if x_A>0, the initial integral framings are −1 on A and −2,−3,−5 on its inners. Eliminate the actual −1 A diagonal in the symmetric preferred linking matrix, whose A-to-inner links are all +1. The new actual inner matrix has diagonal −1,−2,−4 and every off-diagonal +1. These are precisely the integral Schur complement framings from the real blowdown; the computed off-diagonal links agree with the actual Hopf geometry just proved. If x_A<0 the signs are all reversed, giving diagonals +1,+2,+4 and pairwise links −1. In either sign choose the actual inner component whose new framing has absolute value one (the old |p_i|=2 component). Its signed unit surgery again leaves known S³. The next chosen component (old |p_j|=3) is STILL an actual unknot, because its actual two-component sublink with this first inner component was a genuine signed Hopf link. In the known genus-one Hopf splitting the remaining component is the actual core of the complementary solid torus after this unit surgery, and hence an actual unknot. The new integer diagonal on it has absolute value one by the actual linking correction: for the negative case −2−(1²/−1)=−1, and in the opposite sign the reverse. Perform this second genuine unit inner surgery, also leaving known S³. The final remaining actual knot surgery giving Q has integer coefficient of magnitude one (equivalently compute the last Schur complement −3−2²/(−1)=+1 in the negative case and reverse in the positive). Property P now applies in this actual known sphere, regardless of the final knot's appearance. Thus the supplied Q is the known sphere.
+
+The blowdowns are actual operations on genuine unknots justified by the literal sublink geometry; no equality of linking numbers alone was used to infer a Hopf link or unknot.
+
+## 4. Canceled odd return outer row: all actual arithmetic candidates violate the cofactor
+
+Here the actual word is U² L U² L³ up to cyclic conjugacy; genuine inner linkings are ℓ_ij=ℓ_ik=1 and ℓ_jk=−2. Its weights are a₀,b₀,b₀, all positive integers, S=a₀+2b₀. All cap denominator magnitudes equal one, choose p_A=1 and all inner q_i=1. Equation (1) reads x_A+q_A S=ε, ε=±1. The actual inner filled row equations are
+    p_i a₀+x_A+2b₀=0,
+    p_j b₀+x_A+a₀−2b₀=0,
+    p_k b₀+x_A+a₀−2b₀=0.                                      (5)
+
+First x_A=−2(a₀+b₀). Then q_A=(2(a₀+b₀)+ε)/S=2−(2b₀−ε)/S. As a₀,b₀≥1, the subtracted quantity is strictly positive and at most one. Integrality forces it to equal one, so ε=−1,a₀=1,q_A=1. Now (5) gives p_i=2, p_j=p_k=4+1/b₀; integrality forces b₀=1. Thus x_A=−4, and the actual inner symmetric submatrix has diagonals (2,5,5).
+
+Second x_A=4b₀. Then q_A=(ε−4b₀)/S lies strictly between −2 and 0, hence equals −1. Thus a₀=2b₀−ε. The j-row in (5) gives p_j=−4+ε/b₀, so b₀=1. Now ε=1 yields a₀=1,p_i=−6,p_j=p_k=−3; ε=−1 yields a₀=3,p_i=−2,p_j=p_k=−5. Here x_A=4.
+
+The same primitive cofactor identity as in §3 applies to the actual three inner rows, now not diagonal: the A-coordinate magnitude equals the determinant magnitude of their actual symmetric 3×3 inner linking matrix. Its form is
+    [[p_i,1,1],[1,p_j,−2],[1,−2,p_j]],
+and its determinant is (p_j+2)[p_i(p_j−2)−2]. On the three exact diagonal pairs just obtained the values are +28,−28,−36 respectively. None has magnitude |x_A|=4. This violates the actual unimodular row basis, excluding every canceled case.
+
+This finishes outer restoration and therefore proves the advertised unbalanced nonzero page-sign theorem, for either position of its supplied rank-minimal restored cusp. The new minority-outer branch includes actual independent Property P recognition of the only Borromean surviving slope roster. No balanced-sign or zero-weight case, rank-minimality existence, or arbitrary braid-size forcing is asserted.
+
+Independent hostile WHOLE requested, especially the genuine page reembedding/matching restored target, true Hopf sublinks after the signed unit axis twist, and the complete outer arithmetic. No public writes.

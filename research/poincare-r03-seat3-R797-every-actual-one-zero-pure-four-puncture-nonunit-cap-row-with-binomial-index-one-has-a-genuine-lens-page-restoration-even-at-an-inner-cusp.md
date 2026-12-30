@@ -1,0 +1,42 @@
+# Every actual one-zero pure four-puncture nonunit-cap row with binomial index one has a genuine lens page restoration even at an inner cusp
+
+Supply the literal actual pure four-puncture pseudo-Anosov suspension, old caps to Q, actual nonzero-order rational instanton L-space page restoration with irreducible cap-core exterior J, and exactly one zero page value V as in
+
+[poincare-r03-seat3-R797-an-actual-one-zero-pure-four-puncture-rank-minimal-filling-with-nonunit-zero-cap-denominator-has-a-binomial-transfer-and-a-rigid-cyclotomic-alexander-register.md](poincare-r03-seat3-R797-an-actual-one-zero-pure-four-puncture-rank-minimal-filling-with-nonunit-zero-cap-denominator-has-a-binomial-transfer-and-a-rigid-cyclotomic-alexander-register.md) @20:30:01.940131Z14144B.
+
+Supply |q_V|>=2 in the actual old zero cusp marking after choosing the minority-sign outer cusp. Supply n=1 in that theorem (automatic if |q_V|>=3). The old actual page-cap or genus<=1 recognizable cases may be dismissed. Then the actual rank restoration, whether at the minority-sign cusp or either other nonzero cusp, is necessarily a genuine classical lens space. More precisely re-embed the actual marked suspension with its RESTORED cusp as new outer axis C. One of the other two nonzero page-color old caps is then the regular fiber slope of the actual C-restored pants product; the remaining cone multiplicities are |R| and 1, where R is the actual nonzero restored page value. This holds even when these two remaining inner weights have opposite signs, and requires no extra sign/coherence/small-block restrictions. The n>=3 denominator-two case at an inner-restored cusp is still open. The conclusion is actual lens topology, not general source recognition.
+
+## 1. Transport the actual zero filling and torsion index
+
+Use the old actual axis-exchange theorem (literal punctured-sphere reembedding by choosing a different outer boundary, no change of marked exterior/caps/character) already invoked in the exact zero theorem
+
+[poincare-r03-seat3-R795-an-actual-pure-four-puncture-rank-minimal-filling-with-two-zero-page-weights-or-a-single-nonswitching-zero-color-is-standard-by-a-real-torsion-derivative.md](poincare-r03-seat3-R795-an-actual-pure-four-puncture-rank-minimal-filling-with-two-zero-page-weights-or-a-single-nonswitching-zero-color-is-standard-by-a-real-torsion-derivative.md) @19:34:46.859402Z18763B §§1--2.
+
+Now C is the actual rank-restored cusp. The zero cusp V was not exchanged with the outside: both old and new outside cusps were nonzero. Its old cap intersection distance with its actual page circle remains |q_V|, since this circle is still the same literal peripheral slope and a page circle of an inner color is its meridian in the new preferred chart. Use q=q_V>0 by orienting that cap; also q_a,q_b>0 for the other two genuine filled inner slopes. In the new link marking write a,b for their signed nonzero meridian character values and R=a+b!=0 for the character of lambda_C (orientation of character may make R>0, but it is unnecessary). Let a=u_s A, b=v_s B with A=q_a>0, B=q_b>0, u_s,v_s signed actual nonzero core values up to fixed orientation. Put u=|u_s|,v=|v_s|. They are the same two actual filled core magnitude values from the predecessor; they remain coprime. The actual rank target numerator order is |R|. If |R|=1 the old actual rank genus bound gives g<=1 and genuine Q recognition, so assume |R|>=2 in the residual.
+
+The previous actual one-zero proof gives the literal torsion F_V of the SAME marked E_V (only V filled) as a binomial-congruent expression modulo q, with actual extreme coefficients units and span uv. The actual algebraic derivative formula of the exact R795 proof adapts still to the new signed a,b: its six group matrices, z=1 lower triangular products, and one-excursion derivative do not require positive exponents; only its separate positive nonswitching extremal argument used positivity, which we do not invoke. Likewise the determinant linking argument of @20:30:01 §1 is valid for any signed a,b. Thus reducing the new expression modulo q gives
+ F_V(t) = (Laurent unit) * p(t^(D')-1) mod q,
+ D'=(L-l_a)a+(L-l_b)b,
+where L,l_a,l_b are the actual preferred pairwise linkings in the new marked chart and gcd(p,q)=1. The same actual unit endpoints survive this congruence, forcing |D'|=span(F_V)=uv. The torsion change under reembedding is only a signed Laurent unit, because it is the torsion of the same actual marked E_V with the same character; no new source surgery occurred. This is also a direct reproof of n'=1 without ever applying a positive-weight inequality to negative a,b.
+
+## 2. True Seifert coordinates and signed arithmetic
+
+After the actual page cap of C the remaining actual pants mapping torus is pants x S1, as justified geometrically in @20:44:40.180780Z12033B
+[poincare-r03-seat3-R797-an-actual-outer-restored-one-zero-pure-four-puncture-instanton-l-space-with-two-nonunit-core-magnitudes-forces-a-real-seifert-fiber-cap-and-a-lens-target.md](poincare-r03-seat3-R797-an-actual-outer-restored-one-zero-pure-four-puncture-instanton-l-space-with-two-nonunit-core-magnitudes-forces-a-real-seifert-fiber-cap-and-a-lens-target.md)
+§1. Its real regular fiber coordinates on each cuff are h_a=lambda_a+(L+l_a-l_b)mu_a, h_b=lambda_b+(L-l_a+l_b)mu_b, h_V=lambda_V+(l_a+l_b-L)mu_V. This depends only on actual H1 and the pants product, not weight signs.
+
+Put U=(L-l_a)/v_s and V_0=(L-l_b)/u_s. Both integers by the actual two nonzero old cap equations and gcd(a,b)=1, exactly as in that earlier proof but with signed u_s,v_s. Write alpha_i for the old cap coefficient on the true page section meridian in these regular-fiber coordinates. The actual equations read
+ alpha_a=-R V_0, alpha_b=-R U, alpha_V=p-q(l_a+l_b-L).
+Also n_s=A U+B V_0=D'/(u_s v_s)=+-1. The actual Seifert determinant of the rank target gives
+                 |R q U V_0-alpha_V n_s|=1.                 (1)
+Again this is genuine target H1 order |R| and the actual three slopes in the pants product.
+
+If one U,V_0 is zero, (1) gives |alpha_V|=1 and |n_s|=1 gives exactly one other zero cone and |other alpha|=|R|. The actual fiber-slope filling sphere and two true genus-one capped pieces of the preceding theorem give a lens of order |R|. We finish by excluding both nonzero.
+
+## 3. Exact horizontal-foliation witness independent of signs
+
+If both U,V_0 are nonzero, since A,B>0 and |A U+B V_0|=1, they have opposite signs. Set N=|R U V_0|>=2. The genuine signed Seifert fractions A/alpha_a,B/alpha_b have opposite signs. Their magnitude difference is exactly 1/N (by n_s=+-1), and their sign-sum opposes the sign of the third fraction q/alpha_V by (1). After reversing the total Seifert orientation if needed and labeling the positive/negative ones suitably, denote their signed values x,-y with x,y>0 and y-x=1/N. The third signed value z>0 satisfies
+                    1/z=N+-1/q > N-1.
+Unlike the preceding minority-restored proof, x or y may exceed one. But Nx and Ny are consecutive integers. Neither x nor y is an integer: the corresponding primitive (alpha,q_i) pair has |alpha|>=|R|>=2, so an integer fraction would violate gcd=1. Therefore the two values lie in the same unit interval (no integer can fall strictly between two consecutive 1/N grid values). Subtract their common integer floor m_0. This is a compensated integer section change on the two cuff fractions (x-m_0,-y+m_0), preserving the actual Euler obstruction. Now 0<x'<y'<1 and x'=k/N,y'=(k+1)/N with 1<=k<N-1. In particular N>=3 in this both-nonzero case. The rational k/(N-1) lies strictly between x',y' and z<1/(N-1). The actual normalized triple x',1-y',z with e_0=-1 is Jankins--Neumann realizable (reduce k/(N-1) if needed, which only relaxes the z inequality). The genuine Seifert manifold thus admits a horizontal foliation and cannot be an instanton L-space, by the exact same primary Lisca--Stipsicz Th2.1, Th1.1, and Alfieri--Baldwin--Dai--Sivek Cor1.4 proof verified in @20:44:40 §2. This contradiction proves the actual zero-multiplicity regular fiber cap.
+
+The conclusion holds for either sign assignment after actual source-preserving reembedding with the rank-restored cusp outside, and uses no assumption that that cusp was the minority-sign one. The n>=3 inner-restored case and any force of rank-minimal target are not addressed. Independent hostile WHOLE requested. No public writes.
