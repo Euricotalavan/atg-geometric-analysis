@@ -1,0 +1,69 @@
+# An actual forced inactive compression carrier admits full-rank nonmonotone replacement with a common marked homotopy bank and a sharp norm-sheet crossing cost
+
+This is a geometric replacement in the UNCHANGED lower branch model and its actual covers. It is not an essential-full-rank carrier construction. In particular the new seams all bound disks on the carried norm sheet; the old essential free homotopy class survives as a transverse loop, not as a seam. The construction does not solve the global essential-carrier forcing problem.
+
+Supply the actual ordinary double p:Y→S³ of the two-individual-unknot lower link A∪B, and its actual primitive integral anti-character χ; retain the genuine corresponding irregular finite source and any perfect cyclic-kernel hypothesis. Supply an actual even-lifting lower separator Σ with A on side W_A and B on W_B, whose inverse consists of the whole disjoint oriented sheets S,hS, with S dual to χ. For the compression application take S incompressible and connected with positive norm, and its true lower proper compression disk D on W_A side. Symmetric statements hold for B. Nothing here assumes either regional bank is a handlebody.
+
+## 1. Exact marked string transfer, occupancy, and crossing count
+
+In any actual pure-A ball C with n≥1 proper A strings L_i, let M=p⁻¹C. Its boundary is transverse to Σ. Every connected proper two-sided face of Σ∩C separates the known ball (H₂(C,∂C)=0), so the literal connected lower dual graph T is a tree; each face separates even after the other disjoint faces are cut. Its vertices have types W_A,W_B, and every actual string lies in a W_A chamber. Let m_v be the number of strings in chamber v, r the number of occupied chambers. Let G_M be the literal upper cut graph obtained by cutting M only on S∩M. Then
+
+                 β₁(G_M)=r−1,   δ=(n−1)−β₁(G_M)=n−r.
+
+Moreover the actual strings canonically mark
+
+             H₁(M;F₂) ≅ E_n={x∈F₂ⁿ: Σ_i x_i=0}.
+
+For a lower tree edge e, let ε_e(x) be the parity of selected strings on either of the two sides obtained by deleting e. Both sides have the same parity because x has even weight. The least geometric number of crossings with S for an embedded closed mod-two 1-manifold representing x in int M is precisely
+
+          μ_S(x)=Σ_e ε_e(x)=μ_{hS}(x) ≥ |x|−2δ.               (1)
+
+The two minima are attained simultaneously by one embedded (possibly disconnected) 1-manifold. Here |x| is the actual selected-string count. No arbitrary equality of different lower string markings is implicit.
+
+Proof. Write L=∪L_i. In an actual triangulation adapted to the branch strings use the exact chain sequence over F₂
+
+     0→C_*(C,L)→C_*(M)→C_*(C)→0.
+
+The first map adds the two actual lifts of each simplex off the branch. Branch boundary terms cancel in the two lifts; a branch simplex has one lift, a nonbranch simplex two, giving exactness on the chains. Since H₂(C)=H₁(C)=0, this transfer is an isomorphism H₁(C,L)→H₁(M). The relative boundary map identifies H₁(C,L) with the stated even kernel of H₀(L)→H₀(C). The construction is natural for inclusions of actual string banks preserving the string correspondences.
+
+The mod-two intersection of x with the indicated S lift of the actual lower face e is ε_e(x): represent the relative class by paths between the selected branch endpoints; each transverse lower crossing lifts twice, once on each whole sheet. The same holds on hS. The actual upper incidence graph map from M, realized by genuine face collars, is onto on π₁ since successive crossing points in the connected cut banks can be joined by actual paths. Consequently its H₁ edge parities describe the entire H₁(G_M;F₂). The kernel of the parity map from E_n consists exactly of vectors with even selected count in EVERY actual chamber: summing incident edge parities at a vertex gives its selected-string parity, and conversely an all-even chamber count gives zero parity on every tree cut. The kernel dimension is Σ_{m_v>0}(m_v−1)=n−r. This proves the exact rank and defect.
+
+For the sharp geometric bound, every odd edge requires one crossing of each sheet. Conversely prescribe one interior point on each odd lower face, and one interior point of each selected string. In each actual cut chamber there are an even number of these prescribed ends, counting the incident odd face points and the selected string points. Pair the prescribed ends by disjoint embedded arcs within that actual connected 3D bank, avoiding all strings except their indicated endpoints; this is ordinary general position in dimension three, with the arcs radial at branch endpoints. Glue at the indicated face points transversely. The genuine full double inverse is a closed embedded mod-two 1-manifold after ordinary local rounding at the branch endpoints. It represents the specified relative transfer x, meets each odd face lift once, and no even face lift. Thus it attains both minima at once.
+
+Finally if k_v is the number of selected strings in chamber v, the odd-edge subgraph has odd degree at exactly the vertices with odd k_v. These are all W_A vertices; every edge has just one W_A end. Hence its edge count is at least the number of odd k_v vertices. Also
+
+ |x|−#{v:k_v odd}=2Σ_v floor(k_v/2) ≤2Σ_{m_v>0}(m_v−1)=2δ,
+
+which proves (1). If a nonzero marked class x has an actual loop wholly on the carried S in M, push the loop slightly inward (for a seam use the transverse boundary collar) and off S, obtaining zero crossings. Thus every occupied chamber has an even selected count and δ≥|x|/2. This is stronger than merely excluding full rank for a retained literal essential seam.
+
+## 2. Actual nonmonotone construction at the same bank genus
+
+Supply the genuine forced lower compression product around D. The number n of its transverse A contacts is even because its rim has trivial ordinary sign monodromy. It is positive since no-hit D lifts to an embedded compressor of S. Therefore n≥2 is even. Enlarge the original small product slightly in an ordinary disk and collar chart transverse to the actual branch. Write this as C₀=D₀×I⊂C_*=D_*×I, where the original proper disk D lies in int D₀, D₀ lies in int D_*, and the actual A strings are {p₁,...,p_n}×I for p_i∈int D. The actual separator is ∂D×I in this chart and there is no B. This is the genuine disk tubular neighborhood with its extended boundary collar; not a global product assumption. Product corners are rounded compatibly.
+
+In D choose disjoint spokes from the n punctures to distinct boundary points of D. Extend the spokes just outside ∂D, and join their actual outside ends by a narrow embedded tree in D₀−D. This can be done by an arc running around the outside of D and missing a small interval, adding its indicated short spokes. Its narrow disk neighborhood E_- contains all punctures and has intersection with D a disjoint set of n disks, one containing each puncture, joined by its one outside disk portion. It intersects ∂D in n genuine intervals. Thicken E_- slightly to E, retaining that pattern, but add one thin outward extension of its outside portion into D_*−D₀. Thus E_− lies in int E and in int D₀, and E is incomparable with D₀; it misses some old regions inside D₀ and reaches outside D₀. All disks surround the actual same n punctures, individually marked.
+
+Set C_−=E_−×I and C₁=E×I, with their actual moving doubles M_−,M₁. This is a pure-color actual ball replacement, not containment. The cut lower C₁ has true star tree: one empty outside ball and n inside balls each containing one actual trivial product string; the n face patches are actual disks. On cutting the ordinary M₁ on both whole disjoint sheets, the outside ball has its two genuine ball lifts, and each one-string ball its genuine known ball inverse. The latter joins the former two by its two real disk faces; the resulting graph is the actual K_{2,n}. Because the exterior annulus of the original disk encircles an even number of tips its ordinary cover has trivial monodromy, and the n S face lifts all belong to one outside lift (the hS faces to the other). Cutting on any n−1 of the real S face disks leaves a tree of actual balls joined along real disks, hence a known ball. This proves full rank and genuine complete-meridian status, not a rank-based handlebody recognition. M₁ is a handlebody of genus n−1. In contrast C₀ had just one occupied lower chamber, hence rank zero.
+
+The planar regions D₀−int E_−, E−int E_−, D_*−int E_− are genuine puncture-free annuli. They lift to two annuli each, since encircling all n punctures has even monodromy. Consequently the actual inclusions of M_− in M₀=p⁻¹C₀, M₁, and M_*=p⁻¹C_* are additions of side boundary collars, in particular genuine homotopy equivalences, relative to the same embedded common carrier. An inner disk in int D surrounding all p_i likewise gives a homotopy-equivalent product subbank of M_* disjoint S, hence χ|π₁M_*=0. M₁ is genuinely inactive. All branch string markings are unchanged.
+
+In the actual puncture-free annulus D_*−int E_−, the two disk outer circles ∂D₀,∂E are isotopic rel inner and outer boundary, because both enclose E_−. Extend the planar ambient isotopy across the product, taper in an enlarged product collar at the two ends away from the real branch strings. Its support is away from E_− and the branch, since every actual branch string is inside the common inner product. This is the actual lower ambient isotopy taking C₀ to C₁, fixed on C_− and the branch locus. It lifts from the identity to the ordinary and indicated finite coverings with the true marking fixed over the common carrier. For the new cut rank we did NOT move S with the ball.
+
+## 3. Exact old-rim transverse crossing cost
+
+Let c be either lifted old essential ∂D core in the middle of the original actual annular S or hS patch. Its mod-two marked transfer class is the all-string vector w=(1,...,1)∈E_n. To verify this literal class choose disjoint paired slits between punctures of D; the branchcover cut open on these slits has trivialized sheets. The closure of one sheet gives a mod-two 2-chain whose boundary is the indicated lifted old rim plus the full double lifts of the slits. The latter are exactly the relative transfer with one selected endpoint on every actual string. Hence c has class w, not an abstract vector selected after changing banks.
+
+Choose the lift γ of ∂E_− in the middle product parallel to that c. Each of the two planar circles surrounds all punctures and each cobounds a puncture-free annulus with a common suitably outer circle within D₀ (one may take ∂D₀); their lifts are annuli. Thus the lift can be chosen genuinely isotopic in old M₀ to the specified c. It lies inside the common embedded carrier M_−. For each spoke, the two crossings of its lower circle ∂E_− with the separator bound the side interval around exactly one puncture (close it on the corresponding short segment of ∂D). The two crossings therefore lie on opposite ordinary sheets; exactly one is on S and one on hS. This single actual embedded loop realizes
+
+                        |γ∩S|=|γ∩hS|=n.
+
+The common-carrier maps preserve the physical string transfer class w. With full rank δ=0, (1) shows no earlier or later representative of the same marked mod-two class in M₁ can have fewer crossings on either sheet. This is a sharp cost even among disconnected representative 1-manifolds, and is attained by the original specified free homotopy class itself.
+
+More generally group the spokes into any r disjoint occupied disks with positive group sizes summing to n (connect their outside ends by the same real outside tree). The exact rank is r−1 and the genuine common-carrier construction persists. For even n the smallest possible crossing count of the all-string class at that rank is max(0,2r−n), because the star formula counts the groups of odd size; choose all even groups for 2r≤n, or 2r−n singleton and n−r double groups for 2r>n. Inequality (1) proves optimality at that defect among all such genuinely marked banks, not only the stars.
+
+## 4. Unchanged ordinary and finite source, and exact limitation
+
+In the original product C_*, χ vanishes on its moving ordinary bank. Thus in the true dihedral restriction all even monodromies are trivial and its finite S₃ permutation image is the one indicated transposition on these pure strings. Its irregular inverse is the genuine moving double bank and stationary ball, with the actual old marking. Every carrier just constructed is a literal subball and its inverse a literal restriction; the lower isotopy lifts with this marking. No surgery, no new primitive-character assertion from homology, no change of Q, Y, or their actual cyclic cover has occurred. Perfectness and simple connectivity, when supplied, are literally unchanged.
+
+All the full-rank new old-S face pieces are DISKS and hence their cuffs are INESSENTIAL on S. The old essential norm seam is retained as the embedded transverse loop γ (indeed its whole marked homotopy bank is retained), not as an embedded curve in the new seam family. One may equivalently pull the whole norm orbit by the inverse of the actual lower isotopy and use the old ball, preserving norm by isotopy; this does not preserve the old essential seam on the carried surface. Thus neither an essential-full-rank assumption nor a strict norm drop follows. This theorem obeys the old maximum-rank essential-carrier obstruction rather than circumventing it. No assertion about an arbitrary previously selected bank or forcing a general source-recognition chart is made.
+
+Independent hostile WHOLE review requested on the actual transfer/crossing minima, common embedded carrier and isotopy, and exact finite restriction. No public mutation.
