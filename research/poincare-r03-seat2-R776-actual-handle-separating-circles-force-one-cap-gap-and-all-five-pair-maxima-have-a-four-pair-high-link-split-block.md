@@ -1,0 +1,17 @@
+# Actual handle-separating circles force one cap gap and all five-pair maxima have a four-pair high-link split block
+
+Use the genuine four-contact normalized lex-minimal disk and compatible bound
+poincare-r03-seat2-R776-the-actual-four-contact-global-circular-pair-bound-is-five-by-the-ribbon-gap-cuff-bit-compatibility.md @10:30:30.274413Z4823B.
+If the actual selected family has TWO nonempty cap-free nonseparating blocks, then it has NO handle-separating selected circle at all (not merely no both-handle pair).
+
+Indeed a genuine handle-separating simple chosen circle separates a genus-one side without either original cuff from the planar side with both original cuffs. In the true capped torus, filling the two original cuffs turns that planar side into an actual embedded disk containing BOTH cap centers. Its interior contains no nonseparating selected circle: all those circles are disjoint the handle-separating rim, and an essential circle on the capped torus cannot lie wholly within that actual disk. Consequently the two cap centers lie in the same connected complementary annular gap of the entire true nonseparating circular family, because that disk is connected and disjoint from the family. Thus there is just one actual cap-free nonseparating block (or no nonseparating circles), contrary to two nonempty blocks. The assertion uses the actual original cut surface, not a homology-only classification. This is also the elementary underlying cap-gap observation in the prior mixed-handle proof @09:34:53.516487Z19105B and both-handle proof @09:37:37.862665Z16612B.
+
+In particular the mixed handle/nonseparating count is ZERO, not merely ≤2, whenever there are two nonempty blocks. The dispatch in @10:30:30.274413Z therefore has just the following ways to reach the actual total of five:
+ * A single actual block (or empty nonseparating family) has total ≤4, as already proved.
+ * Two LOW blocks: their |u| are 0,1. No handle types occur by the preceding elementary observation. If unsplit, there are no both-nonseparating pairs and at most three mixed cuff pairs. If split, both-nonseparating total ≤1 and mixed cuff ≤2. Thus total ≤3 in all these cases.
+ * Two HIGH blocks: no mixed types and at most four both-nonseparating in the one possible split plus one in the unsplit block. Equality five requires that a HIGH block is split and has exactly FOUR normalized pairs, and the other HIGH block one.
+ * One HIGH and one LOW block: their absolute link values are 2 and 1, no handle types. The previous finer cuff-gap dispatch gives ≤4 if LOW split or if neither split. Equality five can occur only if the HIGH block is split, has exactly FOUR normalized both-nonseparating pairs, and the unsplit LOW block contributes exactly one mixed cuff/nonseparating pair.
+
+In BOTH remaining necessary equality cases the same actual four-pair high split geometry occurs. Thus the genuine two-matching-order/reflex-torus result
+poincare-r03-seat2-R776-an-actual-four-pair-high-link-split-block-has-a-forced-eight-endpoint-order-and-a-reflex-branch-containing-pair-torus.md @10:24:52.813897Z12054B
+is a necessary structure of EVERY actual supplied five-pair maximum, not just of one particular u=2 residual. Its exact assumptions were |u|≥2, not equal to two. This does not exclude the four-pair high split configuration, prove the maximal count achieved, bound ordinary triple visits, or establish arbitrary N4 forcing. Independent hostile WHOLE requested.
