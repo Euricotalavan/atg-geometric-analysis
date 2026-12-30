@@ -1,0 +1,35 @@
+# Actual paired IHS models with one single Hopf color have a one-integer pencil and all-level rank-one fiber obstruction
+
+Supply the genuine paired zero-Hopf two-unknot presentation of an actual IHS source Q, with exactly ONE Hopf pair in either color (say p=1) and an arbitrary finite number q of pairs of the other color. Use the actual graph cyclic tower, its common finite torsion A and normalized polynomial F(x)=P(x)/P(0) from @08:50:49.800784Z12732B, @09:18:44.540641Z9524B, and the exact F(0)=F(1)=1 determinant-sign register @09:28:30.819561Z11900B. Then there is one actual integer e (not in general a square or positive) such that
+                   F(x)=1+4e x(x−1).
+Thus the actual common regular/intermediate torsion order is |A|=|1+48e|. If e=0 this torsion is trivial and the actual infinite cyclic Alexander module is zero. In all cases EVERY genuine finite cyclic graph cover has rational first Betti number exactly one. If e≠0 none of these finite graph levels' primitive graph characters can actually fiber, despite all their rank-one Betti numbers. Hence the actual graph fiber on W or Y could only be spherical (when e=0), which then gives the genuine conditional sphere recognition from @09:24:45.326406Z4740B. These are genuine necessary tests, not a proof that the graph fibers, that e=0, or that any actual positive paired genus diagram cancels.
+
+## 1. Exact two-row determinant
+
+Orient the physical paired bases so the red block is H=[[0,1],[1,0]] and blue H_q its actual hyperbolic sum. Let u,v be the two actual integer rows of L. Compute the real integer symmetric form
+           L H_q⁻¹ Lᵀ = [[2a,b],[b,2c]],
+where a=(u H_q⁻¹ uᵀ)/2, c=(v H_q⁻¹ vᵀ)/2, b=u H_q⁻¹ vᵀ; the diagonal entries are even because H_q is the genuine alternating-even-over-Z block sum. These are actual linking-matrix combinations, not geometric intersection counts.
+
+By the Schur determinant formula in the two possible block orders (the same polynomial in x, because the off-diagonal scalar product is x), the actual normalized pencil satisfies
+ F(x)=det(I₂ − x H⁻¹ L H_q⁻¹ Lᵀ)
+     =(1−bx)²−4ac x²
+     =1−2bx+(b²−4ac)x².
+The exact IHS determinant sign yields F(1)=1, hence b²−4ac=2b. Modulo four, b odd would give b²−2b≡−1 mod4, impossible for 4ac. Thus b=2e for an integer e, and the equation is ac=e(e−1). Substitution gives exactly F(x)=1+4e x(x−1). In particular if rank L≤1 then deg F≤1 and e=0. Conversely e=0 does not force rank L≤1 (it means particular quadratic combinations vanish). If q=0, the omitted products are zero and the same formula e=0 holds.
+
+At x=4 the genuine determinant order of the actual torsion is |F(4)|=|1+48e|. Thus nontrivial A has order at least 47 in this one-single-color class (the smaller sign possibility is not asserted geometrically realized). For q=1 this reduces to the earlier stronger e=e₀² where 2e₀=det L, because b=ad+bc in the single opposite H block and that exact 4×4 register gives b=2e₀². We deliberately use a possibly signed e for arbitrary q. The actual known-S³ mixed example p=q=1 C=diag(2,1) has e=1 and |A|49, so the nonzero possibility is already genuinely realized without a hypothetical source. If e=0, P(x)=P(0) is a unit; the actual Laurent D(t) has determinant a unit, hence is invertible by its adjugate over Z[t,t⁻¹], proving its true H₁ module zero.
+
+## 2. Every genuine finite cyclic level has rank one
+
+Retain e≠0. The two roots in x of 1+4e x(x−1) are
+                 x₊,x₋ = (1±sqrt(1−1/e))/2.
+They are never algebraic integers. If e=1 the repeated root is 1/2. For e≥2, the fraction (e−1)/e is reduced with numerator and denominator consecutive positive integers. If its square root were rational, each integer would be a perfect square, impossible for positive consecutive integers other than 0,1 (indeed the gap between consecutive positive squares is ≥3). Similarly for e≤−1 the reduced positive fraction (|e|+1)/|e| consists of consecutive positive integers and is not a rational square. Thus for e≠0,1 the roots are irreducible quadratic conjugates, with product 1/(4e), not an integer. Were one an algebraic integer, so would its conjugate and hence its rational product, contradiction. This covers both signs of e, not just roots inside (0,1).
+
+At any complex root of unity ζ, the number 2+ζ+ζ⁻¹ is an algebraic integer. It cannot equal one of these roots, so the actual Laurent determinant P(2+ζ+ζ⁻¹) is nonzero for every ζ. For e=0 it is a unit anyway. The actual finite cyclic graph tower has its genuine 2n-copy Mayer–Vietoris circulant presentation over Z[t]/(t^n−1), with graph free quotient Z. Over C the actual cyclic shift is diagonalizable into its nth roots of unity, so the determinant of the true integral relation matrix is the product of P(2+ζ+ζ⁻¹) over these roots. None vanishes. Hence the actual finite cokernel is finite at EVERY level and the only free factor is the genuine graph quotient rank one. This is the earlier actual graph-tower argument, now with an exact nonvanishing proof for arbitrary opposite-color genus q.
+
+## 3. No positive graph fiber and the precise recognition scope
+
+If a genuine primitive graph character on Y, W, or any such actual finite cyclic graph level fibers with connected closed surface fiber, its true infinite cyclic cover is the SAME actual common cover (the character is primitive on that level, being the rescaled actual original graph direction). Its H₁ must then be a finite-rank free abelian group, and the actual unit translation t for Y remains an integral automorphism of that group. Thus the true Laurent determinant must be monic up to Laurent unit, by the actual Fitting-ideal and free-group basis comparison of @09:18:44.540641Z9524B; no need to assume t itself preserves an arbitrary chosen bundle parameter. For e≠0 the actual degree-two polynomial has leading coefficient 4e of magnitude ≥4. Its Laurent determinant therefore has extreme coefficients not units, contradiction. For e=0 the actual Laurent module is zero, hence that genuine connected closed oriented fiber would have genus zero. The earlier actual sphere-fiber argument at base (or equivariant refinement if initially fibering at a finite actual cyclic level) is available when W or Y genuinely fibers. Here we assert recognition directly only when W or Y is the supplied genuine fibered graph manifold; for an arbitrary other finite level we assert only the necessary genus-zero condition in the e=0 case, without an unproved descent of its bundle. Since all finite levels have b₁=1 the only primitive cohomology directions at a given such level are the two signs of its graph character.
+
+Consequently the combination of all finite graph Betti numbers equaling one never by itself implies graph fibering, even in this very low-rank normalized class or in the actual known-sphere example. No general source recognition, no arbitrary cyclic tower, and no geometric cancellation is concluded.
+
+Independent hostile WHOLE requested especially the symmetric two-row block calculation, the integer sign possibilities and the negative-e algebraic-integer root argument.
