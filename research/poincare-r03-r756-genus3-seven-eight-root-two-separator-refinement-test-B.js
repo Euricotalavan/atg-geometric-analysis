@@ -1,0 +1,10 @@
+function test(T){let{V,M:D,label,vertex,du}=T;
+function faces(V,D){let rho=[],f=[],F=[];V.forEach(L=>L.forEach((u,i)=>rho[u]=L[(i+1)%L.length]));for(let i=0;i<D.length;i++)if(f[i]===undefined){let L=[],u=i;do{f[u]=F.length;L.push(u);u=rho[D[u]]}while(u!==i);F.push(L)}return{f,F}}
+let Y=faces(V,D),E=du.map(x=>x.slice(3)),arr=(n,f)=>Array.from({length:n},(_,i)=>f(i)),pc=n=>{let c=0;while(n){c+=n&1;n>>=1}return c};
+for(let vs of [3,12,15]){let inc=arr(4,i=>i).filter(i=>vs>>i&1),base=[0,0,0];for(let i of inc)for(let u of V[i])base[Math.abs(label[u])-1]++;
+let allowed=E.flatMap(([u,v],i)=>(vs>>vertex[u]&1)&&(vs>>vertex[v]&1)?[i]:[]);for(let mask=1;mask<(1<<allowed.length);mask++){let m=pc(mask),cnt=base.slice(),S=[],es=[];for(let j=0;j<allowed.length;j++)if(mask>>j&1){let e=allowed[j],[u,v]=E[e];cnt[Math.abs(label[u])-1]-=2;S.push(u,v);es.push(e)}if(cnt.every(x=>x>2))continue;let p=arr(4,i=>i),root=i=>p[i]===i?i:p[i]=root(p[i]);for(let e of es){let[u,v]=E[e];p[root(vertex[u])]=root(vertex[v]);}if(new Set(inc.map(root)).size!==1)continue;
+S.sort((a,b)=>a-b);let map=new Map(S.map((u,i)=>[u,i])),V1=inc.map(i=>V[i].filter(u=>map.has(u)).map(u=>map.get(u)));if(V1.some(L=>!L.length))continue;let Z=faces(V1,S.map(u=>map.get(D[u]))),b=Z.F.length;if(b!==2-inc.length+m)continue;
+let R=E.filter(([u])=>!map.has(u)),G=arr(Y.F.length,()=>[]);for(let[u,v]of R){let x=Y.f[u],y=Y.f[v];G[x].push(y);G[y].push(x)}let ids=arr(Y.F.length,()=>-1),chi=[],block=new Set;for(let x=0;x<G.length;x++)if(ids[x]===-1){let k=chi.length,Q=[x];ids[x]=k;for(let u of Q)for(let v of G[u])if(ids[v]===-1){ids[v]=k;Q.push(v)}chi.push(Q.length)}for(let[u]of R)chi[ids[Y.f[u]]]--;for(let i=0;i<4;i++)if(!(vs>>i&1)){let r=ids[Y.f[V[i][0]]];if(V[i].some(u=>ids[Y.f[u]]!==r))throw Error("omitted face");chi[r]++;block.add(r)}if(b-chi.filter((c,r)=>c===1&&!block.has(r)).length===1)return{vs,es,cnt};
+}}
+return null}
+return test(T);

@@ -1,0 +1,7 @@
+
+const M=Function(mapSource)(),N=9,tuples=[[[2,2,2,3],[2,2,2,3],[2,2,5]],[[2,2,2,3],[2,2,2,3],[2,3,4]],[[2,2,2,3],[2,2,2,3],[3,3,3]]];
+function typed(type,fn){let v=Array(N).fill(-1),R=new Set(Array.from({length:N},(_,i)=>i));function go(lens){if(!lens.length){fn(v.slice());return}let i=Math.min(...R);R.delete(i);for(let k of [...new Set(lens)]){let L=lens.slice();L.splice(L.indexOf(k),1);function path(d,r){if(r===0){v[d]=i;go(L);v[d]=-1;return}for(let j of [...R]){R.delete(j);v[d]=j;path(j,r-1);v[d]=-1;R.add(j)}}path(i,k-1)}R.add(i)}go(type)}
+let out=[];for(let t of tuples){let p=[3,2,1,0,5,4,8,6,7]; // actual type 2,2,2,3 (three transpositions and one 3-cycle)
+let ret=0,conn=0,S=new Map();typed(t[1],q=>{let z=Array(N).fill(-1);for(let i=0;i<N;i++)z[p[i]]=q[i];let cyc=[],V=new Set(Array.from({length:N},(_,i)=>i));while(V.size){let i=Math.min(...V),k=0;do{V.delete(i);i=z[i];k++}while(V.has(i));cyc.push(k)}if(cyc.sort((a,b)=>a-b).join(',')!==t[2].join(','))return;ret++;
+let m=Array(6*N).fill(-1);function edge(a,c,d){let b=3*(N+d)+(3-c)%3,i=3*a+c;m[i]=b;m[b]=i}for(let i=0;i<N;i++){edge(i,0,i);edge(i,1,p[i]);edge(i,2,q[i])}let U=new Set([0]),L=[0];for(let v of L){for(let j=0;j<3;j++){let u=Math.floor(m[3*v+j]/3);if(!U.has(u)){U.add(u);L.push(u)}}}if(U.size!==2*N)return;conn++;
+let c=M.canonical(m),key=c.join(',');if(!S.has(key))S.set(key,M.extract(c))});out.push({t,passing:ret,connected:conn,rows:[...S.entries()].sort((a,b)=>a[0].localeCompare(b[0])).map(x=>x[1])})}return out
