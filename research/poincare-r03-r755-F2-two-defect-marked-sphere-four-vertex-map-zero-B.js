@@ -1,0 +1,1 @@
+let {enumerate,canonical}=Function(mapSource)(),R=[];for(let t of [[1,1,4,6],[1,3,4,4]]){let M=new Map,q=enumerate(4,[t],m=>{let a=canonical(m);M.set(a.join(","),a)});R.push({t,root:q.full,maps:[...M.values()]})}return R

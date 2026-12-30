@@ -1,0 +1,1 @@
+let {gen,canon}=Function(mapSource)(),R=[];for(let t of [[1,1,4,6],[1,3,4,4]]){let M=new Map,q=gen(4,t,m=>{let a=canon(m);M.set(a.join(","),a)});R.push({t,root:q.full,maps:[...M.values()]})}return R

@@ -1,0 +1,6 @@
+
+function lay(D){let R=[],N=[],off=[0];for(let[i,d]of D.entries()){let a=off.at(-1);off.push(a+d);for(let j=0;j<d;j++){R[a+j]=a+(j+1)%d;N[a+j]=i}}return{R,N,off}}
+function face(m,R){let F=[],S=new Set;for(let d=0;d<m.length;d++)if(!S.has(d)){let u=d,Q=[];do{Q.push(u);S.add(u);u=R[m[u]]}while(u!==d);F.push(Q)}return F}
+function gauge(m,D){let{R,N}=lay(D),best,key;for(let r=0;r<m.length;r++){let old=[],to=new Map,V=[];function put(d){let n=D[N[d]],a=old.length;V.push(n);for(let j=0;j<n;j++,d=R[d]){old.push(d);to.set(d,a+j)}}put(r);for(let i=0;i<old.length;i++)if(!to.has(m[old[i]]))put(m[old[i]]);let M=old.map(d=>to.get(m[d])),K=V.join(",")+"|"+M.join(",");if(key===undefined||K<key){key=K;best={D:V,m:M,K}}}return best}
+let M=new Map;function save(m,D){let{R,N}=lay(D);if(!m.some((d,i)=>N[d]!==N[i])||face(m,R).length!==1)return;let q=gauge(m,D);M.set(q.K,q)}
+for(let D of [[4,2],[3,3]]){let m=Array(6).fill(-1);function go(S){if(!S){save(m,D);return}let a=31-Math.clz32(S&-S),V=S^(1<<a);for(let b=a+1;b<6;b++)if(V&(1<<b)){m[a]=b;m[b]=a;go(V^(1<<b))}}go(63)}return [...M.values()].sort((a,b)=>a.K<b.K?-1:1).map(q=>{let{R,N}=lay(q.D),F=face(q.m,R),bip=q.m.every((d,i)=>N[d]!==N[i]);return{D:q.D,m:q.m,F,bip,native:F[0].map(d=>N[d])}})
