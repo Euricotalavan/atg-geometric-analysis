@@ -1,0 +1,71 @@
+{
+  "sources": [
+    {
+      "path": "poincare-r03-r778-seat4-X3-one-rare-physical-endpoint-parity-register-A.js",
+      "updated_at": "2026-12-30T11:35:15.339978Z",
+      "size_in_bytes": 2904
+    },
+    {
+      "path": "poincare-r03-r778-seat4-X3-one-rare-physical-endpoint-parity-register-B.js",
+      "updated_at": "2026-12-30T11:35:15.273773Z",
+      "size_in_bytes": 3653
+    }
+  ],
+  "parts": [
+    {
+      "path": "poincare-r03-r778-seat4-X3-one-rare-physical-endpoint-parity-register-raw-part01.txt",
+      "updated_at": "2026-12-30T11:35:21.405028Z",
+      "size_in_bytes": 45000
+    },
+    {
+      "path": "poincare-r03-r778-seat4-X3-one-rare-physical-endpoint-parity-register-raw-part02.txt",
+      "updated_at": "2026-12-30T11:35:21.422933Z",
+      "size_in_bytes": 45000
+    },
+    {
+      "path": "poincare-r03-r778-seat4-X3-one-rare-physical-endpoint-parity-register-raw-part03.txt",
+      "updated_at": "2026-12-30T11:35:21.430282Z",
+      "size_in_bytes": 45000
+    },
+    {
+      "path": "poincare-r03-r778-seat4-X3-one-rare-physical-endpoint-parity-register-raw-part04.txt",
+      "updated_at": "2026-12-30T11:35:21.525693Z",
+      "size_in_bytes": 45000
+    },
+    {
+      "path": "poincare-r03-r778-seat4-X3-one-rare-physical-endpoint-parity-register-raw-part05.txt",
+      "updated_at": "2026-12-30T11:35:21.420284Z",
+      "size_in_bytes": 45000
+    },
+    {
+      "path": "poincare-r03-r778-seat4-X3-one-rare-physical-endpoint-parity-register-raw-part06.txt",
+      "updated_at": "2026-12-30T11:35:21.437137Z",
+      "size_in_bytes": 45000
+    },
+    {
+      "path": "poincare-r03-r778-seat4-X3-one-rare-physical-endpoint-parity-register-raw-part07.txt",
+      "updated_at": "2026-12-30T11:35:21.400181Z",
+      "size_in_bytes": 24515
+    }
+  ],
+  "rawBytes": 294515,
+  "authorRun": {
+    "A_ms": 2738,
+    "B_ms": 3460,
+    "exactA": true,
+    "exactB": true,
+    "records": [
+      2,
+      28,
+      28,
+      2652
+    ]
+  },
+  "independentReplays": 2,
+  "rootReplay": {
+    "exactA": true,
+    "exactB": true,
+    "rawBytes": 294515
+  },
+  "scope": "Necessary combinatorial records only; not realizability. The independently reviewed compact geometric X>=4 theorem does not require this enumeration."
+}
