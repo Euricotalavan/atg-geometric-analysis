@@ -1,0 +1,13 @@
+let x=O.rows[4],g=x.gens,ro=x.remaining,br=x.marked,signs=[];
+for(let k=0;k<16;k++){let s={1:1};g.slice(1).forEach((v,i)=>s[v]=k>>i&1);let f=w=>w.reduce((u,e)=>u^s[Math.abs(e)],0);if(ro.every(w=>!f(w))&&!f(br[0])&&f(br[1]))signs.push(s)}
+if(signs.length!==1)throw Error("sign");let sign=signs[0];function red(w){let a=[];for(let e of w){if(a.at(-1)===-e)a.pop();else a.push(e)}return a}function inv(w){return w.slice().reverse().map(x=>-x)}
+let trans=[{},{}];for(let sh=0;sh<2;sh++)for(let j=0;j<g.length;j++){let v=g[j],h=sh^sign[v];trans[sh][v]=[h,j?2*j-1+sh:0];trans[sh][-v]=[h,j?-(2*j-1+h):0]}
+function rs(w,sh){let z=[],start=sh;for(let e of w){let [h,edge]=trans[sh][e];if(edge)z.push(edge);sh=h}if(sh!==start)throw Error("odd");return red(z)}
+let rel=ro.flatMap(w=>[rs(w,0),rs(w,1)]),mk=[br[0],[-2]].flatMap(w=>[rs(w,0),rs(w,1)]),ab=w=>Array.from({length:8},(_,k)=>w.filter(e=>e===k+1).length-w.filter(e=>e===-k-1).length),R=rel.map(ab),B=mk.map(ab);
+let T=rel.map(w=>w.slice()),Q=mk.map(w=>w.slice()),log=[],gens=[1,2,3,4,5,6,7,8];
+while(true){let b=null;for(let i=0;i<T.length;i++)for(let j=0;j<T[i].length;j++){let v=Math.abs(T[i][j]);if(v<3||T[i].filter(e=>Math.abs(e)===v).length!==1)continue;if(!b||T[i].length<b.l)b={i,j,v,l:T[i].length}}if(!b)break;let{i,j,v}=b,r=T[i],w=[...r.slice(j+1),...r.slice(0,j)];if(r[j]>0)w=inv(w);function sub(q){return red(q.flatMap(e=>e===v?w:e===-v?inv(w):[e]))}T=T.filter((_,k)=>k!==i).map(sub).filter(w=>w.length);Q=Q.map(sub);gens=gens.filter(e=>e!==v);log.push({v,w})}
+function count(n,even){let P=[],perm=Array.from({length:n},(_,i)=>i);while(true){let d=0;for(let i=0;i<n;i++)for(let j=i+1;j<n;j++)d+=perm[i]>perm[j];if(!even||d%2===0)P.push(perm.reduce((u,x,i)=>u|(x<<(3*i)),0));let k=n-2;while(k>=0&&perm[k]>perm[k+1])k--;if(k<0)break;let j=n-1;while(perm[j]<perm[k])j--;[perm[k],perm[j]]=[perm[j],perm[k]];perm.splice(k+1,n-k-1,...perm.slice(k+1).reverse())}
+let N=P.length,ix=new Map(P.map((p,i)=>[p,i])),mul=P.map(p=>P.map(q=>{let r=0;for(let i=0;i<n;i++)r|=((p>>(3*((q>>(3*i))&7)))&7)<<(3*i);return ix.get(r)})),inv=mul.map(r=>r.indexOf(0)),ct=[0,0,0,0],X={},seen=new Set;function ok(w){let u=0;for(let e of w){let v=X[Math.abs(e)];u=mul[u][e>0?v:inv[v]]}return u===0}
+for(let a=0;a<N;a++){if(seen.has(a))continue;let cl=new Set(P.map((_,k)=>mul[mul[k][a]][inv[k]]));cl.forEach(v=>seen.add(v));let m=cl.size;X[1]=a;
+for(let b=0;b<N;b++){X[2]=b;for(let c=0;c<N;c++){X[3]=c;if(!ok(T[0]))continue;for(let d=0;d<N;d++){X[5]=d;if(!ok(T[1]))continue;for(let e=0;e<N;e++){X[7]=e;if(!ok(T[2]))continue;ct[0]+=m;let l=ok(Q[0]),r=ok(Q[1]);if(l)ct[1]+=m;if(r)ct[2]+=m;if(l&&r)ct[3]+=m}}}}}return{N,ct}}
+return {signs,rel,mk,R,B,log,gens,T,Q,counts:[count(3,false),count(5,true)]}

@@ -1,0 +1,8 @@
+function inv(w){return w.slice().reverse().map(x=>-x)}
+function red(w){let r=[];for(let x of w){if(r.at(-1)===-x)r.pop();else r.push(x)}return r}
+const perm=a=>a.length===0?[[]]:a.flatMap(x=>perm(a.filter(y=>y!==x)).map(p=>[x,...p]));
+const P=perm([0,1,2,3,4]).filter(p=>p.reduce((n,x,i)=>n+p.slice(i+1).filter(y=>y<x).length,0)%2===0),mul=P.map(a=>P.map(b=>P.findIndex(c=>c.join()==b.map(x=>a[x]).join()))),inverse=mul.map(x=>x.indexOf(0));
+function maps(r,s){let e=0;function ev(w,p){let t=0;for(let x of w)t=mul[t][x>0?p[x]:inverse[p[-x]]];return t}for(let a=0;a<60;a++)for(let b=0;b<60;b++)for(let c=0;c<60;c++)for(let d=0;d<60;d++){let p=[0,a,b,c,d];if(!ev(r,p)&&!ev(s,p))e++}return e}
+function gcd(a,b){return b?gcd(b,a%b):Math.abs(a)}
+return O.rows.slice(0,4).map((x,j)=>{let [Y,a,c]=x.gens,signs=[];for(let A of [0,1])for(let C of [0,1]){let S={[Y]:1,[a]:A,[c]:C},f=w=>w.reduce((z,e)=>z^S[Math.abs(e)],0);if(!f(x.remaining[0])&&!f(x.marked[0])&&f(x.marked[1]))signs.push([A,C])}if(JSON.stringify(signs)!=="[[0,0]]")throw Error("sign");function rs(w,sh){let z=[];for(let e of w){let i=x.gens.indexOf(Math.abs(e));if(i===0)sh^=1;else z.push(Math.sign(e)*(2*i-1+sh))}return z}function red(w){let a=[];for(let e of w){if(a.at(-1)===-e)a.pop();else a.push(e)}return a}
+let r=red(rs(x.remaining[0],0)),s=red(rs(x.remaining[0],1)),abel=w=>[1,2,3,4].map(k=>w.filter(e=>e===k).length-w.filter(e=>e===-k).length),v=abel(r),vv=abel(s),cap=red(r.map(e=>Math.sign(e)*[0,1,2,1,2][Math.abs(e)]));return {j,gens:x.gens,signs,r,s,v,vv,cap,A5:maps(r,s)}})

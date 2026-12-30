@@ -1,0 +1,8 @@
+function one(O){let D=38,K=84,M=7,outer=O.outer,hole=O.hole;let fs=O.faceWords.map(x=>x.word);
+function find(i,j,par){let q=[{f:i,es:[],faces:[i]}],seen=new Set([i]);while(q.length){let a=q.shift();if(a.f===j)return a;for(let e of fs[a.f])if(Math.abs(e)<=K&&(Math.floor((Math.abs(e)-1)/M)+1)%2===par){let t=fs.findIndex(f=>f.includes(-e));if(t<0)throw Error("missing edge mate");if(!seen.has(t)){seen.add(t);q.push({f:t,es:[...a.es,Math.abs(e)],faces:[...a.faces,t]})}}}throw Error("no dual route")}
+function pos(f,e){let i=f.indexOf(e);if(i>=0)return i;i=f.indexOf(-e);if(i<0)throw Error("bad entry");return (i+1)%f.length}
+function seg(f,i,j){let r=[];while(i!==j){r.push(f[i]);i=(i+1)%f.length}return r}
+function path(out){let w=[],n=0;for(let k=0;k<out.es.length;k++){let f=fs[out.faces[k]],e=out.es[k];w.push(...seg(f,n,pos(f,e)));let g=fs[out.faces[k+1]];n=pos(g,e)}w.push(...seg(fs[out.faces.at(-1)],n,0));return w}
+function inv(w){return w.slice().reverse().map(x=>-x)}function red(w){let r=[];for(let x of w){if(Math.abs(x)==1)x=1;if(r.length&&(r.at(-1)==-x||x===1&&r.at(-1)===1))r.pop();else r.push(x)}return r}
+function simpl(w){let r=w.filter(e=>!O.tree.includes(Math.abs(e))).map(e=>Math.sign(e)*O.gen[Math.abs(e)]);r=red(r.flatMap(x=>Math.abs(x)>=D?(x>0?O.tipWords[Math.abs(x)-D]:inv(O.tipWords[Math.abs(x)-D])):[x]));for(let {v,word} of O.log)r=red(r.flatMap(x=>x===v?word:x===-v?inv(word):[x]));return r}
+let routes=[find(outer,hole,0),find(outer,hole,1)],paths=routes.map(path),loop=[...paths[0],...inv(paths[1])];return {routes,paths,loop,words:paths.map(simpl),T:simpl(loop),B:O.marked[0]}}return O.rows.slice(0,4).map(one)
