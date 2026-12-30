@@ -1,0 +1,15 @@
+# Every actual complete lowest torus of defect at most ten has one of forty-three exact oriented cap maps
+
+R756 portable necessary map register, AUTHOR. Supply actual unmarked complete normalized torus X at lowest level, genus1, actual trivalent physical cap side/corner graph, cap-bearing n>0 even true ordinary vertices, even actual cap lengths≥4 (no-digon complete guard), true ordinary selected-point correspondence. Actual lower local defect δ=n≤10. Then its actual oriented cellular map with exact physical cap side and ordinary covering role register is among the 43 canonical maps below. No realization claim, no compact torus topology inference and no source recognition.
+
+By genuine Euler for cubic cellular cap torus, cap count r=n/2 and total real cap rim length3n. Thus each cap half-length at least2 and sum=3r. Enumerate ALL length multisets by sorted r-tuples of these half-lengths, equivalently distribute exactly r nonnegative integer positive excess increments among r cap disks before adding the base2. Complete generic independently reviewed rooted oriented map discovery A/B @22:06:52.775142Z2578B and @22:06:52.770393Z2783B retain the connected actual oriented maps with exactly the respective cap face lengths (orientation-preserving actual dart canonicalization), compute full literal physical cap side involution, actual corner labels and foot role orbit data as before. Actual cellular Euler gives genus1 automatically for the retained maps. All mathematical actual necessary inputs lie in this overdomain; no claim that all formal maps occur for a branch presentation.
+
+Exact rows by local n:
+- 2: (6) one map, rooted1.
+- 4: (4,8) one, (6,6) one; rooted3,3.
+- 6: (4,4,10) one, (4,6,8) one, (6,6,6) two; rooted9,9,4.
+- 8: (4,4,4,12) two, (4,4,6,10) one, (4,4,8,8) five, (4,6,6,8) one, (6,6,6,6) three; rooted20,12,45,12,7.
+- 10: (4,4,4,4,14) two, (4,4,4,6,12) three, (4,4,4,8,10) three, (4,4,6,6,10) eight, (4,4,6,8,8) five, (4,6,6,6,8) one, (6,6,6,6,6) two; rooted30,75,60,150,75,15,6.
+Total 43 canonical maps, 536 rooted discoveries, across 18 exact cap-length sets. Every full map's actual orbit-degree register is retained as an actual necessary ordinary covering type from the true corner transfer, not inferred from homology or unspecified ordinary monodromy.
+
+Exact support stem research/poincare-r03-r756-complete-lower-torus-defect-through-ten-map-register- A.js @00:43:43.138617Z475B, B.js @00:43:45.124669Z460B, raw.json @00:43:47.286514Z32767B. A enumerates sorted half-length partitions of3r with lower bound2 and invokes pinned actual generic A; B independently distributes excess r among r cap lengths atop4 and invokes pinned actual generic B. Both exact full literal raw, same actual canonical maps sorted by comma key.localeCompare, full get/extract fields. Invoke Function("mapSource",source)(respective pinned generic mapSource). This is a reusable exact local input for pure toroidal and mixed spherical/toroidal F0≤10 charts, not a global chart generation/forcing theorem. Independent whole/fresh requested.
