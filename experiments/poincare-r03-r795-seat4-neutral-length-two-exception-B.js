@@ -1,0 +1,10 @@
+function perms(a){let res=[];function rec(i){if(i===a.length){res.push(a.slice());return}for(let j=i;j<a.length;j++){[a[i],a[j]]=[a[j],a[i]];rec(i+1);[a[i],a[j]]=[a[j],a[i]]}}rec(0);return res}
+let inv=d=>d[0]==="+"?"-"+d.slice(1):"+"+d.slice(1),out=[];
+for(let et of [0,1]){
+let pairs=et===0?[[0,1],[0,1],[1,2],[2,3]]:[[0,1],[1,2],[1,2],[2,3]],hits=[[],[],[],[]];pairs.forEach(([i,j],k)=>{hits[i].push(k);hits[j].push(k)});
+let opts=hits.map((a,i)=>perms(a).filter(w=>!(et===0&&i===0&&w.indexOf(0)>w.indexOf(1))&&!(et===1&&i===1&&w.indexOf(1)>w.indexOf(2))&&!(et===0&&i===2&&w.indexOf(3)>w.indexOf(2)))),stats=[0,0,0,0],rows=[];
+function build(W,mask){let E={},rot={},port={};for(let i=0;i<4;i++){let seq=["t"+i,...W[i].map(k=>"x"+k),"t"+(i+1)];for(let k=0;k<seq.length-1;k++){let id="e"+i+"."+k,u=seq[k],v=seq[k+1];E[id]=[u,v];(rot[u]??=[]).push("+"+id);(rot[v]??=[]).push("-"+id);if(u[0]==="x")((port[u]??={})[i]??={}).o="+"+id;if(v[0]==="x")((port[v]??={})[i]??={}).i="-"+id}}
+for(let [k,[i,j]] of pairs.entries()){let x="x"+k,a=port[x][i],b=port[x][j];rot[x]=mask&(1<<k)?[a.i,b.o,a.o,b.i]:[a.i,b.i,a.o,b.o]}
+let nx={},f={},F=0;for(let r of Object.values(rot))for(let i=0;i<r.length;i++)nx[r[i]]=r[(i+1)%r.length];for(let id of Object.keys(E))for(let d of ["+"+id,"-"+id])if(f[d]===undefined){let q=d;do{f[q]=F;q=nx[inv(q)]}while(q!==d);F++}if(F!==Object.keys(E).length-Object.keys(rot).length+2)return null;return f[rot.t0[0]]===f[rot.t4[0]]}
+function rec(W){if(W.length<4){for(let w of opts[W.length])rec(W.concat([w]));return}stats[0]++;for(let mask=0;mask<16;mask+=2){stats[1]++;let ok=build(W,mask);if(ok===null)continue;stats[2]++;if(ok)stats[3]++;rows.push({W,mask,ok})}}
+rec([]);rows.sort((a,b)=>JSON.stringify(a.W).localeCompare(JSON.stringify(b.W))||a.mask-b.mask);out.push({et,pairs,stats,rows})}return out;

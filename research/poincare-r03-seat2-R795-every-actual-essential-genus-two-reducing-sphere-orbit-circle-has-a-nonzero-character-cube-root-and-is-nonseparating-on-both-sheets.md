@@ -1,0 +1,37 @@
+# Every actual essential intersection circle of the genus-two reducing-sphere orbit is nonseparating on both sheets and a nonzero-character cube power
+
+Supply the actual original hyperbolic nonclassical reducing-bank setting and actual minimum-six-contact reducing sphere of
+[poincare r03 seat2 R793 the remaining nonclassical torus bank in the small transitive patch has a true solid torus complement and a six contact irreducibility residual](poincare-r03-seat2-R793-the-remaining-nonclassical-torus-bank-in-the-small-transitive-patch-has-a-true-solid-torus-complement-and-a-six-contact-irreducibility-residual.md),
+with the actual connected closed genus-two incompressible double F₀ and genuine regular δ-translates Fᵢ=δⁱF₀. Assume genuine pairwise transverse position; ORDINARY TRIPLE POINTS ARE ALLOWED. No global intersection minimum, clean annulus, or stabilizer of a particular circle is necessary for the following standalone theorem. The former pair-exchange-fixed-circle statement is a strict special case.
+
+For EVERY actual essential connected pairwise intersection circle c on Fᵢ∩Fⱼ:
+- it is NONSEPARATING on both actual participating genus-two surfaces;
+- its true projection to the original ordinary Y is represented, up to conjugacy and orientation, by a nonzero power u^{3k}, k≠0, of a primitive cyclic centralizer generator u in π₁Y with χ(u) not divisible by three;
+- therefore χ(p(c))≠0 integrally. In particular if χ restricts to zero on the actual F₀, then every actual pairwise intersection circle is inessential.
+
+This is a standalone actual character obstruction. It does not assert existence of an essential intersection, nor vanishing or nonvanishing of the entire character on F₀; the existence problem is treated independently. Neither a triple-free representative nor six-contact sufficiency in arbitrary models is asserted.
+
+## 1. Two actual free homotopies, without a setwise circle stabilizer
+
+By cyclic relabelling and changing orientation if necessary take c⊂F₀∩F₁. Both surfaces inject π₁ into R₂ and W, hence essential on one implies essential on the other. Actual coorientations of the Fᵢ are the orientations toward their corresponding compact inner banks; δ cyclically preserves them, and τ=δh swaps F₀ and F₁ and their coorientations. Give every actual component of F₀∩F₁ its genuine oriented tangent from these two ordered normals. Let c' be the actual circle τ(c), given its tangent from the SAME ordered pair (F₀,F₁), not the τ-transported orientation. The action τ preserves ambient orientation but switches the two ordered normals. Thus, as oriented parametrized loops up to orientation-preserving reparametrization,
+                 δ⁻¹c' = −h(c),       δ⁻¹c = −h(c')
+on the actual F₀. The second equality uses τ²=1 and the same orientation fact applied to the other actual circle. The curves need not be distinct, and neither homotopy below requires disjointness of c with a δ translate. Ordinary triple points on a curve cause no ambiguity because it remains a transverse intersection-circle component of its own ordered surface pair.
+
+Use the exact classical genus-two hyperelliptic fact: A. Haas and P. Susskind, The geometry of the hyperelliptic involution in genus two, Proc. AMS 105 (1989) 159–165, Theorem 1 p.159, https://scispace.com/pdf/the-geometry-of-the-hyperelliptic-involution-in-genus-two-36fv449p4o.pdf#page=1 . For any essential oriented simple loop d in the actual genus-two F₀, the actual hyperelliptic h sends d to the oriented free homotopy class of d if separating, and of −d if nonseparating. To apply the geodesic statement choose an h-invariant metric in the actual conformal class and its hyperbolic uniformization. The claim then concerns the actual oriented free homotopy class of every simple circle, not only a geodesic or a special representative.
+
+Define ε(d)=−1 for separating d on F₀, +1 for nonseparating d. The two oriented loop equations above now give actual oriented free homotopies on F₀
+                 δ⁻¹c' ≃ ε(c)c,       δ⁻¹c ≃ ε(c')c'.
+Translate the second by the genuine δ⁻¹ deck transformation to F₂ and concatenate with the first. This produces an ACTUAL free homotopy in W between the oriented c and ε(c)ε(c')δ⁻²c. In detail δ⁻²c ≃ ε(c')δ⁻¹c' ≃ ε(c')ε(c)c. Transported signs mean orientation reversal of a loop, not a multiplication in homology. The concatenated homotopy is allowed to run on the actual two different embedded surfaces F₀,F₂; its intermediate loop is the same physical δ⁻¹c' shared by these surfaces. The essential topological point is the two-step return of the actual SAME c with nontrivial cyclic deck displacement δ⁻²=δ. No invariance of c under τ or a presumed parallelism of different intersections on one surface is used.
+
+## 2. True axis obstruction, actual character and separation veto
+
+Project via the genuine unbranched cyclic covering p:W→Y (deck δ). The old actual c represents a nontrivial loxodromic because the participating surfaces inject π₁ into W and W covers the actual closed hyperbolic Y. If ε(c)ε(c')=−1, the concatenated projected homotopy would conjugate this nontrivial loxodromic to its inverse, because p(δ⁻²c) is the SAME projected oriented loop as p(c). This is impossible in a torsionfree discrete orientation-preserving hyperbolic three-manifold group: an axis-end-swapping conjugator has order two, as follows immediately in PSL₂(C) by placing the two ends at 0,∞ and writing z↦a/z. Thus the product of the two signs is +1.
+
+Now choose compatible circle parametrizations of the actual positive free homotopy from c to δ⁻²c, so the terminal basepoint is precisely δ⁻² of the initial basepoint. This can be done by a terminal circle parameter adjustment or actual path within that circle. Its projected basepoint track is a genuine loop w in Y with nonzero χ(w) modulo three, exactly from the cyclic deck displacement δ⁻². The projected two oriented end loops agree as based loops. Hence w centralizes the nontrivial element p(c). The torsionfree discrete cocompact hyperbolic group's centralizer of a nontrivial loxodromic is infinite cyclic: both axis ends must be fixed, translations form a discrete subgroup of R (otherwise bounded rotations and differences give elements approaching identity), and its discrete rotation kernel is trivial by torsion-freeness. Let u be the generator. Write p(c)=u^q, w=u^r, where q≠0.
+
+Then χ(w) not divisible by three implies χ(u) not divisible by three. Since c closes upstairs in the genuine covering W determined by reduction of χ, one has χ(p(c)) divisible by three, so q is divisible by three. In particular χ(p(c))=qχ(u) is a NONZERO INTEGER. This is an actual integral loop obstruction, not just mod-three notation for a curve matrix.
+
+An essential separating circle on either actual F₀ or F₁ is zero in the integral homology of that orientable closed surface; its χ after inclusion and p projection would therefore be zero. The nonzero integral result forbids either separating type. This also excludes directly the putative both-separating row with ε(c)ε(c')=+1. The type of c' on F₀ agrees with the type of c on F₁ by the actual τ homeomorphism, so this argument covers all cases. Every essential circle on every pair is thus nonseparating on both, has the stated cube-power centralizer register and nonzero χ. The former τ-invariant single-circle conclusion is a strict special case.
+
+
+The assertion applies to every actual essential circle, and neither proves that such circles exist nor asserts that a curve is primitive in the ambient group.
