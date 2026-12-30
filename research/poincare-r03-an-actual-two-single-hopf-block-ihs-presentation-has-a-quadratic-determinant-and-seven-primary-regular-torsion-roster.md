@@ -1,0 +1,21 @@
+# An actual two-single-Hopf-block IHS presentation has a quadratic determinant and seven-primary regular torsion roster
+
+R773 derivative of the genuine paired-link two-unknot normalization and the marked graph-generator merger. Supply a genuine two-color model of an integral homology sphere Q in which EACH labeled surface is a standard once-punctured-torus stabilized disk (one real zero-framed Hopf pair of each color, not arbitrary genus). Use the actual paired core coordinates from the relative filling theorem [relative filling theorem](poincare-r03-seat3-R773-every-integral-homology-sphere-has-an-actual-two-unknot-standard-stabilized-disk-model-via-paired-zero-hopf-surgery.md), and exact regular cyclic register [cyclic regular register](poincare-r03-seat3-R773-the-actual-two-color-splitting-surface-model-has-an-exact-cyclic-regular-tower-and-integral-sign-homology-register.md). In these actual bases orient the two members of each Hopf pair to have mutual linking +1; then the genuine symmetric Seifert blocks are H=[[0,1],[1,0]], and write the actual mixed linking matrix L=[[a,b],[c,d]]. The two core vectors are actual surface homology basis classes, and cross-linking is unchanged by their small pushoffs in each disjoint N block.
+
+Let e=(ad−bc)/2. Then e is an integer, and necessarily
+       det K=+1,   ad=e(e+1),   bc=e(e−1),
+       |det L|=2|e|,
+where K=[[H,L],[Lᵀ,H]] is the actual source surgery matrix. The actual finite common torsion A of the regular W and its intermediate double Y has order 1+48e²; it is cyclic or isomorphic to Z/7 ⊕ Z/((1+48e²)/7). The latter option can occur only if e≡±1 mod49, with the actual divisibility of all three specified Schur entries by 7. The actual two-color knot-merger theorem [knot merger](poincare-r03-seat3-R773-the-actual-two-unknot-surface-model-admits-a-graph-generator-dihedral-knot-merger-with-an-exact-determinant-register.md) therefore gives an actual same-source classical knot of determinant 3(1+48e²) for every allowed local cap parameter. If e=0, the original mixed L has rank at most one and this supplies a determinant-three knot and integral-homology-sphere regular completion after the merger. Neither e=0 nor the existence of this p=q=1 branch for arbitrary Q is asserted.
+
+## Proof in the actual paired-core coordinates
+
+H inverse equals H and det H=−1. Let s=ad+bc and Δ=ad−bc. Direct multiplication gives
+  LᵀHL = [[2ac,s],[s,2bd]],
+  det K = det H · det(H−LᵀHL) = 1−2s+Δ².
+Since the given source is an IHS, det K=±1 by the actual surgery homology. Thus Δ² equals 2s or 2s−2. In either case Δ is even. Since s≡Δ mod2, s is itself even. If Δ=2e, case det K=−1 would give 2s=4e²+2 and thus odd s, contradiction. Hence det K=1 and s=2e². Solving s±Δ=2ad or 2bc gives the claimed products.
+
+The genuine cyclic regular register uses M=[[H,2L],[2Lᵀ,H]]. Since the upper-left H is integrally unimodular, ordinary integral row and column operations identify coker M with that of the actual Schur matrix
+  P=H−4LᵀHL = [[−8ac,1−8e²],[1−8e²,−8bd]].
+Its determinant is −(1+48e²) (equivalently det M=1−8s+16Δ²=1+48e²). Thus the Smith invariants are r=gcd(8ac,8bd,1−8e²)>0 and (1+48e²)/r. Since 1−8e² is odd, r is odd. Also r divides det P and hence (1+48e²)+6(1−8e²)=7. Consequently r=1 or7 exactly. In the latter case r² divides det P by the Smith divisibility (or all entries divisible7), so 1+48e²≡0 mod49. As 48≡−1 mod49, e²≡1 mod49, i.e. e≡±1 mod49 by the coprime factors e−1,e+1 at odd prime 7. This condition is necessary, while the displayed three entry divisibilities give the exact r criterion. No realization claim for every matrix or e is needed. For e=0, the odd mixed offdiagonal of P is 1, and det P=−1, giving trivial A.
+
+In the paired two-unknot model W,Y have first homology Z⊕A, not necessarily integral homology spheres. The actual graph-generator dihedral knot merger removes the free generator in W and replaces the quotient free generator by a 3-primary Z/3 in Y, so its determinant is exactly 3|A| as claimed. This is the precise genuine low-genus two-color register; no conclusion from algebra alone about simple connectivity, actual compression, or the existence of a smaller genus presentation.
