@@ -1,0 +1,25 @@
+# The actual classical pencil has one branch knot; unit discrepancy forces even framing
+
+Supply the genuine two-match-region pants and actual bank involutions of
+research/poincare-r03-seat4-R816-the-actual-two-tip-bearing-match-regions-give-a-single-bounding-pair-discrepancy-and-exact-lens-tip-parity.md @06:07:08.927096Z15354B
+in a true adjacent both-rare one-knot threefold chart. Use the exact physical surgery pencil
+research/poincare-r03-seat3-R816-the-actual-two-match-region-bounding-pair-discrepancy-produces-a-marked-symmetric-surgery-square-over-a-known-unknot-and-an-infinite-classical-double-pencil.md @06:09:34.058838Z11984B.
+Then in EVERY actual diagonal Q(n+j,j), the lower branch set of its actual classical double quotient is one genuine knot, not a possibly disconnected link. Consequently nL is even, where L is the actual common surface framing of b,c in the original Q.
+
+In the actual two-mutual-contact subclass, the independently derived unit discrepancy |n|=1
+research/poincare-r03-seat4-R816-the-actual-two-contact-rare-lens-residual-has-a-unit-bounding-pair-twist-discrepancy-by-a-real-double-cap-path-comparison.md @06:10:57.195220Z17004B
+now forces L even. Thus both actual single-diagonal integral surgery targets from the ORIGINAL Q have odd signed numerators 1+L and L-1, up to the uniform sign convention and interchanging b,c; none has H1 rank one or even order. The two single diagonal targets have orders |L+1|,|L-1|, differing by two if L !=0, with L even. If L=0 both genuine targets are classical-doubled IHS and the two actual surgeries are opposite signed units (one on each physical rim). These are genuine parity and shape constraints, not assertions of lens, rank or spherical type.
+
+## Actual endpoint cycle
+
+In the actual rare-recess construction of the two bank involutions, the real fixed arcs in each quotient ball are EXACTLY the common physical branch strings of that original bank. Indeed the common double component is the actual ordinary double of the old trivial common-string ball; its deck fixed arcs project to precisely those physical strings. The two attached actual extra balls are exchanged and contribute no fixed arcs. On the positive Heegaard boundary the fixedpoint labels are exactly all old branch tips except the two positive rare tips p,q, and on the negative all except its two rare tips p,s. Thus the 2b-3 old remaining tip labels are actual common fixedpoints of both involutions, sitting inside the two literal S_e,S_o; the positive bank has the one extra actual fixedpoint over s and negative over q, both in the genuine complementary pants W.
+
+For the genuine classical diagonal gluing, use the literal relative conjugacy A on W and identity on S_e,S_o from the pants theorem. It fixes each of those 2b-3 shared actual fixedpoints, and must send the UNIQUE extra negative fixedpoint to the UNIQUE positive one. This follows from exact conjugacy of actual involutions, not a permutation of independently named endpoints. The genuine commuting symmetric collar adjustments of T_b^j T_c^j have support disjoint from the actual branch fixedpoints, so they preserve precisely this endpoint identification for every integer j. We may use these actual gluing representatives to read the branch graph directly, independent of the later isotopy to the surgery convention.
+
+The original actual one-knot bridge endpoint graph is a single alternating cycle of the positive and negative matching edges on the 2b physical branch tips. The two removed rare matching edges are the consecutive edges r(p,q),R(p,s), sharing p. Their deletion and removal of the now isolated p leaves the genuine connected single path from q to s running through every other original tip. The quotient gluing just described identifies q with s, and keeps every other physical endpoint. The resulting actual branch graph has exactly one cyclic component. The arcs in its two actual known quotient balls are the very common arcs above, so the branch locus is a single genuine knot in the actual known S3. No inference from an abstract link determinant is made to get this component count.
+
+The ordinary double branched cover of a classical knot in S3 has H1 over F2 equal to zero (standard mod-two double-cover formula dim=c-1, e.g. the elementary Fox 2-coloring or Smith sequence computation). Apply this to the actual Q(n+j,j), whose full cyclic integral presentation was proved with actual peripheral marks in the preceding surgery pencil:
+    H1(Q(n+j,j);Z)=Z/(1+L(n+2j)).
+Its mod-two rank must vanish. Hence 1+nL is odd and nL even. For the actual |n|=1 case L is even. Plugging into the actual two single-surgery signed coefficients (1+nL)/n and (1-nL)/(-n) yields the stated integral odd pair (up to the uniform signed ordering). In particular the earlier examples permitting order two or zero in a hypothetical arbitrary two-match pencil are EXCLUDED for this unit actual one-knot row.
+
+Independent hostile WHOLE requested especially actual fixed arc endpoint graph through the relative pants conjugacy and symmetric twist adjustment, distinguishing actual knot branch from a bare determinant.
