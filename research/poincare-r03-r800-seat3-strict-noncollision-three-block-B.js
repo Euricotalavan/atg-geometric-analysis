@@ -1,0 +1,6 @@
+let rows=[];for(let len=6;len<=14;len+=2)for(let mask=0;mask<2**len;mask++){if(mask&1)continue;let w=Array.from({length:len},(_,i)=>(mask>>i)&1);if(w.at(-1)!==1)continue;let runs=[1];for(let i=1;i<len;i++){if(w[i]===w[i-1])runs[runs.length-1]++;else runs.push(1)}if(runs.length!==6)continue;let c=[0,1,2],es=[],N=[0,0,0],lk=[0,0,0];for(let j of w){let k=j?2:0;es.push([j,c[k],c[1]]);N[c[k]]++;lk[c[j]+c[j+1]-1]+=j?-1:1;[c[j],c[j+1]]=[c[j+1],c[j]]}if(c.join()!=="0,1,2")continue;
+for(let V=0;V<3;V++){let R=[0,0,0],Wp=[0,0,0],Wm=[0,0,0],sw=0,n0=0;for(let k=0;k<len;k++){let [j,col,mid]=es[k];if(col===V){let [J,C]=es[(k+1)%len];if(J===j){R[C]++;let a=j?Wm:Wp;a[C]++;a[V]++}else{sw++;(j?Wp:Wm)[C]++}}else if(mid!==V){n0++;(j?Wm:Wp)[col]++}}
+if(sw!==2||n0!==2)continue;let m=0,n=0,ok=true;for(let i=0;i<3;i++)if(i!==V){if(N[i]<2)ok=false;if(R[i])m+=N[i]-2;else n+=N[i]-2}if(!ok||m>2||m===2&&n>0)continue;
+let ref=false;for(let i=0;i<3;i++){let f=i,g=i+3;if(runs[f]%2===0&&runs[g]%2===0&&runs[(f+1)%6]===runs[(f+5)%6]&&runs[(f+2)%6]===runs[(f+4)%6])ref=true}
+rows.push([runs,V,N,R,lk.map(x=>x/2),Wp,Wm,ref])}}
+return rows.sort((x,y)=>{for(let i=0;i<6;i++)if(x[0][i]!==y[0][i])return x[0][i]-y[0][i];return x[1]-y[1]});
