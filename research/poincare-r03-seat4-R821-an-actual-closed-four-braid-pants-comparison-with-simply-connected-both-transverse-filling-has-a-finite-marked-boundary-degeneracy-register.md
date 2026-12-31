@@ -1,0 +1,42 @@
+# Actual four-braid pants comparison: necessary finite boundary-degeneracy register for the original two-transverse-cap source
+
+Supply the actual four-through closed-four-braid pants comparison of
+research/poincare-r03-seat4-R820-the-actual-genus-three-unit-rare-defect-with-two-four-through-clear-rims-has-a-genuine-closed-four-braid-comparison-and-a-two-bordered-torus-suspension.md,
+the actual one-knot lower branch, and the genuine unit discrepancy n=±1, with the original Q simply connected. Suppose the actual lower disk braid monodromy (on the capped punctured sphere with four moving marked branch points and one fixed axis point) is pseudo-Anosov. No such monodromy or four-through condition is asserted for arbitrary raw charts.
+
+Then there is a positive integer p∈{1,2} and a signed integer k such that, in the genuine comparison marks (β_b,λ_b^S),(β_c,λ_c^S) projecting to the actual lower axis meridian and page-rim slopes, the original actual pseudo-Anosov suspension has the coherently time-oriented full cusp degeneracy multicurves
+                 δ_b=pβ_b+kλ_b^S,  δ_c=pβ_c+kλ_c^S,
+using matching basis orientations lifted from the lower axis boundary. In particular
+                 min(|k+np|, |k|) ≤ 1.
+For n=+1, the possible k are exactly within the following necessary lists (not promised realizable):
+           p=1: −2,−1,0,1;
+           p=2: −3,−2,−1,0,1.
+For n=−1 negate these lists. This is an exact restriction on the actual marked rotation numerator, equivalently the denominator-p unreduced boundary fractional twist register k/p in the genuine comparison marking. It is not merely a bound on the distance from the primitive underlying slope, and not a genus, geometric wrapping, |L| or source recognition theorem.
+
+## 1. Actual prongs and genuine lifted suspension
+
+Cap the genuine lower disk boundary to a marked puncture. Since the actual closed braid is one knot, its four moving branch punctures form one actual permutation orbit; their pA singular stable prong counts are equal, say m. Write p for the positive stable-prong count at the fixed exterior marked puncture. The classical measured-foliation Euler formula on the sphere implies
+     4(2−m)+(2−p)+Σ_int(2−p_j)=4
+with each interior singularity p_j≥3, so m=1. Then p=2 with no other singularity, or p=1 with exactly one interior 3-prong singularity. This elementary calculation also appears in the independently derived marked affine two-prong result
+research/poincare-r03-seat3-R821-an-actual-outer-two-prong-pseudo-anosov-four-braid-pants-square-has-a-primitive-fixed-point-displacement-and-recognizes-the-source-at-linking-two.md,
+but does not need its affine conclusion.
+
+The actual page is the genuine branched double of the lower disk over the four marked tips. Pull back the measured foliations of the actual lower punctured sphere representative, blowing up the exterior point to the actual lower boundary. Each actual simple branch lift of a one-prong turns it into an ordinary two-prong point, hence a regular point of the invariant foliations; every other interior singularity has at least three prongs. The two actual upper boundary rims are degree-one lifts of the common lower boundary and each has p stable prongs. The actual monodromy lift on the upper mapping torus is precisely the lift given by the true branch-cover bundle, and preserves each actual upper rim separately. Thus the actual interior X admits the lifted pA suspension; at the two removed cusp circles its local punctured-orbit models may have one or two prongs, which is allowed at removed ends. The stable/unstable foliations in the interior have no one-prong singularities. A boundary isotopy to the freely isotopic pA representative is implemented as an actual page mapping-torus identification and transports the original marked slopes; do not arbitrarily choose a new longitude.
+
+Both upper cusp tori map homeomorphically to the same actual lower torus, with the true comparison β_i projecting to the lower J meridian (time degree one) and λ_i^S to its preferred longitude (page rim). These are the physical marks of the earlier surgery-square theorem. The genuine upper deck exchanges them and the lifted flow is the pullback of the lower suspension at the ordinary axis boundary, so the two degeneracy classes have identical marked coefficients.
+
+## 2. Full degeneracy multiplicity and coefficient p
+
+Use the standard true degeneracy multicurve of the blown-up stable lamination, not a separately guessed longitude. On the blown-up boundary of a pseudo-Anosov suspension, the actual attracting periodic boundary rays and repelling periodic boundary rays alternate. The stable degeneracy loci are one entire family, i.e. one of these alternating families, with each closed orbit oriented by positive time. The intersection with an actual time fiber rim counts one point for each of that family's p boundary prongs. This can be seen by following the actual prong permutation around one suspension interval: its orbits close each after its orbit length, and their total orbit lengths are exactly p. Thus the total actual homology of the coherently oriented disjoint parallel family has coefficient p on β, whatever its orbit lengths. Write the other coefficient k∈Z in the actual chosen comparison basis. This is unreduced: when a prong permutation has several orbits, the components' multiplicities all contribute. The signed ratio k/p records the actual rotation relative to the chosen β, with a possible overall sign change if the meridian-longitude convention is reversed. The following inequality is independent of that convention when n is changed consistently.
+
+Primary check of the exact statement and conventions: Boyer–Gordon–Hu, *Recalibrating R-order trees and Homeo+(S¹)-representations of link groups*, J. Topology (2024), DOI 10.1112/topo.70005, §§2.2–2.3 https://londmathsoc.onlinelibrary.wiley.com/doi/full/10.1112/topo.70005 (literal degeneracy family, periodic boundary orbits, coefficients not necessarily coprime, FDTC ratio), §3 opening and §3.1 (the Fried extension criterion used next). Their description is exactly of the full family, not just the slope of one component.
+
+## 3. Original BOTH transverse cap slopes, not page caps
+
+The actual physical original Q is X(β_b−nλ_b^S, β_c), by the true marked unit pants surgery theorem
+research/poincare-r03-seat3-R816-the-actual-two-match-region-bounding-pair-discrepancy-produces-a-marked-symmetric-surgery-square-over-a-known-unknot-and-an-infinite-classical-double-pencil.md.
+Then the absolute algebraic intersections of the actual full degeneracy families with the two actual filling meridians are exactly |k+np| and |k|. If both are at least two, the actual filled Q supports a pseudo-Anosov flow, by D. Fried, *Transitive Anosov flows and pseudo-Anosov maps*, Topology 22 (1983), 299–303, §1 (boundary slope collapse and local extension), in the explicit multicusped formulation above (Boyer–Gordon–Hu §3.1, in which all isotropy orders are one). In particular one can extend the flow at each cusp independently: collapse the genuine torus meridian foliation transverse to the boundary flow; every filling core is an actual closed orbit with the permitted at-least-two prong count. This is the original supplied filling, not the symmetric ordinary double diagonal. The modern source is used for the exact formulation of the pre-PC dynamical result; no geometrization or PC recognition inference is used.
+
+A closed simply connected manifold cannot carry such a pseudo-Anosov flow. In particular the genuine orbit-space theorem Fenley–Mosher, *Quasigeodesic flows in hyperbolic three-manifolds*, arXiv:math/9507216v1, §4 Proposition 4.1, printed pp27–28, https://arxiv.org/pdf/math/9507216v1 (hypothesis on this proposition is a closed orientable manifold carrying a pseudo-Anosov flow, no hyperbolicity assumption on the proposition), states that the universal-cover orbit space is the plane. With trivial π1 the universal cover of the closed Q is compact, and its continuous orbit quotient cannot be the noncompact plane. Thus one of the two actual intersections must be ≤1. Substitution of n=±1 and p=1,2 gives the displayed finite necessary lists.
+
+No converse to the Fried criterion, no claim of dynamical filling extension with one-prong or zero-prong core, no upper bound on actual chart complexity. The remaining low-degeneracy rows require additional actual topology.
