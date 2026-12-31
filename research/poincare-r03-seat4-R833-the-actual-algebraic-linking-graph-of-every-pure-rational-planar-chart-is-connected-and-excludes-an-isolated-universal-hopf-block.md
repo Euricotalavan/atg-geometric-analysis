@@ -1,0 +1,35 @@
+# The actual linking graph of a pure rational planar chart is connected: isolated universal Hopf blocks are impossible
+
+This short independent argument bypasses the need for a geometric doubleton replacement at one particular globally selected minimum; the stronger portable geometric Hopf surgeries remain separate, useful if their local triple witnesses are supplied. It uses only the actual sphere-product page filling and the exact starting extremum assertions, not ordinary time degree one.
+
+Let X be an actual pure planar mapping torus with b≥2 physical boundary tori, one actual boundary rim per cusp, and actual primitive meridian caps μ_i giving an integral homology sphere Q. The core link orientations give genuine meridian/zero-longitude pairs μ_i,ℓ_i, and actual signed pairwise linking L_ij, L_ii=0. The real page character φ has m_i=φ(μ_i), c_i=φ(ℓ_i)=Σ_j L_ij m_j. Since the original boundary-time loop has φ-value 1, gcd(m_i,c_i)=1 on each cusp, so the true page-rim cap slope is (up to sign)
+    c_i μ_i−m_iℓ_i.
+No core disk-bound property is needed for the following topological register.
+
+## 1. Actual linking connectivity
+
+Capping ALL actual page boundary circles by the physical disk-bundle caps yields the actual oriented sphere bundle over the circle, hence the known S²×S¹. Extend the genuine original pure monodromy across its b real cap disks; its closed orientation-preserving sphere map is isotopic to the identity. Because H₁(X;Z) has the actual old meridian basis (Q is the true integral homology sphere), its integral relation matrix for these page caps is
+    P=diag(c_i)−L diag(m_i),
+with columns representing those primitive page slopes, up to harmless signs. Thus rank_Q P=b−1 and coker P≅Z. Symmetry of actual linking and c=Lm give P1=0 and m^TP=0. Form the algebraic support graph Γ_L on the actual b labels with edge ij if and only if actual L_ij≠0. If Γ_L had r≥2 components, P is block diagonal in those actual labels and annihilates the constant vector supported on each one, so dim_Q ker P≥r. This contradicts rank b−1. Therefore Γ_L is CONNECTED in every such actual chart. In particular a nonempty proper sublink with every outside algebraic linking zero is impossible, even if its geometry is nonsplit (this is not merely a consequence of local split balls).
+
+A leaf in Γ_L also has forced unit longitude character in the nonpage minimum. Assume b≥3 and all m_i≠0, and let i have just one actual algebraic neighbor j. Pick a third label k≠i,j; L_ki=0. Put d=gcd_{a≠i}|m_a|≥1. Its true c_k is a linear combination of those other m_a, hence d divides both m_k and c_k; cusp primitivity forces d=1. Also φ is primitive and coker P=Z with this quotient character, so image P=ker(m^T) over integers. By Bezout choose actual integral vector v with i coordinate 1 and m^T v=0 (the other m_a have gcd1). In row i of P every entry is divisible by c_i=L_ij m_j (indeed only the ii and ij entries are nonzero, with opposite values c_i and −c_i). Since v lies in its integral image, c_i divides 1. Thus |c_i|=1, and in particular |L_ij|=|m_j|=1. This direct proof is entirely equivalent to the weighted tree identity, but requires no matrix-tree theorem.
+
+## 2. The universal-pair elimination at the actual locality/split/max-large minimum
+
+Now use the exact starting class from the following companion proof:
+ [poincare-r03-seat2-R832_a_true_split_minimum_with_maximal_large_linking_pairs_has_only_singleton_and_hopf_pair_universal_blocks_and_an_exact_passive_page_cap_genus_budget](poincare-r03-seat2-R832_a_true_split_minimum_with_maximal_large_linking_pairs_has_only_singleton_and_hopf_pair_universal_blocks_and_an_exact_passive_page_cap_genus_budget.md)
+with its actual locality/split/maximal number of large linking pairs selection. This is an actual b-minimal rational planar disk-bound chart of the same hypothetical nonstandard irreducible simply connected Q. In this precise chart let U be universal integer-twist labels, B its complement. The cited exact result gives:
+- at least five labels in B by the earlier actual locality-minimum theorem;
+- every universal i is genuinely local Hopf or split with every other actual binding (true all-integer surgery legality, not arithmetic alone);
+- if universal i has two distinct true Hopf neighbours j,k then |L_jk|≥2, by the actual large twist and max-large-pair argument;
+- thus if i,j∈U are Hopf neighbours, neither has ANY other Hopf neighbour, since the other universal could not have absolute linking ≥2 to a third label.
+
+If such a universal Hopf pair i,j existed, all actual outside pairs of either label would then be genuine split pairs, hence algebraically L_ia=L_ja=0 for every a outside {i,j}. Since B supplies outside labels, {i,j} is a nonempty proper connected component of Γ_L. This contradicts §1. Consequently there are NO universal Hopf doubletons in this actual minimum. This deduction is independent of any additional triple split witnesses or alternating Euclidean surgery. It only uses the rigorous earlier max-large-linking theorem and the physically marked sphere-product relation rank.
+
+The same connectivity excludes a universal singleton with NO Hopf neighbour: such label would have zero linking to all remaining labels and be isolated in Γ_L. And if a universal label had exactly one true Hopf neighbour, it is an algebraic leaf, so |c_i|=1 by §1. Since its actual integer twists are all genuinely legal, choose k=−m_i/c_i and replace the actual cap by μ_i+kℓ_i, which is the primitive page rim. The same actual Q and all other actual disk-bound cores persist by universality, and absorb this literal page cap into the planar bundle, reducing b by one. That contradicts the first minimum. Therefore every universal label in this selected actual chart has AT LEAST TWO distinct true Hopf neighbours, all in B, and each pair of those actual neighbours has absolute linking at least two. This is stronger than the mere absence of U doubletons.
+
+The actual split-min decomposition previously supplied in the cited theorem now consists solely of singletons: the whole actual U is a genuine unlink in disjoint actual balls, not merely pairwise split. No universal i has |c_i|=1, by the same actual page-deletion legality. Accordingly the exact genus comparison by page surgery on this split family gives G+|U|≤|B|, as in the preceding geometric conclusion. This is a same previously verified passive genus bound; the NEW simpler element is the general connected support and unit leaf restriction and their true application to the minimum.
+
+## 3. Scope
+
+The rank and leaf result is unconditional for the actual pure rational planar bundle with IHS source (all m nonzero only for the leaf statement). The universal application uses the exact prior physical extrema and universal pair theorem, not arbitrary linking coefficients. It does not prove that any universal labels exist or that a bad nucleus can be eliminated. This shortcut is specific to the selected minimum; a portable geometric Hopf deletion would have a distinct scope.
