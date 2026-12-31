@@ -1,0 +1,6 @@
+let h=[1,0,0,0,0],x=[0,1,0,0,0],g=[x,[0,0,1,0,0],[0,0,0,1,0],[0,0,0,0,1]],q=[0,0,0,0,0],S=[1,0,1,-1,1];
+function map(i){return i<0?-1:g[i]}
+function read(seq,e,s){let v=q.slice(),z=0;for(let u of seq.concat([e],seq.slice().reverse(),[s])){if(u===-1){if(z!==0)z=3-z}else if(z<2){for(let j=0;j<5;j++)v[j]+=(z===0?1:-1)*u[j];z=1-z}}if(z!==0)throw Error("open");return v}
+function det(a){return a.length===1?a[0][0]:a[0].reduce((s,v,i)=>s+(-1)**i*v*det(a.slice(1).map(r=>r.filter((_,j)=>j!==i))),0)}
+let results=[];for(let d of DIRECT){let c=LOWER.canonical.map(JSON.parse).find(z=>z.row.rim.join()===d.key.rim.join()&&z.row.masks.reduce((a,b,j)=>a+(b<<(4*j)),0)===d.key.m);let p=d.good.find(z=>z.a===d.start*2).path.map(x=>x.split(":").map(Number));let inner=c.W.slice(4).map((w,j)=>{let q=[];for(let k=0;k<=w.length;k++){if(c.rare.includes((j+4)+"_"+k))q.push(-1);if(k<w.length)q.push(+w[k].split(":")[0])}return q});
+for(let phase of [-1,1])for(let sg of [-1,1]){let A=[];for(let j=0;j<4;j++){let o;if(j===0)o=[h.map(z=>phase*z),q];else{let n=5+2*j;o=d.w[n-6].map(k=>g[(k.split(":").map(Number).find(z=>z%2===0)-4)/2]);o.splice(p.find(v=>v[0]===n)[1],0,S)}A.push(read(o.concat(inner[j].map(map)),map(c.D[j]),j===0?q:g[j]))}let a=det(A.concat([[1,-sg,1,-1,1]])),b=det(A.concat([[-1,-sg,1,-1,1]]))-a;results.push({key:d.key.m,phase,sg,a,b,A})}}return results
