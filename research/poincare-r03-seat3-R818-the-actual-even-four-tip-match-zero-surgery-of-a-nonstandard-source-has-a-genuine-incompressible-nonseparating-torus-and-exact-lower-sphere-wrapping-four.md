@@ -1,0 +1,31 @@
+# Actual even four-tip mixed match: forced genuine genus-one knot, incompressible torus, and exact lower sphere wrapping four
+
+Supply an irreducible simply connected closed oriented actual Q, and the real even-match compression construction
+research/poincare-r03-seat3-R818-an-actual-even-match-region-in-a-mixed-rare-pants-chart-gives-a-genuine-separating-knot-zero-surgery-to-a-classical-double-of-the-sphere-product-and-a-marked-dual-core-swap.md.
+In particular supply the actual even match surface S_e with 2r tips, r≥1, the actual separating knot K spanning the genuine genus r−1 surface S, the exact preferred zero surgery Y=Q_0(K), the real degree-two branched map Y→S²×S¹ and its nonseparating compressed interface S_hat projecting to a genuine transverse sphere with 2r fixedpoints. All further claims use this particular constructed deck, not an arbitrary symmetry of the original Q.
+
+If Q is not homeomorphic to S³, then K is nonlocal, its exterior is irreducible and boundary-incompressible, and r≥2. If r=2, the actual minimal genus of K is exactly one, S_hat is an incompressible torus, and the actual branch link B in S²×S¹ has geometric sphere wrapping exactly four (the minimum transverse intersection count with an essential sphere in this known product). This concludes independently of instanton rank-minimal nonzero caps and of the original axis wrapping.
+
+## 1. K nonlocal
+
+Use the actual no-fake-ball theorem
+research/poincare-r03-seat3-R818-every-actual-ordinary-double-branched-cover-of-a-known-connected-sum-of-sphere-products-contains-no-fake-ball-by-genuine-finite-tree-cap-localization.md,
+proved by finite localization in the genuine universal-cover tree of punctured spheres and classical double cap completion, invoking Wang–Zhou Cor. 2 p.668. If K lies in an actual ball in Q, its zero filling leaves unchanged the compact complement of a slightly larger actual containing ball. This complement is a homotopy ball by van Kampen, excision, duality and simple connectivity of Q, and is embedded in Y. The invoked theorem makes it an actual ball. Gluing back the original ball then gives Q=S³, contrary to assumption. Therefore K is not local. In particular K cannot bound an embedded disk in Q, and r≥2.
+
+Any embedded sphere in E_K bounds an actual ball in Q by irreducibility. That ball cannot contain K by nonlocality, and hence is in the knot exterior, shrinking collars as needed. Thus E_K is irreducible. If its one torus boundary compresses, the compression plus the boundary collar gives a genuine solid torus minus an open ball, with an actual sphere interior boundary. Irreducibility gives the ball on its other side, because the side containing the original boundary torus is not an interior ball. This makes E_K a genuine solid torus. Restoring its actual meridian gives a genus-one union of two solid tori, and because Q has trivial first homology its meridian gluing has distance one; the actual standard torus gluing then gives S³. Hence E_K is boundary-incompressible. These arguments do not use recognition of an arbitrary simply connected sphere-bounded piece.
+
+For r=2, S is a genuine genus-one spanning surface. Minimal genus is not zero by nonlocality, so it is exactly one.
+
+## 2. Genuine nonseparating sphere veto
+
+Apply the portable exact theorem
+research/atg_r803_no_actual_zero_surgery_on_a_knot_with_irreducible_boundary_incompressible_exterior_in_a_simply_connected_source_can_contain_a_nonseparating_sphere.md.
+Its primary ingredients are Lidman–Pinzón-Caicedo–Zentner, Toroidal integer homology three-spheres have irreducible SU(2)-representations, Proposition 2.1(3), Theorem 1.3 (irreducible boundary-incompressible knot exterior in an actual IHS with vanishing unframed instanton homology), and Chen–Scaduto, Nilpotency in instanton homology, and the framed instanton homology of a surface times a circle, Corollary 1 (odd bundle on genus-zero surface forces vanishing). All actual hypotheses now hold. Hence Y has no embedded nonseparating sphere; its H1 and H2 are both Z by genuine zero surgery. In particular the actual S_hat when r=2 is incompressible: a compression of this torus along an actual essential curve would produce an embedded sphere homologous to the actual nonseparating torus, which represents a generator of H2. The sphere would be nonseparating, contradiction. No irreducibility of Y itself asserted.
+
+## 3. Exact geometric sphere wrapping in the known product
+
+Let f:Y→S²×S¹ be the actual oriented degree-two branched map previously constructed. Let V be any genuine transverse nonseparating sphere in the known lower product. Its integral class generates H2 and has primitive Poincaré dual u. Transversality gives the oriented preimage f^{-1}(V) as a closed oriented embedded surface (possibly disconnected if no branch hits), representing PD(f* u): this follows directly by local intersection counting along transverse loops in Y, choosing loops avoiding the branch locus. The pullback f* u is nonzero rationally because f has nonzero degree and Poincaré duality: pair u with a complementary rational class having nonzero integral and use the degree formula. Thus the sum of preimage components has nonzero homology.
+
+The number of genuine branch hits on V is even, since the double cover of its punctured sphere has total mod-two peripheral monodromy zero. If the number is zero, the preimage is the unbranched twofold cover of S², hence two sphere components, at least one with nonzero homology. If the number is two, the cover is the connected ordinary twofold branched sphere cover with two branchpoints and is again a sphere, with nonzero homology. Either gives an actual nonseparating sphere in Y, excluded above. Hence every such transverse sphere has at least four hits.
+
+When r=2, the actual lower sphere from the original marked separating compression has exactly four genuine branchpoints (three old tips on S and the one genuine new cap center). It is nonseparating: the two actual quotient banks are standard sphere products glued at both boundary spheres. This realizes the lower bound, so geometric sphere wrapping is literally four. The fixed link need not be known to be one component. Neither the genus-one knot exterior nor its zero-surgery dual is asserted to be fibered or equivariant. No general force into the four-tip case asserted.
