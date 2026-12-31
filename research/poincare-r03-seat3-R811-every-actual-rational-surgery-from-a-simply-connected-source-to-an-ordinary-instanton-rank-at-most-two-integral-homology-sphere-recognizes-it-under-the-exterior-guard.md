@@ -1,0 +1,13 @@
+# Every actual nonmeridional rational surgery to ordinary instanton rank ≤2 IHS recognizes the supplied SC source
+
+**Portable theorem.** Let Q be an actual oriented closed simply connected 3-manifold, and let an actual nonmeridional rational surgery on an actual knot K give an IHS N with ordinary instanton dimension at most2. Assume its actual exterior irreducible and boundary-incompressible, or N has no nonstandard simply connected closed connected-sum factor (e.g. actual irreducible nonSC target). Then Q is the known S³. No Casson invariant condition, no assumption the actual target is a known classical surgery, and no arbitrary forcing of a suitable N or knot.
+
+Indeed H1(N)=0 forces the actual surgery numerator |p|=1. If its true denominator d=1, apply the exact R811 ordinary rank-two unit recognition
+research/poincare-r03-seat3-R811-an-actual-ordinary-instanton-rank-two-integral-unit-restoration-from-a-simply-connected-source-recognizes-it-without-a-casson-guard.md @03:42:45.282157Z4394B.
+This theorem uses genuine general ordinary surgery triangles to obtain BOTH signed unit rank≤3, then actual opposite filtered complex duality forces genus-one fibration or prior unit rank recognition.
+
+If d≥2, the same exact Scaduto reduced-group formula and four-periodicity (Baldwin–Sivek II Theorem9.4, as in the preceding proof) give the actual IHS target framed rank≤3 from ordinary rank≤2. Apply the independent exact R811 nonintegral unit-numerator framed rank-three theorem
+research/poincare-r03-seat3-R811-an-actual-nonintegral-unit-numerator-surgery-to-a-framed-rank-at-most-three-homology-sphere-recognizes-the-simply-connected-source.md @03:39:42.800699Z4428B.
+It uses true general-IHS rational rank formula to force an actual rank-minimal signed unit integral surgery. Both branches recognize the original Q with precisely the same genuine exterior/no-fake-summand guard; the exterior compressible ST case is covered there directly.
+
+Thus any actual irreducible nonSC IHS of ordinary instanton dimension1 or2 is sufficient as a supplied nonmeridional rational target. Note the phrase 'dimension1 or2' is simply a bound on actual ordinary rank, not an assertion dimension1 occurs. No broad recognition of an arbitrary simply connected target of rank0 is used, and no new claim from ordinary instanton vanishing absent the exterior guard. This compact derivative uses the two exact R811 proofs and needs their independent review gates. It supersedes the earlier Casson-unit rational target result ONLY in this ordinary-rank≤2 subclass; the more general framed-next-minimal rank and Casson-moment theorem remains distinct.
