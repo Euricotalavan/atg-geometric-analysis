@@ -1,0 +1,19 @@
+# An actual hyperbolic mixed bank has at most twelve nonstandard simply connected integer pairs, and at most ten long pairs
+
+Assume the actual portable hyperbolic two-ended zero-transfer mixed bank D, with actual primitive common end identification (a,b), actual reflection exchanging ends, and literal slope family s_j=a+jb. Retain the prior true partial bank guards of the following exact finite-row theorem:
+- poincare-r03-seat2-R806-an-actual-hyperbolic-zero-transfer-mixed-solid-torus-double-has-at-most-twelve-short-integer-row-slopes-and-twenty-four-nonstandard-simply-connected-mixed-fillings.md @01:04:32.849707Z14631B.
+- poincare-r03-seat2-R807-an-actual-hyperbolic-mixed-bank-has-an-exact-two-cusp-resizing-register-with-at-most-ten-individually-short-integer-rows-and-a-distance-thirty-six-residual-bound.md @01:27:08.415199Z11159B.
+- poincare-r03-seat2-R807-an-actual-hyperbolic-mixed-filling-whose-two-cusp-slopes-have-length-at-least-six-has-both-cap-cores-of-infinite-order-by-a-marked-minimal-planar-map.md @01:36:28.809909Z15381B.
+- poincare-r03-seat2-R807-an-actual-irreducible-boundary-incompressible-integer-homology-solid-torus-has-at-most-one-su2-cyclic-homology-sphere-filling-by-direct-perturbed-instanton-nonvanishing.md CURRENT @01:49:34.347035Z8000B.
+
+For every row indexed by k having some nonstandard SC partner l (SC means simply connected, nonstandard means not homeomorphic to S³), the actual partial filling P_k=D(s_k,*) is an irreducible, boundary-incompressible integral homology solid torus, with actual free-end nullhomologous slope b, as proved in the first theorem by comparing the same actual P_k in its classical diagonal and the actual SC partner Q. The last theorem above now gives at most ONE SU(2)-cyclic partner in that row. This is independent of the irreducibility of the longitude-filled row and does NOT require the partial bank to be nonSeifert or hyperbolic. Therefore the actual nonstandard unordered pairs form a matching on the integer row set: no two such pairs share an index. Also if k≠l for such a pair, each true equal diagonal at k and at l has an irreducible SU(2) representation, since it is a distinct integer partner in that same eligible row. If a diagonal k=k were nonstandard SC, it would be an actual classical knot double known to be S³ by the earlier quotient-recognition theorem; thus it is excluded. We use the actual reflection solely to treat the pair as unordered; no arbitrary slope change.
+
+Write I_<={k:L_k<6}, J_<={k:U L_k<6} for the genuine original symmetrical and individually maximal cusp metrics, respectively, with exact U,V resizing constants as before. The earlier geometric registers, with strict inequalities from the minimal-planar-map theorem, say:
+- every SC pair has an index in I_<;
+- every SC pair has U L_k<6 or U L_l<6 or V L_kL_l<36;
+- |I_<|≤12, |J_<|≤10;
+- a pair having neither index in J_< has distance at most 36.
+
+Because each integer index is incident to at most one nonstandard pair, the actual total number on this fixed D is at most TWELVE (charge any one index in I_< to its pair), and number of distance≥37 is at most TEN (charge one in J_<). If U=1 the total is at most TEN. More strongly, counting both ends when both are in a given short set counts two distinct indices, so these are true matching budgets, not separate degree bounds.
+
+This conclusion does not bound the number of possible hyperbolic banks D, does not force every hypothetical counterexample to be such a bank, and does not produce a universal distance or coefficient bound. It is an exact fixed-bank strengthening using the already proved true length and true row uniqueness theorems. No new computation or geometrization of a simply connected filled source is invoked.

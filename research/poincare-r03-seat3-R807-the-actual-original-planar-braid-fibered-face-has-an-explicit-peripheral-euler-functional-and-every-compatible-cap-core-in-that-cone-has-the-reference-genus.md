@@ -1,0 +1,57 @@
+# The actual original planar braid fibered face has an explicit peripheral Euler functional and every compatible cap core in that cone has the reference genus
+
+Supply an actual pure n-strand classical braid (n≥2), its genuinely marked unknot axis in known S³, and X the actual exterior of the axis plus braid closure. Its ordinary disk fibration has b=n+1 boundary components. Use the actual peripheral marks s_A=−λ_A,f_A=μ_A on the axis and s_i=μ_i,f_i=λ_i on the inner components, orient the s_i as the true boundaries of the page, and orient f_i by forward time. Let C be the OPEN fibered cone of the actual original disk fibration. In the literal actual classical H₁ coordinates the Thurston norm on this cone satisfies
+                       x(χ)=Σ_(inner i) χ(f_i) − χ(f_A).
+In particular for an actual pure ZERO-INNER-LINKING model (all f_i have the same old class f), this is
+                              x(χ)=(b−2)χ(f).
+This is a genuine relative Euler class computation in the known product disk framing, no imposed symmetry or generic page weights.
+
+Now supply arbitrary actual primitive caps α_i=d_i s_i+n_i f_i producing an IHS Q from the zero-inner-linking model, and omit one actual cap j, obtaining the actual exterior E_j of the actual cap core J_j in Q. Its unique primitive character up to sign restricts to the actual χ in X. If this restriction (orient it so χ(f)>0) belongs to the SAME original open fibered cone C, then E_j is genuinely fibered and its actual genus is EXACTLY
+             2g(J_j)=1+(b−2)D−Σ_(i≠j) D/|d_i|,       D=Π_(i≠j)|d_i|.
+Here all retained d_i are automatically nonzero. If at most two actual nonunit absolute d's occur, this is exactly the genuine trivial-reference cap-core genus: zero unless the two nonunit orders p,q>1 are both retained, in which case g=(p−1)(q−1)/2.
+
+Consequently for the supplied actual pure sphere γ₃ SC class (at most two nonunit by the exact R806 no-deletion Casson theorem), a hypothetical nonstandard Q has the following REAL cone exclusion. For ANY actual reference-unknot cap core (all nonunit cores, every core when ≤1 nonunit), its primitive character, if time nonzero, lies outside the original positive fibered cone. In the unique zero cap model in particular, the actual omitted axis χ(f)=1 cannot belong to C. This is independent of rank targets or high-order Alexander jets; membership would give a genuine disk fibration of the actual exterior and recognize Q. It does not assert the membership is forced.
+
+## 1. Actual planar tangent-plane framing in the known solid torus
+
+Use the actual classical axis exterior as literal D²×S¹, where the page disks have an ordinary fixed oriented planar coordinate. A pure braid consists of n disjoint graphs p_i(t) returning to their respective named points. Use arbitrarily small genuine moving round disk neighborhoods around these graphs, with fixed physical Euclidean angle (no own twisting); delete their interiors to get the true X and actual disk fibration. Its oriented vertical plane bundle ξ is the actual restriction of the trivial oriented plane tangent to D². Trivialize ξ everywhere by the constant two coordinate vectors on the ambient disk.
+
+On each actual boundary torus choose the nonzero section of ξ pointing inward to the corresponding page: at the outer circle it is the inward radial vector, and at an inner deleted round disk it points radially away from the missing center. This is the actual canonical boundary section used for the relative Euler class of a fibration. Its winding in the fixed global plane frame is +1 on the oriented outer page rim and −1 on each oriented inner page rim (outer boundary is counterclockwise and inner boundary clockwise in the oriented page), and 0 on the constant-angle time circle on each boundary.
+
+Crucially those time circles have the actual classical f_i markings, not arbitrary meridional modifications. On the axis the time circle is its genuine meridian. On an inner pure strand, a constant Euclidean angle pushoff p_i(t)+εv has actual classical linking zero with the original strand: ignoring the other strands, the two are an actual pure two-strand braid with constant nonzero difference vector. Its winding is zero; equivalently contract their common moving center through actual planar paths to a fixed point while keeping the constant small difference and staying in the disk (choose ε small on the compact paths), giving two unlinked parallel constant strands in the known axis solid torus. Thus it is the genuine preferred longitude of that actual classical component. No pairwise linking-zero assumption between distinct original inner components is needed for the individual framing computation. Forward time has slope f_i exactly.
+
+For any actual relative class a=PD(χ), its true total oriented boundary on T_i is
+                         χ(f_i) s_i − χ(s_i) f_i.
+This follows from Poincaré–Lefschetz boundary duality on the actual torus with the primitive basis; its sign is calibrated on each torus by the original time character, whose actual fiber has boundary s_i there. Because ξ is globally trivialized, the relative Euler class e(ξ) evaluated on a is the sum of the windings of the prescribed boundary section on this total actual boundary (integer obstruction for extending a nonzero section of a trivial oriented 2-plane bundle over the proper surface). Consequently
+                       e(ξ)(PDχ)= χ(f_A)−Σ_inner χ(f_i).
+For the original page character all χ(f_i)=1, giving 1−n=2−b as required. This fixes all signs simultaneously.
+
+## 2. Actual original fibered cone and norm
+
+Fresh primary W. Thurston, *A norm for the homology of 3-manifolds*, Mem. Amer. Math. Soc. 59 (1986), no.339, 99–130, Theorem 3, printed pp113–114, https://people.math.harvard.edu/~ctm/home/text/others/thurston/norm/norm.pdf. He explicitly uses the canonical inward boundary section of the plane bundle tangent to fibers, so his Euler class is relative H²(X,∂X) exactly as in §1. The theorem states that the time fiber of negative Euler characteristic lies in the interior of a top-dimensional norm face, and the norm is locally the absolute value of this Euler functional. On the entire corresponding original open cone, the norm is linear by definition of this face, so the linear functional agreeing in an open neighborhood agrees throughout. Since the original time fiber has e=2−b<0, the positive cone functional is −e. This proves the asserted norm formula on C. Thurston's Theorem 5 printed p121 gives that every primitive integral class in an open fibered cone is represented by a genuine fiber. No claim about membership on the boundary of C.
+
+When all original inner pairwise links vanish, in the true old meridian homology basis the longitude λ_i links axis once and no other inner component. Thus each actual f_i=λ_i and f_A=μ_A represents the same class f; the formula reduces to (b−2)χ(f). It also follows that χ(f)>0 on C because the norm of every actual fiber there is positive and b≥3. This is a genuine supporting functional computation from the actual planar geometry, not a guess from Alexander norm.
+
+## 3. Actual cap character, genuine fiber extension and genus
+
+Omit original cap j; the true exterior E_j has H₁=Z with primitive meridian α_j of its actual cap core. Choose its character so χ(f)=z>0 if the restricted character belongs to C. The retained physical cap equations are
+           d_i χ(s_i)+n_i z=0, i≠j,          Σ_i χ(s_i)=0.
+If any retained d_i=0, primitive n_i=±1 forces z=0, impossible in C. Thus every retained d_i is nonzero. Put D=Π_(i≠j)|d_i|. The genuine zero-linking full IHS determinant in these marks is absolute value of
+                          L=Σ_i n_i Π_(h≠i)d_h=±1.
+Solving the retained equations gives χ(s_i)=−n_i z/d_i and χ(s_j)=zΣ_(i≠j)n_i/d_i. Since χ(α_j)=±1, substituting gives ±1=z L/Π_(i≠j)d_i, hence z=D. In particular no unproven primitive character scaling is used.
+
+By cone membership, Thurston's theorem yields an actual fibration of X with this primitive integral character (primitive on X as χ(α_j)=±1), so its actual compact fiber F is connected. It has negative Euler characteristic
+                              χ(F)=−(b−2)D
+by the true norm equality from §2. On each boundary torus the fibration has (gcd(|χ(s_i)|,|z|)) parallel actual boundary circles of the primitive kernel slope (the number is the degree of the map on that torus's effective S¹ quotient). For retained i this gcd is D/|d_i| by coprimality of actual primitive cap coefficients; the kernel slope is the actual α_i. On omitted j the gcd equals1 because χ(α_j)=±1, so it has exactly one actual boundary circle there.
+
+Each retained actual cap is thus along the actual fiber boundary slope, and the fibration extends over its genuine attached solid torus by capping all these circles by disks: in torus product coordinates with the actual meridian as fiber circle, the restriction is projection on the complementary circle of degree D/|d_i|; extend it through D²×S¹ by that covering on the circle coordinate, matching the genuine boundary fibration by an actual collar homeomorphism. The actual extended fiber is the connected F with precisely Σ_(i≠j)D/|d_i| disks attached, leaving one real boundary. Thus it is the actual fiber of E_j, not an abstract norm-minimal surface. Its Euler characteristic is
+                         1−2g = −(b−2)D+Σ_(i≠j)D/|d_i|.
+This proves the asserted exact genus formula.
+
+## 4. Actual SC consequence, no forced cone
+
+If all retained |d_i|=1, D=1 and χ_completed=1, so actual E_j is a disk bundle over S¹, hence ST. If precisely one retained |d_i|=p>1, D=p, there are b−2 other retained units, so χ_completed=−(b−2)p+(b−2)p+1=1, again disk bundle. If exactly two retained nonunits p,q>1, D=pq, other b−3 retained units, so χ_completed=−pq+p+q and actual g=(p−1)(q−1)/2. These are exactly the actual trivial-braid Seifert reference genera in the original deep SC cap class. A unique zero d can only occur on the omitted cusp j if cone membership is to hold; all other d_i units then give D=1. In every genus-zero case the real original Q is the genuine union of two solid tori, with IHS meridian determinant one, hence the known sphere by elementary genus-one topology.
+
+Apply the preceding R806 all-rational deep pure γ₃ comparison
+poincare-r03-seat3-R806-every-actual-deep-pure-braid-rational-filling-has-the-same-Casson-Walker-invariant-without-any-common-deletion-hypothesis.md @00:56:06.732452Z15363B
+and its true reference-core classification @00:59:03 to any supplied actual pure sphere γ₃ SC model: at most two nonunit cap distances. Thus every genuine reference-unknot cap core (all nonunit, all if ≤1 nonunit) whose actual primitive character can have nonzero time is excluded from the original open positive fibered cone in any hypothetical nonstandard source. The unique d_A=0 case has actual omitted-axis D=1; this is a particularly simple already genuinely fibered-face exclusion. A unit core with two retained nonunit orders has the explicit genuine genus pair if cone membership supplied; no recognition claimed there merely from this genus. No arbitrary forcing of χ∈C, rank, fibering in another cone, or any monodromy class. Independent hostile whole requested, especially the actual constant-angle longitude framing and relative Euler sign.

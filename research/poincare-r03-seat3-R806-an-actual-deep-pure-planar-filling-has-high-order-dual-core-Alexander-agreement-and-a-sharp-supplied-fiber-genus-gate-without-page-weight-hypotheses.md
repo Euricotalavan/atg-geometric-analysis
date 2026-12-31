@@ -1,0 +1,55 @@
+# An actual deep pure planar filling has high-order dual-core Alexander agreement and a supplied fiber-genus gate without page-weight hypotheses
+
+Supply an actual pure sphere suspension with b≥4 punctures and monodromy in γ_k(PMod(S²,b)), k≥3, and actual primitive labeled caps giving a simply connected Q. Use the true zero-linking disk gauge furnished by lifting the lower-central word and absorbing the actual central full twist into axis marks. Write each true cap α_i=d_i s_i+n_i f_i, with the common regular time class f in integral H₁ of the actual unfilled suspension, and Σ s_i=0. Let Q₀ be the actual trivial-braid reference with these same true caps; by the general rational Casson comparison and Seifert bound, it is the known S³. Choose a genuine cap core J_j in Q, with corresponding genuine core J_j⁰ in Q₀. Assume
+               d_i ≠ 0 for EVERY retained cap i≠j.
+There is NO assumption any page weight is nonzero. Then the actual symmetrically normalized integral Alexander polynomials satisfy
+    Δ_{J_j}(t) − Δ_{J_j⁰}(t) ∈ (t+t⁻¹−2)^(k−1) · Z[t+t⁻¹−2].
+In the nonstandard candidate, if J_j⁰ is an unknot and the actual J_j is fibered, its actual fiber genus is at least k−1. In particular an actual nonunit cap core with a genuine fiber of genus ≤k−2 recognizes Q whenever all other d_i are nonzero. The same holds for ANY genuine fibered core with this genus bound when the reference has ≤1 nonunit cap, including the unique zero cap itself. No existence of a fibered core, degree bound, cap deletion or arbitrary source claim.
+
+Dependencies: actual all-rational comparison
+poincare-r03-seat3-R806-every-actual-deep-pure-braid-rational-filling-has-the-same-Casson-Walker-invariant-without-any-common-deletion-hypothesis.md @00:56:06.732452Z15363B
+and its explicit physical reference-core classification
+poincare-r03-seat3-R806-the-actual-pure-sphere-gamma-three-simply-connected-model-has-explicit-torus-knot-or-zero-moments-on-all-its-dual-cores.md @00:59:03.586006Z6639B.
+This note establishes a higher Alexander statement using the actual unreduced Fox mapping torus, NOT a repeated Casson constraint.
+
+## 1. Genuine character and solid-torus torsion factors without nonzero page weights
+
+Let N=Q−int νJ_j and N₀=Q₀−int νJ_j⁰. These genuine one-cusp exteriors have H₁=Z, with the actual old core meridian as a primitive generator. Their primitive infinite cyclic characters χ agree on the common old meridian basis and actual peripheral marks, up to simultaneous sign. In the zero-linking gauge all f_i represent the common f in the old H₁, and the page rim classes satisfy Σ s_i=0. The actual retained cap relations are d_i χ(s_i)+n_i χ(f)=0. Put z=χ(f). If z=0, every retained χ(s_i) vanishes because each retained d_i is nonzero. Their sum then forces χ(s_j)=0 as well. The page rims together with f generate actual old H₁ and the actual cap quotient, which contradicts the primitive infinite cyclic map. Therefore z≠0.
+
+Moreover, each genuine retained solid torus has nonzero core character: the restricted character on its boundary evaluates to z on its old f_i, and that map factors through its actual solid torus. Let R_i∈Z−{0} denote its genuine signed core character, oriented consistently in N and N₀. These are determined by the actual primitive meridian and complementary primitive slope, hence the same in the two models. A page character χ(s_i) itself can be zero (e.g. if n_i=0); this causes NO obstruction to the argument below. Nor is any nonzero-page condition imposed on the unfilled cusp. We may choose any convenient actual outer puncture; the argument does not need it to be the unfilled one.
+
+## 2. Unreduced actual Fox transfer with all zero weights allowed
+
+Represent the true sphere word by its actual pure disk braid β∈γ_k(P_n), n=b−1, in the stated zero-linking gauge (the quotient P_n→PMod(S²,b) is surjective, and maps each lower central subgroup onto the corresponding subgroup; use a genuine γ_k lift, making only the true central axis shear). The classical known reference is the literal trivial braid. The actual disk page retracts to a wedge of n loops x_i with χ(x_i)=a_i, possibly zero. Its twisted cellular chains are C₁=Q(t)^n, C₀=Q(t), boundary row (t^{a_i}−1). In this literal original edge basis, let J_β(t) be the specialized UNREDUCED Fox Jacobian of the actual Artin action. Its entries are Laurent polynomials in t, and no division by a page character is used.
+
+Because every pure braid induces the identity on abelianization, the same specialized variable assignment is preserved under actual composition. The Fox chain rule therefore gives a true matrix representation (or the opposite composition convention, which preserves all lower-central estimates). At t=e^h its value at h=0 is I, so every pure braid has J=I+O(h). The formal congruence commutator estimate (I+h^r A,I+h^s B)≡I mod h^(r+s) then gives
+                    J_β=I+L,   L=O(h^k).
+The matrix is invertible by the actual inverse braid Fox chain rule; determinant is a homomorphism on pure braids (if opposite convention, it remains a homomorphism to the commutative unit group). Since β lies in γ_k⊂γ₂, det J_β=1 identically, and expanding det(I+L) shows
+                    tr L=O(h^(2k)).
+This does not require reduced Gassner normalization or nonzero a_i.
+
+The true mapping torus with time character z has twisted cellular complex equal to the mapping cone of I−t^z times the page chain map, up to sign/inversion convention. The vertex page map is the identity, because the actual boundary basepoint is fixed. In the actual oriented time convention its degree-zero determinant is 1−t^z and degree-one determinant is det(I−t^z J_β). Both are nonzero over Q(t): at h=0 the former has initial term −zh and the latter initial term (−zh)^n, since k≥3. Thus the actual mapping torus twisted complex is acyclic, even if every page value a_i happens to vanish. Its torsion is
+                     F_β(t)= det(I−t^z J_β)/(1−t^z)
+up to a nonzero rational Laurent unit (the determinant quotient sign follows directly from the cone in dimensions one and zero). For β₀=id this equals (1−t^z)^(n−1). If an inverse-time convention is used, replace z by −z and the transfer by the inverse on both actual sides; the comparison orders remain identical. This is the actual cellular braid-with-axis transfer, using unreduced original page edges. Compare also Morton, *The multivariable Alexander polynomial for a closed braid*, arXiv:math/9803138, Theorem 1; the present proof via the full cone explicitly allows specializations at page value zero.
+
+## 3. Exact high-order estimate and true normalization
+
+Put c=1−e^(zh)=O(h) with nonzero initial term. Expand det(cI−e^(zh)L) in elementary symmetric sums of L. The first-order term is −e^(zh)c^(n−1) trL, of order at least n−1+2k. All terms of order l≥2 in L have order at least n−l+lk, minimized at l=2 (as k>1), giving n+2k−2. It follows after dividing by c that
+                  F_β−F₀=O(h^(n+2k−3)).
+Both have identical nonzero leading order n−1 and relative difference at least 2k−2.
+
+The actual retained solid tori and their actual boundary tori are twisted acyclic because each R_i≠0. The genuine cellular exact sequence for gluing these n solid tori gives
+                F_β(t) ≍ [Π_ret(t^{R_i}−1)/(t−1)] Δ_N(t),
+and the same with β₀ and N₀, using the same primitive character throughout. Here ≍ allows a rational nonzero scalar and Laurent shift; the true knot Alexander polynomials are symmetric integral Laurent polynomials with value 1 at t=1 because the ambient Q and Q₀ are integral homology spheres. One can use the true IHS knot torsion definition directly. The common cap product has nonzero initial order n−1. Its centered version in h is Π 2sinh(R_i h/2) divided by 2sinh(h/2) and has zero first relative odd coefficient. Equality of leading coefficients of F and F₀ fixes equal rational constants in the normalization; equality of the next relative coefficient fixes the same exponential shift, since both normalized Alexander polynomials have vanishing first derivative at h=0. Therefore the higher transfer comparison implies, with the true normalized integral Alexander polynomials,
+                       Δ_N(e^h)−Δ_N₀(e^h)=O(h^(2k−2)).
+This is a substantially higher statement than equality of second derivatives in the earlier γ₃ Casson note.
+
+Every symmetric integral Laurent polynomial can be written uniquely as a polynomial in u=t+t⁻¹−2 with integer coefficients: inductively t^m+t⁻ᵐ=(u+2)(t^(m−1)+t^−(m−1))−(t^(m−2)+t^−(m−2)). Since u=e^h+e^(−h)−2=h²+O(h⁴), the exact order estimate forces the coefficients of powers u^0 through u^(k−2) to vanish in the polynomial difference. This proves the stated integral divisibility.
+
+## 4. Genuine genus gate; no forced fibering
+
+For the physical reference Q₀, its actual cores are unknots unless exactly two positive nonunit absolute d orders p,q>1 occur and the selected core is a unit cap; in the latter case the true reference core is T(p,q) or its mirror. This was established by the actual genus-one Seifert cut, not by identifying a knot from an Alexander polynomial. If J_j⁰ is an unknot, its polynomial equals 1. For ANY actual Seifert surface of J_j of genus g≤k−2, the actual Alexander polynomial has breadth ≤2g by the actual Seifert matrix construction. Its symmetric normalization thus has degree ≤g in u. The integral divisibility forces Δ_{J_j}=1. If there is a genuine fiber surface of genus g≤k−2, its Alexander polynomial is monic of breadth exactly 2g by the genuine mapping torus calculation (the knot exterior's infinite cyclic cover retracts to the actual compact fiber), so g=0. The exterior is an actual disk bundle over S¹, hence a genuine solid torus, and the original Q is the actual union of two solid tori with H₁=0, a true distance-one genus-one gluing. This is the known S³ by elementary genus-one topology, no Poincaré or instanton input.
+
+If the actual reference is T(p,q), denote g₀=(p−1)(q−1)/2. Under the same retained d guard, if max(g,g₀)≤k−2 then divisibility forces the ENTIRE normalized Alexander polynomial of J_j to be that of the real reference torus knot. If J_j is fibered, this entails g=g₀; no isotopy recognition of that core or its source follows from the polynomial alone. If the actual J_j is not fibered, Δ=1 likewise does not itself recognize Q, and no general fiberedness or core genus was forced. The unique zero-cap case illustrates why the retained d hypothesis matters: if the zero cap itself is retained the time value z is necessarily zero, and the above cone division is unavailable. The theorem does not silently extend to those cores.
+
+All arguments are on actual corresponding primitive cap exteriors; no auxiliary source topology is inferred from a determinant. Independent hostile whole-proof requested, especially the unreduced Fox transfer, det-one trace cancellation and true degree/normalization.
