@@ -1,0 +1,23 @@
+# A nonstandard genus-two disjoint norm square with an actual opposite upper compressor needs at least two outermost spanning-disk circles and twice the opposite compression-contact budget
+
+Supply the actual positive-norm disjoint whole-orbit genus-two two-individual-unknot model with its genuine simply connected irregular source Q and actual lower Σ separator, in the setting of
+
+poincare-r03-seat2-R797-every-actual-positive-norm-even-lifting-separator-has-real-compression-disks-on-both-color-sides-and-opposite-unknot-spanning-contact-budgets.md @20:39:36.078808Z13433B.
+
+Use its true lower essential compression contact minima b_A,b_B, and true opposite spanning-disk minima w_{A|B},w_{B|A}. Suppose the ORIGINAL actual upper bank P_A has a genuine compression disk, and Q is nonstandard. Then the sharp necessary contact inequality from the actual branch-parallel theorem is not merely strictness:
+\[
+\boxed{w_{B|A}\ge 2 b_A(\Sigma).}
+\]
+In fact every actual spanning disk of B chosen lexicographically to minimize its A-contact count and then its actual Σ-circle count has at least TWO genuine outermost intersection circles, not just two innermost disks. If equality holds in the displayed bound, it has exactly two outermost circles, each encloses one nested chain of circles ending in one actual innermost disk, both innermost disks lie in W_A and each has exactly b_A A contacts. Its actual remaining outer portion is a pair of pants in W_B whose three true boundary curves are B and the two actual essential disjoint Σ rims. Every other actual A-side portion of that disk is branchclear. No assertion that this pair of pants is boundary-parallel, that its two rims are nonparallel, or that the entire double-budget equality row is recognized.
+
+The mirror conclusion holds for an original actual P_B compressor. Since the original SC amalgam must have at least one upper compressor, a nonstandard actual model always satisfies at least one of these doubled-budget inequalities in its indicated color direction.
+
+**Proof.** Let D_B be any actual lexicographically chosen spanning disk of the lower known unknot B, first minimizing its genuine A contacts and then its intersections with the fixed actual Σ. The cited real contact theorem proves all actual intersection circles essential, nonempty, and each genuine innermost disk is a lower W_A compressor with at least b_A actual A contacts. All such disks are pairwise disjoint. Its real nesting budget gives w_{B|A}≥b_A L_B where L_B is their actual number.
+
+If there were only one actual OUTERMOST circle c, the portion of the actual D_B between its true outer boundary B and this c is a genuine embedded annulus with interior missing Σ, hence wholly inside W_B. This is a literal B-to-Σ annulus, regardless of the number of actual innermost disks deeper inside c and regardless of where they use their contact budget. That exact annulus is ruled out by the general actual boundary-parallel-base recognition theorem
+
+poincare-r03-seat2-R803-an-actual-boundary-parallel-branch-in-a-bicompressible-genus-two-branched-square-recognizes-the-source-when-its-opposite-upper-bank-compresses-by-physical-lifted-classical-cap-normalization.md @23:40:05.223513Z13797B,
+
+which requires only the two original lower compressors and the original P_A compressor (all actually supplied here), not original HB types. Therefore there are at least two outermost circles. Each outermost disk contains at least one distinct genuine innermost disk, and the outermost disk interiors are disjoint. Thus L_B≥2, proving the doubled-budget inequality.
+
+If equality holds, the positive budget implies L_B=2, and exactly two outermost circles, with precisely one actual innermost disk inside each. In a finite disjoint circle family in a disk, a rooted subfamily with one minimal disk is a single nested chain (otherwise two incomparable interior disks would contain two distinct minimal ones). The genuine outer part of D_B, obtained by deleting the interiors of these two outermost circle disks, is literally a pair of pants B∪c∪d, all three true curves disjoint, with interior avoiding Σ and hence in the actual W_B. The two innermost disks each use at least b_A A intersections and together use all the exact total 2b_A, so each uses exactly b_A and all remaining actual A-side pieces have no A contacts. This description is for the actual chosen embedded disk, not a construction for arbitrary formal rim systems. The same elementary argument holds in the mirror case. No arbitrary source norm upper bound, rank forcing or recognition from a pair of pants alone is claimed.

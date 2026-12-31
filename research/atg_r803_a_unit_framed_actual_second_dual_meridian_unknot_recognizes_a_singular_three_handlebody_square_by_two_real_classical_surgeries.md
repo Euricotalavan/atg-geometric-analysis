@@ -1,0 +1,31 @@
+# A unit-framed actual second dual-meridian unknot recognizes a singular three-handlebody square by two real classical surgeries
+
+R803. This is a short complementary recognition theorem for the actual mixed surgery pair from the rank-one four-filling register. It covers the unit diagonal framing case, especially rank A=0 with the actual B22=±1 row, rather than the separately settled zero-framing case of that register.
+
+Supply the actual normalized three-HB square with W_A,W_B,P_A genuine genus-two handlebodies, all three actual known sphere corners W_A∪W_B, P_A∪W_B, W_A∪P_B, and Q=P_A∪P_B actually simply connected. Use the retained actual symmetric seam matrices A,B in the integral marked basis, exactly as in
+
+atg_r803_an_actual_zero_class_meridian_in_a_nonstandard_singular_three_handlebody_square_forces_a_classical_zero_surgery_with_a_marked_separating_torus_of_exact_hitting_two.md @23:31:27.380742Z14993B.
+
+Choose the actual complete geometrically dual disk systems c_1,c_2 of P_A and e_1,e_2 of W_B with c_i=(a_i,-Aa_i), e_i=b_i, supplied by the geometric paired basis theorem
+
+poincare-r03-seat2-R802-every-primitive-integral-meridian-class-in-an-actual-genus-two-known-sphere-heegaard-splitting-is-realized-by-one-disk-of-a-geometrically-dual-complete-pair.md @23:21:15.935344Z5856B.
+
+Assume A a_1=0 (so A=diag(0,a), including a=0) and |B22|=1. The latter is a literal unit diagonal in this very basis; no basis with this property is inferred. If the actual second dual disk rim e_2 is a genuine classical UNKNOT in the independently known opposite sphere W_A∪P_B, then the actual Q is known S³. No irreducibility hypothesis, actual branch contact, or perfectness is required beyond this actual geometry. In the rank-one perfect row B22=0 instead, and one uses the distinct zero-framed veto
+
+atg_r803_the_second_actual_dual_meridian_in_a_nonstandard_rank_one_perfect_square_is_also_knotted_in_the_opposite_known_sphere_by_a_marked_solid_torus_destabilization.md @23:40:55.364043Z8916B.
+
+## Proof
+
+As in the actual mixed four-filling construction @23:37:53.374122Z12045B, do the real c_1 surface surgery in the opposite known sphere W_A∪P_B. The actual two attached 2-handle products give U=W_A(c_1), N=P_B(c_1) with common compressed torus T. Write α and β for the surviving actual c_2 and e_2 rims, respectively. They have genuine geometric intersection one, since their old true dual intersection misses the first attaching collar. Cutting P_A on its true c_1 disk leaves the actual ST of meridian α, so N(α)=Q with the genuine old boundary mark. Attaching c_1 to W_B cancels its true dual E_1 handle, leaving the actual ST of meridian β. Consequently U(β) is the genuine classical surgery on c_1 in the known lower W_A∪W_B. Its surface framing there is zero because [c_1]=0 in H_1(W_A), by actual A a_1=0. In particular H_1(U(β);Z)=Z and U(β) is not a known sphere.
+
+The actual disjoint mixed pair c_1,e_2 in W_A∪P_B has mutual linking zero and c_1 has preferred framing zero: span its inward push by a true chain in W_A, disjoint from the other rim's opposite push. The actual physical seam framing formula of the mixed four-filling register gives e_2 surface framing equal to ±B22, hence one of the two units. Neither actual component is being declared an unknot by this algebra; the second unknot is an explicit geometric hypothesis.
+
+First do the specified genuine e_2 surgery. A unit surgery on the supplied true classical unknot gives a known oriented S³ (two real solid tori with meridian distance one). The remaining true knot, the old c_1, has specified framing zero in this new known sphere. To check the actual longitude rather than guess from surgery labels, take the old real c_1 tubular neighborhood, disjoint from e_2, with its preferred longitude. Its longitude's class in the common two-cusp exterior is lk(c_1,e_2) times the other meridian, by the actual ordinary link-exterior integral homology calculation. This is zero. After the e_2 unit surgery the same literal longitude remains null in the retained c_1 exterior; it is primitive and intersects the meridian once, so it is the actual preferred longitude of the new classical c_1 knot. The framed annular product was unchanged. Thus the second surgery is genuine classical zero surgery.
+
+On the other hand, the same actual simultaneous mixed-pair surgery, performed in the opposite order, first gives U∪_T N, then compresses the true separating torus along the actual essential β. Its physical 2-handle products and sphere cap form the genuine connected sum U(β)#N(β). This is the same closed manifold as the just described classical zero surgery, not a claimed homology equivalence.
+
+If the surviving actual classical c_1 after e_2 surgery is nontrivial, its genuine zero surgery is irreducible by Gabai's pre-Poincaré property of true classical nontrivial knot zero fillings. The separating sphere of U(β)#N(β) then has a known ball on one side. The U(β) side cannot be the ball because its capped H_1 is Z. Thus the N(β) side is a known ball and N(β) is known S³. If the surviving c_1 is the unknot, its zero surgery is known S²×S¹; uniqueness of the pre-Poincaré prime decomposition of this genuine sphere product and its H_1=Z imply its actual connected-sum factor U(β) with H_1=Z contains the sphere-product prime, leaving N(β) known S³. One can alternatively use the elementary separating-sphere-in-known-product argument: such a sphere bounds a known ball on one side, and again U(β)'s capped H_1 excludes that side.
+
+Thus in every case the actual N(β) is a known sphere. The actual N is the exterior of the true β cap core in this known sphere, with β its genuine meridian slope. The same N(α)=Q is the original simply connected filling, with Δ(α,β)=1. Classical Property P recognizes Q if that actual classical knot is nontrivial; for the actual unknot it follows directly by the real genus-one gluing. This recognizes the SAME Q, without identifying closed homology spheres merely from their H_1.
+
+This supplies a genuine unit-frame complement to the earlier zero-frame second-dual-knot test, in particular for any supplied rank-zero pair with an actual unit isotropic-complement diagonal. It forces no unit diagonal, unknot, or actual opposite compression.
