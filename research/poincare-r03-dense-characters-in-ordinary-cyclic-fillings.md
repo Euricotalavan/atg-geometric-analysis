@@ -110,12 +110,14 @@ Run from the repository root with Python 3.9+ and the pinned Lean 4.19.0 toolcha
 
 ~~~sh
 python3 research/check_pillowcase_core.py
+python3 research/check_pillowcase_core.py --trefoil
 python3 research/check_pillowcase_core.py --slope 9 5
 python3 research/check_pillowcase_core.py --degree 35 --slope 1 21
 lean research/PillowcaseCoreArithmetic.lean
 ~~~
 
 * [Exact replay](check_pillowcase_core.py) compares the core intervals with the level count at $m=1$ on the 8,772 primitive positive slopes $p\le2q$, $1\le q\le120$. They agree, with 8,760 strict improvements over the R824 formula. In $0<P<2q$ the level test is inconclusive for 42 pairs $(P,q)$ with $s=1$ and six with $s=2$. These are pairs at a specified step, not counts of knots or fillings. The two-level proof bounds the inconclusive search by $q\le20$. Every admissible triple $(P,q,s)$ is represented by $m=P/s$, $p=s$.
+* The trefoil check uses the explicit arc in the [first note](poincare-r03-dense-surgery-core-angles.md). With $d=6q-p$ the filling relation reads $d\alpha\equiv q\pi\bmod 2\pi$. The program enumerates $\alpha=n\pi/d$ in the open arc, tests this congruence and computes the core directly. It discards trivial longitudes and possible exceptional core orders. For both signs of the same slopes, all 660,244 predicted intervals across 17,544 fillings contain a surviving angle. This checks a single knot.
 * [Lean arithmetic](PillowcaseCoreArithmetic.lean) checks the first-interval inequality, both divisibility bounds, the covered alternative and the example at 20. The formal grid even allows odd $b$ for $n=4$, so the exclusion works for that larger grid. The example uses $n=5$ throughout. The file prints the axiom dependencies of all five theorems.
 
 The topology, representation theory, counts of distinct classes and interval growth proof are analytic arguments. The programs check arithmetic only.

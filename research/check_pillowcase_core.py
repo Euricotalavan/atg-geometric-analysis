@@ -1,6 +1,7 @@
 """Exact arithmetic for the dense surgery core and cyclic-cover notes.
 
-Run with Python 3.9+ and no dependencies. No arguments replays the checks.
+Requires only Python 3.9+. Run without arguments to check the bounds.
+Use --trefoil for a separate check against explicit peripheral holonomies.
 Use --slope P Q [--degree M] for a primitive slope on the degree-M cover.
 Grid hits are possible obstructions, never assertions of realization.
 """
@@ -84,6 +85,49 @@ def check(condition, case):
         raise AssertionError(case)
 
 
+def trefoil_cores(p, q):
+    """Find certified core numerators r at angles r*pi/d, d = 6q-p.
+
+    Enumerate the trefoil arc first, independently of the predicted bins.
+    The caller supplies a reduced slope with 0 < abs(p) <= 2*q.
+    """
+    d = 6*q - p
+    A = pow(q, -1, abs(p))
+    B = (q*A - 1) // p
+    cores = set()
+    # alpha/pi = n/d lies strictly between 1/6 and 5/6.
+    for n in range(d//6 + 1, (5*d-1)//6 + 1):
+        ell = d - 6*n  # beta/pi = ell/d
+        if (p*n + q*ell) % (2*d) or ell % (2*d) == 0:
+            continue  # Wrong slope holonomy or trivial longitude.
+        raw = (A*n + B*ell) % (2*d)
+        check((q*raw-n) % (2*d) == 0 and (p*raw+ell) % (2*d) == 0, (p, q, n))
+        r = min(raw, 2*d - raw)
+        order = 2*d // gcd(r, 2*d)
+        if order not in (1, 2, 3, 4, 5, 6, 8, 10):
+            cores.add(r)
+    return cores
+
+
+def replay_trefoil():
+    total = predicted = 0
+    for q in range(1, 121):
+        for p in range(-2*q, 2*q + 1):
+            if not p or gcd(p, q) != 1:
+                continue
+            d = 6*q - p
+            cores = trefoil_cores(p, q)
+            if q >= 5:
+                check(3 in cores and (p < 0 or 1 in cores), (p, q, "trefoil ends"))
+            actual = {q*r//d for r in cores if q*r % d}
+            chosen = bins(p, q)
+            check(chosen <= actual, (p, q, chosen - actual))
+            total += 1
+            predicted += len(chosen)
+    print(f"Right trefoil, 1 <= q <= 120: {total} signed primitive slopes. "
+          f"All {predicted} predicted intervals have an explicit witness.")
+
+
 def replay():
     check(len(GRID) == 55, "peripheral grid")
     # Allowed-grid congruences depend only on residues modulo 120.
@@ -151,13 +195,18 @@ def replay():
 
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--slope", nargs=2, type=int, metavar=("P", "Q"))
+    mode = parser.add_mutually_exclusive_group()
+    mode.add_argument("--slope", nargs=2, type=int, metavar=("P", "Q"))
+    mode.add_argument("--trefoil", action="store_true")
     parser.add_argument("--degree", type=int, default=1)
     args = parser.parse_args()
     if args.slope is None:
         if args.degree != 1:
             parser.error("--degree needs --slope")
-        replay()
+        if args.trefoil:
+            replay_trefoil()
+        else:
+            replay()
     else:
         p, q = args.slope
         try:
