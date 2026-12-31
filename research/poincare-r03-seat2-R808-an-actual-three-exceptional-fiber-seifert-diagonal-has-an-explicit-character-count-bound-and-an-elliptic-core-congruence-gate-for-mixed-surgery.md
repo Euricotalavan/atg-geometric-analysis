@@ -1,0 +1,41 @@
+# An actual three-exceptional-fiber Seifert diagonal has an explicit character-count bound and an elliptic core congruence gate for mixed surgery
+
+Supply a genuine Seifert fibered integral homology sphere Z, not homeomorphic to the known S³, with orientable base S² and exactly three genuine exceptional fiber orders \(p_1,p_2,p_3\ge2\). Spherical geometry of a nontrivial quotient is allowed. Supply a genuine actual reciprocal filling \(Z_{1/n}(J)=Q\), n≠0, with actual knot J, where Q is SU(2)-cyclic (simply connected suffices) and the genuine common knot exterior is irreducible and boundary-incompressible with its actual preferred longitude. Then by the quantitative pillowcase theorem,
+\[
+|n|\le r_{\rm SU(2)}(Z)\ \le\ \frac{(p_1-1)(p_2-1)(p_3-1)}4.
+\]
+For an actual nonstandard simply connected mixed pair, this applies to either genuine equal diagonal of this specified Seifert homeotype (the true partial-bank guards are those of the preceding mixed-row proof). No new conclusion about the hyperbolicity or Seifert topology of an arbitrary diagonal is forced.
+
+With the additional actual simple-connectivity hypothesis on Q, the genuine J class g in π₁Z has the following stronger core conditions when the lower Seifert base is a hyperbolic triangle orbifold. Its projection to the genuine triangle group cannot be trivial. If it has finite order f≥2 then
+\[
+\gcd(|n|,f)=1,\qquad |n|\le f-\lfloor\gcd(|n|,2f)/2\rfloor.
+\]
+In particular a true core class homotopic to an exceptional fiber of order p_i has f=p_i, and for even n it is necessary that p_i be odd and |n|≤p_i−1. This is a condition on the actual core free homotopy class; no inference that it is a Seifert fiber or elliptic is made.
+
+## 1. True Seifert homology and finite character count
+
+Use the standard actual oriented Seifert presentation in this genuine fibration
+\[
+\pi_1 Z=\langle h,x_1,x_2,x_3\mid [h,x_i]=1,\ x_i^{p_i}=h^{q_i},\ x_1x_2x_3=h^b\rangle
+\]
+with each \(\gcd(p_i,q_i)=1\) (the signs of q_i and b merely encode the actual orientation and chosen section). Quotient by h gives the actual base triangle-orbifold group with cone orders p_i. Since H₁(Z)=0, the abelianization of that quotient is zero, so the orders are pairwise coprime: if a prime divided two of the orders, their two generator images could be sent to opposite nonzero elements of \(\mathbb Z/p\) and the third to zero, satisfying the displayed quotient relations. In particular at most one p_i is even.
+
+An irreducible SU(2) representation of this group sends h to \(\pm I\) by Schur. No x_i may be central, because if one is then the product relation forces the other two to commute, and the whole representation would be reducible. Thus the angle of the i-th matrix is uniquely of the form \(\pi j_i/p_i\) with \(1\le j_i\le p_i-1\), and its parity is determined by the actual h sign and q_i in the power relation. For each fixed sign of h and triple of trace values from these angles, there is at most one irreducible SU(2) conjugacy class: the product relation makes tr(x₁x₂) equal to tr(x₃) times the appropriate h^b sign. An irreducible pair of determinant-one matrices is determined up to conjugation by tr(x₁), tr(x₂), tr(x₁x₂). For completeness, diagonalize x₁ with its two distinct eigenvalues. The two diagonal entries of x₂ are determined by tr(x₂),tr(x₁x₂), and irreducibility means its two off-diagonal entries are nonzero. Determinant one fixes their product, and diagonal conjugation adjusts one to any given nonzero representative. This proves uniqueness in SL₂(C); uniqueness in SU(2) follows by the polar-decomposition/Schur argument in the previous quantitative pillowcase note. Then x₃ is determined by the product relation.
+
+If all p_i are odd, each parity among 1,...,p_i−1 has exactly (p_i−1)/2 possibilities, so the total over the two h signs is at most \(2\prod_i (p_i-1)/2=\prod_i(p_i-1)/4\). If one p_i is even, its q_i is odd so the two h signs require opposite parities, of cardinalities p_i/2−1 and p_i/2; all other orders are odd and contribute their same half counts for either sign. Summing again gives precisely the same upper bound. Conditions from the matrix product may lower the count; we do not assert every such tuple is realized.
+
+Apply the exact quantitative pillowcase theorem
+research/poincare-r03-seat2-R808-an-actual-su2-cyclic-unit-cap-forces-an-explicit-multiplicity-of-irreducible-su2-representations-in-all-rational-partners-and-distinct-core-traces-in-reciprocal-fillings.md @02:10:58.122066Z10926B
+to the genuine common exterior with its meridional cap in SU(2)-cyclic Q. The actual reciprocal surgery FROM Q back to Z has denominator −n, because in the actual exterior coordinates the old Z meridian μ becomes \((\mu+n\lambda)-n\lambda\), and λ remains the nullhomologous preferred longitude. Hence Z has at least |n| irreducible SU(2) characters, with pairwise different values of tr(g) for its bona fide original cap core J. This establishes the first bound.
+
+## 2. Common quotient and actual elliptic base order
+
+Now suppose Q simply connected. From the two genuine slopes μ and μ+nλ, the exact common quotient is \(\pi_1Z/\langle\!\langle g^n\rangle\!\rangle=1\). Therefore no nontrivial representation of the actual π₁Z kills g^n.
+
+If g projects trivially into the actual base triangle group, it lies in the central fiber subgroup generated by h (the exact quotient in the displayed presentation has this kernel). Then killing its power can normally kill only a central cyclic group, so the actual \(\pi_1 Z\) would be cyclic. Since it has zero abelianization it would be trivial. In the present triangle hyperbolic case it surjects onto its nontrivial base triangle group, contradiction. Thus the projection is nontrivial.
+
+In the actual hyperbolic triangle orbifold every finite order element fixes a point in H² under its genuine discrete Fuchsian action and is conjugate to an element of one of the actual cone stabilizers. If the projected g has finite order f≥2, after conjugation its image is \(x_i^u\) in the cyclic order-p_i cone subgroup, where \(f=p_i/\gcd(p_i,u)\). Suppose \(\gcd(|n|,f)>1\). Set \(r=\gcd(p_i,u n)\), which is at least two by this formula and coprime cancellation. There is an actual group quotient of the base triangle group obtained by reducing its i-th cone order from p_i to r (the other two orders unchanged). The resulting oriented triangle group with all three orders at least two is nontrivial: it is the genuine orientation subgroup of the reflection group of the spherical, Euclidean or hyperbolic triangle with angles π divided by those three orders. This follows from the classical triangular tilings of the corresponding simply connected constant curvature surface; its rotations have the prescribed orders. This quotient kills \(x_i^{u n}\), hence kills the image of the actual g^n. Composing with the base projection contradicts the true common quotient. Therefore gcd(|n|,f)=1.
+
+Furthermore \(g^f\) lies in the central fiber subgroup. In every irreducible SU(2) representation it is scalar ±I. Thus the eigenangle of the actual g must be among \(j\pi/f\) with \(0\le j\le f\). Any such trace for which \(jn\equiv0\pmod{2f}\) is forbidden for a nontrivial character by the true common quotient. Among these f+1 choices, exactly \(\lfloor\gcd(|n|,2f)/2\rfloor+1\) are forbidden (the integer j is a multiple of \(2f/\gcd(|n|,2f)\)). Hence at most \(f-\lfloor\gcd(|n|,2f)/2\rfloor\) distinct traces of g are possible on irreducible SU(2) characters. The real reciprocal count already produced |n| pairwise distinct traces of this same actual core, proving the asserted bound. If n even and gcd(|n|,f)=1 then f odd and gcd(n,2f)=2, giving |n|≤f−1 as claimed.
+
+No isotopy or fiber property is inferred from the class condition. This is an additional marked representation obstruction conditional on the actual diagonal Seifert homeotype and the genuine elliptic projection of the physical core. The character count alone applies without that extra projection condition. No public or paid work.
