@@ -1,0 +1,95 @@
+# No actual one-primitive opposite lens bank with positive doubled homology coefficient survives the marked torsion and Casson register
+
+R815. Supply the genuine independent annular assembly Q=H∪_P R∪V of the previous actual four-rim surgery register, Q simply connected, P a real common four-holed sphere injected in H,R, both HB2. The four triple seams are genuine longitudinal f seams of V, so E=H∪_P R is the genuine exterior of its core knot, and f is the actual integral surgery of coefficient ±n with target M_H#M_R, each genuine two-handle-and-ball capped factor. The coherent two cuff classes of each bank have primitive nonzero difference and are independent. Supply the genuine positive doubled primitive product H=F×I, F punctured torus, with cuffs a=(1,0), b=(2,m) (the positive inverse2 case is converted by physically exchanging the product ends and using its true transverse basis), m odd ≥5, and positive opposite determinant r≥2, gcd(m,r)=1, n=mr. The actual μ meridian has χ(μ)=±1 and χ(f)=n with χ the primitive integral character. The true product residue and the actual meridian square marking were proved in
+research/poincare-r03-every-actual-nonstandard-independent-annular-source-has-an-opposite-end-primitive-product-bank-and-if-the-other-bank-has-a-designated-cuff-the-product-has-a-three-contact-meridian.md @04:46:24.147055Z11118B
+and the true common square and pants derivation in §§3–4 of
+research/poincare-r03-no-actual-two-proper-winding-independent-annular-source-with-a-primitive-unknown-handlebody-cuff-survives-the-geometric-seifert-disk-budget-and-marked-product-residue.md @03:01:04.363123Z17981B.
+Only the product and actual based square/pants identities from these proofs are used, not their prior two-proper-winding hypothesis for other conclusions.
+
+Supply R with ONE actual primitive cuff u (it has a true once-intersection dual disk), and the other designated v, meaning EVERY actual essential meridian of R meets v at least twice. In a genuine free homology basis e₁=[u], e₂ choose the sign of e₂ so [v]=B e₁+r e₂. Then gcd(B−1,r)=1 by the actual primitive cuff difference. The residue B mod r is independent of the allowable replacement of e₂ by e₂+k e₁. In particular B is not being asserted equal to the physical genus-one lens parameter of the capped bank. The actual one-primitive addition R(u) is known ST, by literal geometric one-handle/two-handle cancellation, so the independent other v survives as an actual essential simple slope on its boundary torus, and the actual final M_R is a known genus-one lens of order r. No abstract capped group is assumed a lens. This theorem applies with either H/R role assignment if those actual geometric guards hold.
+
+**Theorem.** If B≡2 modulo r, this supplied actual source cannot be nonstandard. More generally, for either B≡0 or2, both actual lens factors have exactly the *torus-compatible character torsion* displayed below. In the B≡2 case no additional determinant residue m≡±2 mod r is needed (indeed it was not proved for a nonproduct R). This eliminates the full supplied one-primitive opposite bank's positive-doubled homology row, for arbitrarily large r of either parity, without assuming R is a product or that its second cuff is primitive. The B≡0 row is also eliminated by the designated v disk bound. This is not a statement about arbitrary nonproduct B.
+
+## 1. The actual lens core marking on the one-primitive R, not an abstract slope identification
+
+The real f-surgery H₁ is C_m⊕C_r=C_n, with χ inducing its coefficient-n character on the old μ. The two true cuff class relations in R give χ(e₂)=m(1−B), while in H its transverse core has χ=−r. On the true H product's genus-one cap its first core character is −r and the second is −r·2⁻¹ modulo m (up to inverse). The actual H transverse-square residue gives r≡±2 modulo m: in the actual general formula r(p+p⁻¹−2)=±1 mod m put p=2. This makes the H factor's two core exponents modulo m the unoriented pair {1,r} (up to separate sign choices), and its lens parameter is ±2 or ±inverse2. This H factor is therefore torus-compatible at every nontrivial m-character as in the preceding exact both-product torsion proof.
+
+We compute the R factor's physical core exponents separately. Cap the actual annulus of u with the actual two-handle. The resulting boundary torus of R(u) is **the actual P with its two u boundary circles capped by real disk scars, together with the untouched annular neighborhood of v**. Its complement to that annular neighborhood is an annulus. Let r_u,r_v denote the genuine R annular spanning paths, closed by actual P stems in the meridian-square of V. The r_v path can be closed by an actual spanning return path on that complementary annulus of the compressed torus. This gives a genuine simple curve meeting v transversely once there (choose the return arc embedded, with no other annulus crossing). Any other actual P stems change its class by H₁P image, which is generated by u,v and vanishes in the capped group. In a genuine meridian/longitude basis of the known ST R(u), orient longitude so its core is the image of e₂. Write the actual oriented slope v=(d,r), where d is its **physical meridional coefficient**, gcd(d,r)=1. The actual transverse return curve has longitude coefficient j with d j≡±1 mod r. Thus r_v has class j e₂ modulo r in the actual capped cyclic group, where j is a unit; the second genuine capped lens core is j e₂ up to sign, the first e₂. No identification of d with B is involved.
+
+On the original genus-two R boundary before u attachment, choose the same physical R annulus-pairing pants identities as the indicated old H-side pants proof, relabelling the two pairs here as u,v. The four coherently oriented rims are two copies of each; one pairs with opposite oriented P boundary direction and the other likewise, allowing the exact based products C=[r_u,U]=[W⁻¹ r_v,W] with U,W the two R core representatives (possible simultaneous inverse of C and the commutators merely reverses both signs). This is the elementary actual pants identity: on P choose stems to its four rims, the two sides of each real annulus are conjugate by its spanning path, and the two pairs of pants give the same separating P loop. Taking the degree-two lower central quotient of the actual rank-two free group yields
+det([u],[r_u]) = det([v],[r_v]).
+Changing P stems changes the determinants only by multiples of r. In the genuine e₁,e₂ coordinates, reduction modulo r therefore says that r_u has e₂ coefficient B j modulo r. This argument does not require that r_u be a primitive curve, or that it run along an actual product end.
+
+The real meridian square has two H annular transports with opposite signs, and two R transports also with opposite signs: its based word traverses actual four faces, with all the corner P stems telescoping. Modulo r the H character image vanishes, and every P stem does as well, because the H classes give χ(H₁H)⊂r Z. On R the meridian character modulo r is consequently ±(χ(r_u)−χ(r_v))=±m(1−B)(B−1)j. Its actual value is ±1, since μ is the genuine original meridian. Thus
+    m(B−1)² j ≡ ±1 (mod r).                                      (1)
+In particular d≡± m(B−1)² modulo r, since d j≡±1. This is the true geometric lens coefficient, quite different in general from the homology coefficient B. Its two actual lens core exponents under χ modulo r are m(1−B) and m(1−B)j≡±(1−B)⁻¹. If B≡0 or2, then B−1=±1 and so those two unoriented exponents are exactly m and 1 modulo r, and the actual unoriented lens parameter is ±m or its inverse modulo r. This proves the claimed marked character compatibility, without imposing actual R product coordinates.
+
+## 2. Actual torsion and genus/binary register
+
+Both capped factors are genuine classical genus-one lenses of positive order. The actual framed rank of their connected sum is n=mr by the classical lens rank and connected-sum theorem, and the coherent integral surgery is of that actual rank on the SC IHS source of rank one. The real E is irreducible and boundary-incompressible by the actual injected P/HB annular geometry. Use the actual general-IHS sharp integral surgery inequality and binary cumulative Alexander theorem as already cited in
+research/poincare-r03-the-actual-two-finite-both-product-annular-exceptions-are-excluded-by-a-marked-cyclic-torsion-binary-alexander-register-and-signed-casson-moment.md @05:06:47.294381Z16458B §§1–2.
+Precisely, 2g−1≤n, A(t)=t^g Δ(t) is ordinary symmetric of degree D=2g and lower cumulatives s_k with s₀=1, s_k∈{0,1}, s_k=1 for k≥D, s_k+s_{D−1−k}=1 on 0≤k<D. Here g is the actual Seifert genus and Δ normalized, by that actual rank-minimal theorem.
+
+Use also the actual physical Seifert cut, contact coherence and Euler inequality of the proved primitive-cuff/weighted register: each bank has total contacts n,n and the actual 2n proper seams are sewn. For H the coherent disk counts x,y are nonnegative, y≡2x mod m. Each positive Euler component is an essential actual disk and gives the positive integer (x+((m−1)/2)y)/m. Consequently the H disk count D_H≤r(m+1)/2. On R every essential disk has at least two v contacts, hence D_R≤n/2. The actual genus satisfies
+        2g−1 ≥ 2n−D_H−D_R ≥ n−r/2.                              (2)
+These are genuine cut-surface disk counts, not an estimate from words.
+
+For B≡0 or2, §1 identified the true physical lens core exponents. Apply EXACTLY the real connected-sum cellular chain and same actual Turaev–Sakai integral surgery torsion of the finite-case proof §1, with those marked exponents. Both factors nontrivial means twisted H₁ dimension1, so A vanishes at every mixed n-character. Thus the ordinary torus polynomial
+           T(t)=(1−t^n)(1−t)/[(1−t^m)(1−t^r)]
+divides A (simple distinct mixed roots). At every nontrivial m-character the actual H torsion denominator has exponents 1,r, giving A(ζ)/T(ζ)≐1. At every nontrivial r-character the actual R denominator has exponents 1,m, likewise. This compatibility is SIMULTANEOUS up to a single signed monomial over each entire nontrivial divisor-root family, including composite m or r: use the same actual cellular chain over Q[C_m]/Σ_m or Q[C_r]/Σ_r and the same fixed physical surgery lifts as proved explicitly in §1 of
+research/poincare-r03-no-actual-consecutive-odd-determinant-positive-double-product-annular-source-survives-the-complete-marked-torsion-axis-and-signed-casson-register.md @05:08:34.042686Z13921B.
+The proof there uses only the physical core exponents, actual connected-sum and integral surgery chains, not any equality r=m+2. Thus we have
+        A(ζ)/T(ζ)= ε_l ζ^{k_l},  ζ^l=1, ζ≠1, l=m,r,              (3)
+a simultaneous single ε_l, k_l for each l. No assumption of R product, or freedom to change χ marking, is made.
+
+## 3. Lower degree row D≤n, for arbitrary m,r
+
+By the real rank bound this covers every even n case and all but one odd n possibility. Let t_k be the ordinary cumulative semigroup indicator of T. For 0≤k<n write k≡im+jr modn, 0≤i<r,0≤j<m; then t_k=1 iff im+jr<n, and t_k=1 for k≥n. Both s_k,t_k equal one for k≥n. The actual mixed-root vanishing as in the cited full CRT proof implies the integer CRT grid difference C=s−t is a sum of two one-coordinate functions, precisely C_{ij}=C_{i0}+C_{0j} with C00=0. The axis differences are 0 or −1. Since s−t cannot be −2, one axis consists entirely of zeros. Thus A=T, or the semigroup cumulative is modified only by removal of entire rows or columns. In a removed row i one must have im<r (because its entry (i,m−1) had t_k=1). Similarly a removed column j requires jr<m. In particular the only potentially nonempty removal family is indexed by the larger of m,r, so if the family is of order l, then l>the other factor≥2 and l≥3. In that family replace the root variable by the corresponding unit power (ζ^m or ζ^r). If J(t) is the deg<l polynomial with coefficients 1 on these removed indices, zero elsewhere, J₀=0. Sum over the column or row to obtain exactly
+             A(ζ)/T(ζ)=1−(1−t)J(t)                                (4)
+for every nontrivial l-th root. Formula (3) in the cyclic group ring says (4) differs from ε t^k by a common constant on its l coefficients. At t=1 their difference is 1−ε, divisible by l, so ε=+1 and the common constant is zero. This gives (1−t)J(t)=1−t^k in Z[t]/(t^l−1). If k≠0 the constant coefficient of the left is −J_{l−1}≤0, while the right has coefficient 1. If k=0 all coefficients of J are equal, so J₀=0 makes J identically zero. This eliminates any removal. Therefore A=T. Its degree gives 2g−1=n−m−r, strictly contradicting (2). This handles r=2 as well, since the only possible removal family would be m>2 and the sign argument in that family remains valid. Thus D≤n is impossible.
+
+## 4. Upper degree row D=n+1: exact moment for ALL coprime odd m,r
+
+Only n odd remains, hence both m,r odd≥3. The binary grid as proved in §2 of the finite note and §3 of the consecutive note gives
+ C_{ij}=s_k−t_k = U_i+W_j−1+δ_{k0},
+ U₀=W₀=0, U_i,W_j binary, U_i+U_{r−i}=1, W_j+W_{m−j}=1 for nonzero indices.
+Here s_n=0, all later s_k=1. In the two character families (3), summing rows/columns as in those proofs gives A/T=1+(1−t)U(t) or 1+(1−t)W(t) in the respective root variable (a unit power). The exact coefficient recurrence used there does not require r=m+2: at t=1 the sign is +1 in each family since order≥3, and the recurrence (1−t)U(t)=t^k−1, U₀=0 forces U the upper-half indicator i≥(r+1)/2, k=(r+1)/2. Likewise W is the upper-half indicator j≥(m+1)/2.
+
+Put U_per(t)=Σ_{i=(r+1)/2}^{r−1} t^{mi mod r} and W_per(t)=Σ_{j=(m+1)/2}^{m−1} t^{rj mod m}, literal ordinary residue polynomials, not necessarily alternating exponents. Summing the entire CRT difference with its δ₀ correction and its exceptional terminal −t^n gives, exactly as the earlier proof before its consecutive simplification,
+ F(t)=A/T=1+(1−t^m)U_per+(1−t^r)W_per
+                   − t(1−t^m)(1−t^r)/(1−t).
+The true polynomial is ordinary symmetric of degree m+r, value1 at t=1. Let U₁=Σ_{i=(r+1)/2}^{r−1} (mi mod r), W₁ similarly. Expand F(e^z) at z=0; its linear coefficient is (m+r)/2. The quadratic coefficient is
+ mr(m+r+1)/2 − m U₁ − r W₁ − m²(r−1)/4 − r²(m−1)/4.
+Indeed (1−e^{mz})U_per(e^z) has quadratic part −mU₁−m²U_per(1)/2 and the last rational term has quadratic part +mr(m+r+1)/2. Centering by exp(−(m+r)z/2) therefore gives the symmetric normalized centered second moment
+ A_F=[2mr(m+r)+2mr+m²+r²]/8 − mU₁−rW₁.                         (5)
+
+This equals exactly mr for ALL coprime odd m,r. Here is a direct half-rectangle proof, no extrapolation. Put a=(m−1)/2, b=(r−1)/2. The full floor sums Σ_{i=1}^{r−1} floor(mi/r) and Σ_{j=1}^{m−1} floor(rj/m) each equal (m−1)(r−1)/2=2ab by the permutation of nonzero residues. For i≤b the floor is ≤a, and for j≤a the reversed floor ≤b. Their combined sum over these two lower ranges is exactly ab: in the integer rectangle 1≤i≤b,1≤j≤a, every pair lies strictly one side of mi=rj, and is counted exactly once by one of these two floors. Thus the two UPPER-range floor sums together equal 3ab. Consequently
+ mU₁+rW₁
+  =m² Σ_{i=b+1}^{2b} i +r² Σ_{j=a+1}^{2a} j −3mrab
+  =[m²(r−1)(3r−1)+r²(m−1)(3m−1)−6mr(m−1)(r−1)]/8.
+Substitute in (5). Direct expansion leaves mr. This exact centered moment identity also explains the prior consecutive value without requiring consecutive determinants. The torus-polynomial centered moment is A_T=(m²−1)(r²−1)/24 (expand the four sinh factors at t=e^z). Hence the actual normalized Δ has
+                    Δ''(1)/2 = A_T+n.                             (6)
+
+## 5. Actual signed Casson moment contradicts (6), no other determinant congruence
+
+Mirror the genuine oriented source and target if needed to make the signed integer surgery coefficient +n, leaving normalized Δ unchanged. Its actual SC source has Casson invariant zero. The actual H lens parameter ±2 or inverse is ±r modulo m, since r≡±2; the actual R lens parameter ±m or inverse modulo r was proved above. Retaining ALL independent orientation choices (we do not assume their actual signs), the actual signed Casson–Walker surgery formula and normalization λ(L(l,d))=−s(d,l)/2 give
+ Δ''(1)/2 = n/2[s(1,n)−ε_H s(r,m)−ε_R s(m,r)], ε_H,ε_R∈{±1}.
+Here s is the classical Dedekind sum and s(d⁻¹,l)=s(d,l). The same formula and normalization were previously established in the cited exact finite/consecutive proofs. Reciprocity implies
+ A_T = n/2[s(1,n)−s(r,m)−s(m,r)].
+Thus (6) requires one of s(r,m), s(m,r), s(r,m)+s(m,r) to equal 1 (the fourth possible difference is zero).
+
+We verify NO such equality for odd m≥5, odd r≥3, gcd(m,r)=1, r≡±2 modm. Write r=k m+e·2, e∈{±1}; k is positive odd since r>0 and odd. We have s(r,m)=e s(2,m)=e(m−1)(m−5)/(24m). Its equality to 1 needs e=+1 and m²−30m+5=0, discriminant880 nonsquare, impossible. For the sum=1, reciprocity gives r²−15mr+m²+1=0. Reduction modulo m gives 5≡0 modm, hence m=5; the resulting r²−75r+26=0 has nonsquare discriminant5521.
+
+For s(m,r)=1, reciprocity with the explicit first sum gives
+  r²−[15m+e(m−1)(m−5)/2]r +m²+1=0.
+Substitute r=km+2e, expand and divide by m, obtaining exactly
+ k[m(k−15)−e(m²−6m−3)/2] =30e−6.
+The bracket is integral since m is odd. Thus for e=+1, positive odd k divides24, so k=1 or3. Both produce strictly negative left sides for m≥5 (indeed m²−6m−3≥−8 and k−15≤−12). For e=−1, positive odd k divides36, so k=1,3,9. The corresponding monic equations for m are
+ k=1: m²−34m+69=0,
+ k=3: m²−30m+21=0,
+ k=9: m²−18m+5=0.
+Their discriminants are 880,816,304 respectively, all nonsquares (between consecutive squares 29²,30²; 28²,29²; 17²,18²). This exhausts the entire arithmetic register; no prime assumption on any determinant entered.
+
+Thus the upper degree row too is impossible. In particular every supplied actual B≡2 one-primitive opposite lens source is recognized under the nonstandard assumption by contradiction. For B≡0 the same actual character computation applies, and the preceding lower/upper proof applies identically; alternatively for r≥3 every coherent R v contact is a nonzero multiple of r (and designated v ensures it positive), so D_R≤n/r and (2) sharpens enough to exclude r≥3 directly, while r=2 is covered by §3. No claim is made for arbitrary other B or a nonlens opposite cap.
+
+Independent hostile WHOLE requested, particularly the true R annulus transverse loop on the compressed ST, the actual pants/sign residue (1) with arbitrary P stems, the physical lens torsion marking versus abstract B, the all-order binary recurrence, half-rectangle moment and exact signed Casson arithmetic. No generalized Poincaré recognition is used.
