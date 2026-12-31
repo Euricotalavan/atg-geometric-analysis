@@ -8,7 +8,7 @@ Use strings such as "1/2" for nonintegral rationals. Omit rank-zero banks.
 
 import argparse
 from fractions import Fraction
-from itertools import combinations, permutations, product
+from itertools import combinations, combinations_with_replacement, permutations, product
 import json
 from math import prod
 from pathlib import Path
@@ -74,7 +74,20 @@ def exact_matrix(m):
     return [[Fraction(v) for v in row] for row in m]
 
 
-def analyze(data):
+def physical_violations(system):
+    """Equation (6) of alexander-forms-of-clasp-branches.md, with full genera."""
+    singles = [j for j, m in enumerate(system.b) if len(m) == 1 and m[0][0]]
+    for i, block in enumerate(system.idx):
+        for j, k in combinations_with_replacement(singles, 2):
+            if i in (j, k):
+                continue
+            left = [[system.l[system.idx[j][0]][a] for a in block]]
+            value = multiply(left, system.edges[i, k])[0][0]
+            if value:
+                yield ((j, i, k), value)
+
+
+def analyze(data, physical=False):
     system = System([exact_matrix(m) for m in data["forms"]],
                     exact_matrix(data["linking"]))
     labels = range(len(system.b))
@@ -82,6 +95,10 @@ def analyze(data):
     if len(sites) != len(labels) or not all(type(i) in (int, str) for i in sites):
         raise ValueError("Each bank needs one integer or string site label.")
     violations = 0
+    if physical:
+        for triple, value in physical_violations(system):
+            violations += 1
+            print('Failed rank-one probe identity', triple, value)
     total = Fraction(0)
     for n in (2, 3, 4):
         for group in combinations(labels, n):
@@ -184,6 +201,18 @@ def tests():
     assert all(system.sum_cycles(t) == 0 for n in (2, 3)
                for t in combinations(range(4), n))
     assert system.sum_cycles(tuple(range(4))) == 1 and direct(system) == (48, 16)
+    assert list(physical_violations(system)) == [((1, 0, 3), 1), ((1, 2, 3), 1)]
+    # Give every bank two handles. Each link uses different isotropic
+    # coordinates at its ends. Only the full four-cycle contributes.
+    a = [[0]*8 for _ in range(8)]
+    for i in range(4):
+        j, k = 2*i+1, (2*i+2) % 8
+        a[j][k] = a[k][j] = 1
+    high = System([[[0, 1], [1, 0]]]*4, a)
+    assert not list(physical_violations(high))
+    assert all(high.sum_cycles(t) == 0 for n in (2, 3)
+               for t in combinations(range(4), n))
+    assert high.sum_cycles(tuple(range(4))) == 1
     analyze(data)
 
 
@@ -194,9 +223,13 @@ if __name__ == "__main__":
     action = parser.add_mutually_exclusive_group()
     action.add_argument("--input", type=Path)
     action.add_argument("--example", action="store_true")
+    parser.add_argument("--physical", action="store_true",
+                        help="Also test (6) when the matrix sizes are the full physical genera.")
     opts = parser.parse_args()
+    if opts.physical and not opts.input:
+        parser.error("--physical requires --input")
     if opts.input:
-        analyze(json.loads(opts.input.read_text(encoding="utf-8")))
+        analyze(json.loads(opts.input.read_text(encoding="utf-8")), opts.physical)
     elif opts.example:
         print(json.dumps(sample(), indent=2))
     else:

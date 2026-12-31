@@ -4,13 +4,13 @@ Consider the [active central block of R832](poincare-r03-seat4-R835-every-actual
 
 The [central comparison of R833](R833-nonperiodic-central-monodromy-IHS-and-graph-locality.md) gives integral homology spheres with the original central linking numbers. We prove the following additional restrictions on the closed comparisons, including the simultaneous operation at every site.
 
-**Theorem 1.** Every $M_S$ has Casson invariant zero. Its LMO invariant agrees with that of $Q$ through **degree three**. Here a closed diagram with $2d$ trivalent vertices has degree $d$. This gives equality with $Q$, without assigning numerical values to the second or third degrees of $Q$.
+**Theorem 1.** Every $M_S$ has Casson invariant zero. Its LMO invariant agrees with that of $Q$ through **degree three**. Here a closed diagram with $2d$ trivalent vertices has degree $d$. No numerical second or third degree for $Q$ is assumed.
 
 There is also a relative conclusion. Select any set $R$ of central roots. Start after operating all branches attached to $R$, and optionally some others. Add any further whole branches away from $R$. The exteriors of the roots in $R$ compare by a boundary-identical map inducing isomorphisms on integral homology in all abelian covers. Perform any identical new fillings on these marked roots on both sides. If the results are rational homology spheres, their oriented **Casson–Walker invariants agree**.
 
 **Theorem 2.** The fourth-degree difference is determined by pairwise linking of cycles in the old branch handlebodies and one quadratic form per branch. For $S$ it is a fixed nonzero diagram times the sum, over four distinct sites, of the cycle traces in (2) below. In particular a discrepancy requires a four-cycle of nonzero interbranch linking pairings on four distinct sites, with at least two **indefinite** local forms. Agreement continues through degree four if every branch handlebody has genus at most one.
 
-We do not assume that the branch replacements at more than three sites preserve $Q$ as a manifold. All arguments use the marked maps on the given banks. The first theorem uses only the first internal degree of the local LMO functor, besides its functoriality and normalizations. The fourth-degree formula uses a separate tree calculation in §4.
+No homeomorphism for four or more sites is assumed. Only Theorem 2 needs the tree calculation in §4.
 
 ## 1. Inputs and marked maps
 
@@ -131,15 +131,15 @@ Finally suppose $C_i,C_j$ are semidefinite, allowing either sign and singular ma
 
 ## 7. Test data
 
-A purely algebraic example shows why (3) alone does not imply the four-cycle condition. Use four distinct sites of respective ranks $2,1,2,1$, indexed $0,1,2,3$. Set
+Here (3) holds without forcing the four-cycle sum to vanish. Use four sites $0,1,2,3$ and set
 $$
 C_0=C_2=\begin{pmatrix}0&1\\1&0\end{pmatrix},
 \quad C_1=C_3=(1),\quad
 L_{01}=L_{21}=\binom{1}{0},\quad L_{03}=L_{23}=\binom{0}{1}.
 $$
-Use transposes for reverse pairs and zero for other blocks. Each two-cycle uses an isotropic line at a rank-two vertex. Every triangle has a missing edge. The cycle $0123$ has trace one and the other two four-cycles vanish. This is a test for the formula, with no geometric realization asserted.
+Use transposes for reverse pairs and zero for other blocks. Each two-cycle uses an isotropic line at a rank-two vertex. Every triangle has a missing edge. The cycle $0123$ has trace one and the other two four-cycles vanish.
 
-[The exact checker](check_branch_contractions.py) computes (2)–(4) up to the common fourth-degree diagram factor. It also enumerates all connected leg pairings directly for sets of two, three and four banks, finding respectively 2, 8 and 48. It verifies the trace multiplicities, reversals and changes of basis on 100 deterministically generated systems of each size. These tests concern the contractions only. The LMO, surgery and topology arguments above are mathematical proofs.
+[The exact checker](check_branch_contractions.py) computes (2)–(4) up to the common fourth-degree diagram factor. It also enumerates all connected leg pairings directly for sets of two, three and four banks, finding respectively 2, 8 and 48. It verifies the trace multiplicities, reversals and changes of basis on 100 deterministically generated systems of each size. The tests concern only the contractions.
 
 ~~~sh
 python3 research/check_branch_contractions.py
@@ -147,4 +147,7 @@ python3 research/check_branch_contractions.py --example > /tmp/branch-forms.json
 python3 research/check_branch_contractions.py --input /tmp/branch-forms.json
 ~~~
 
-The JSON fields are the site labels, the matrices of the local forms, and the symmetric linking matrix in the concatenated bases. Diagonal linking blocks are ignored. Use integers or quoted fractions. Omit rank-zero banks. A nonzero fourth-degree sum obstructs an oriented identification with $Q$ for the given collection. A zero result alone is insufficient to recover that identification.
+Supply sites, forms and symmetric linking in the concatenated bases. Use integers or quoted fractions. Omit rank-zero banks. Diagonal linking blocks are ignored. Only a nonzero sum certifies a discrepancy.
+
+
+[Alexander forms of clasp branches](alexander-forms-of-clasp-branches.md) computes the matrices from the graph. With full handlebody dimensions add `--physical` to check its equation (6), which rules out the example geometrically.
