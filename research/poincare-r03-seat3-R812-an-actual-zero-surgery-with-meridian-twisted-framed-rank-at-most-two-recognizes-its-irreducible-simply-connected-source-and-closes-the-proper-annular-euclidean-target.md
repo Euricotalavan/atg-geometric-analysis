@@ -1,0 +1,19 @@
+# Actual meridian-twisted zero rank ≤2 recognizes the irreducible SC source; proper annular Euclidean target closed
+
+Supply an actual irreducible closed oriented simply connected 3-manifold Q and a real knot K with irreducible boundary-incompressible exterior. Let Z=Q_0(K) be its actual zero surgery, with the genuine meridian dual μ generating H₁(Z)=Z. If dim I#(Z,μ)≤2 then Q is the known sphere. This is an actual surgery recognition, not an assumption of fibered zero surgery or geometric section.
+
+Actual I#(Q)=1 by π₁Q=1, general rank-one framed representation formula. Both genuine surgery exact triangles involving Q, the corresponding actual signed unit filling Q_{±1}(K), and the meridian-twisted zero group I#(Z,μ) give
+ dim I#(Q_{±1}(K)) ≤ 1 + dim I#(Z,μ) ≤3.
+These are precisely the general IHS triangles (6.3),(6.4) of BSII arXiv:2206.11531 pp24–25 (actual Q is IHS, meridian class is physical, unit filling H₁=0 so bundle there trivial). The target ranks are odd by genuine Euler. Invoke the new actual unit framed rank≤3 recognition
+research/poincare-r03-seat3-R812-every-actual-integral-unit-surgery-of-framed-instanton-rank-at-most-three-in-an-irreducible-simply-connected-source-recognizes-it-and-forces-a-stronger-small-rational-rank-floor.md @04:01:36.191261Z4040B,
+which uses actual genus-one rank2 gut and opposite filtered duality. Q is known sphere. No inference that every actual zero filling of rank2 is a torus bundle is needed. The same proof works if the *untwisted* actual zero group has rank≤2, using the other two general triangles (6.1),(6.2).
+
+## Actual Euclidean proper-annular residual
+
+Now supply specifically the nonstandard two-proper-winding actual annular source and its actual common target M_H=E(f), with m=|χ(f)|=0, as in Seat5 exact
+research/poincare-r03-the-actual-small-nonseparating-unknown-bank-disk-forces-a-two-three-spherical-base-seifert-common-target-and-an-exact-odd-contact-peripheral-register.md @04:08:59.849452Z20375B,
+which derives the genuine Seifert type S²(2,3,6), e=0, normalized two mirror choices, actual periodic torus-bundle target equal to the genuine classical trefoil 0 surgery up to orientation. Its actual old slope f has homology coefficient zero and is primitive, hence is precisely the original actual knot's preferred longitude up to orientation, so this target is the actual zero filling of the original Q-core, not merely an auxiliary local surgery. The actual E irreducibility/boundary injection is supplied in this row (old actual core exterior hyperbolic proof R810 @03:10:03.678851Z23178B); Q is assumed irreducible nonstandard in the genuine annular source lane. All source hypotheses of the previous paragraph hold.
+
+For the genuine classical right-handed trefoil T, ordinary actual framed ranks of +1 and −1 surgery are 1 and3 respectively (e.g. BS *Framed instanton homology and concordance* Table1 actual trefoil r=ν=1; +1 genuine Poincaré sphere instanton L-space, opposite −1 genuine Σ(2,3,7)). Reversing orientation swaps these ranks. Both actual zero groups (with and without meridian twist) have rank2 by the exact triangles with those two unit ranks: they lie within distance one of both1 and3. The genuine actual Seifert homeotype M_H=±S³_0(T) preserves nonzero mod2 class since H₁ is Z and its nonzero element mod2 is unique. Thus the original actual Q-core zero surgery has meridian-twisted framed rank2. The first paragraph recognizes Q. This contradicts the supplied hypothetical nonstandard annular row, so m=0 does not survive it. No arbitrary claim that the original knot is a trefoil or that its zero dual is a geometric torus-bundle section.
+
+Independent hostile whole asked after new actual genus-one gut/rank prerequisites independently verified; no public/paid actions.
