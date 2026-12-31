@@ -1,0 +1,29 @@
+# Any actual invariant end-separating torus in the zero-transfer mixed bank recognizes the source by two literal classical exteriors
+
+R805. This is a short companion to the actual exchanged-shell reduction. It works even in the smaller literal mixed bank produced by that reduction and does not require reconstructing an ordinary closed norm model.
+
+Supply an actual connected two-torus-boundary ordinary double \(D\to R\) of a genuine solid torus R branched over exactly ONE actual closed knot K in its interior, with the genuine orientation-preserving deck h exchanging the two distinct boundary tori, each projecting degree one. Let b be the actual meridian of R; identify the two boundary coordinates with the actual lower marking. Supply an actual simply connected mixed source
+\[
+Q=D(s_0,s_1)
+\]
+where each of the two actual slopes \(s_i\) meets b once, so the two actual lower fillings \(R(s_i)\) are known spheres. In particular the literal original genus-one zero-transfer \(V_1(a,a+nb)\) and the exact smaller bank of
+
+atg_r805_an_actual_exchanged_end_separating_torus_pair_in_the_zero_transfer_bank_either_recognizes_the_source_or_gives_a_smaller_literal_mixed_filling_bank_with_a_squared_winding_slope.md @00:45:54.931434Z13722B
+
+satisfy these conditions. No H1 perfectness hypothesis is needed for the following direct recognition. 
+
+If an actual embedded incompressible torus \(T\subset\operatorname{int}D\), separating the two actual boundary ends of D, is invariant under the literal h, then the original Q is known \(S^3\).
+
+Indeed T cuts D into exactly two connected actual sides, containing one old boundary each. Because h exchanges the old boundaries, it must exchange those two sides, hence reverses the coorientation of T and restricts to an orientation-reversing surface involution \(\sigma\) on T. If \(\sigma\) were free, its quotient would be an embedded actual Klein bottle in the orientable solid torus R, impossible: any actual closed embedded nonorientable surface in an orientable 3-manifold is one-sided and has an actual mod-two transverse loop crossing it once, giving a nonzero mod-two absolute homology class, whereas \(H_2(R;\mathbb F_2)=0\). If nonfree, its fixed set consists of circles and its quotient is an embedded annulus or Möbius band (Euler characteristic zero and nonempty boundary). The actual fixed locus of h in D has only ONE closed circle, the inverse of K. Every fixed circle of the surface involution is an entire ambient fixed circle: locally it is an embedded one-dimensional submanifold of the same ambient fixed locus, and it is closed. Thus the surface involution has exactly one fixed circle, not two, and its actual quotient is a genuine Möbius band F with boundary precisely the one retained branch K.
+
+The preceding physical R775 torus-collar argument (exact public commit 87614a2ca8ce5fa9cff6f27cd3a52d7f19021b45, its invariant Möbius orbit proof blob 48041b61be1171d9f47b1c65c7c6f2ddd15af6c0) gives the actual invariant normal collar \(T\times I\) with action \((x,z)\mapsto(\sigma(x),-z)\). Its actual quotient U is the orientable regular neighborhood of the embedded Möbius band, a genuine solid torus in the interior of R. Outside this thin actual collar the two connected outer sides of D are exchanged by h; they each project homeomorphically onto the same actual shell \(C=R-\operatorname{int}U\). There are no other branch points there, since the entire genuine K lies in the collar.
+
+The original filled source, with no change of any old cap marking, is therefore the literal assembly
+\[
+Q=C(s_0)\ \cup\ (T\times I)\ \cup\ C(s_1),
+\]
+where each \(C(s_i)\) is exactly the actual exterior of the SAME embedded U in the independently known lower sphere \(R(s_i)\). Because U is an actual solid torus there, each is a genuine classical knot exterior in its corresponding known sphere. Its boundary marking is transported through the actual collar product; no assumption about its equality to the other marking is needed. If both exteriors are nontrivial, both peripheral groups inject and the genuine amalgam injects the rank-two torus group into \(\pi_1Q\), contradicting its triviality. Thus one is a genuine solid torus. The full Q is a classical knot exterior filled by a genuine solid torus through its actual inherited slope (or a genus-one two-ST assembly). Trivial \(\pi_1 Q\) gives the known sphere by the same classical nonmeridional unit slope exclusion, or by the genus-one meridian-distance-one calculation, already proved in the exact paired-shell theorem above.
+
+Consequently any supplied finite h-invariant pairwise-disjoint family of actual incompressible tori separating the two ends of the ORIGINAL zero-transfer mixed bank must have even cardinality in a nonstandard source. In fact every such torus separates the two old ends and they have a genuine nested linear order. The actual h reverses this order, and no single member can be invariant by the recognition just proved. They thus occur in distinct exchanged pairs. Applying the exact paired-shell reduction to the outermost exchanged pair either recognizes Q or gives the smaller actual same-source central mixed bank containing the remaining tori, with the true squared-winding new coefficient and preserved zero-transfer property. In that smaller bank the same argument applies to the next pair, since the original injections restrict to the retained banks. A finite supplied family can therefore be completely removed, with the actual source unchanged whenever recognition does not already occur. This consequence is about an actual supplied equivariant end-separating family; no assertion that any essential torus separates the two ends or that a canonical family exists equivariantly is required here.
+
+No general atoroidality, arbitrary symmetry existence, or unrestricted source recognition. Independent hostile WHOLE requested.
