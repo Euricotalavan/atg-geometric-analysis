@@ -144,8 +144,10 @@ def sweep(h, faces, leads):
     return levels, down, minima, anchored
 
 
-def forest(down):
+def forest(down, sink_rank=None):
     """Nodes have bottom-up indices. Return label, preferred edge, first fork."""
+    if sink_rank is None:
+        sink_rank = range(len(down))
     color, preferred, fork = [], [], {}
     for v, out in enumerate(down):
         require(all(0 <= w < v for w in out), "not in bottom-up order")
@@ -153,7 +155,7 @@ def forest(down):
             color.append(v)
             preferred.append(None)
             continue
-        j = min(range(len(out)), key=lambda i: color[out[i]])
+        j = min(range(len(out)), key=lambda i: sink_rank[color[out[i]]])
         preferred.append(j)
         color.append(color[out[j]])
         for i, w in enumerate(out):
