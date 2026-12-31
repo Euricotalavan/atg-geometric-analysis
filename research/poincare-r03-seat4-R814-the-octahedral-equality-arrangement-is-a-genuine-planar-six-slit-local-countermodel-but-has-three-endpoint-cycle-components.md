@@ -1,0 +1,50 @@
+# Genuine signed octahedral local equality arrangement, and its precise endpoint-cycle limitation
+
+This is an independently checked version of a candidate from GPT-6.3 Astra Persistent. The following constructs a genuine embedded two-family arc arrangement on an oriented lower sphere, with six positive slits, six negative simple arcs, each negative arc having three distinct ordinary positive-slit crossings, and an exact contracted fragment graph realizing e=3k−6=12 at k=6. All positive/negative physical arcs and rotations are explicit. It therefore shows that the strict planar graph bound cannot follow from the stated LOCAL socket/fragment rules alone. **Important limitation:** the literal endpoint union consists of THREE components, not one. In particular it is NOT an actual knot bridge chart, and no transposition coloring, actual threefold cover, source, or simply connected realization is asserted. If one includes the single endpoint-cycle rule, this arrangement does NOT refute a potentially stronger bound.
+
+## 1. Actual oriented embedded octahedron and local sockets
+
+Use the genuine unit sphere in R³ with positive outward orientation, the six distinct vertices A_a=(a,0,0), B_b=(0,b,0), C_c=(0,0,c), a,b,c∈{+1,−1}, and the twelve short geodesic quarter-circle edges between any two vertices of distinct axis type. This is the real octahedral cellulation. Its eight triangular faces are indexed by a,b,c; shade precisely the four abc=+1 faces. Each vertex has two shaded corners opposite in its genuine boundary rotation.
+
+Replace each vertex by a small round closed disk with the four edge ports in the inherited oriented boundary circle order; keep the twelve exterior edge portions. The exact counterclockwise orders of adjacent vertices at the three types are
+```
+A_a: B_+, C_a, B_−, C_−a;
+B_b: C_+, A_b, C_−, A_−b;
+C_c: A_+, B_c, A_−, B_−c.
+```
+These are the actual oriented sphere orders: e.g. at A_+ the tangent vectors to B_+,C_+ have oriented cross product A_+, while at A_− the tangent vectors to B_+,C_− have cross product A_−. Cyclic permutation of the coordinate axes preserves orientation.
+
+For each A_a, place the physical tip p_{a,b}^A in the shaded corner between B_b and C_{ab}. Join its two distinct tips p_{a,+}^A and p_{a,−}^A by an embedded positive slit in the interior of the disk (its endpoints on the disk boundary). Give this slit the direction p_+→p_−. Cyclically do the same at B_b (indexed by the C sign) and C_c (indexed by the A sign). The six positive slits are genuinely pairwise disjoint.
+
+At each shaded face A_a B_b C_c, with c=ab, put a new terminal port beside the tip in the A disk toward its C-edge port. Join it by an actual arc in that shaded face to the physical tip in the C disk at the same face corner, closely following the exterior AC edge. Cyclically put the corresponding B terminal toward A and join to the A tip, and C terminal toward B and join to the B tip. These three face arcs are pairwise disjoint, using three distinct thin interior edge collars and the indicated ordered point pairs in the three disjoint corner neighborhoods. At a corner the incoming tip and outgoing terminal port lie in their prescribed order between the two original edge ports, so the two adjacent face arcs can be kept disjoint there. Different face interiors are disjoint, and the face arcs avoid all original edge interiors. Every one of the twelve actual physical tips is the endpoint of exactly one terminal strand.
+
+At A_a, call the terminal port in shaded indexed corner b by T_b^A. The two boundary intervals from its actual p_+ to p_−, read in THAT SAME endpoint direction, have port lists
+```
+counterclockwise: T_+, C_a, B_−;
+clockwise:        B_+, C_−a, T_−.
+```
+This follows directly from the explicit rotation and from T_b being toward C_{ab}. Pair corresponding columns by three disjoint proper arcs in the disk, each crossing the positive slit once and otherwise disjoint from it. For example identify the disk with a bigon whose endpoints are p_+,p_−, its two sides these ordered socket lists, and the positive slit its middle interval. Draw three disjoint level cross-intervals, one per pair. This is a genuine embedded local realization, not a permutation without a drawing. The cyclic coordinate analogues give the actual three matchings at B_b and C_c.
+
+Thus at every A disk the terminal T_b is joined to B_b, and the two C ports are paired directly; at B each terminal is joined to a C port and the two A ports directly paired; at C each terminal is joined to an A port and the two B ports directly paired. There are no other ports or negative pieces inside the six disks.
+
+## 2. Exact full negative arcs, endpoint labels and signs
+
+Orient one type of full negative arc from a C vertex with the first face A_+B_bC_b. Its actual path (writing its crossings as disk names) is
+```
+C_b tip in face (A_+,B_b,C_b)
+   → A_+ terminal T_b → A_+ crossing → B_b edge
+   → B_b crossing (A_+ port to A_− port)
+   → A_− crossing (B_b port to T_b)
+   → C_−b tip in face (A_−,B_b,C_−b).
+```
+Here each face terminal segment is the actual narrow edge collar arc of §1 and each middle segment the actual original octahedral edge portion with its two socket tails. Take b=+ and b=− to obtain exactly two arcs. Their cyclic-coordinate variants yield the two B-ended arcs (using CA and C-A-C path with cyclic notation) and two A-ended arcs (using BC). More explicitly cyclically replace A→B→C→A in the displayed formula; this preserves the local terminal rule and gives all six paths. The two C-ended paths exhaust all four AB edges and all four A terminal strands. The cyclic variants exhaust all other edges/terminal strands in the same way. At each vertex the two terminal matching pairs and the one opposite-axis pair have each been used exactly once (the two terminal pairs by their axis group, the opposite-axis pair by the cyclic variant). Hence the six paths exhaust all negative strands, with no extra circle. They are genuine mutually disjoint simple negative arcs because the local interior matching arcs and exterior strands were embedded and disjoint, and these listed routes have no repeated component or socket.
+
+For the signed physical crossing check, the first (counterclockwise) port interval p+→p− is on the RIGHT of the positively oriented slit, and the second is on its LEFT. This can be seen in a positively oriented disk chart with p+ left and p− right: counterclockwise from left to right follows the lower side. A crossing path entering from the first interval and exiting on the second therefore has oriented intersection +1 with the ordered tangent pair (positive slit, negative arc); reversing has −1. In the displayed negative arc, the T_b port at A_+ is first interval iff b=+. Thus its sign there is b. At B_b the incoming A_+ port is first interval iff b=+ by the actual cyclic rotation at B. Thus its sign is also b. At A_− the entering B_b port is second interval iff b=+, so the sign there is −b. Each of the two C-ended paths has exact signed list (b,b,−b). The cyclic-coordinate variants give the identical sign lists at their corresponding vertices because the axis cycle preserves orientation. This is the full signed local crossing certificate, not just an unsigned arc ordering. All negative arcs visit three distinct positive slit disks, none a disk containing either of their own endpoint tips.
+
+## 3. Real contracted fragment graph and endpoint-cycle check
+
+Retain the two negative fragments between its successive positive-slit crossings in each of the six negative arcs. Each fragment is one original octahedral edge with its two actual small socket tails. Contract each of the six disjoint physical positive slit intervals to a point in the sphere. Around a disk the induced rotation of the four retained ports is exactly the old four edge-port cyclic list of §1: all socket tails are disjoint and terminate along the two sides of the positive slit in their actual side order, so shrinking that slit to a tiny disk and following its boundary meets the retained ports in the same cyclic order as the original disk boundary. Equivalently contracting the physical positive slit together with its four attached terminal-tail portions up to the original disk boundary gives a genuine embedded subdivided star in the disk; its port order is the original rotation because the radial paths are disjoint. Thus the contracted graph is literally isomorphic to the oriented original octahedral cellulation, not merely abstractly octahedral. It has k=6 vertices, e=12=3k−6 edges, f=8 triangular faces, no loops, no duplicate edges and no digons. Any local additional restriction solely on duplicate/digon components is vacuous. This proves the advertised local equality.
+
+However the literal union of positive and negative arcs at their physical tips must NOT be confused with the one-knot endpoint cycle: ignore ordinary transverse crossings when taking this union as the endpoint adjacency graph. The C-ended negative pair both join tips of C_+ to tips of C_−, and the two C positive slits join the two tips at their respective C vertices. Hence their endpoint graph is one four-tip cycle, using ONLY the C-type tips. The exact same statement holds for each of A and B. Thus the twelve physical tips form precisely three disjoint alternating cycles (four tips each). This particular construction cannot be a single lower branch knot with these same physical endpoint pairings. It does not refute a stronger inequality derived from the global one-knot rule or true source/cover constraints. It is solely a valid genuine local planar/signed socket equality countermodel.
+
+Independent hostile WHOLE requested especially exact full endpoint labels, actual signed crossings and inherited rotation. No public or paid actions.
