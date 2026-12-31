@@ -1,0 +1,63 @@
+# The actual clasp-surgery neighborhood has a boundary-relative map from its classical replacement; total cycle rank two already recognizes the source
+
+This strengthens the genuinely global primitive-planar graph criterion in the preceding [graph-neighborhood and rank-one theorem](atg_r828_the_actual_clasp_disk_planar_open_book_of_any_nonstandard_simply_connected_source_has_cycle_rank_at_least_two_after_deleting_every_one_binding_vertex.md). The classical existence input is Rêgo 1988, Chapter2 Th4.1; his actual ordinary planar page and clasp-only disks are used as supplied, not inferred from an arbitrary diagram. Here we use a new boundary-relative continuous map to transfer genuine compression rims, not an inference from their homology.
+
+## 1. A genuine map of the actual replacement cap, fixed on its boundary
+
+Let (Q) be closed orientable simply connected, supplied with the actual primitive planar open book and clasp disks. Omit any single binding vertex (v), and let (L) be the actual link of the other binding components. The simultaneous actual page-slope surgeries give the known (S^3) by capping the actual planar page down to a disk. Let (N) denote the union of sufficiently small actual regular neighborhoods of the surviving disk complexes from the preceding proof, and let (N') be their actual replacements after the marked surgeries. In particular each connected component (H) of (N) is a genuine handlebody, with genus the independent cycle count of its clasp-graph component. Write (E=Qsetminusoperatorname{int}N), the connected exterior. Then
+[
+Q=Ecup N,qquad S^3=Ecup N'
+]
+are the actual source and known comparison, with identical boundary identifications. All components of the surgery link in a given (H) bound their original actual disks entirely in (H).
+
+For each (H), there is a continuous map
+[
+f_H:H'longrightarrow H,qquad f_H|_{partial H}=mathrm{id}
+]
+under the actual exterior boundary identification. To construct it, let (Y=Hsetminus
+u(Lcap H)) be the common drilled submanifold. Start with the actual inclusion (Y	o H). On each surgery torus, both the old meridian and the old preferred longitude map trivially to (pi_1 H): the former bounds the original cap disk and the latter is parallel to the actual surgery component, which bounds its supplied disk in (H). Therefore the actual new meridian slope, whatever primitive combination it is, maps trivially. Extend the map over the new meridian disk, using this actual nullhomotopy, and then over the remaining ball of the new solid torus using (pi_2(H)=0) (the handlebody retracts onto a graph). Equivalently use the relative CW structure of a torus Dehn cap, one 2-cell and one 3-cell. Do this in every disjoint cap. This constructs the claimed continuous map fixed on the real outer boundary of (H); no map of framed knots or embedding of the new cap into (H) is asserted.
+
+Consequently, if an actual essential compression disk (D'subset H') has boundary rim (rsubsetpartial H'), that precise rim is also nullhomotopic in (H). Dehn's lemma gives an actual proper compression disk (Dsubset H) with the identical rim, preserving the common boundary marking. More generally any finite disjoint disk system in (H') transfers to a genuinely disjoint disk system in (H): obtain disks for the disjoint rims successively and eliminate their interior circle intersections by innermost surgery relative boundary. Since their boundary curves are disjoint there are no intersection arcs; equivalently use the standard disjoint-meridian realization in a handlebody. No algebraic primitive element is assumed geometric.
+
+Transfer the actual disk neighborhoods on both sides into the common exterior (E). This adds the same marked 2-handles (each (D^2	imes I) attached along the same annular rim in the common interface) to (E), and cuts off the corresponding caps (H,H'). We obtain one new actual common exterior, with lower interfaces in both closed manifolds. A boundary curve on a compressed interface can be isotoped away from the finitely many actual disk scars. It therefore lifts to the old marked surface disjoint from the old compression rims. If it bounds a disk on the cut (H') side, it bounds a disk in old (H'); applying (f_H) makes it nullhomotopic in old (H). The resulting actual disk in (H) can be cleared of the previously chosen proper disks by circle surgery, since its rim is disjoint from theirs. Hence its actual lifted rim bounds a disk in the corresponding cut component of (H). This proves the continuing inclusion of disk kernels for cut caps without assuming a boundary-relative map of each cut piece.
+
+All compressions here refer to real disks. On the classical (S^3) side any connected cap bank with a single positive-genus boundary has (H_2=0), since its complement is connected and Mayer–Vietoris in (S^3) gives this (or Alexander duality). In particular an actual proper disk with a separating rim on its connected boundary separates the bank, by the exact sequence of the pair and relative duality mod two. Nonseparating rim implies nonseparating disk since an actual separating disk would disconnect its original boundary along the rim. Thus a cut of a single-interface genus-two bank along a separating essential disk makes precisely two torus-interface banks, on both the genuine handlebody side and the actual classical side.
+
+## 2. General finite torus-cap comparison with the marked meridian-kernel condition
+
+We record the elementary comparison used below. Let (E_0) be a compact connected orientable bank with finitely many actual torus boundaries. Suppose that filling all of them with genuine solid tori (V_i) gives a simply connected closed (Q_0); attaching the actual alternative connected one-torus banks (W_i) by the same marked boundaries gives the known (S^3). Assume in addition that whenever (W_i) is a solid torus, its actual meridian is also a meridian of (V_i). Then (Q_0) is the known sphere.
+
+First absorb each known solid-torus (W_i) with its identical meridian into the common exterior, using the extension of any meridian-preserving boundary homeomorphism over the solid torus. The manifolds and remaining marks are unchanged. If none remain, the given comparison is already (Q_0=S^3).
+
+Any remaining (W_i) is irreducible because it is literally a connected bank of the known (S^3) with connected complement (the complement is the common outside joined to all other indicated caps). A sphere in (W_i) bounds a genuine ball on the side not containing its connected complement, by Schoenflies. Hence a torus compression would make (W_i) a solid torus. The remaining (W_i)'s are thus boundary-injective by the Loop Theorem. If every torus boundary of the common (E_0) injected into its group, the genuine star amalgam (iterated free products over injected torus groups) would inject each torus group into (pi_1 S^3=1). Impossible. Thus there is an actual essential compression disk in (E_0) at some remaining port (T_i).
+
+Its collar-plus-disk is a punctured solid torus with genuine meridian (s). Cutting this collar, capping its internal sphere with a ball, and retaining every other boundary mark gives a connected (E_1) with the other tori and
+[
+E_0=mathrm{ST}_s# E_1.
+]
+This is the standard actual collar and 2-handle decomposition of a torus boundary compressor, valid even if (E_0) is reducible. The compressed torus is connected and the disk is nonseparating as its essential torus rim is. There are genuine sphere-sum decompositions
+[
+S^3= W_i(s)# (E_1cup_{j
+e i}W_j),qquad
+Q_0= V_i(s)# (E_1cup_{j
+e i}V_j).
+]
+Both classical summands are the actual known sphere by Schoenflies in the known (S^3). Both simply connected summands have trivial fundamental group by the free-product decomposition. The first simply connected factor (V_i(s)) is a true genus-one union, hence is the known sphere by its trivial first homology. The remaining ordinary factor has the same form of torus-cap comparison, with one fewer port and all remaining meridian conditions unchanged. Induction gives recognition. This does not require that a union of arbitrary simply connected unknown factors is a known sphere by assumption; each factor is recognized at its concrete cap step.
+
+This comparison applies in particular to the torus and sphere interfaces obtained by actual common disk transfers in §1. Sphere-interface pieces on the known (S^3) side are genuine balls and the corresponding cut handlebody pieces on the (Q) side are balls. Absorb them in both unions. For each remaining torus cap (V_i) cut from the old (H), (V_i) is a genuine solid torus. If the corresponding (W_i) is a solid torus, its actual meridian lifts off the disk scars and is null in old (H'), and the last paragraph of §1 gives a real meridian disk in the actual (V_i). Thus the equality-of-meridians guard is topological, not a homology match.
+
+In fact §1 therefore recognizes any supplied clasp cap for which a disjoint system of actual compressors of the classical replacement reduces all its interfaces to spheres and tori (each original component cut separately). No such disk system is forced in arbitrary genus.
+
+## 3. Total clasp cycle rank two implies recognition
+
+Suppose the induced clasp graph after omitting (v) has total first Betti number at most two. Tree components of (N) are actual balls, and their actual replacements inside the known (S^3) are balls; absorb all those identical ball caps, preserving all other interface marks. If the remaining total genus is at most one, the preceding proof recognizes it, or §2 applies directly using §1. If there are two independent genus-one components, §2 applies immediately. The only other case is a single connected genus-two handlebody (H) (and its actual connected classical replacement (H')). Thus the common (E) has single genus-two boundary, is connected, and is literally embedded with connected complement in the known (S^3). It is irreducible by Schoenflies, as every sphere in it bounds a ball on the side away from its connected complement.
+
+If (E) has a genuine boundary compression, apply the previously established portable compressible genus-two bank theorem ([compressible genus-two bank theorem](poincare-r03-seat2-R813_every_actual_compressible_irreducible_genus_two_bank_with_a_simply_connected_handlebody_cap_and_a_known_sphere_or_sphere_product_embedding_recognizes_the_source.md)). Its hypotheses are precisely checked here: the bank is irreducible, has one genuine genus-two boundary, embeds in the known sphere with connected complement, and has the actual genus-two handlebody cap (H) yielding simply connected (Q). This recognizes (Q). That theorem cuts the physical compressor to one or two torus banks, uses genuine classical knot surgery recognition of actual simply connected caps, and controls any residual factor by the true genus-two relative cap splitting and ordinary closed genus additivity; no arbitrary genus-two bank recognition is used.
+
+If (E) is boundary-injective, then (H') must have a real boundary compressor: if both boundary inclusions were injective, the amalgam normal form would inject the genus-two surface group into the known (S^3). Apply §1 to transfer its actual marked rim to a genuine compressor of (H). Transfer the same disk neighborhoods on both sides into (E). If the rim is nonseparating, the cut actual handlebody cap is a single solid torus. If the rim is separating, its cut makes two solid tori, and the cut classical replacement really has two torus-boundary components by the boundary-separation verification in §1. The common exterior plus the two-handle is connected. Hence §2 applies (meridian guard supplied by §1) and recognizes (Q).
+
+Therefore in every actual primitive clasp planar presentation of a hypothetical nonstandard simply connected source the induced multigraph obtained by deleting **any** one actual binding vertex must satisfy
+[
+eta_1(Gamma-v)geq3.
+]
+As before this implies (eta_1(Gamma)geq4): if total rank three, delete a vertex on a cycle, decreasing the rank by at least one. This is a genuinely global reduction target because the classical existence theorem supplies the clasp geometry for every hypothetical source. It does not assert low rank can be forced, or that the supplied induced Heegaard splitting is minimal. The new ingredient is the exact boundary-relative map afforded by the individually disk-bounding actual surgery components inside their regular neighborhoods, and actual transfer of compression disks through that map.

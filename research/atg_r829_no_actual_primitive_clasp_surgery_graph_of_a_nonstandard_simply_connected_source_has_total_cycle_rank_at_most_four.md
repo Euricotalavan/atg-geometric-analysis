@@ -1,0 +1,35 @@
+# No actual primitive clasp-surgery graph of a nonstandard simply connected source has total cycle rank at most four
+
+Use the actual pre-PC Rêgo ordinary planar clasp existence theorem and the literal page-slope cap operation: for each omitted actual binding (v), marked surgery on all other genuine binding components gives S³. More generally the following argument uses only a genuine framed clasp link with actual surgery omitting any one component giving S³. It therefore applies to the enlarged signed-register family as well and does not require a planar fibration for that family.
+
+The [componentwise multicap recognition theorem](atg_r829_every_actual_classical_comparison_with_boundary_compatible_private_handlebody_caps_of_genus_at_most_two_recognizes_the_simply_connected_source.md) strengthens the previous total-genus criterion: if in the retained actual disk-incidence graph Γ−v **each connected component** has cycle rank at most two, the source is recognized. Its proof uses the actual graph handlebody neighborhoods, maps from their classical replacements into the original caps preserved on the genuine boundaries, true compression/torus collar transfer on the comparison trees, and actual low-genus sphere recognition. It does not require a sum bound. Consequently in a hypothetical nonstandard simply connected source,
+[
+	ext{for every vertex }v,quad 	ext{at least one connected component of }Gamma-v	ext{ has cycle rank }ge3. 	ag{*}
+]
+Here edges are individual actual signed clasps (parallel edges allowed), not only nonzero net linking numbers. For the primitive planar/signed-register graph Γ is connected by its actual unimodular signed surgery Laplacian (or the independent oriented smoothing proof for planar books). We use no minimality of a Heegaard splitting or of this actual diagram.
+
+## 1. Low total rank and the rank-four block structure
+
+If (eta_1(Gamma)le2), condition (*) immediately fails. If (eta_1(Gamma)=3), delete a vertex on a genuine graph cycle; the deletion reduces total cycle rank by at least one. Thus (*) also fails. Assume total rank equals four. By (*), for every vertex v the decrease in total rank
+[
+eta_1(Gamma)-eta_1(Gamma-v)=deg(v)-c(Gamma-v)
+]
+is at most one; here c counts the number of connected components, and the formula is obtained directly by counting deleted vertices and edges since Γ is connected.
+
+Take the usual block-cut tree of a finite connected loopless multigraph, with each bridge as a one-edge block and two parallel edges allowed as a cycle block. For a fixed vertex v, each incident block contributes (deg_B(v)-1) to this decrease: the components upon removing v correspond to incident blocks because each nonbridge block minus v is connected (also for the two-vertex parallel-edge block), and distinct incident blocks are joined to each other only through the cut vertex. Every incident bridge contributes zero. Every incident nonbridge block contributes at least one, and if that block has an internal vertex of degree at least three, the contribution there is at least two. The decrease bound therefore forces **every nonbridge block to be a single simple cycle** (a pair of parallel edges is the length-two case), and no vertex lies on two distinct cycles. Since total rank is four there are exactly four pairwise vertex-disjoint cycle blocks; all other edges are genuine bridges in the actual clasp graph. This is the cactus structure already noted algebraically; no geometric split between different disks is inferred from a graph bridge alone.
+
+Contract each of these four disjoint cycles to a distinguished vertex of a coarse finite tree T, retaining all original bridge edges and all other vertices. This is indeed a tree: contraction kills precisely the four independent cycle blocks, and each other edge was a bridge. Give the four cycle vertices weight one each, all other vertices weight zero.
+
+## 2. Genuine single-vertex deletion leaves only small connected disk complexes
+
+There exists a weighted centroid w of the finite tree T such that every component of T−w has total weight at most two. For example, if a component at a vertex has weight exceeding two, move to its unique neighboring vertex inside that component. The reverse component then has weight strictly less than two, so such a move cannot reverse on the tree. A finite tree admits no indefinitely extended nonbacktracking path, hence this procedure stops at a centroid.
+
+If w is an uncontracted original vertex, omit exactly that actual binding vertex v=w from the surgery. Each connected component of the remaining graph Γ−v corresponds to a component of T−w with its original disjoint cycle blocks and bridge structure restored. Thus each has rank at most two.
+
+If w is one of the contracted cycle vertices, choose a branch of T−w with positive total cycle weight (there is one since the other three cycle blocks exist and the graph is connected). Its first bridge meets the actual cycle represented by w at a particular original binding vertex v. Omit exactly that actual vertex v. Its deletion breaks that cycle into a path (or a single remaining vertex for a parallel two-cycle). Each coarse branch attached to the deleted vertex is disconnected separately, with at most two remaining cycles in each, by the centroid property. At least one such branch, the selected one, has positive weight. All other branches attached to the remaining path may be joined by that path, but together contain at most two cycles: there were three cycles outside the broken one, and at least one has been left in the separated positive-weight branch. No link between different branches is hidden, because all the other edges are bridges in the actual graph and T is a tree. Hence every connected component of Γ−v again has actual cycle rank at most two.
+
+In either case the omitted vertex is one specific **actual binding**, not a contracted abstract cycle or a choice of homological generator. Its omission is an allowed marked surgery of the input chart. The [componentwise multicap theorem](atg_r829_every_actual_classical_comparison_with_boundary_compatible_private_handlebody_caps_of_genus_at_most_two_recognizes_the_simply_connected_source.md) now recognizes Q, since the actual retained disk complex's connected components are all handlebodies of genus at most two whose actual alternative caps are in the known S³, with the genuine boundary-compatible maps supplied by the individually disk-bounding surgery components. Contradiction. Therefore
+[
+oxed{ eta_1(Gamma)ge5 }
+]
+for every actual primitive planar clasp chart of a hypothetical nonstandard simply connected source, and also for every actual connected enlarged signed-register chart. No graph simplification that assumes a physical separation of all clasp regions is required; the actual regular neighborhoods and the literal omit-one S³ give the needed geometric comparison. This eliminates the entire conditional rank-four cactus row, not only some signed triangles. The next global gap is to force a similar actual cap recognition or rank-decrease for rank five and higher.
