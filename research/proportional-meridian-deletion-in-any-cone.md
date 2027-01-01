@@ -16,7 +16,7 @@ We ask for a **pure planar time on $X$** killing $\mu_i$ and keeping the other m
 
 **Theorem.** For $a\ge3$ the test succeeds if and only if one of $U,-U$ lies in the original open fibered cone and has $L$-value $n$. For the successful sign $\epsilon$,
 $$
-            d=\epsilon+as,\quad s\ge0,\qquad L(E)=-sn.             \tag{1}
+            d=\epsilon+as,\quad s\ge0,\qquad L(E)=-\epsilon sn.             \tag{1}
 $$
 The segment $\epsilon U+t(E+sU)$ for $0\le t\le a$ is entirely pure at integer times. The sign must be positive if $K_i$ is local, or if its Alexander polynomial is one. For pseudo-Anosov return, if $d>1$ then
 $$
@@ -24,7 +24,7 @@ $$
 $$
 At the [local critical bound](https://github.com/Euricotalavan/atg-geometric-analysis/blob/95d268921a10915ad19669ba11f052e9bee534c4/research/uniform-weights-at-the-divisibility-bound.md) with $d>1$ and $b-2=dG$, the test fails for every $a\ge3$, even without pseudo-Anosov.
 
-For necessity, $\phi\equiv dU\bmod a$. Apply [the separation lemma](integral-planes-of-pure-planar-times.md) to obtain $\epsilon U$ in the same cone and $d\equiv\epsilon\bmod a$, where $\epsilon=\pm1$. This gives (1) on evaluating $L$ at $\phi$. Convexity and the boundary count give the assertion on the segment and the converse.
+For necessity, $\phi\equiv dU\bmod a$. Apply [the separation lemma](integral-planes-of-pure-planar-times.md) to obtain $\epsilon U$ in the same cone and $d\equiv\epsilon\bmod a$, where $\epsilon=\pm1$. Indeed $a L(E)=n-d\epsilon n=-a\epsilon sn$, giving (1). Convexity and the boundary count give the assertion on the segment and the converse.
 
 If $\epsilon=-1$, then the positive combination $\phi+d(-U)=aE$ is fibered and $x(E)=sn$. On each outside torus $E$ has $|z_l|$ rims and the kernel slope is the actual meridian. Each $z_l$ is nonzero, and capping these orbits gives a bundle on the actual knot exterior with one rim. Its connected page has genus $g_0$ with
 $$
