@@ -1,0 +1,35 @@
+# R846 — The physical no-singleton endpoint gate forces a fixed repeated heavy star, or a three-heavy triangle with at least two repeated labels
+
+**Status:** Independently reviewed analytic/geometric proof. The result is scoped to the explicitly stipulated chart or local configuration; no independent proof of the Poincaré conjecture or new Lean verification is claimed.
+
+Use the actual rational planar excess-one setting, one retained unit, local C, true capped minimum Q, full original hyperbolic X, arc-only sphere, and no-singleton pages from the exact new theorem
+[proof record](poincare-r03-seat3-R846-the-actual-unbalanced-rational-excess-one-sphere-has-a-common-nonunit-endpoint-star-or-three-label-triangle-in-every-no-singleton-page.md).
+Use the true actual sheet repetition veto and single-strand-label planar subgraph forest from [proof record](atg_r846_the_actual_one_strand_per_touched_label_rational_saturated_sphere_row_has_a_planar_disk_incidence_forest_by_the_new_single_meridian_disk_theorem_and_forces_a_unit_singleton.md) and Seat4
+[proof record](poincare-r03-seat4-R846-an-actual-rational-excess-one-minimum-can-have-no-unbalanced-heavy-contact-unless-a-weight-at-least-three-label-has-multiple-physical-strands.md), §1.
+Use the actual no-balanced-partition theorem with any one retained unit from exact [proof record](poincare-r03-seat3-R846-the-actual-one-meridian-disk-veto-makes-every-genuine-minimal-rational-page-with-one-unit-cap-nonlocal-and-extends-the-balanced-excess-one-closure-to-a-sole-retained-unit.md) and [proof record](poincare-r03-seat4-R846-an-actual-rational-excess-one-minimum-sphere-with-balanced-nonunit-cap-allocation-has-a-single-unit-strand-and-all-weight-two-mixed-saturations-are-excluded.md). All hypotheses are those actual charts, not arbitrary numerical sphere diagrams.
+
+Write k_i=v_i/2 for the physical strands of retained label i inside the actual B'; m_i=|φ(μ_i)|, n_i=m_i k_i, n=Σ n_i, k=Σ k_i>0. At a real regular page there are n actual proper S' arcs (and 2n endpoints), n actual inside lateral intervals. Every inside disk in the supplied NO-singleton page has ≥2 lateral intervals, so if d is its actual number of inside disks, n≥2d. For each one physical strand of weight m_i, its m_i sheets lie on DISTINCT inside disk components by the true PR17 repeat-sheet veto (even if other labels have repeated strands). The actual single-strand-label subgraph forest gives for a set S of singly represented labels n_S=Σ_{i∈S}m_i≤d+|S|−1 when S nonempty (the full graph must be used for embedded chord cleanup).
+
+**Theorem.**
+1. In the star case EVERY no-singleton base page has the SAME unique actual central nonunit label j, even if no retained unit is actually touched by S. It has m_j≥3 and at least TWO physical strands (k_j≥2, sphere contact v_j≥4), with strict true dominance
+                         (m_j−2)k_j ≥ Σ_{i≠j} m_i k_i >0.
+2. In the nonstar three-label triangle the actual THREE touched nonunit labels each have weight≥3, each satisfies (m_i−1)k_i≥k, and at least TWO distinct labels each have at least TWO actual strands. In particular this triangle needs ≥5 physical strands, i.e. at least ten physical sphere contacts, and gcd of the three touched time weights is one by the actual old page equation. No other retained labels are touched in this triangle.
+3. These cases are global across all no-singleton pages; the star and triangle cannot alternate. No statement about incidental arcs in singleton pages or arbitrary higher-weight simplification.
+
+**Proof.** The true whole-cap balance condition, using k_i inside strands rather than doubled puncture counts, is |W_P−W_N|<k for W_i=(m_i−1)k_i, where P,N partition the genuine retained nonunit cap tori. By the already certified geometry, any balanced assignment contradicts hyperbolicity of the actual full X in this local excess-one chart. Thus NO subset partition has such a strict balance; in particular every single-label-vs-all-other partition has absolute difference at least k. Untouched labels have zero W and unit caps have zero W regardless of their physical radial splits.
+
+First star, all n arcs of the literal no-singleton page touch the same label j. Thus its actual 2n_j endpoints cover at least n arc ends, so n_j≥n−n_j=n_other. Some other label is actually touched: otherwise the actual old page relation |l_C|=1=|Σ m_i lk(C,K_i)| would be divisible by m_j>1 (all untouched retained knots are outside old containing ball, link zero with C), contradiction. Consequently k_j<k. Apply the actual assignment with j alone on one side of the cap partition. Its imbalance
+                   Δ_j=W_j−W_other = n_j−n_other+k−2k_j
+is strictly greater than −k since n_j≥n_other and k_j<k. No balance implies Δ_j≥k. Hence n_j−n_other≥2k_j and (m_j−2)k_j≥n_other>0; in particular m_j≥3 and n_j>n/2. Since endpoint numbers are physically constant through all pages, no other label can have n_i≥n/2. Every no-singleton page must itself be either star or triangle; triangle has every n_i<n/2 by the exact previous three-pair incidence. Thus every such page is star at this SAME unique j, irrespective of unit contacts.
+
+Suppose k_j=1. The true repeat-sheet veto makes d≥m_j (the m_j individual intervals of the one physical inside strand sit on distinct inside disks), and no singleton gives n≥2d≥2m_j. Thus n_other=n−m_j≥m_j, contradicting n_other≤m_j−2 obtained above. Therefore k_j≥2. This uses actual sheet separation, not abstract link counts.
+
+Now triangle. Let j,kappa,l be its three actual labels. The constancy of n_i and the occurrence of every actual pair give n_i<n/2 for each. For any of these labels i, set n_other=n−n_i. Then
+                    Δ_i=W_i−W_other=n_i−n_other+k−2k_i<k.
+No balance therefore forces Δ_i≤−k for all three. Adding the inequalities for the two other labels a,b gives
+                         Δ_a+Δ_b=−2W_i≤−2k,
+so W_i≥k for all three. Since every k_i<k this forces every m_i≥3. Also rewriting Δ_i≤−k gives
+                         n_other−n_i≥2(k−k_i).
+If two labels are each single physical strands, let i be the third (whether singly or multiply represented). The genuine single-strand cuff-incidence subgraph on those two singly represented labels, retaining all actual d inside disk vertices, is a forest by the exact Seat4 §1 full graph argument. Thus for those two n_other≤d+1≤n/2+1, or n_other−n_i≤2. But their physical k sum is two, so the preceding imbalance inequality gives n_other−n_i≥4, contradiction. Hence at most one single-strand label; at least two each have at least two actual strands. With the third at least one this gives k≥5. The gcd claim is the exact old actual page coefficient relation from the preceding star/triangle theorem. The fixed n_i<n/2 also prohibits a star page elsewhere in the same actual movie.
+
+The extra arguments in this derivative are the actual no-singleton repeat-sheet/forest constraints and fixed genuine whole-cap allocation, not arbitrary estimates based on a planar graph without actual sheet incidence. They do not force such a local excess-one chart nor simplify the remaining repeated-heavy star/triangle.
