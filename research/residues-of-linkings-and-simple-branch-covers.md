@@ -87,7 +87,7 @@ Whenever $q<d$, one obtains the further bound
 $$
            s\,x(E)\ \ge\ d\big(B(u)-2+2h_*-qG\big)+2q .            \tag{6}
 $$
-Indeed $x(u)>qG=L(u)$. Choose an integral supporting linear piece $H$ maximal at $u$. It differs from $L$ on $u$ and so is strictly below it at the open cone point $\phi$. In fact $H(\phi)\le dG-2$ by [parity of the norm pieces, §1](https://github.com/Euricotalavan/atg-geometric-analysis/blob/55cca2984eaa58ed0db44e2e4ecacf2643b8ac47/research/norm-one-classes-on-pure-planar-bundles.md). The parity argument uses coherent minimizers and boundary incompressibility and applies here without hyperbolicity. Evaluate $H$ on $du=q\phi+(dp-a)E$ to prove (6).
+Indeed $x(u)>qG=L(u)$. Choose an integral supporting linear piece $H$ maximal at $u$. It differs from $L$ on $u$ and so is strictly below it at the open cone point $\phi$. In fact $H(\phi)\le dG-2$ by [parity of the norm pieces, §1](https://github.com/Euricotalavan/atg-geometric-analysis/blob/55cca2984eaa58ed0db44e2e4ecacf2643b8ac47/research/norm-one-classes-on-pure-planar-bundles.md). The parity argument uses coherent minimizers and boundary incompressibility and applies here without hyperbolicity. Evaluate $H$ on $du=q\phi+(dp-aq)E$ to prove (6).
 
 A spanning disk with $r$ contacts gives $x(E)\le r-1$ by puncturing. Thus if $e=\|a\|_d>1$, the nearest integer $p$ to $a/d$ with $q=1$ gives
 $$
