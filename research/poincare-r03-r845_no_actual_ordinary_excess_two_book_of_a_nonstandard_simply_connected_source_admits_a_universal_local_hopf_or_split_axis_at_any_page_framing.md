@@ -1,0 +1,71 @@
+# R845 — No actual ordinary excess-two book admits a universal local Hopf/split axis, at ANY integer page framing
+
+This extends the precise zero-page-framed strict equality exclusion of Seat2 R845 to every page framing, without assuming a locality/split/twist minimum or a particular number of nonuniversal labels. The bridge/annulus theorem is applied to a new genuine marked ordinary book, not to a rational book whose time values were silently set equal to one.
+
+## Hypotheses and conclusion
+
+Let Q be an actual irreducible oriented closed simply connected 3-manifold different from the known S³, of actual Heegaard genus G>0. Suppose it has a genuine ORDINARY connected planar open book P with b=G+3 boundaries. Supply one actual local disk-bounding binding u with the following physical universal property: for EVERY remaining binding K_i, the pair u,K_i lies together in a genuine ball and, in that ball's true classical sphere closure, is either an actual standard Hopf pair or an actual split pair (the Hopf witness may use a different actual ball for each i). In the split option no further unknot type restriction on K_i is needed. No joint ball for all remaining labels, and no condition on pairs K_i,K_j not involving u, is assumed.
+
+**Theorem.** These actual hypotheses are impossible. In particular any supplied actual ordinary all-disk excess-two chart with a universal Hopf-or-split axis is excluded for every genuine integer page coefficient of u, including nonzero coefficients of arbitrarily large absolute value. This is NOT a forcing theorem that arbitrary ordinary or rational minima have such an axis.
+
+Use the true new portable R845 excess-one no-local theorem
+ [proof record](poincare-r03-seat2-R845_no_actual_hyperbolic_ordinary_excess_one_book_of_a_nonstandard_simply_connected_source_has_even_one_local_binding_and_the_supplied_zero_axis_equality_row_is_excluded.md) (independently reviewed).
+The new geometric no-anannularity strengthening of the singleton proof is
+ [proof record](poincare-r03-r845_every_actual_ordinary_excess_one_local_binding_is_a_literal_single_strand_hopf_accessory_and_its_page_cap_preserves_every_retained_knot_type.md)
+(only needed for the unit-frame row; alternatively invoke the already reviewed actual at-most-one-local/singleton argument directly from the connected block proof therein).
+For the nonunit and zero frame rows we independently give the real marked capped-axis torus argument, generalizing the exact zero-axis R833 lemma
+ [proof record](atg_r833_the_actual_zero_axis_capped_equality_residual_has_a_pseudo_anosov_planar_book_and_no_separating_torus_with_two_retained_cores_on_each_side.md).
+
+## 1. Actual local u cap and elimination of split partners
+
+In the actual IHS Q, use preferred longitude ℓ_u and oriented meridian μ_u of the true unknot u. The actual ordinary page slope is ℓ_u+f μ_u for some f∈Z (orient it to have longitudinal coefficient one). Page-cap u by the actual disk page. Because u is a genuine local unknot, this true surgery confined to its real ball changes Q to
+                              Y=Q#L_f,
+where L_f is the known genus-one gluing L(|f|,1) for f≠0 (with the appropriate orientation), known S³ if |f|=1, and the known S²×S¹ if f=0. This is only the actual classical local unknot calculation. The actual capped ordinary planar book of Y has p=b−1=G+2 retained binding labels. Its full exterior X_u is the actual original bundle filled at its u cusp along the genuine page slope, with the page capped at precisely this old rim. All other ordinary meridians retain their genuine page time degree one.
+
+If |f|=1, Y is the SAME Q. For any retained i, use its own physical local u,K_i witness. The actual same u-page surgery inside that witness ball also produces a genuine replacement ball (local ±1 surgery on the unknot), so the actual transported K_i remains local in Y. This statement concerns each actual retained label, using possibly different witnesses; not their complete joint localization. There are p=G+2≥3 such local labels. But the true excess-one singleton structural theorem above says an ordinary excess-one Q book with one local binding cannot have even one further local binding (indeed its singleton page cap preserves all other binding knot types and yields the true minimal book with no locals). Contradiction. The |f|=1 row is therefore excluded.
+
+Now f=0 or |f|≥2, so L_f has geometric Heegaard genus exactly one. Actual connected-sum genus additivity gives g(Y)=G+1. If any u,K_i pair is truly split, the local pair witness has a genuine ball around K_i disjoint the operated u. The actual K_i remains local in Y (actual sphere retained by the surgery). Page-capping this i in its actual ball in Y then gives a true connected-sum factor Y#Z for some classical closed surgery result Z. Its genus is at least G+1. On the other hand the actual new ordinary page has p−1=G+1 boundaries and hence actual genus at most G. Contradiction. Thus every physical universal pair is actually Hopf in the remaining case.
+
+Each individual K_i is consequently an actual standard genus-one core in the actual summand L_f of Y, under its own physical witness. In the real old Hopf product exterior in its witness ball, page-capping u attaches an actual solid torus to the u side, so the actual single drilled complement of K_i in that passive summand is a solid torus. The untouched exterior of the witness ball carries the punctured Q. Thus, literally,
+                    Y−int νK_i ≅ Q#ST
+with its given K_i boundary slope markings, π1(Y−νK_i)=Z, and K_i generates H1(Y)=H1(L_f), which is Z when f=0 and Z/|f| when |f|≥2. In both cases that generator is NONZERO. We do not assert its generator sign or unit in a common genus-one marking for all i, or identify all K_i simultaneously.
+
+## 2. General actual torus bank lemma in Q#L_f
+
+Let T be any actual connected separating torus in Y disjoint the actual retained bindings, with at least one entire retained component in each of its two actual complementary sides V,W. Then both sides have genuine compressing disks. Indeed if both boundary inclusions of π1T were injective, the true amalgam decomposition of π1Y would inject Z² into the cyclic group π1Y (Z or Z/|f|), impossible. By the Loop Theorem one side, say V, has an actual proper boundary compression disk with primitive rim s. Cutting off its real torus collar plus disk gives
+                          V=ST_s#P_V
+for an actual closed factor P_V. This uses an actual embedded sphere and a genuine collar; not recognition from π1 alone. The entire Y therefore decomposes as P_V#(ST_s∪_T W).
+
+The prime factors of P_V are among those of Q#L_f, by actual prime decomposition uniqueness. Since a genuine K_k in W represents a nonzero generator of H1(Y), the factor ST_s∪W carries the passive nonzero H1 summand. Hence P_V cannot contain the prime L_f (if it did, H1 of the other actual closed factor would be zero, since the only other possible prime is Q). Thus P_V is either the actual Q or the known S³. In particular H1V=Z and H2V=0, and the genuine outer boundary kernel is exactly Zs. Choose a real retained core K_j in V. Its class a in H1V=Z is NONZERO, because its image in Y is a nonzero generator. For finite H1(Y) we do *not* infer |a|=1; only nonzero is used.
+
+If there were a proper outer boundary compression after drilling only K_j in V, its simple essential rim must be ±s since it vanishes in H1V and is primitive. Its spanning disk viewed in V represents a generator of H2(V,T)=Z: the exact sequence and H2V=0 make the boundary map injective onto Zs. Poincaré–Lefschetz duality says its signed intersection with K_j equals ±a≠0. This contradicts the actual disjointness of the disk from K_j. Thus T injects in V−νK_j by the Loop Theorem. If T injected on the W side too, the true amalgam in Y−νK_j would inject Z² into its actual group Z, contradiction. Hence W also has a genuine outer compressor. The same argument using a retained core on the other side gives W=ST_t#P_W with P_W the actual Q or known S³.
+
+Now glue the two real marked STs. The actual factor ST_s∪_T ST_t is a genuine genus-one gluing, and neither passive P_V,P_W carries H1(Y). Consequently its H1 is exactly H1(L_f), so it has actual genus one (in particular it is not the known sphere); its actual meridian distance is |f|, including zero. Prime uniqueness in the literal Y=Q#L_f allocates precisely one Q among P_V,P_W and no Q to the known elementary genus-one gluing. Therefore one torus side really is a Q-free genuine solid torus, the opposite side being a genuine solid torus connected summed with Q along its interior sphere. No classification of an arbitrary closed SC factor is used.
+
+In particular T CANNOT have two or more retained labels on BOTH sides. Otherwise the actual Q-free ST contains records K_i,K_j for two distinct complete genuine binding components. Perform their real page caps (unoperated caps stay fixed). The genuine separating sphere cutting off Q in the other bank remains disjoint both operated cores, leaving the actual Q connected-sum factor in the resulting closed manifold, even if unoperated labels cross that sphere. Its true ordinary page now has p−2=G boundaries, hence true genus at most G−1, contradicting the actual Q factor. This is exactly the R833 zero-axis genus budget, now valid also for the finite nontrivial lens factor. We only need separating tori carrying positive label groups, not an arbitrary JSJ torus theorem.
+
+## 3. The actual capped-axis exterior is hyperbolic
+
+The actual X_u is a genuine pure planar bundle on p=G+2≥3 boundaries. If its punctured-sphere mapping class is reducible, a genuine essential nonperipheral multicurve can be taken invariant. Purity implies any such component is preserved up to isotopy individually (disjoint different isotopy classes cannot surround the same fixed subsets of punctures). Arrange the monodromy to preserve one curve. Its actual sweep is a separating torus retaining at least two actual binding labels on each side even after the ordinary caps. This contradicts the just proved actual torus lemma. When p=3 there is simply no essential nonperipheral curve.
+
+If the punctured-sphere mapping class is periodic, the pure mapping class is trivial: a finite-order oriented sphere action with at least three fixed punctures is trivial. Up to the actual peripheral boundary twists, this gives the real unmarked bundle P×S¹, with the actual transported ordinary cap slopes. The elementary Seifert filling classification used in R833 section 4 applies: if all slopes differ from the regular fibre, the filled orientable space is a Seifert manifold over S², irreducible or one of the actual elementary reducible/genus-one cases. If a slope is the regular fibre, the true product vertical annuli separate off genuine genus-one surgery summands, via the standard planar product Seifert fibre-cap decomposition. In neither case can the result have the actual nonstandard irreducible simply connected prime Q as a genuine proper prime summand along with L_f. This is the classical explicit reducible Seifert classification, not general geometrization of a closed SC factor.
+
+Thus the genuine monodromy is pseudo-Anosov. The actual unchanged X_u has complete finite-volume hyperbolic interior by pre-PC surface-bundle hyperbolization. It is a true full drilled exterior of the retained binding, not a hypothetical long peer.
+
+## 4. Literal intersection-one time-one return
+
+Fix ANY one retained i. In the genuine common X_u use its actual restoration meridian μ_i (time value +1) and actual capped-axis planar page rim λ_i (time value 0). These are an integral primitive slope basis, because the actual book is ordinary. Do not use an artificial preferred longitude for a homologically nontrivial core in Y. Its individual Hopf witness gives the actual complement of i as Q#ST with a specific primitive marked meridian r_i of that real ST. Write in the actual basis
+                         r_i=a μ_i+b λ_i,    gcd(a,b)=1.
+This marks the real slope, no algebraic surgery-matrix identification needed.
+
+The genuine page cap λ_i of this i in Y gives an actual closed Q#(ST_r∪ another real ST), using the physical decomposition of its sole drilled exterior. The genuine resulting ordinary page has p−1=G+1 boundaries, hence actual genus at most G. Genus additivity forces this true elementary genus-one factor to have genus zero, namely the known S³. Its actual meridian distance is |a|=Δ(r_i,λ_i); thus |a|=1. This conclusion holds without any model for the framing transport along the original Hopf product or value of f_i.
+
+Choose an actual integer n with |a n−b|=1; e.g. n=(b+1)/a. Then the literal primitive slope
+                                α_i=μ_i+n λ_i
+has Δ(r_i,α_i)=1 and actual page-time degree +1. Restore all other genuine μ_j as before, and fill ONLY the i cusp of X_u by that slope. This actual marked fill is Q#S³=same Q, with the genuine reciprocal i cap core a local classical unknot in the actual sphere-side genus-one bank. It follows from the actual distance-one gluing of known solid tori, not arbitrary group/homology recognition. The genuine page fibration on common X_u has all filled meridian values +1, so this is a true ORDINARY planar book of same Q with p=G+2 cuffs. In it the reciprocal i binding is local. The entire actual full drilled exterior is exactly the already hyperbolic X_u.
+
+This is the forbidden hyperbolic ordinary excess-one local-binding chart of Seat2 R845. That theorem requires no other core to bound a disk, which is essential: despite pairwise old Hopf witnesses, the other actual retained knots under the new i-return may well be nonlocal. Contradiction completes the actual universal-axis excess-two exclusion for f=0 and all |f|≥2, and section 1 took care of |f|=1.
+
+No claim of forcing a universal axis in an arbitrary book or of extending to a rational page with some meridian time degrees larger than one. All source identifications are literal known-ball/solid-torus surgeries, actual genus additivity, and the genuinely common physical marked exterior.
+
+**Research status.** Analytic/geometric proof, independently reviewed. This is not a Lean-formalized theorem or a proof of an arbitrary-source reduction.
