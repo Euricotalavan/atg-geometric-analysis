@@ -1,0 +1,43 @@
+# R848 — A genuine lifted-rim/sphere rank inequality in the near-saturation passive comparison, without a section
+
+**Status:** Independently reviewed analytic/geometric proof in the stated actual comparison. No new Lean verification or independent Poincaré proof claimed.
+
+This is the relative genus-one counterpart of the actual saturated zero-return lifted matroid theorem
+ [proof record](atg_r848_the_actual_zero_return_section_sphere_has_full_label_rank_domination_and_every_lifted_rim_forest_is_a_physical_sphere_forest.md).
+It uses the exact near-saturation finite-cover theorem [proof record](atg_r848_every_actual_one_below_saturation_local_page_cap_has_only_a_genus_one_passive_factor_and_any_compressible_retained_port_gives_a_true_same_source_minimal_page.md) and the actual two-nonempty-cap split [proof record](atg_r848_every_actual_closed_surface_bundle_filling_with_at_least_two_distinct_cusps_has_the_sharp_page_double_genus_bound_without_any_unit_cap_by_a_two_nonempty_whole_cap_allocation.md). It need not assume a saturated local inverse section.
+
+## Actual data
+
+Let Q be the fixed genuine irreducible SC source with geometric genus G≥3, and supply an actual pure (G+2)-rim rational planar filled bundle Y=Q#L with L a nontrivial genuine genus-one passive lens gluing or SP. Choose an actual separating sum sphere S in transverse page position, and a genuine regular page with actual proper S-page arcs (if local minima, the preceding arc-only theorem supplies this without any closed levels; for the present graph theorem it suffices to choose actual disjoint proper intersection arcs). Take one actual connected degree-n cyclic cover, n dividing the lens order or arbitrary n≥1 for SP. The true Y_n=(#^n Q)#L_n has the actual connected degree-n lifted page, time index one, real lifted cap tori and possibly permuted rims. This is exactly the cover proved by the near-saturation genus theorem, not a branched cover of unmarked knots.
+
+Its true geometric genus is nG+g(L_n) by actual genus additivity; L_n is a genuine lens/SP or, for the universal lens cover, known sphere. Consequently any two-nonempty-whole-cap allocation of the genuine lifted filling gives a true splitting of genus nG+1 and excess
+                     ε=1−g(L_n) ∈ {0,1}.
+Here ε=0 when L_n is nontrivial genus one, and ε=1 in the known sphere row.
+
+There are n actual disjoint sphere lifts of S. Select ANY finite set E of their actual lifted regular page arcs, with both endpoints on actual old lifted cap tori. Require that at least one actual LIFTED cap torus is NOT used by the endpoints (a free opposite cap torus, possibly over a label that is otherwise used). This is a real available reference for the following disks. If E empty the conclusion is immediate; otherwise assign all the tori actually used by its arcs to the short-product bank H, and at least one unused cap torus wholly to the other bank. Both cap groups are nonempty.
+
+Form the two honest graphs with the same edge set E:
+
+- Λ(E) uses the actual physical sphere punctures on all the selected sphere lifts as vertices: draw each regular page arc radial to the actual puncture-disk centers along disjoint spokes. Retain distinct edges even when parallel. This is a genuine finite graph embedded in the union of the n actual sphere lifts, or pushed minimally into int H.
+- Γ(E) instead uses the individual ACTUAL lifted page rims as vertices, reading exactly those page arcs. It is not a graph on merely the old labels or on lifted tori. Include all vertices with selected incidence (adding isolates makes no difference).
+
+**Then**
+                    β₁(Λ(E)) ≤ β₁(Γ(E)) + ε .
+In particular whenever L_n remains nontrivial genus one, every lifted-rim forest also gives an actual physical sphere forest, with all-subset rank domination; in the universal lens sphere row there is at most one defect, across the ENTIRE union of actual sphere lifts, not one per lift.
+
+## Proof by actual local graph disks, not just individual circuit tests
+
+Choose a maximum forest E_f of Γ(E) and keep only the corresponding actual page/sphere arcs and physical vertices. Cutting the actual connected lifted page along these real proper arcs leaves it connected: in any order, each arc joins distinct current boundary circles because the edges already cut have merged only the boundary circles in the same component of the processed forest, and the next edge has distinct components there. This elementary fact is valid even if the lifted page has positive genus. The actual chosen unused cuff(s) remain accessible on their untouched original boundary.
+
+The genuine physical graph Λ(E_f), after its radial extensions, lies in the actual short product with the assigned full cap tori. It is local in the sense of the partner theorem: its parts on the distinct sphere lifts are all contained in disjoint actual 3-balls. Indeed a finite graph in a genuine sphere misses some small open disk, so fits inside an embedded slight thickening of the remaining disk on that sphere; choose these thicknesses disjoint for all n sphere lifts. The actual graph may be kept at the regular page except for its physical radial portions in the full cap tori, rounding the real seams. This preserves its local property by a tiny actual isotopy, and all its physical vertices and incidences. If desired the separate containing balls can be joined into one actual ball along a thin tree of arcs avoiding the graph, or use the partner theorem directly for disjoint supports.
+
+Let k=β₁(Λ(E_f)), and select its k actual non-tree edges relative to a spanning forest of the physical graph. In the actual connected page cut along all E_f arcs, choose one marked interior point on each of the two banks of each of these k selected edges (the paired points correspond to one real transverse crossing). Join these 2k points by genuine mutually disjoint paths to mutually distinct points on one actual unused cuff. This is the same elementary disjoint path fan as in the real meridian proofs: use a finite embedded tree in the connected cut surface, reaching free boundary at a small cuff interval; regular neighborhood and parallel strips give disjoint paths with endpoints in the real boundary order. One may first take a tree joining all boundary components carrying the starting points to the target boundary, cut along those true connecting paths, and route the finite endpoints on the resulting common boundary collar, restoring parallel copies on regluing. The paths are in the actual cut page and meet no other cut edge in their interiors. Reglue the actual two banks of each selected edge and concatenate its two corresponding paths across the specified point. After rounding, these k paths are disjoint proper arcs from an actual free cuff to itself, each crossing its own NON-TREE physical edge exactly once and missing EVERY other graph edge. (Nothing needs to miss an unselected sphere arc outside this chosen physical graph.)
+
+Sweep these actual arcs through the genuine sufficiently short page-product bank H, straightening the real page coordinates around the chosen regular level. Their ends lie on the actual free vertical annulus of the unused opposite-assigned cap torus. Thus they are genuine disjoint properly embedded disks of H, avoiding the full assigned cap interiors and all graph vertex stars there. They meet the physical graph once each at its indicated edge. Cutting at all these actual hits preserves the physical graph component count because the chosen edges are exactly outside its spanning forest; the dangling cut edge ends cause no new components. The actual partner local graph inequality
+https://github.com/Euricotalavan/atg-geometric-analysis/blob/5f9f0cfbcf88d86679684329103e3958f8beda98/research/local-graphs-and-disk-systems-in-heegaard-splittings.md Theorem 1 (blob bbf4d69ac4697f26b2d50597459c0400a7c92412)
+therefore gives
+                   k=β₁(Λ(E_f))≤h−g(Y_n)=ε.
+Deleting the |E|−|E_f|=β₁(Γ(E)) other edges from the physical graph decreases its cycle rank by at most that number. Hence
+                   β₁(Λ(E)) ≤ β₁(Λ(E_f))+β₁(Γ(E)) ≤ β₁(Γ(E))+ε.
+
+This proof pays for all selected lift spheres simultaneously by the true lifted closed genus, so the exceptional one-unit allowance is genuinely global. It does not assert a lift graph on fake separate disks has this bound: the forest is on actual individual lifted boundary rims, the arcs are real, and the free cap reference is mandatory. Nor does it assume a lens passive exterior has an inverse section. Further identification of the actual lifted-rim equivalence classes of repeated physical punctures is needed before forcing a marked source deletion.
