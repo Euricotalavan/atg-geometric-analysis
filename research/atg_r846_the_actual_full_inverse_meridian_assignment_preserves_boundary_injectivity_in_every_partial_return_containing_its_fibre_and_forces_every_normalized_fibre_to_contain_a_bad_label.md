@@ -1,0 +1,56 @@
+# R846 — Actual partial inverse cap quotient keeps the retained boundary injective, without any passive-factor group hypothesis; every normalized assignment fibre must contain a nonuniversal label
+
+This strengthens the exact R846 partial-cap quotient (Seat3) by using its physical peripheral identity. No finite-group, torsion-generated, abelian-knot-group or passive-factor recognition is needed. Its actual consequence strengthens R845 normalized saturated unit-outside nucleus from G+1+ceil((G+1)/2) to 2G+2, including zero-page-frame universal labels. Saturation and unit outside remain genuine supplied guards, not asserted forced.
+
+## 1. Portable genuine drilled boundary argument
+
+Use any actual common drilled compact connected manifold W with a marked surviving torus T_r and a finite family of other actual inverse tori T_i. Fill the latter along their actual meridians μ'_i to get E' with T_r untouched. Assume that the actual inclusion π1(T_r)→π1(E') is injective. Let ρ_i be the actual alternative marked return slopes. Suppose a specified subset A of inverse labels has the following property: for each i outside A, the actual ρ_i maps trivially into π1(E') under the natural actual filling map q:π1(W)→π1(E'). (Individual actual nullhomotopy of the inverse core in E' suffices: μ'_i dies, and a complementary λ'_i follows that nullhomotopic actual core.) No joint/nullhomotopies relative other inverse cores are required.
+
+For ANY actual subset T containing A, make the literal mixed filling E_T with μ'_i filled for i∈T and ρ_i filled for i outside T, leaving T_r untouched. Then the inclusion π1(T_r)→π1(E_T) is INJECTIVE.
+
+Indeed genuine filling van Kampen makes both E_T and E' quotients of π1(W) by the actual normal closures of their filling slopes, and the map q kills every actual E_T filling slope. Thus there is a homomorphism f:π1(E_T)→π1(E') induced by the same q. The map is onto, but surjectivity is not necessary for the immediate conclusion. On the surviving physical T_r the composition of inclusion with f is precisely the actual inclusion into E', with the harmless same-basepath conjugation if chosen paths differ. It is injective by hypothesis. Therefore the original T_r→E_T inclusion is injective.
+
+This argument gives a geometric obstruction even in a composite mixed source and for arbitrary passive-group types. In particular if E_T is a genuine knot exterior in a closed mixed source, the retained knot cannot bound an embedded spanning disk: such a disk, clipped near the actual knot tube, gives an actual proper disk whose boundary is a nontrivial primitive slope on the physical torus T_r (take the radial inward collar of the boundary of the spanning disk using its framing). That slope would be nullhomotopic in E_T. The torus identity into E' forbids it. No claim that a merely local possibly knotted knot has compressible boundary in a composite source.
+
+This is strictly stronger than the torsion-generated passive condition in
+ the earlier torsion-generated partial-return obstruction (superseded by the argument above), §3 (WHOLE1).
+The actual construction of q and marked mixed fillings there is unchanged. Even a genuine sphere-product passive summand is now included in this no-disk conclusion. There is no rank-to-genus argument; it is a commuting diagram on the one ACTUAL surviving peripheral subgroup.
+
+## 2. Application to the true saturated unit-outside assignment
+
+Use the physical setting of
+ [actual inverse assignment](atg_r845_every_old_disk_bounding_outside_binding_of_an_actual_saturated_local_page_bank_with_unit_outside_weights_must_be_the_retained_meridian_target_of_some_inverse_core.md).
+In the actual nonstandard irreducible simply connected Q of true genus G, selected local S has saturated size e=b−G−1, all selected old actual meridian-time weights nonzero, and its outside R labels all have unit old weights, |R|=G+1. Full S page caps give SAME Q' with true minimal ordinary page. Each actual inverse I_i (time +1) is individually a real geometric meridian of exactly one retained physical label r(i), by the actual saturated one-port solid-torus and ordinary excess-one theorem. Its spanning disk in Q' meets that one retained whole knot once and all other retained knots zero; the disk may cross other inverses.
+
+Fix r∈R, write A_r=r^−1(r). The actual full capped exterior E'_r=Q'−νK_r has injective boundary because K_r is truly nonlocal in a minimum ordinary page: irreducible source + nonlocal knot gives irreducible exterior, and boundary compression would give a true ST exterior and genus≤1 actual source. Drill all actual I_i to form W with its actual surviving r torus. Outside A_r the individual inverse disks clear r, so each corresponding old return slope ρ_i maps to 1 in the FULL E'_r by its real inverse meridian/longitude marks. For each T⊆S containing A_r, the actual mixture restoring old cap meridians on S−T and keeping page caps on T defines the true knot exterior E_T of the retained K_r in the actual Q_T. Both fillings share exactly the physical r torus; no slope is inferred from homology. Apply §1. This proves **every such E_T has injective boundary**, in particular old K_r cannot survive disk-bound in ANY such partial cap, independently of the closed passive surgery factor, including SP.
+
+If an original retained K_r is disk-bound, T=∅ yields once again A_r≠∅. This derivation does not even need old exterior group Z; it is the real disk longitude argument. (The stronger actual generalized-Smith fibre gcd result uses the old group Z, a separate theorem, not affected here.)
+
+If A_r={i}, the exact earlier signed linking formula gives ℓ_{ir}=c_i, the old page numerator, in the actual original preferred peripheral marks. If both old knots are individually disk-bound and their old pair is a genuine classical SPLIT pair, operate only the page cap at i in its own genuine ball, disjoint the actual separate ball of old r. The old r disk can be clipped into its own ball and is completely preserved, as the physical cap surgery leaves that ball fixed. This holds EVEN if the i page cap is preferred zero surgery giving SP. Contradiction with T={i}=A_r. If their old pair is Hopf then |ℓ_{ir}|=|c_i|=1, its old i page cap is genuine unit-numerator surgery on an actual unknot, and the real one-hit disk twist preserves the entire r unknot type in its Hopf ball. Again T={i} contradiction. Hence in an all-old-disk chart, **a universal twist-core (whose every true pair is Hopf or split) can never form a singleton assignment fibre.** This includes zero-page-frame universal labels, not just signed-unit Hopf rows.
+
+## 3. The stronger normalized saturated nucleus
+
+Now supply the actual R832 locality/split/max-linking normalized primitive rational minimum as in
+ the earlier normalized saturated nucleus bound (replaced by the proof below).
+Its geometric antecedents are important: every old core really disk-bound, U the true universal-twist labels is a genuine split unlink; each true u∈U pairs with every true other label in a genuine Hopf or genuinely split pair; the true same-source minimum has |c_u|≠1; U adjoins every actual local subset. Moreover adding any universal to an actual local set cannot merge two genuinely distinct existing split blocks, by the exact locality/split minimum theorem
+ [actual locality/split normalization](poincare-r03-seat2-R832_a_true_locality_and_split_minimum_has_a_genuine_disjoint_hopf_clique_decomposition_of_its_universal_twist_cores_and_no_universal_core_bridges_two_local_split_blocks.md)
+and its later split-singleton normalization (as actually assumed in the R845 antecedent). These are real link and finite actual twist conclusions, not just linking-number hypotheses.
+
+Assume as EXTRA supplied guard a saturated true local S and all R outside weights unit. As established in that R845 note, all U must be contained in S: otherwise adjoining U gives a larger real local set than the strict genus size budget (all-label locality is impossible since a true containing ball would exhibit an essential sphere in the genuine irreducible full bundle exterior). Put J=S−U, the selected nonuniversal bad labels. Then the full bad nucleus B_bad is J⊔R, and the physical assignment S→R is onto since all old retained knots really have disks.
+
+Suppose some actual assignment fibre A_r consists entirely of U. The exact original signed physical linking block L_SR=(diag c−L_SS diag m)U_assign, because U is actually split and hence its pairwise linkings are zero, gives
+                          ℓ_{ur}=c_u     for all u∈A_r.
+Indeed the assigned column has ones exactly at A_r, and all row entries linking u to OTHER indices of A_r vanish. Every such u pairs with r as actual Hopf or split. Thus ℓ_{ur}∈{0,±1}, whereas |c_u|≠1, so c_u=0 and each such pair is genuinely SPLIT. The entire actual subset A_r∪{r} is jointly local because U adjoins the actual old singleton r. We must still show this whole sublink split, rather than assume pairwise split implies split.
+
+List the universal labels in this fibre and add them to the singleton r one at a time, all intermediate actual subsets local. The split partition is singleton blocks initially. At each addition the true no-merge theorem prevents joining two existing split blocks. If the new universal joined one existing singleton block, that block would be a nonsplit two-component physical sublink, contrary to the given genuine split pair (with r or another U). Consequently it remains a separate singleton, so the true partition is still all singleton blocks. Inductively the ENTIRE A_r∪{r} lies in mutually disjoint genuine split balls, with old r in its own genuine disk-bound ball. The actual old r spanning disk clips into that ball, independent of all the other individual old disks.
+
+Perform precisely the marked old page caps at T=A_r using those actual disjoint balls, ignoring the physical positions of unoperated spectators. This is the genuine mixed cap Q_T of §2; its actual old r disk in the separate untouched ball persists. We do NOT infer Q_T≈Q, nor require any restriction on the passive factors: here each chosen c_u=0 can give a real sphere-product factor. But §2 specifically forbids this disk, because T contains the whole assignment fibre. Contradiction.
+
+Thus EVERY actual assignment fibre must contain at least one selected bad label in J. Distinct fibres are disjoint, and there are |R|=G+1 of them. Hence
+                            |J| ≥ G+1,
+                            |B_bad| = |J|+G+1 ≥ 2G+2.
+This improves the R845 conditional count even when many universal page numerators vanish. No simultaneous inverse disks have been inferred. The new mechanism is genuine peripheral injection in each marked partial return, combined with the actual old disjoint split witness.
+
+## Scope
+
+The assigned inverse meridian physical annuli and actual final retained boundary-injective exterior are essential. No arbitrary quotient from H1 linking data gives a peripheral-preserving map. The normalized conclusion still requires a real saturated local bank with ALL outside weights unit. Neither the existence of such a bank nor a universal label is forced. In the unsaturated or arbitrary nonunit outside case the assignment theorem itself may not apply.
