@@ -20,7 +20,7 @@ and impose squares on $J$. The word is still valid. Its value has infinite order
 * A single factor from $B_0-\{i\}$ makes the class conjugate into another peripheral group.
 * Two factors from $B_1-\{i\}$ make it a product of two involutions.
 
-Both alternatives are impossible off the degeneracy direction, by the theorem. The punctured spanning disk supplies exactly the required word for $\lambda_i$, proving (1). The factors need not have standard basings. For a disk with precisely one other short hit, the actual punctured disk in the smaller exterior is an annulus. The first alternative agrees with [Boyer, Hu and Lecuire, Lemma 3.1](https://arxiv.org/pdf/2306.10357#page=11). The second alternative applies even without an embedded annulus.
+Both alternatives are impossible off the degeneracy direction, by the theorem. The punctured spanning disk supplies exactly the required word for $\lambda_i$, proving (1). The factors need not have standard basings. For a disk with precisely one other short hit, the actual punctured disk in the smaller exterior is an annulus. The first alternative is excluded off the degeneracy direction by the distinct-torus conjugacy assertion alone. The second alternative applies even without an embedded annulus.
 
 ## 2. Implications for a planar page
 
@@ -56,7 +56,9 @@ $$
 $$
 Otherwise adjoining all universal labels to it preserves locality. In particular there are at least two nonuniversal short labels, and the actual induced clasp multigraph on these labels in any clasp-only disk system has a cycle. Indeed the disks of a forest can be thickened to disjoint balls, using one gluing along a disk for each connecting clasp. In the [further minimum of R830](poincare-r03-seat2-R832_a_true_split_minimum_with_maximal_large_linking_pairs_has_only_singleton_and_hopf_pair_universal_blocks_and_an_exact_passive_page_cap_genus_budget.md), no universal label has $|c_i|=1$. Hence all one-prong labels in $U$ have cost at least three by §2.
 
-One can also read the nonlocality in the original short sublink exterior. Fill the other cusps with their actual meridians. The induced flow on the complement of $B$ is pseudo-Anosov, by the same local blowdowns. Thus that exterior is irreducible and boundary-incompressible. Every essential annulus meeting an exterior torus uses the degeneracy direction there by [Lemma 3.1 of Boyer, Hu and Lecuire](https://arxiv.org/pdf/2306.10357#page=11). In particular if $B_0$ is empty there is no essential annulus with a meridional end.
+One can also read the nonlocality in the original short sublink exterior. Fill the other cusps with their actual meridians. The induced flow on the complement of $B$ is pseudo-Anosov, by the same local blowdowns. Peripheral injectivity follows from the word theorem with $J$ empty. For irreducibility complete the remaining tori at high intersection. In the closed filling the universal cover is a line bundle over the orbit plane. A lifted locally flat sphere bounds a ball there, disjoint from the proper orbit lines covering the drilled link since its boundary misses them. Distinct translates of the ball have disjoint boundaries and cannot be strictly nested by proper discontinuity. A lift of the sphere has trivial stabilizer, so the ball projects embedded. This proves irreducibility.
+
+For an annulus joining **different** boundary tori the two slopes must be degeneracy directions by the same distinct-torus assertion. **Hold on general returning annuli.** We do not invoke [Boyer, Gordon and Hu, Lemma 3.1(2)](https://arxiv.org/pdf/2306.10357#page=14). Its proof on page 14 identifies a simply connected quotient with spherical boundary as a ball. For an argument independent of Poincaré that step would require separate justification. The disk estimate above uses no returning-annulus assertion.
 
 ## 4. A test after twisting without preserving all old disks
 
